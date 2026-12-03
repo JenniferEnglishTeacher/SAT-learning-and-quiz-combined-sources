@@ -1,0 +1,22 @@
+/* official-categories.html */
+.oc-hero:after{content:"A B C D";letter-spacing:.05em}
+.oc-tabs a{min-width:150px}
+.oc-check{display:flex;align-items:center;gap:.35rem;font-size:.85rem;color:var(--ink2);white-space:nowrap}
+.oc-src{text-decoration:none}
+.oc-src:hover{text-decoration:underline}
+.oc-dup{font-size:.7rem;color:#8a6d1f;background:#fff4d6;border-radius:999px;padding:.25rem .55rem}
+.oc-genre{background:#eef0fb;color:#3b4a8a}
+.oc-g-lit{background:#fbeef3;color:#8a3b5d}
+.oc-g-sci{background:#e8f4ee;color:#1f6b47}
+.oc-g-soc{background:#fff1e6;color:#8a4d1f}
+.oc-g-hum{background:#eef0fb;color:#3b4a8a}
+.oc-gchips{align-items:center;margin:.4rem 0 1rem}
+.oc-q .question-passage u{text-decoration-thickness:2px;text-underline-offset:3px;background:#fff7d6}
+.oc-options .grammar-option span{white-space:normal}
+.oc-more{display:block;margin:1rem auto}
+.oc-side-links{display:grid;gap:.4rem;margin-top:1rem}
+.oc-side-links .gb-btn{text-decoration:none;text-align:left}
+.oc-wrong-item{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;margin:.4rem 0;font-size:.85rem;line-height:1.45;background:#fff}
+.oc-wrong-item:hover{border-color:var(--ink2)}
+@media(max-width:700px){.oc-tabs a{min-width:0;flex:1 1 45%}}
+.oc-options.oc-long{grid-template-columns:1fr}

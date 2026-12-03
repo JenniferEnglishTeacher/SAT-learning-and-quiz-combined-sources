@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#153a4a">
+<title>Official Digital SAT Qs by Category</title>
+<meta name="description" content="All official Digital SAT Practice Test 1–10 Reading & Writing questions (Module 1 and 2), regrouped by category and question type.">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/fixes.css">
+<link rel="stylesheet" href="assets/punctuation.css">
+<link rel="stylesheet" href="assets/grammar-bank.css?v=20261111">
+<link rel="stylesheet" href="assets/official-categories.css?v=20261204">
+</head>
+<body>
+<header class="batch-hero grammar-hero gb-hero oc-hero">
+  <nav class="nav"><a class="brand" href="index.html">← Course map</a><span>Official Qs by Category</span></nav>
+  <div class="batch-heading gb-heading">
+    <p class="eyebrow">OFFICIAL DIGITAL SAT · PRACTICE TESTS 1–10 · MODULE 1 &amp; 2</p>
+    <h1>Official Qs by Category</h1>
+    <p id="oc-sub">Loading…</p>
+    <div class="gb-switch oc-tabs" id="oc-tabs" role="tablist" aria-label="Category"></div>
+  </div>
+</header>
+
+<main class="page-shell gb-shell">
+  <section class="gb-toolbar">
+    <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="oc-search" type="search" placeholder="搜尋題目、選項或作者（例如 Austen、hypothesis、table）" autocomplete="off"></div>
+    <select id="oc-test" aria-label="Test"><option value="">全部 Test 1–10</option></select>
+    <select id="oc-filter" aria-label="Filter">
+      <option value="all">全部題目</option>
+      <option value="todo">只看未作答</option>
+      <option value="wrong">只看錯題清單</option>
+    </select>
+    <label class="oc-check"><input type="checkbox" id="oc-nodup"> 隱藏重複題</label>
+    <button type="button" class="gb-btn gb-btn-primary" id="oc-shuffle">🎲 隨機排序</button>
+    <button type="button" class="gb-btn" id="oc-wrong-btn">📋 錯題清單 <b id="oc-wrong-n">0</b></button>
+  </section>
+
+  <div class="gb-layout">
+    <aside class="gb-side" aria-label="Question types">
+      <p class="eyebrow">題型 QUESTION TYPES</p>
+      <select id="oc-sub-select" class="gb-concept-select" aria-label="Choose a question type"></select>
+      <nav id="oc-subs"></nav>
+    </aside>
+    <section class="gb-main" id="oc-main" aria-live="polite">
+      <div class="empty-state"><p>Loading questions…</p></div>
+    </section>
+  </div>
+</main>
+
+<div class="gb-overlay" id="oc-overlay" hidden></div>
+<aside class="gb-drawer" id="oc-drawer" aria-label="Mistakes list" hidden>
+  <div class="gb-drawer-head"><h2>📋 錯題清單</h2><button type="button" class="gb-x" id="oc-drawer-close" aria-label="Close">✕</button></div>
+  <p class="gb-dim">答錯的題目會自動加入；之後重做答對會自動移除。只存在這台裝置的瀏覽器裡。</p>
+  <div class="gb-drawer-actions">
+    <button type="button" class="gb-btn gb-btn-primary" id="oc-wrong-practice">只看錯題</button>
+    <button type="button" class="gb-btn" id="oc-wrong-csv">下載 CSV (Excel)</button>
+    <button type="button" class="gb-btn gb-btn-ghost" id="oc-wrong-clear">清除全部</button>
+  </div>
+  <div id="oc-wrong-list"></div>
+</aside>
+
+<footer><p>答題紀錄只存在這台裝置。題目來源：Official Digital SAT Practice Tests 1–10（Reading &amp; Writing，Module 1 與 2，共 660 題）。</p></footer>
+<script src="assets/official-categories.js?v=20261204" defer></script>
+</body>
+</html>
