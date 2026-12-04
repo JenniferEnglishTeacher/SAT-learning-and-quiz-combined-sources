@@ -20,3 +20,32 @@
 .oc-wrong-item:hover{border-color:var(--ink2)}
 @media(max-width:700px){.oc-tabs a{min-width:0;flex:1 1 45%}}
 .oc-options.oc-long{grid-template-columns:1fr}
+/* figures (redrawn from the official tests) */
+.oc-fig{margin:.6rem 0 1rem;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;background:#fff}
+.oc-fig-title{font:600 .95rem/1.35 Georgia,serif;text-align:center;color:#1b262c;margin-bottom:.5rem}
+.oc-chart{width:100%;max-width:640px;display:block;margin:0 auto;font-family:Georgia,serif}
+.oc-grid{stroke:#d5dade;stroke-width:1}
+.oc-axis{stroke:#1b262c;stroke-width:1.2}
+.oc-tick{font-size:12px;fill:#1b262c}
+.oc-alab{font-size:12px;fill:#1b262c}
+.oc-xlab{text-align:center;font:.85rem Georgia,serif;margin:.2rem 0 .4rem;color:#1b262c}
+.oc-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1rem;font:.82rem Georgia,serif;border:1px solid #c9d2d8;border-radius:6px;padding:.35rem .7rem;width:fit-content;margin:.3rem auto 0}
+.oc-legend span{display:flex;align-items:center;gap:.35rem}
+.oc-legend .sw{width:13px;height:13px;background:var(--c);border:1px solid #1b262c;display:inline-block}
+.oc-legend .ln{width:28px;border-top:2.5px solid var(--c);display:inline-block}
+.oc-legend .ln.dash{border-top-style:dashed}
+.oc-table-wrap{overflow-x:auto}
+.oc-table{border-collapse:collapse;margin:0 auto;font:.88rem/1.35 Georgia,serif;color:#1b262c}
+.oc-table th,.oc-table td{border:1px solid #1b262c;padding:.25rem .55rem;text-align:center;vertical-align:bottom}
+.oc-table th{font-weight:400;background:#f4f6f7}
+.oc-table td.oc-rowhead{text-align:left}
+.oc-fig-note{font-size:.8rem;color:#5b6770;margin:.4rem 0 0;text-align:center}
+/* translation */
+.oc-tr{margin:.7rem 0 0;border:1px dashed #c9d2d8;border-radius:10px;background:#fbfcfd}
+.oc-tr>summary{cursor:pointer;padding:.5rem .8rem;font-size:.85rem;color:var(--ink2);font-weight:600}
+.oc-tr-body{padding:0 .9rem .7rem;line-height:1.7;color:#294b57}
+.oc-tr-body p{margin:.3rem 0}
+.oc-tr-s{font-style:italic;color:#687a81;font-size:.9rem}
+.oc-tr-o{list-style:none;padding:0;margin:.3rem 0 0}
+.oc-tr-o li{padding:.15rem 0}
+.oc-legend .ln.dot{border-top-style:dotted;border-top-width:3px}

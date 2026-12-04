@@ -1,6 +1,6 @@
 /* Official Digital SAT questions (Practice Tests 1–10) regrouped by category — official-categories.html */
 (() => {
-  const DATA_URL = 'data/official-by-category.json?v=20261204';
+  const DATA_URL = 'data/official-by-category.json?v=20261204b';
   const KEY = 'sat-official-categories-v1';
   const QUIZ_BASE = 'https://jenniferenglishteacher.github.io/digital-sat-mock-quizzes/';
 
@@ -103,6 +103,55 @@
     $('#oc-sub-select').innerHTML = items.filter(([id]) => !id || ALL.some(q => q.cat === c.id && q.sub === id)).map(([id, en, zh]) => `<option value="${id}" ${view.sub === id ? 'selected' : ''}>${esc(zh)} · ${esc(en)}</option>`).join('');
   }
 
+  /* ---------- 圖表：依官方試題重新繪製 ---------- */
+  const PAL = ['#8f9aa3', '#2f3e46', '#c9d2d8', '#5f6f78', '#1b262c'];
+  const fmt = (v, dec) => dec ? Number(v).toFixed(dec) : Number(v).toLocaleString('en-US');
+  function figure(f) {
+    const title = `<figcaption class="oc-fig-title">${esc(f.title)}</figcaption>`;
+    if (f.type === 'table') {
+      return title + `<div class="oc-table-wrap"><table class="oc-table"><thead><tr>${f.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${
+        f.rows.map(r => `<tr>${r.map((c, i) => `<td${i ? '' : ' class="oc-rowhead"'}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${f.note ? `<p class="oc-fig-note">${esc(f.note)}</p>` : ''}`;
+    }
+    const W = 640, H = 340, L = 70, R = 16, T = 14, rot = f.x.some(x => x.length > 7), B = rot ? 96 : 46;
+    const pw = W - L - R, ph = H - T - B, n = f.x.length, ns = f.series.length;
+    const y = v => T + ph - (v - f.ymin) / (f.ymax - f.ymin) * ph;
+    let g = '';
+    for (let v = f.ymin; v <= f.ymax + 1e-9; v += f.step) {
+      g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" class="oc-grid"/><text x="${L - 6}" y="${y(v) + 4}" class="oc-tick" text-anchor="end">${fmt(v, f.dec)}</text>`;
+    }
+    const gw = pw / n;
+    const xl = (i, cx) => rot ? `<text transform="translate(${cx},${T + ph + 14}) rotate(-35)" class="oc-tick" text-anchor="end">${esc(f.x[i])}</text>` : `<text x="${cx}" y="${T + ph + 18}" class="oc-tick" text-anchor="middle">${esc(f.x[i])}</text>`;
+    let marks = '';
+    if (f.type === 'bar') {
+      const bw = Math.min(46, gw * 0.75 / ns);
+      f.x.forEach((_, i) => {
+        const cx = L + gw * i + gw / 2, x0 = cx - bw * ns / 2;
+        f.series.forEach((s, k) => { const v = s.values[i]; marks += `<rect x="${x0 + k * bw}" y="${y(v)}" width="${bw - 1}" height="${Math.max(0, y(f.ymin) - y(v))}" fill="${PAL[k]}" stroke="#1b262c" stroke-width=".6"><title>${esc(s.name)} · ${esc(f.x[i])}: ${fmt(v, f.dec)}</title></rect>`; });
+        marks += xl(i, cx);
+      });
+    } else {
+      const cx = i => L + gw * i + gw / 2;
+      f.x.forEach((_, i) => { marks += `<line x1="${cx(i)}" x2="${cx(i)}" y1="${T}" y2="${T + ph}" class="oc-grid"/>` + xl(i, cx(i)); });
+      const shapes = ['tri', 'sq', 'circ', 'dia'];
+      f.series.forEach((s, k) => {
+        const col = PAL[k === 0 ? 1 : k === 1 ? 3 : k === 2 ? 4 : 0];
+        marks += `<polyline fill="none" stroke="${col}" stroke-width="2" ${s.dash ? 'stroke-dasharray="7 4"' : s.dot ? 'stroke-dasharray="2 4" stroke-linecap="round"' : ''} points="${s.values.map((v, i) => cx(i) + ',' + y(v)).join(' ')}"/>`;
+        s.values.forEach((v, i) => { const X = cx(i), Y = y(v), sh = shapes[k % 4];
+          const m = sh === 'tri' ? `<path d="M${X},${Y - 6}L${X + 5.5},${Y + 4}L${X - 5.5},${Y + 4}Z" fill="${col}"/>` : sh === 'sq' ? `<rect x="${X - 4.5}" y="${Y - 4.5}" width="9" height="9" fill="#fff" stroke="${col}" stroke-width="2"/>` : sh === 'circ' ? `<circle cx="${X}" cy="${Y}" r="5" fill="#fff" stroke="${col}" stroke-width="2"/>` : `<path d="M${X},${Y - 6}L${X + 6},${Y}L${X},${Y + 6}L${X - 6},${Y}Z" fill="${col}"/>`;
+          marks += m.replace('/>', `><title>${esc(s.name)} · ${esc(f.x[i])}: ${fmt(v, f.dec)}</title></${m.slice(1, m.indexOf(' '))}>`); });
+      });
+    }
+    const axes = `<line x1="${L}" x2="${L}" y1="${T}" y2="${T + ph}" class="oc-axis"/><line x1="${L}" x2="${W - R}" y1="${T + ph}" y2="${T + ph}" class="oc-axis"/>`;
+    const yl = f.ylab || ''; let lines = [yl];
+    if (yl.length > 36) { const cut = yl.lastIndexOf(' ', Math.ceil(yl.length / 2) + 6); lines = [yl.slice(0, cut), yl.slice(cut + 1)]; }
+    const ylab = `<text transform="translate(${lines.length > 1 ? 12 : 18},${T + ph / 2}) rotate(-90)" class="oc-alab" text-anchor="middle">${lines.map((t, i) => `<tspan x="0" dy="${i ? 14 : 0}">${esc(t)}</tspan>`).join('')}</text>`;
+    const svg = `<svg viewBox="0 0 ${W} ${H}" class="oc-chart" role="img" aria-label="${esc(f.title)}">${g}${axes}${marks}${ylab}</svg>`;
+    const legend = `<div class="oc-legend">${f.series.map((s, k) => {
+      const col = f.type === 'bar' ? PAL[k] : PAL[k === 0 ? 1 : k === 1 ? 3 : k === 2 ? 4 : 0];
+      return `<span><i class="${f.type === 'bar' ? 'sw' : 'ln' + (s.dash ? ' dash' : s.dot ? ' dot' : '')}" style="--c:${col}"></i>${esc(s.name)}</span>`; }).join('')}</div>`;
+    return title + svg + (f.xlab ? `<p class="oc-xlab">${esc(f.xlab)}</p>` : '') + legend;
+  }
+
   function card(q) {
     const art = document.createElement('article'); art.className = 'grammar-question gb-q oc-q'; art.id = q.id;
     const sn = SUBNAME[q.cat + ':' + q.sub] || { zh: q.sub };
@@ -116,9 +165,15 @@
         ${dup}
         <span class="gb-status"></span>
       </div>
+      ${q.fig ? `<figure class="oc-fig">${figure(q.fig)}</figure>` : ''}
       <p class="question-passage">${blanks(q.p)}</p>
       <p class="question-direction">${esc(q.stem)}</p>
       <div class="grammar-options oc-options${q.opts.some(o => o.length > 55) ? ' oc-long' : ''}"></div>
+      ${q.tr ? `<details class="oc-tr"><summary>🈶 展開中文翻譯</summary><div class="oc-tr-body">
+        <p class="oc-tr-p">${blanks(esc(q.tr.p))}</p>
+        <p class="oc-tr-s">${esc(q.tr.s)}</p>
+        <ol class="oc-tr-o">${q.tr.o.map((t, i) => `<li><b>${'ABCD'[i]})</b> ${esc(t)}</li>`).join('')}</ol>
+      </div></details>` : ''}
       <div class="gb-after" hidden><div class="grammar-feedback"></div><div class="gb-q-actions"></div></div>`;
     const box = art.querySelector('.grammar-options');
     q.opts.forEach((v, i) => {
@@ -145,7 +200,8 @@
     const st = art.querySelector('.gb-status'); st.textContent = ok ? '✓' : '✗'; st.className = 'gb-status ' + (ok ? 'ok' : 'no');
     const after = art.querySelector('.gb-after'); after.hidden = false;
     const fb = art.querySelector('.grammar-feedback'); fb.className = 'grammar-feedback ' + (ok ? 'correct' : 'wrong');
-    fb.innerHTML = `<strong>${ok ? '✓ Correct!' : `✗ Answer: ${q.answer}`}</strong><p>${esc(q.expl || '')}</p>${q.zh ? `<p lang="zh-Hant" class="gb-zh">${esc(q.zh)}</p>` : ''}`;
+    const zh = (q.tr && q.tr.e) || q.zh;
+    fb.innerHTML = `<strong>${ok ? '✓ Correct!' : `✗ Answer: ${q.answer}`}</strong><p>${esc(q.expl || '')}</p>${zh ? `<p lang="zh-Hant" class="gb-zh">${esc(zh)}</p>` : ''}`;
     const act = art.querySelector('.gb-q-actions');
     act.innerHTML = `<button type="button" class="gb-btn gb-btn-sm">再做一次</button>${state.wrong[q.id] ? '<span class="gb-inwrong">已加入錯題清單</span>' : ''}`;
     act.querySelector('button').onclick = () => { delete state.answers[q.id]; save(); art.replaceWith(card(q)); updateCounts(); };
@@ -212,8 +268,9 @@
     window.addEventListener('hashchange', () => { order = null; render(); window.scrollTo({ top: document.querySelector('.gb-toolbar').offsetTop - 10 }); });
     fetch(DATA_URL).then(r => r.json()).then(d => {
       ALL = d; BYID = Object.fromEntries(d.map(q => [q.id, q]));
+      if (window.ocAddGloss) d.forEach(q => q.gl && Object.entries(q.gl).forEach(([w, g]) => window.ocAddGloss(w, g[0], g[1], g[2])));
       const uniq = new Set(d.map(q => [q.id].concat(q.dup).sort()[0])).size;
-      $('#oc-sub').textContent = `${d.length} official Reading & Writing questions (${uniq} unique) from Practice Tests 1–10, Module 1 & 2 — regrouped into 6 categories and ${CATS.reduce((n, c) => n + c.subs.length, 0)} question types. 點選項立即顯示對錯與中英解析。`;
+      $('#oc-sub').textContent = `${d.length} official Reading & Writing questions (${uniq} unique) from Practice Tests 1–10, Module 1 & 2 — regrouped into 6 categories and ${CATS.reduce((n, c) => n + c.subs.length, 0)} question types. 點選項立即顯示對錯與中英解析；黃底字＝SAT 單字（滑過發音＋中英解釋＋字卡連結，可加入複習清單之後測驗）；每題可展開中文翻譯。`;
       $('#oc-wrong-n').textContent = Object.keys(state.wrong).filter(id => BYID[id]).length;
       render();
     }).catch(() => { $('#oc-main').innerHTML = '<div class="gb-empty">題目載入失敗，請重新整理頁面。</div>'; });
