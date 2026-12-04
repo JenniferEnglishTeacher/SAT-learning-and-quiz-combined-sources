@@ -21,15 +21,15 @@ L: The rival accounts differ only for a list read entirely aloud｜兩種解釋�
 P: A consolidated memory was once presumed to be immutable, but neuroscientist Davor Kelemen suspects otherwise. He hypothesizes that recalling a memory renders it briefly malleable: for a few hours after retrieval the memory must be stabilized anew, and only during that fleeting interval can it be lastingly altered. Kelemen trained rats to fear a tone by pairing it with a mild shock. The next day, some rats heard the tone once, a reminder intended to reactivate the memory. All the rats later underwent "extinction" training, in which the tone sounds repeatedly without any shock. Extinction ordinarily abates fear only transiently; within weeks the dread of the tone returns.
 S: Which finding, if true, would most directly support Kelemen's hypothesis?
 A: Rats given extinction training showed far less fear of the tone on the following day than did rats given no extinction training, whether or not they had heard the reminder.
-B: In rats that heard the reminder and received extinction training six hours later, fear of the tone returned within a month, just as it did in rats that heard no reminder.
+B: In rats that heard the reminder and received extinction training six hours later, fear of the tone returned within a month, just as it did in rats that heard no reminder at all.
 C: Rats that heard the reminder froze at the tone for longer than did rats that heard no reminder, both during the extinction training itself and when tested one month later.
-D: Fear of the tone never returned in rats given extinction training ten minutes after the reminder, but it returned within a month in rats trained six hours after the reminder or with no reminder.
+D: Fear of the tone never returned in rats given extinction training ten minutes after the reminder, but it returned within a month in rats trained six hours afterward or with no reminder.
 E: The hypothesis is a claim about timing: a memory can be lastingly changed only within a short window after it is recalled. D matches that prediction point for point. Extinction soon after the reminder removed the fear for good, while the same training given after the window had closed, or with no reminder at all, brought only the usual temporary relief. B is the tempting choice, since it shows that late extinction fails; but fear also returns after ordinary extinction, so without the ten-minute group it cannot show that a recalled memory is ever open to lasting change. A merely confirms that extinction works in the short term, and C suggests that the reminder strengthens fear.
 Z: 這個假說談的是「時機」：記憶只有在被回想之後的短暫窗口內，才可能被持久地改變。D 與這項預測完全吻合：提示後不久就進行消除訓練，恐懼便永久消失；同樣的訓練若在窗口關閉之後才做，或根本沒有提示，就只帶來平常那種暫時的緩解。B 最容易誤選，因為它顯示延後的消除訓練無效；但一般的消除訓練之後恐懼本來就會復發，少了「十分鐘組」作對照，它無法證明被回想的記憶真的有可能被持久改變。A 只證實消除訓練短期有效；C 則暗示提示會加強恐懼。
 T: 人們曾經認定，已經鞏固的記憶是不可改變的，但神經科學家達沃．凱萊門並不這麼想。他提出假說：回想一段記憶會使它短暫地變得可塑——在提取之後的幾個小時內，這段記憶必須重新穩定下來，而只有在這段稍縱即逝的期間內，它才可能被持久地改變。凱萊門把一個聲音與輕微電擊配對，訓練大鼠害怕這個聲音。第二天，部分大鼠聽到一次這個聲音，這是用來重新活化記憶的提示。之後所有大鼠都接受「消除」訓練，也就是讓聲音反覆響起卻不伴隨任何電擊。消除訓練通常只能暫時減輕恐懼；幾週之內，對那個聲音的恐懼又會回來。
 TS: 下列哪一項發現若為真，最能直接支持凱萊門的假說？
 TA: 不論有沒有聽過提示，接受消除訓練的大鼠在隔天對聲音的恐懼，都遠低於沒有接受消除訓練的大鼠。
-TB: 聽過提示、六小時後才接受消除訓練的大鼠，對聲音的恐懼在一個月內復發，情形和沒有聽過提示的大鼠一樣。
+TB: 聽過提示、六小時後才接受消除訓練的大鼠，對聲音的恐懼在一個月內復發，情形和完全沒有聽過提示的大鼠一樣。
 TC: 不論是在消除訓練期間，還是在一個月後受測時，聽過提示的大鼠聽到聲音後僵住不動的時間，都比沒聽過提示的大鼠長。
 TD: 在提示後十分鐘接受消除訓練的大鼠，對聲音的恐懼從未復發；但在提示後六小時才受訓、或完全沒有提示的大鼠，恐懼在一個月內就復發了。
 L: Timing window: the change lasts only if training falls inside it｜時間窗口：訓練落在窗口內，改變才會持久
@@ -37,15 +37,15 @@ L: Timing window: the change lasts only if training falls inside it｜時間窗�
 @@ sup-023 soc C
 P: Toddlers readily learn new words from an adult who is physically present, yet they glean remarkably little from the same adult shown on a screen. Many researchers have imputed this "video deficit" to the medium itself, arguing that flat, diminutive images are simply too impoverished for very young children to interpret. Developmental psychologist Naledi Mokoena is skeptical. She hypothesizes that the screen is incidental: what toddlers require, she maintains, is a partner whose reactions are contingent on their own—someone who replies when they babble and follows their gaze. In her study, two-year-olds were taught the names of unfamiliar objects under various conditions and were tested the following day.
 S: Which finding from the study, if true, would most strongly support Mokoena's hypothesis?
-A: Toddlers taught by an adult in the room learned more words than toddlers taught by a recording of that adult, even though both groups watched the adult equally attentively.
+A: Toddlers taught by an adult in the room learned more words than toddlers taught by a recording of that adult, even though both groups watched the adult equally attentively throughout the lesson.
 B: Toddlers taught through a live video call learned no more words than toddlers taught by a recording, and both groups learned fewer words than toddlers who were taught in person.
-C: Toddlers taught through a live video call, in which the adult responded to them in real time, learned as many words as toddlers taught in person and far more than toddlers shown a recording.
+C: Toddlers taught through a live video call, with the adult responding in real time, learned as many words as toddlers taught in person and far more than toddlers shown a recording.
 D: Toddlers who watched more hours of recorded programs at home knew fewer words at the start of the study than did toddlers who watched fewer hours of such programs.
 E: Mokoena holds that the screen is beside the point and that responsiveness is what matters. A live video call separates the two factors: the adult is still a flat image on a screen but now reacts to the child. If toddlers learn from the call as well as they do in person, and better than from a recording, the deficit must stem from the lack of a contingent response, not from the medium, which is exactly what C reports. A is tempting because it rules out inattention, yet a recording is both on a screen and unresponsive, so the result fits the medium account equally well. B would contradict her, and D is a correlation about home viewing that says nothing about why screens teach poorly.
 Z: 莫科埃納認為螢幕無關緊要，關鍵在於對方是否有回應。即時視訊通話把這兩個因素拆開：大人仍是螢幕上的平面影像，卻能對孩子做出反應。如果幼兒透過視訊學得和面對面一樣好，又比看錄影好，那麼缺損必定來自缺乏隨之而來的回應，而不是媒介——這正是 C 所說的。A 很誘人，因為它排除了「不專心」；但錄影既在螢幕上、又沒有回應，所以這個結果同樣符合「媒介說」。B 會與她的假說牴觸；D 只是關於在家看節目的相關性，並未說明螢幕為何教不好。
 T: 幼兒很容易從在場的大人身上學會新字詞，卻很難從螢幕上的同一位大人那裡學到什麼。許多研究者把這種「影片缺損」歸咎於媒介本身，主張平面而微小的影像太過貧乏，年紀很小的孩子根本無法解讀。發展心理學家娜萊蒂．莫科埃納對此存疑。她提出假說：螢幕只是附帶因素；她堅稱，幼兒需要的是一個會隨著他們的反應而回應的夥伴——在他們牙牙學語時回話、順著他們的目光看過去的人。在她的研究中，兩歲幼兒在各種條件下學習陌生物品的名稱，並在隔天接受測驗。
 TS: 下列哪一項出自該研究的發現若為真，最能有力支持莫科埃納的假說？
-TA: 由在場大人教學的幼兒，學會的字詞比看這位大人錄影的幼兒多，儘管兩組幼兒注視這位大人的專注程度相同。
+TA: 由在場大人教學的幼兒，學會的字詞比看這位大人錄影的幼兒多，儘管兩組幼兒在整堂課中注視這位大人的專注程度相同。
 TB: 透過即時視訊通話學習的幼兒，學會的字詞並不比看錄影的幼兒多，而這兩組學會的字詞都比面對面學習的幼兒少。
 TC: 透過即時視訊通話學習（大人即時回應幼兒）的幼兒，學會的字詞和面對面學習的幼兒一樣多，而且遠多於看錄影的幼兒。
 TD: 在家看較多小時錄製節目的幼兒，在研究開始時認得的字詞，比看這類節目時數較少的幼兒少。
@@ -57,7 +57,7 @@ S: Which finding from Aliyev's version of the experiment, if true, would most di
 A: Volunteers who wore the heaviest packs judged the slope to be steeper than did volunteers who wore packs that weighed only half as much.
 B: Volunteers who estimated the slope a second time, after taking off the pack, gave lower estimates than they had given while they were wearing it.
 C: Volunteers assured beforehand that a pack has no effect on how steep a hill looks nonetheless gave steeper estimates when they wore one.
-D: Volunteers told that the pack held equipment for monitoring their muscles, a plausible reason for wearing it, gave the same estimates as volunteers who wore no pack.
+D: Volunteers told that their pack held equipment for monitoring their muscles gave the same estimates as volunteers who wore no pack.
 E: Aliyev's hypothesis is that burdened volunteers inflate their estimates because they have guessed what the pack is for, not because the weight alters what they see. D tests this by leaving the weight in place while removing the reason to guess: given an innocent explanation for the pack, volunteers no longer overestimate, which the perceptual account cannot explain. A is the most tempting choice, but a heavier pack would raise estimates under either account, since it is both a greater burden and a more obvious hint. B is non-diagnostic for the same reason, and C, in which volunteers overestimate even after being told to expect no effect, would favor the perceptual account.
 Z: 阿利耶夫的假說是：負重的受試者之所以高估，是因為猜到了背包的用意，而不是重量改變了他們所見。D 的做法是保留重量、拿掉猜測的理由：一旦背包有了無關緊要的解釋，受試者就不再高估，這是「知覺說」無法解釋的。A 最容易誤選，但無論依哪一種說法，較重的背包都會拉高估計值，因為它既是更大的負擔，也是更明顯的暗示。B 基於同樣的理由無法區分兩種說法；至於 C，受試者被告知不會有影響卻仍然高估，反而有利於「知覺說」。
 T: 在一項常被引用的實驗中，背著沉重背包站在山丘腳下的受試者，比什麼都沒背的受試者把坡度判斷得更陡。原來的研究者把這解讀為知覺並不公正的證明：他們主張，身體覺得爬起來費力的斜坡，眼睛會把它誇大。心理學家魯斯塔姆．阿利耶夫懷疑負重的受試者是否真的看到了什麼不同的景象。他假定，受試者猜到了那個笨重背包的用意——不然研究者何必要他們背呢？——而且因為樂於配合，便順勢把估計值往上加。阿利耶夫重做了這項實驗，並做了幾處修改。
@@ -65,39 +65,39 @@ TS: 下列哪一項出自阿利耶夫重做的實驗的發現若為真，最能�
 TA: 背最重背包的受試者所判斷的坡度，比背包重量只有一半的受試者所判斷的更陡。
 TB: 卸下背包後再估計一次坡度的受試者，第二次的估計值比他們背著背包時的估計值低。
 TC: 事先被保證「背包不會影響山丘看起來有多陡」的受試者，背上背包後仍然做出較陡的估計。
-TD: 被告知背包裡裝的是監測肌肉的儀器（一個合理的背背包理由）的受試者，所做的估計和沒背背包的受試者相同。
+TD: 被告知自己的背包裡裝的是監測肌肉的儀器的受試者，所做的估計和沒背背包的受試者相同。
 L: Keep the weight, remove the cue: the effect vanishes｜重量不變、拿掉暗示：效果就消失
 
 @@ sup-025 soc B
 P: Mathematics textbooks typically group practice problems by type, so that a lesson on one formula is followed by a profusion of problems requiring only that formula. Students who instead practice an assortment of interleaved problem types tend to score higher on later tests, and the customary explanation is that interleaving spaces out encounters with each type, thereby bolstering retention. Educational researcher Seo-yeon Baek deems this account inadequate. She hypothesizes that the salient benefit of interleaving is that it obliges students to discern which strategy a problem calls for, a skill that grouped practice, in which the strategy is known in advance, never elicits.
 S: Which finding, if true, would most directly support Baek's hypothesis?
 A: Students who practiced interleaved problems scored higher on a test given a month later than did students who practiced the same problems grouped by type.
-B: When grouped practice was spread over as many days as interleaved practice, interleaving students still scored higher, chiefly because they less often applied the wrong formula to a problem.
+B: When grouped practice was spread over as many days as interleaved practice, interleaving students still scored higher, chiefly because they less often applied the wrong formula.
 C: Students who practiced interleaved problems rated their practice sessions as more difficult, and completed them more slowly, than did students who practiced grouped problems.
-D: Once grouped practice was spread over as many days as interleaved practice, students in the two conditions earned nearly identical scores on the later test.
+D: Once grouped practice was spread over as many days as interleaved practice, students in the two conditions earned nearly identical scores on a test given a month later.
 E: Baek rejects the spacing explanation and credits interleaving with training students to choose the right strategy. B supports both halves of that view: with spacing equalized, the advantage survives, so spacing cannot be responsible; and it shows up precisely as fewer errors of strategy choice, the skill she says interleaving trains. A is the tempting trap because it reports the benefit of interleaving, but that benefit is the very observation both explanations are trying to account for. C shows only that interleaved practice feels harder, and D, in which the advantage vanishes once spacing is matched, would vindicate the customary explanation instead.
 Z: 白書妍不接受「間隔說」，而認為交錯練習的功勞在於訓練學生選對解法。B 同時支持這個看法的兩面：把間隔拉平之後，優勢依然存在，可見間隔不是原因；而且優勢正好表現為「選錯解法的錯誤較少」，也就是她所說交錯練習訓練出來的能力。A 是誘人的陷阱，因為它說出了交錯練習的好處，但這個好處正是兩種解釋都想說明的觀察本身。C 只顯示交錯練習感覺比較難；D 則是間隔一致後優勢就消失，反而證實了慣常的解釋。
 T: 數學課本通常把練習題依題型分組，因此教完一個公式之後，接著就是一大堆只需要那個公式的題目。改做各種題型交錯穿插的練習的學生，在之後的測驗中往往得分較高；慣常的解釋是，交錯練習把每種題型的接觸間隔開來，因而強化了記憶的保持。教育研究者白書妍認為這種說法並不充分。她提出假說：交錯練習最顯著的好處，在於它迫使學生辨別一道題目需要哪一種解法；而在分組練習中，解法事先就已知道，這項能力從未被引發出來。
 TS: 下列哪一項發現若為真，最能直接支持白書妍的假說？
 TA: 做交錯練習題的學生，在一個月後的測驗中得分高於做同樣題目但依題型分組練習的學生。
-TB: 當分組練習分散的天數與交錯練習一樣多時，做交錯練習的學生得分仍然較高，主要是因為他們較少把錯誤的公式套用到題目上。
+TB: 當分組練習分散的天數與交錯練習一樣多時，做交錯練習的學生得分仍然較高，主要是因為他們較少套用錯誤的公式。
 TC: 與做分組練習的學生相比，做交錯練習的學生認為自己的練習比較困難，完成練習的速度也比較慢。
-TD: 一旦分組練習分散的天數與交錯練習一樣多，兩種條件下的學生在之後的測驗中得分幾乎相同。
+TD: 一旦分組練習分散的天數與交錯練習一樣多，兩種條件下的學生在一個月後的測驗中得分幾乎相同。
 L: Equalize the rival factor (spacing): the advantage remains, in the predicted form｜把對立因素（間隔）拉平後，優勢仍在，且形式符合預測
 
 @@ sup-026 sci D
 P: People engrossed in a demanding visual task frequently fail to notice a sound that they would otherwise hear with ease, a lapse known as inattentional deafness. One explanation holds that the sound is heard normally but, being irrelevant to the task, is forgotten before it can be reported. Neuroscientist Emeka Obiora proposes a more radical account. He hypothesizes that vision and hearing draw on a common, finite pool of capacity, so that when a visual task depletes that pool, the brain's sensory response to sound is itself attenuated from the outset. In his experiment, volunteers searched cluttered or sparse displays for a target letter while a faint, extraneous tone occasionally sounded, and electrodes recorded their brain activity.
 S: Which finding, if true, would most directly support Obiora's hypothesis?
 A: Volunteers who were searching the cluttered displays reported hearing the tone on far fewer trials than did volunteers who were searching the sparse displays.
-B: On trials when volunteers failed to report the tone, a late surge of brain activity linked to conscious awareness was absent, whether the display was cluttered or sparse.
+B: On trials when volunteers failed to report the tone, a late surge of brain activity linked to conscious awareness was absent, whether the display being searched was cluttered or sparse.
 C: Volunteers who had failed to report the tone while searching the cluttered displays detected the very same tone without difficulty once the search task was over.
-D: The auditory cortex's earliest response to the tone, a tenth of a second after it sounded, was markedly weaker when volunteers searched the cluttered displays than when they searched the sparse ones.
+D: The auditory cortex's earliest response, a tenth of a second after the tone, was markedly weaker when volunteers searched the cluttered displays than when they searched the sparse ones.
 E: The rival accounts differ about when the sound is lost. If it is heard normally and then forgotten, the brain's first sensory response to the tone should be intact; if hearing shares capacity with vision, that response should already be weakened under a heavy visual load. D reports a weaker earliest response in the auditory cortex during the hard search, just as Obiora predicts. A is the tempting trap: it describes inattentional deafness itself, which both accounts accept and are trying to explain. B concerns a late signal of awareness that is missing whenever a tone goes unreported, whatever the reason, and C shows only that the volunteers' hearing is normal when their attention is free.
 Z: 兩種說法的差別在於聲音是「何時」流失的。如果聲音被正常聽見、之後才被遺忘，大腦對它最初的感覺反應應該完好無損；如果聽覺與視覺共用容量，那麼在沉重的視覺負荷下，這個反應應該一開始就已減弱。D 指出在困難的搜尋中，聽覺皮質最早的反應較弱，正如奧比奧拉所預測。A 是誘人的陷阱：它描述的就是「不注意聽盲」這個現象本身，兩種說法都承認它、也都想解釋它。B 談的是後期的覺察訊號，只要聲音沒被回報（不論原因為何），它都不會出現；C 只顯示受試者在注意力空出來時聽力正常。
 T: 全神貫注於吃力的視覺作業的人，常常沒注意到平時輕易就能聽見的聲音，這種疏漏稱為「不注意聽盲」。有一種解釋認為，聲音其實被正常聽見了，只是因為與作業無關，還來不及報告就被遺忘。神經科學家埃梅卡．奧比奧拉提出更激進的說法。他提出假說：視覺與聽覺取用的是同一個有限的容量庫，因此當視覺作業耗盡這個容量庫時，大腦對聲音的感覺反應本身從一開始就被削弱了。在他的實驗中，受試者在雜亂或稀疏的畫面中搜尋一個目標字母，同時偶爾會響起一個微弱而無關的音，電極則記錄他們的腦部活動。
 TS: 下列哪一項發現若為真，最能直接支持奧比奧拉的假說？
 TA: 正在搜尋雜亂畫面的受試者回報聽到那個音的次數，遠少於正在搜尋稀疏畫面的受試者。
-TB: 在受試者沒有回報聽到那個音的嘗試中，不論畫面雜亂或稀疏，與意識覺察有關的後期腦部活動高峰都沒有出現。
+TB: 在受試者沒有回報聽到那個音的嘗試中，不論所搜尋的畫面雜亂或稀疏，與意識覺察有關的後期腦部活動高峰都沒有出現。
 TC: 在搜尋雜亂畫面時沒有回報聽到那個音的受試者，在搜尋作業結束後，毫無困難地察覺到完全相同的那個音。
 TD: 聽覺皮質對那個音最早的反應（出現在聲音響起後十分之一秒），在受試者搜尋雜亂畫面時明顯弱於搜尋稀疏畫面時。
 L: When is the sound lost? At the earliest sensory stage｜聲音在哪個階段流失？在最早的感覺處理階段
@@ -105,16 +105,16 @@ L: When is the sound lost? At the earliest sensory stage｜聲音在哪個階段
 @@ sup-027 soc B
 P: Advocates of brainstorming extol the group session as a wellspring of ideas, yet experiments consistently show that people who brainstorm together generate fewer ideas than the same number of people working alone. Some psychologists attribute the shortfall to timid members who withhold unorthodox suggestions for fear of derision. Social psychologist Henrike Vandersloot proposes a more prosaic culprit. She hypothesizes that the shortfall arises chiefly because only one person can speak at a time: while members wait their turn, ideas are forgotten or displaced, and the effort of listening hinders them from devising new ones. Vandersloot compared groups and solitary individuals under a variety of conditions.
 S: Which finding from Vandersloot's comparisons, if true, would most strongly support her hypothesis?
-A: The larger the group was, the further its total output fell below the total output of an equal number of individuals who worked alone.
-B: Individuals working alone who could record an idea only when a signal light came on, as though awaiting a turn, produced as few ideas as members of groups did.
+A: The larger the group was, the further its total output fell below the total output of an equal number of individuals who worked alone in separate rooms.
+B: Individuals working alone who could record an idea only when a signal light came on produced as few ideas as members of groups did.
 C: Groups told that experts would later judge every suggestion produced fewer ideas than groups told that no one would evaluate their suggestions.
 D: Members of groups rated their sessions as more enjoyable, and believed themselves to be more productive, than did individuals who had worked alone.
 E: Vandersloot blames the turn-taking that group discussion imposes, not members' fear of ridicule. B isolates turn-taking from every social factor: individuals working alone have no audience to fear, yet when they must wait for a signal before recording an idea, their output drops to the level of a group's. That is what her hypothesis predicts. A is tempting because larger groups do mean longer waits, but they also mean more onlookers to fear and more chances to leave the work to others, so the pattern does not single out waiting. C supports the rival explanation, fear of judgment, and D concerns how the sessions feel rather than why they yield fewer ideas.
 Z: 范德斯洛特歸咎的是團體討論必然帶來的「輪流發言」，而不是成員怕被嘲笑。B 把輪流發言從所有社會因素中獨立出來：獨自作業的人沒有需要害怕的聽眾，但只要他們必須等信號才能記下點子，產出就降到和團體一樣的水準。這正是她的假說所預測的。A 很誘人，因為團體越大確實要等越久；但團體越大，令人顧忌的旁觀者也越多，把工作推給別人的機會也越多，所以這個型態無法單獨指向「等待」。C 支持的是對立的解釋（怕被評判）；D 談的是討論的感受，而不是點子為何變少。
 T: 腦力激盪的擁護者把團體討論推崇為點子的泉源，然而實驗一再顯示，一起腦力激盪的人所產生的點子，比同樣人數各自獨立作業時來得少。有些心理學家把這種落差歸因於膽怯的成員：他們因為怕被嘲笑而不敢提出非正統的建議。社會心理學家亨麗克．范德斯洛特提出了一個比較平淡無奇的禍首。她提出假說：落差主要來自一次只能有一個人說話——成員在等待發言時，點子不是被忘掉就是被別的想法擠掉，而費力聆聽也妨礙他們想出新的點子。范德斯洛特在多種條件下比較了團體與獨自作業的個人。
 TS: 下列哪一項出自范德斯洛特所做比較的發現若為真，最能有力支持她的假說？
-TA: 團體越大，其總產出比同樣人數獨自作業者的總產出就落後得越多。
-TB: 獨自作業、但只有在信號燈亮起時才能記下點子（彷彿在等候發言）的人，所產生的點子和團體成員一樣少。
+TA: 團體越大，其總產出比同樣人數、各自在不同房間獨自作業者的總產出就落後得越多。
+TB: 獨自作業、但只有在信號燈亮起時才能記下點子的人，所產生的點子和團體成員一樣少。
 TC: 被告知專家稍後會評判每一項建議的團體，所產生的點子少於被告知沒有人會評估其建議的團體。
 TD: 與獨自作業的人相比，團體成員認為自己的討論更愉快，也相信自己更有生產力。
 L: Reproduce the proposed cause in isolation and the effect appears｜單獨重現所主張的原因，結果就出現
@@ -139,15 +139,15 @@ L: Scope: memory for UNRELATED material, not for the answers themselves｜範圍
 @@ sup-029 soc A
 P: Adolescents take more risks in the company of friends than they do alone, an observation usually attributed to overt goading: the dares and taunts with which teenagers incite one another. Developmental psychologist Marek Zielonka hypothesizes that no such prodding is needed. In his view, the mere awareness of being watched by peers amplifies an adolescent's craving for immediate rewards, making a gamble more enticing whether or not anyone says a word. Zielonka had sixteen-year-olds play a driving game in which running a yellow light saved time but risked a costly crash. Some played unobserved; others played under conditions that Zielonka varied.
 S: Which finding, if true, would most directly support Zielonka's hypothesis?
-A: Players who believed that friends were silently watching from another room, unable to communicate with them, ran more yellow lights than did players who believed themselves unobserved.
+A: Players who believed that friends were silently watching from another room ran more yellow lights than did players who believed themselves unobserved.
 B: Players whose friends sat beside them and shouted advice throughout the game ran more yellow lights than did players who sat alone in the room.
 C: Adults who played the same game ran equally many yellow lights whether or not friends of theirs were watching them from another room.
 D: Players ran more yellow lights than unobserved players did only when their watching friends were permitted to call out encouragement during the game.
-E: Zielonka claims that peers increase risk-taking simply by being known to watch, without any encouragement. A removes encouragement entirely: the friends are silent, out of sight and unable to communicate, yet risk-taking still rises, which is what the hypothesis predicts and what the goading account cannot explain. B is the tempting trap. It shows that friends raise risk-taking, but because those friends are shouting advice, the result fits the goading account just as well. C concerns adults, about whom the hypothesis says nothing, and D would indicate that spoken encouragement is necessary after all.
-Z: 杰隆卡主張，同儕只要讓青少年知道有人在看，就會增加冒險行為，完全不需要慫恿。A 把慫恿徹底排除：朋友不出聲、不在眼前、也無法溝通，冒險行為卻仍然增加，這正是假說所預測、而「慫恿說」無法解釋的。B 是誘人的陷阱：它顯示朋友會提高冒險程度，但那些朋友正在大聲出主意，所以這個結果同樣符合「慫恿說」。C 談的是成年人，而假說對成年人並未表示任何意見；D 則表示出聲鼓勵終究是必要的。
+E: Zielonka claims that peers increase risk-taking simply by being known to watch, without any encouragement. A removes encouragement entirely: the friends are silent and out of sight, yet risk-taking still rises, which is what the hypothesis predicts and what the goading account cannot explain. B is the tempting trap. It shows that friends raise risk-taking, but because those friends are shouting advice, the result fits the goading account just as well. C concerns adults, about whom the hypothesis says nothing, and D would indicate that spoken encouragement is necessary after all.
+Z: 杰隆卡主張，同儕只要讓青少年知道有人在看，就會增加冒險行為，完全不需要慫恿。A 把慫恿徹底排除：朋友不出聲、也不在眼前，冒險行為卻仍然增加，這正是假說所預測、而「慫恿說」無法解釋的。B 是誘人的陷阱：它顯示朋友會提高冒險程度，但那些朋友正在大聲出主意，所以這個結果同樣符合「慫恿說」。C 談的是成年人，而假說對成年人並未表示任何意見；D 則表示出聲鼓勵終究是必要的。
 T: 青少年和朋友在一起時，比獨處時更愛冒險；這個觀察通常被歸因於公然的慫恿，也就是青少年彼此激將、嘲弄、互相煽動。發展心理學家馬雷克．杰隆卡提出假說，認為根本不需要這類慫恿。在他看來，光是意識到自己正被同儕看著，就會放大青少年對立即回報的渴望，使賭一把變得更誘人，不管有沒有人開口說一個字。杰隆卡讓十六歲的受試者玩一款駕駛遊戲，在遊戲中闖黃燈可以節省時間，卻要冒著發生代價高昂的車禍的風險。有些人在無人觀看的情況下玩；另一些人則在杰隆卡所變換的不同條件下玩。
 TS: 下列哪一項發現若為真，最能直接支持杰隆卡的假說？
-TA: 相信朋友正在另一個房間默默觀看、而且無法與自己溝通的玩家，闖黃燈的次數多於相信自己無人觀看的玩家。
+TA: 相信朋友正在另一個房間默默觀看的玩家，闖黃燈的次數多於相信自己無人觀看的玩家。
 TB: 朋友坐在身旁、整場遊戲不斷大聲出主意的玩家，闖黃燈的次數多於獨自坐在房間裡的玩家。
 TC: 玩同一款遊戲的成年人，不論是否有朋友在另一個房間觀看，闖黃燈的次數都一樣多。
 TD: 只有在觀看的朋友獲准於遊戲中出聲鼓勵時，玩家闖黃燈的次數才會多於無人觀看的玩家。
@@ -156,16 +156,16 @@ L: Remove the rival cause (goading): the effect persists｜拿掉對立原因（
 @@ sup-030 soc C
 P: Armies drill in step, congregations sing in unison, and rowing crews pull as one. Anthropologists have long surmised that such rituals strengthen solidarity, but why they should do so is less evident. A skeptic might argue that any enjoyable shared activity engenders camaraderie and that keeping time is superfluous. Social psychologist Ilse Brandvold disagrees. She hypothesizes that synchrony itself is the operative ingredient: moving in time with others, she argues, blurs the boundary between self and group and thereby makes people more willing to sacrifice for one another. In her study, groups of strangers walked laps around a campus and then played a game in which each player could keep a sum of money or contribute it to a common fund.
 S: Which finding from Brandvold's study, if true, would most directly support her hypothesis?
-A: Groups that had walked together contributed more money to the common fund than did sets of strangers who played the game without having walked together beforehand.
+A: Groups that had walked together around the campus contributed more money to the common fund than did sets of strangers who played the game without having walked together beforehand.
 B: Groups that reported enjoying the walk the most contributed more money to the common fund than did groups that reported enjoying the walk the least.
-C: Groups told to walk in step contributed more to the common fund than groups told to walk together at their own paces, although both reported enjoying the walk equally.
+C: Groups told to walk in step contributed more to the common fund than groups told to walk together at their own paces, although both enjoyed the walk equally.
 D: Members of groups told to walk in step remembered one another's names better afterward than did members of groups that walked together at their own paces.
 E: Brandvold's hypothesis is that synchrony itself, not the pleasure of doing something together, makes people more generous toward their group. C compares two kinds of groups that shared the same activity and enjoyed it equally; only the in-step groups moved in synchrony, and only they gave more, so the difference can be traced to synchrony alone. A is the tempting trap: walking together does precede greater generosity, but the skeptic's "any shared activity" account predicts that too, since the comparison groups shared nothing. B ties generosity to enjoyment, which is the skeptic's explanation, and D shows an effect on memory for names, not on willingness to sacrifice.
 Z: 布蘭沃德的假說是：讓人對團體更慷慨的是同步本身，而不是一起做事的樂趣。C 比較的兩種小組做了相同的活動，也同樣享受；只有齊步走的小組是同步行動，也只有它們捐得更多，因此差異可以完全歸因於同步。A 是誘人的陷阱：一起走路之後確實比較慷慨，但懷疑者的「任何共同活動」說也預測如此，因為對照組什麼都沒有一起做。B 把慷慨與享受程度連在一起，那正是懷疑者的解釋；D 顯示的是對名字記憶的影響，而不是願意犧牲的程度。
 T: 軍隊齊步操練，會眾齊聲歌唱，划船隊員動作如一。人類學家長久以來推測這類儀式能強化團結，但它們為何有此作用就不那麼明顯了。懷疑者可能會主張，任何愉快的共同活動都會產生同袍情誼，至於合不合拍則是多餘的。社會心理學家伊爾莎．布蘭沃德不同意。她提出假說：同步本身才是起作用的成分——她主張，與他人合拍地行動會模糊自我與團體的界線，從而使人更願意為彼此犧牲。在她的研究中，幾組陌生人繞著校園走了幾圈，接著玩一個遊戲：每位玩家可以把一筆錢留給自己，或把它捐入共同基金。
 TS: 下列哪一項出自布蘭沃德研究的發現若為真，最能直接支持她的假說？
-TA: 一起走過路的小組捐入共同基金的錢，多於事先沒有一起走路就直接玩遊戲的幾組陌生人。
+TA: 一起繞校園走過路的小組捐入共同基金的錢，多於事先沒有一起走路就直接玩遊戲的幾組陌生人。
 TB: 回報最享受這趟步行的小組捐入共同基金的錢，多於回報最不享受這趟步行的小組。
-TC: 被要求齊步走的小組捐入共同基金的錢，多於被要求一起走但各走各的步調的小組，儘管兩者回報對步行的享受程度相同。
+TC: 被要求齊步走的小組捐入共同基金的錢，多於被要求一起走但各走各的步調的小組，儘管兩者對步行的享受程度相同。
 TD: 被要求齊步走的小組成員，事後對彼此名字的記憶，優於一起走但各走各的步調的小組成員。
 L: Hold enjoyment and shared activity constant; vary only synchrony｜愉快程度與共同活動相同，只改變「同步」
