@@ -22,6 +22,8 @@ SUB = {
     "main_idea": "Main idea", "purpose": "Main purpose", "function": "Function of an underlined sentence",
     "detail": "Explicit detail", "inference": "Inference", "cross_text": "Cross-text connections",
     "method": "Scientific methodology - logic and loopholes",
+    "support": "Finding that supports a claim", "weaken": "Finding that weakens a claim",
+    "quote_lit": "Quotation from a literary work", "quote_source": "Quotation or survey response from a source",
 }
 
 
