@@ -170,6 +170,8 @@ def main():
                 problems.append(f"{where} bad genre/answer")
             stem = it.get("S") or DEFAULT_STEM.get(sub, (None,))[0]
             stem_zh = it.get("TS") or (DEFAULT_STEM[sub][1] if not it.get("S") and sub in DEFAULT_STEM else STEM_ZH.get(stem))
+            if not stem_zh and sub in DEFAULT_STEM and stem == DEFAULT_STEM[sub][0]:
+                stem_zh = DEFAULT_STEM[sub][1]
             if not stem or not stem_zh:
                 problems.append(f"{where} missing stem or stem translation")
             sw = sat_words(it["P"], V)
