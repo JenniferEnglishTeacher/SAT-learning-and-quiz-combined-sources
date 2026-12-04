@@ -1,0 +1,292 @@
+# Scientific methodology: logic & loopholes — each item is a compact research report (topic, general belief, study, hypothesis, methodology, findings, implications); the question asks which finding would support or undermine the argument.
+# All studies and researchers are hypothetical practice scenarios.
+
+@@ me-001 soc A
+P: <b>Research topic</b> Neighborhood greenery and children's attention.
+<b>General belief</b> Educators have long presumed that attention is shaped chiefly by schooling and by habitual screen use.
+<b>Study</b> Environmental psychologist Thandiwe Okafor and colleagues examined 1,200 nine-year-olds in one city.
+<b>Hypothesis</b> Daily exposure to trees and parks bolsters a child's capacity to concentrate.
+<b>Methodology</b> The team gauged the tree cover within 300 meters of each child's home from satellite images and gave every child a standard test of sustained attention.
+<b>Findings</b> Children in the greenest quarter of neighborhoods scored conspicuously higher than those in the most barren quarter.
+<b>Implications</b> The team deems it prudent for cities to plant trees near homes as a frugal means of improving children's attention.
+S: Which finding, if true, would most directly undermine the researchers' conclusion?
+A: The greenest neighborhoods were also the most affluent, and among children from households of equal income, attention scores did not differ with tree cover.
+B: Children in the greenest neighborhoods reported playing outdoors on more days each week than other children did.
+C: A second attention test, given to the same children a month later, produced a similar ranking of neighborhoods.
+D: Tree cover measured from satellite images agreed closely with tree counts made by surveyors on the ground.
+L: Confounding variable 混淆變因
+E: The conclusion is causal (trees improve attention), but the comparison is observational. If greener areas are simply richer, and the gap vanishes once income is held equal, then wealth—not trees—explains the scores (A). B describes a route by which greenery could work and so is compatible with the hypothesis. C and D show that the measurements are reliable, which strengthens rather than weakens the study.
+Z: 這個結論是因果性的（樹木能提升專注力），但比較方式只是觀察性的。如果較綠的社區只是比較富裕，而且一旦收入相同差距就消失，那麼解釋分數的是財富，而不是樹木（A）。B 描述的是綠地可能發揮作用的途徑，與假設相容。C、D 顯示測量可靠，是強化而非削弱這項研究。
+T: 研究主題　社區綠化與兒童的專注力。
+普遍看法　教育工作者長期認定，專注力主要受學校教育與習慣性使用螢幕的影響。
+研究　環境心理學家坦迪薇．奧卡福與同事研究了某城市的 1,200 名九歲兒童。
+假設　每天接觸樹木與公園能增強兒童集中注意力的能力。
+方法　研究團隊根據衛星影像估算每名兒童住家 300 公尺內的樹木覆蓋率，並讓每名兒童接受一項標準的持續專注力測驗。
+結果　住在最綠的四分之一社區的兒童，分數明顯高於住在最光禿的四分之一社區的兒童。
+意涵　研究團隊認為，城市在住家附近種樹，是提升兒童專注力的一種審慎而節省的方法。
+TS: 下列哪一項發現若屬實，最能直接削弱研究者的結論？
+TA: 最綠的社區也是最富裕的社區，而在家庭收入相同的兒童之間，專注力分數並不因樹木覆蓋率而有差異。
+TB: 住在最綠社區的兒童表示，自己每週在戶外玩耍的天數比其他兒童多。
+TC: 一個月後讓同一批兒童接受第二次專注力測驗，各社區的排名相似。
+TD: 由衛星影像測得的樹木覆蓋率，與測量員實地清點的樹木數量十分吻合。
+
+@@ me-002 sci B
+P: <b>Research topic</b> Traffic noise and the pitch of birdsong.
+<b>General belief</b> Ornithologists presumed that a species' song is largely fixed by inheritance and varies little with surroundings.
+<b>Study</b> Behavioral ecologist Emeric Lindqvist recorded great tits in ten cities and in adjacent forests.
+<b>Hypothesis</b> Urban birds raise the pitch of their songs so as to be heard above the low rumble of traffic.
+<b>Methodology</b> Lindqvist recorded 300 males at dawn and scrutinized the lowest frequency in each song.
+<b>Findings</b> City males sang at a conspicuously higher minimum pitch than forest males, a discrepancy found in all ten cities.
+<b>Implications</b> Lindqvist surmises that birds adjust their songs adroitly to noise, and that noise curbs may be needed where they cannot.
+S: Which finding, if true, would most directly support Lindqvist's hypothesis?
+A: City males were, on average, slightly smaller in body size than forest males.
+B: Individual city males sang at a higher pitch during weekday rush hours than the same males did on quiet Sunday mornings.
+C: Forest males sang for more minutes each dawn than city males did.
+D: The ten cities differed widely from one another in climate and in altitude.
+L: Dose–response within the same individuals 同一個體的劑量反應
+E: The hypothesis says pitch rises in response to noise. If the same bird sings higher when traffic is loud and lower when it is quiet, the change tracks noise itself and cannot be due to fixed differences between city and forest populations (B). A offers a rival explanation (smaller birds sing higher) and so weakens the claim. C concerns duration, not pitch. D merely describes the sample.
+Z: 這個假設是說音高會因應噪音而升高。如果同一隻鳥在車聲大時唱得高、安靜時唱得低，那麼這種變化就是隨噪音本身而變，不可能是城市與森林族群之間固定的差異所致（B）。A 提出了另一種解釋（體型小的鳥唱得高），因而削弱這個主張。C 談的是鳴唱時間長短，而非音高。D 只是描述樣本。
+T: 研究主題　交通噪音與鳥鳴的音高。
+普遍看法　鳥類學家認定，一個物種的鳴唱大致由遺傳決定，很少隨環境改變。
+研究　行為生態學家埃默里克．林德奎斯特在十個城市及其鄰近的森林錄下大山雀的叫聲。
+假設　城市裡的鳥提高鳴唱的音高，好讓聲音蓋過低沉的車流聲。
+方法　林德奎斯特在黎明時錄下 300 隻雄鳥的叫聲，並仔細分析每一段鳴唱的最低頻率。
+結果　城市雄鳥鳴唱的最低音高明顯高於森林雄鳥，這種落差在十個城市都出現。
+意涵　林德奎斯特推測，鳥類能靈巧地因應噪音調整鳴唱；而在牠們做不到的地方，可能需要管制噪音。
+TS: 下列哪一項發現若屬實，最能直接支持林德奎斯特的假設？
+TA: 城市雄鳥的體型平均略小於森林雄鳥。
+TB: 同一隻城市雄鳥在平日尖峰時段鳴唱的音高，高於牠在安靜的週日早晨鳴唱的音高。
+TC: 森林雄鳥每天黎明鳴唱的分鐘數多於城市雄鳥。
+TD: 這十個城市在氣候與海拔上彼此差異很大。
+
+@@ me-003 soc A
+P: <b>Research topic</b> Dog ownership and health in later life.
+<b>General belief</b> Physicians habitually advise older patients that a pet offers companionship but little else.
+<b>Study</b> Gerontologist Marisela Achterberg surveyed 4,000 adults aged sixty-five and over.
+<b>Hypothesis</b> Owning a dog compels daily walking and thereby keeps older people fit.
+<b>Methodology</b> Participants reported whether they owned a dog; nurses then meticulously measured walking speed, grip strength, and blood pressure.
+<b>Findings</b> Dog owners walked conspicuously faster and had lower blood pressure than non-owners of the same age.
+<b>Implications</b> Achterberg regards the evidence as cogent and urges clinics to recommend dogs to patients whose vigor is dwindling.
+S: Which finding, if true, would most directly undermine Achterberg's conclusion?
+A: Records from ten years earlier show that the people who later acquired dogs were already fitter than their peers, while those in feeble health seldom took on a dog.
+B: Dog owners in the survey walked, on average, forty minutes more each day than non-owners did.
+C: Owners of large dogs had somewhat lower blood pressure than owners of small dogs.
+D: The nurses who took the measurements did not know which participants owned dogs.
+L: Reverse causation 因果倒置
+E: Achterberg infers that dogs cause fitness. If fit people are the ones who get dogs and frail people avoid them, the arrow may point the other way: fitness leads to ownership (A). B supplies the proposed mechanism and supports her. C is a dose-like pattern that also fits her view. D shows the measurements were unbiased.
+Z: 阿赫特貝格推論是狗造成了健康。如果原本就健康的人才會養狗，體弱的人則避免養狗，那麼因果方向可能相反：是健康導致養狗（A）。B 提供了她所主張的機制，是支持她的。C 類似劑量反應的模式，同樣符合她的觀點。D 顯示測量沒有偏誤。
+T: 研究主題　養狗與晚年健康。
+普遍看法　醫師習慣告訴年長的病人，寵物能提供陪伴，其他好處不多。
+研究　老年學家瑪麗塞拉．阿赫特貝格調查了 4,000 名六十五歲以上的成人。
+假設　養狗迫使人每天散步，因而使年長者保持健康。
+方法　受訪者回報自己是否養狗；之後由護理師仔細測量步行速度、握力與血壓。
+結果　與同齡的未養狗者相比，養狗者走得明顯較快，血壓也較低。
+意涵　阿赫特貝格認為證據很有說服力，呼籲診所建議活力日漸衰退的病人養狗。
+TS: 下列哪一項發現若屬實，最能直接削弱阿赫特貝格的結論？
+TA: 十年前的紀錄顯示，後來養了狗的人當時就已經比同齡人健康，而身體虛弱的人很少去養狗。
+TB: 調查中的養狗者平均每天比未養狗者多走四十分鐘。
+TC: 養大型犬的人血壓比養小型犬的人略低。
+TD: 負責測量的護理師並不知道哪些受訪者養狗。
+
+@@ me-004 soc A
+P: <b>Research topic</b> Taking lecture notes by hand or by laptop.
+<b>General belief</b> Students commonly presume that typing, being faster, yields more complete notes and therefore better learning.
+<b>Study</b> Cognitive psychologist Benedikt Olawale observed 600 undergraduates in an introductory course.
+<b>Hypothesis</b> Writing by hand, being slower, obliges students to condense ideas and so deepens understanding.
+<b>Methodology</b> Olawale recorded which students chose to take notes by hand and which by laptop, then compared their marks on conceptual questions in the final examination.
+<b>Findings</b> Students who wrote by hand outscored those who typed by a conspicuous margin, although the typists' notes were more copious.
+<b>Implications</b> Olawale surmises that instructors should deter the use of laptops in lectures.
+S: Which finding, if true, would most directly support Olawale's hypothesis?
+A: When students in a later term were assigned by lottery to take notes by hand or by laptop, those assigned to write by hand again scored higher on conceptual questions.
+B: Students who chose to write by hand had earned higher marks in secondary school than students who chose to type.
+C: Students who typed their notes sat, on average, nearer the back of the lecture hall.
+D: The typists' notes contained more of the lecturer's sentences reproduced word for word.
+L: Random assignment rules out self-selection 隨機分派排除自我選擇
+E: In the original study students chose their own method, so diligent students might simply prefer pens. Assigning the method by lottery removes that possibility; if handwriting still wins, the method itself is responsible (A). B and C point to pre-existing differences and weaken the claim. D is consistent with the mechanism but does not by itself show that handwriting causes better learning.
+Z: 在原本的研究中，學生是自己選擇方法的，所以用功的學生可能只是偏好用筆。以抽籤分派方法就排除了這種可能；如果手寫仍然勝出，那就是方法本身的作用（A）。B、C 指出原本就存在的差異，會削弱這個主張。D 與機制相符，但單憑它並不能證明手寫造成較好的學習。
+T: 研究主題　用手寫或用筆電做課堂筆記。
+普遍看法　學生通常認定，打字較快，筆記較完整，因此學得較好。
+研究　認知心理學家本尼迪克特．奧拉瓦萊觀察了一門入門課的 600 名大學生。
+假設　手寫較慢，迫使學生濃縮觀念，因而加深理解。
+方法　奧拉瓦萊記錄哪些學生選擇手寫筆記、哪些選擇用筆電，然後比較他們在期末考觀念題上的成績。
+結果　手寫的學生成績明顯高於打字的學生，儘管打字者的筆記內容較多。
+意涵　奧拉瓦萊推測，教師應當勸阻學生在課堂上使用筆電。
+TS: 下列哪一項發現若屬實，最能直接支持奧拉瓦萊的假設？
+TA: 在之後的學期以抽籤分派學生手寫或用筆電做筆記時，被分派手寫的學生在觀念題上的分數再次較高。
+TB: 選擇手寫的學生在中學時的成績高於選擇打字的學生。
+TC: 用打字做筆記的學生平均坐得比較靠近教室後方。
+TD: 打字者的筆記中，一字不差照錄講者句子的部分較多。
+
+@@ me-005 soc B
+P: <b>Research topic</b> Peppermint scent and alertness in examinations.
+<b>General belief</b> Most teachers regard classroom scents as an innocuous matter of taste.
+<b>Study</b> Educational researcher Calliope Nwosu tested 240 secondary-school pupils.
+<b>Hypothesis</b> Inhaling peppermint stimulates the brain and bolsters performance on arduous mental tasks.
+<b>Methodology</b> Half the pupils took an arithmetic test in a room scented with peppermint after being told that the scent "sharpens the mind"; the other half took it in an unscented room and were told nothing.
+<b>Findings</b> Pupils in the scented room completed conspicuously more problems correctly.
+<b>Implications</b> Nwosu deems the result cogent and recommends peppermint diffusers as a frugal aid in examination halls.
+S: Which finding, if true, would most directly undermine Nwosu's conclusion?
+A: Pupils in the scented room described the smell as pleasant more often than as unpleasant.
+B: A third group, told that an odorless vapor being released "sharpens the mind," improved just as much as the peppermint group.
+C: The arithmetic test had previously been shown to give consistent scores when the same pupils took it twice.
+D: Pupils in both rooms had been assigned to their rooms by the toss of a coin.
+L: Placebo / expectation effect 安慰劑（預期）效應
+E: The scented group differed from the control in two ways: the scent and the suggestion that it helps. If a mere suggestion, with no peppermint, yields the same gain, the improvement stems from expectation, not from the scent (B). A is irrelevant to performance. C and D describe sound design features that make the result more, not less, trustworthy.
+Z: 有香味的那組與對照組有兩點不同：香味，以及「香味有幫助」的暗示。如果光是暗示、沒有薄荷，就能帶來同樣的進步，那麼進步是來自預期，而非香味（B）。A 與表現無關。C、D 描述的是良好的設計特點，使結果更值得信任，而非更不可信。
+T: 研究主題　薄荷香味與考試時的警覺度。
+普遍看法　大多數教師認為教室裡的香味只是無關緊要的個人喜好。
+研究　教育研究者卡莉歐琵．恩沃蘇測試了 240 名中學生。
+假設　吸入薄荷能刺激大腦，提升在費力的心智作業上的表現。
+方法　一半的學生在充滿薄荷香的教室裡做算術測驗，事前被告知這種香味「能使頭腦敏銳」；另一半在沒有香味的教室裡作答，沒有被告知任何事。
+結果　有香味的教室裡的學生，答對的題數明顯較多。
+意涵　恩沃蘇認為這個結果很有說服力，建議在考場使用薄荷擴香器作為省錢的輔助。
+TS: 下列哪一項發現若屬實，最能直接削弱恩沃蘇的結論？
+TA: 有香味教室裡的學生，形容這種氣味宜人的次數多於形容它難聞的次數。
+TB: 第三組學生被告知正在釋放的一種無味蒸氣「能使頭腦敏銳」，他們進步的幅度與薄荷組一樣大。
+TC: 先前已證明，同一批學生做兩次這份算術測驗，分數是一致的。
+TD: 兩間教室的學生都是以擲硬幣的方式分配教室的。
+
+@@ me-006 soc C
+P: <b>Research topic</b> School starting times and adolescent achievement.
+<b>General belief</b> Administrators have presumed that tired teenagers are simply undisciplined and should retire earlier.
+<b>Study</b> Sleep researcher Ignatius Halvorsen followed one district that moved the start of its secondary schools from 7:30 to 8:45.
+<b>Hypothesis</b> A later start lets adolescents, whose body clocks run late, sleep longer and therefore learn better.
+<b>Methodology</b> Halvorsen meticulously compared pupils' marks in the year before the change with marks in the year after.
+<b>Findings</b> Average marks rose by a modest but conspicuous margin, and pupils reported sleeping forty minutes longer.
+<b>Implications</b> Halvorsen contends that districts that rescind early starts will bolster achievement at almost no cost.
+S: Which finding, if true, would most directly support Halvorsen's hypothesis?
+A: In the year after the change, the district also hired a number of additional mathematics teachers.
+B: Marks in neighboring districts that kept the early start rose by a similar margin over the same two years.
+C: The gain was concentrated in first-period classes, where lateness and absence also dwindled, while marks in neighboring districts that kept the early start did not change.
+D: Pupils who lived farthest from school reported the smallest increase in sleep.
+L: Mechanism + comparison group 機制與對照組
+E: A before-and-after comparison is vulnerable to anything else that changed. C shows two things: nearby districts without the change did not improve (ruling out a general trend), and the gain appears exactly where extra morning sleep should matter most. A and B each offer a rival explanation and weaken the claim. D is a detail about sleep, not achievement.
+Z: 前後比較容易受到其他同時改變的因素影響。C 顯示了兩件事：鄰近沒有改變的學區並未進步（排除了普遍趨勢），而且進步恰恰出現在早晨多睡最該發揮作用的地方。A、B 各自提出另一種解釋，會削弱這個主張。D 只是關於睡眠的細節，與成績無關。
+T: 研究主題　上學時間與青少年的學業成就。
+普遍看法　學校行政人員認定，疲倦的青少年只是缺乏紀律，應該早點就寢。
+研究　睡眠研究者伊格內修斯．哈爾沃森追蹤了一個把中學上學時間從 7:30 改為 8:45 的學區。
+假設　青少年的生理時鐘偏晚，較晚上學能讓他們睡得更久，因而學得更好。
+方法　哈爾沃森仔細比較了學生在改變前一年與改變後一年的成績。
+結果　平均成績有幅度不大但明顯的上升，學生表示自己多睡了四十分鐘。
+意涵　哈爾沃森主張，取消過早上學的學區幾乎不花成本就能提升學業成就。
+TS: 下列哪一項發現若屬實，最能直接支持哈爾沃森的假設？
+TA: 在改變後的那一年，該學區還增聘了一些數學教師。
+TB: 維持早上學的鄰近學區，在同樣的兩年間成績上升的幅度相近。
+TC: 進步集中在第一節課——那裡的遲到與缺席也減少了——而維持早上學的鄰近學區成績並沒有變化。
+TD: 住得離學校最遠的學生，表示自己睡眠增加得最少。
+
+@@ me-007 soc B
+P: <b>Research topic</b> Speed cameras and road accidents.
+<b>General belief</b> Motorists commonly regard cameras as a lucrative device for collecting fines rather than a safeguard.
+<b>Study</b> Transport analyst Rosalind Mbeki evaluated cameras installed by one regional authority.
+<b>Hypothesis</b> Cameras deter speeding and thereby curtail accidents at the sites where they stand.
+<b>Methodology</b> The authority placed cameras at the fifty sites with the worst accident records in the preceding year; Mbeki compared accidents at those sites in the year before and the year after installation.
+<b>Findings</b> Accidents at the fifty sites dwindled by forty percent.
+<b>Implications</b> Mbeki deems the decline cogent proof of the cameras' worth and urges that they be installed throughout the region.
+S: Which finding, if true, would most directly undermine Mbeki's conclusion?
+A: Average vehicle speeds at the fifty sites fell after the cameras were installed.
+B: At fifty other sites that had equally bad records in the same year but received no cameras, accidents fell by nearly the same percentage the following year.
+C: Fines collected from the cameras were spent on resurfacing roads elsewhere in the region.
+D: The number of vehicles using the fifty sites was about the same in both years.
+L: Regression to the mean 迴歸平均
+E: Sites chosen for an unusually bad year tend to have a more ordinary year next, cameras or not. If equally bad sites without cameras improved just as much, the drop reflects that natural return to average rather than the cameras (B). A supports the mechanism. C is irrelevant. D removes a rival explanation (less traffic) and so helps Mbeki.
+Z: 因為某一年特別糟而被選中的地點，下一年往往會回到較平常的水準，不論有沒有攝影機。如果同樣糟、卻沒有裝攝影機的地點改善幅度一樣大，那麼下降反映的是自然回歸平均，而非攝影機的作用（B）。A 支持其機制。C 無關。D 排除了另一種解釋（車流減少），因此對姆貝基有利。
+T: 研究主題　測速照相機與道路事故。
+普遍看法　駕駛人通常把照相機看成有利可圖的罰款工具，而非安全措施。
+研究　運輸分析師羅莎琳德．姆貝基評估了某地區主管機關所裝設的照相機。
+假設　照相機能嚇阻超速，從而減少其所在地點的事故。
+方法　該機關在前一年事故紀錄最差的五十個地點裝設照相機；姆貝基比較了這些地點在裝設前一年與後一年的事故數。
+結果　這五十個地點的事故減少了百分之四十。
+意涵　姆貝基認為這項下降有力地證明了照相機的價值，呼籲在整個地區裝設。
+TS: 下列哪一項發現若屬實，最能直接削弱姆貝基的結論？
+TA: 裝設照相機之後，這五十個地點的平均車速下降了。
+TB: 另外五十個在同一年紀錄同樣差、但沒有裝設照相機的地點，次年事故減少的百分比幾乎相同。
+TC: 照相機所收到的罰款被用來重鋪該地區其他地方的道路。
+TD: 這兩年行經這五十個地點的車輛數大致相同。
+
+@@ me-008 soc C
+P: <b>Research topic</b> Leadership style and the success of new companies.
+<b>General belief</b> Business lore holds that prudent, cautious management is the surest path to survival.
+<b>Study</b> Management scholar Leopold Ferreira studied the founders of technology firms.
+<b>Hypothesis</b> Audacious risk-taking by a founder is what makes a young company thrive.
+<b>Methodology</b> Ferreira identified the eighty most lucrative firms founded in one decade and scrutinized interviews, memoirs, and press accounts of their founders.
+<b>Findings</b> Seventy of the eighty founders had made at least one conspicuously reckless wager—staking the whole firm on an untested product.
+<b>Implications</b> Ferreira surmises that investors should favor founders with an appetite for risk.
+S: Which finding, if true, would most directly undermine Ferreira's conclusion?
+A: Several of the eighty founders described their boldest decisions as the most arduous of their careers.
+B: The eighty firms were drawn from five disparate branches of the technology industry.
+C: Among firms founded in the same decade that went bankrupt, an equally large proportion of founders had staked the whole firm on an untested product.
+D: Press accounts and the founders' own memoirs generally agreed about which decisions had been made.
+L: Survivorship bias 倖存者偏差
+E: Ferreira looked only at winners. If failed firms' founders were just as reckless, recklessness does not distinguish success from failure; studying survivors alone created the illusion (C). A and B are details that do not bear on the causal claim. D shows the sources are consistent, which supports the data's accuracy.
+Z: 費雷拉只看贏家。如果失敗公司的創辦人同樣魯莽，魯莽就無法區分成功與失敗；只研究倖存者才造成了這種錯覺（C）。A、B 是與因果主張無關的細節。D 顯示資料來源一致，支持資料的準確性。
+T: 研究主題　領導風格與新創公司的成功。
+普遍看法　商界的經驗之談認為，審慎、謹慎的經營是存活最可靠的途徑。
+研究　管理學者利奧波德．費雷拉研究了科技公司的創辦人。
+假設　創辦人大膽冒險，正是使年輕公司興旺的原因。
+方法　費雷拉找出某個十年間創立、獲利最豐厚的八十家公司，並仔細檢視其創辦人的訪談、回憶錄與媒體報導。
+結果　八十位創辦人中有七十位至少下過一次明顯魯莽的賭注——把整家公司押在一項未經檢驗的產品上。
+意涵　費雷拉推測，投資人應當偏好敢於冒險的創辦人。
+TS: 下列哪一項發現若屬實，最能直接削弱費雷拉的結論？
+TA: 八十位創辦人中有幾位形容，自己最大膽的決定是生涯中最艱難的決定。
+TB: 這八十家公司來自科技業五個不同的分支。
+TC: 在同一個十年間創立、後來破產的公司當中，把整家公司押在未經檢驗的產品上的創辦人比例同樣高。
+TD: 媒體報導與創辦人自己的回憶錄，對於作過哪些決定大致說法一致。
+
+@@ me-009 sci D
+P: <b>Research topic</b> Why an island's forest vanished.
+<b>General belief</b> Geographers long presumed that a drying climate destroyed the island's venerable palm forest.
+<b>Study</b> Paleoecologist Seraphine Adeyemi extracted a sediment core from the island's crater lake.
+<b>Hypothesis</b> The first human settlers, not climate, razed the forest by burning it for farmland.
+<b>Methodology</b> Adeyemi counted fossil pollen and charcoal fragments in each layer of the core and dated the layers meticulously.
+<b>Findings</b> Palm pollen dwindled abruptly about eight centuries ago and was supplanted by grass pollen.
+<b>Implications</b> Adeyemi regards human agency as the more tenable explanation and cautions against blaming climate for comparable losses elsewhere.
+S: Which finding, if true, would most directly support Adeyemi's hypothesis?
+A: Palm pollen is larger and settles in lake sediment more readily than grass pollen does.
+B: Grass pollen had been present in small quantities in the core's oldest layers.
+C: The crater lake is the only body of fresh water on the island.
+D: Charcoal becomes copious in the very layer where palm pollen declines, while chemical indicators of rainfall in the same core show no change until two centuries later.
+L: Temporal order: cause must precede effect 時間先後：原因須先於結果
+E: To favor burning over climate, the evidence must show fire arriving with the forest's decline and no drying at that time. D gives both: charcoal coincides with the pollen drop, and rainfall indicators change only later (D). A and B concern how pollen is recorded, not what killed the forest. C is irrelevant.
+Z: 要支持焚燒說而非氣候說，證據必須顯示火與森林的衰退同時出現，而當時並沒有變乾。D 兩者兼具：木炭與花粉驟降同時出現，而降雨指標要到後來才改變（D）。A、B 談的是花粉如何被記錄下來，而非森林的死因。C 無關。
+T: 研究主題　一座島嶼的森林為何消失。
+普遍看法　地理學家長期認定，是日漸乾燥的氣候毀掉了島上古老的棕櫚林。
+研究　古生態學家瑟拉芬．阿德耶米從島上的火山口湖取出一根沉積物岩芯。
+假設　夷平森林的是最早的人類移民——他們焚林闢地——而不是氣候。
+方法　阿德耶米計算岩芯每一層中的花粉化石與木炭碎屑，並精密地為各層定年。
+結果　棕櫚花粉在大約八百年前驟然減少，被禾草花粉取代。
+意涵　阿德耶米認為人為因素是更站得住腳的解釋，並提醒不要把其他地方類似的消失歸咎於氣候。
+TS: 下列哪一項發現若屬實，最能直接支持阿德耶米的假設？
+TA: 棕櫚花粉比禾草花粉大，也更容易沉積在湖泊沉積物中。
+TB: 在岩芯最古老的幾層中，就已經有少量的禾草花粉。
+TC: 這個火山口湖是島上唯一的淡水水體。
+TD: 木炭恰好在棕櫚花粉減少的那一層變得大量，而同一根岩芯中的降雨化學指標，要到兩個世紀之後才出現變化。
+
+@@ me-010 soc D
+P: <b>Research topic</b> Working from home and employees' contentment.
+<b>General belief</b> Managers have habitually presumed that staff grow isolated and despondent away from the office.
+<b>Study</b> Organizational psychologist Florian Okonjo gathered questionnaires from 3,000 employees.
+<b>Hypothesis</b> Working from home makes employees in general more content with their jobs.
+<b>Methodology</b> Okonjo posted an invitation on an online forum for people who work remotely; volunteers completed a questionnaire rating their contentment now and when they had worked in an office.
+<b>Findings</b> Nine in ten respondents rated their present contentment conspicuously higher.
+<b>Implications</b> Okonjo surmises that most companies could bolster morale by rescinding the requirement to attend an office.
+S: Which finding, if true, would most directly undermine Okonjo's conclusion?
+A: Respondents with young children rated working from home somewhat higher than respondents without children did.
+B: The questionnaire asked about contentment with pay, with colleagues, and with working hours separately.
+C: Most respondents had worked from home for more than two years.
+D: When employees selected at random from company payrolls were surveyed, those sent home against their preference were, on the whole, less content than before.
+L: Unrepresentative (self-selected) sample 樣本不具代表性（自我選擇）
+E: Okonjo generalizes to "employees in general" from volunteers on a remote-work forum—people likely to have chosen and to enjoy that arrangement. A random sample showing that many workers are less content at home reveals the forum sample as unrepresentative (D). A, B, and C describe the respondents or the questionnaire without touching the problem of who was asked.
+Z: 奧孔喬從遠距工作論壇上的自願者——這些人很可能是自己選擇並且喜歡這種安排的——推論到「一般員工」。隨機樣本顯示許多員工在家工作反而較不滿意，這就暴露出論壇樣本不具代表性（D）。A、B、C 描述的是受訪者或問卷，並未觸及「問了哪些人」的問題。
+T: 研究主題　在家工作與員工的滿足感。
+普遍看法　主管習慣認定，員工離開辦公室會變得孤立而消沉。
+研究　組織心理學家弗洛里安．奧孔喬收集了 3,000 名員工的問卷。
+假設　在家工作使一般員工對工作更滿意。
+方法　奧孔喬在一個遠距工作者的網路論壇上張貼邀請；自願者填寫問卷，為自己現在以及從前在辦公室工作時的滿足感評分。
+結果　十位受訪者中有九位，對目前滿足感的評分明顯較高。
+意涵　奧孔喬推測，大多數公司取消進辦公室的規定，就能提振士氣。
+TS: 下列哪一項發現若屬實，最能直接削弱奧孔喬的結論？
+TA: 有年幼子女的受訪者對在家工作的評分，略高於沒有子女的受訪者。
+TB: 問卷分別詢問了對薪資、對同事以及對工時的滿意度。
+TC: 大多數受訪者在家工作已超過兩年。
+TD: 從公司薪資名冊中隨機抽選員工進行調查時，那些違反本人意願被安排在家工作的人，整體而言比從前更不滿意。
