@@ -1,0 +1,161 @@
+@@ fn-021 sci B
+P: Mice raised in sterile enclosures, devoid of gut bacteria, are conspicuously more timid in mazes than conventionally raised mice, and microbiologist Farid Haddad wanted to ascertain whether the microbes themselves were responsible. He transplanted bacteria from bold donor mice into the germ-free animals, which became markedly more intrepid within weeks. <u>To rule out the possibility that the mere stress of the procedure had altered the recipients' behavior, a second group underwent the identical procedure but received heat-killed, inert bacteria.</u> Those mice remained as timid as before. Haddad regards the result as compelling, though he is wary of extrapolating to humans, whose anxieties surely have more disparate origins.
+A: It summarizes the difference in behavior between germ-free mice and conventionally raised mice.
+B: It describes a control condition designed to eliminate an alternative explanation for the experiment's result.
+C: It presents the hypothesis that Haddad's experiment was intended to test.
+D: It cautions that findings in mice may not apply to human beings.
+E: The sentence opens with its purpose—"To rule out the possibility that the mere stress of the procedure" changed behavior—and describes a group given the same procedure with "inert bacteria." That is a control for a confound. B captures this. A describes the first sentence, D the last; C is wrong because the hypothesis (that microbes are responsible) is stated earlier.
+Z: 這個句子一開頭就說明目的——「為了排除手術本身的壓力」改變行為的可能——並描述一組接受相同程序、但注入「無活性細菌」的小鼠。這是針對干擾因素的對照組。B 抓到這點。A 描述的是第一句，D 是最後一句；C 錯在假說（微生物是原因）在更前面就已提出。
+T: 在沒有腸道細菌的無菌環境中飼養的小鼠，在迷宮裡明顯比一般飼養的小鼠膽怯；微生物學家法里德．哈達德想確定微生物本身是否就是原因。他把大膽的捐贈鼠的細菌移植到無菌鼠體內，幾週內牠們就明顯變得更無畏。「為了排除只是手術本身的壓力改變了受贈鼠行為的可能，第二組小鼠接受了完全相同的程序，但注入的是經高溫殺死、無活性的細菌。」那些小鼠仍和先前一樣膽怯。哈達德認為這個結果很有說服力，不過他對於推論到人類持謹慎態度，因為人類焦慮的來源必然更加多元。
+TA: 它總結了無菌鼠與一般飼養小鼠在行為上的差異。
+TB: 它描述了一個對照條件，目的是排除對實驗結果的另一種解釋。
+TC: 它提出哈達德的實驗所要檢驗的假說。
+TD: 它提醒在小鼠身上的發現未必適用於人類。
+
+@@ fn-022 lit A
+P: The following text is from the first chapter of Jane Austen's 1813 novel Pride and Prejudice. Mr. and Mrs. Bennet, a genteel couple with five unmarried daughters and no great fortune, have just been bickering about an affluent bachelor who has rented a nearby estate; Mr. Bennet has amused himself by feigning indifference to his wife's fretful entreaties. Austen's narrator then offers a wry, incisive summary of both.
+
+Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three-and-twenty years had been insufficient to make his wife understand his character. <u>Her mind was less difficult to develop.</u> She was a woman of mean understanding, little information, and uncertain temper. When she was discontented, she fancied herself nervous. The business of her life was to get her daughters married; its solace was visiting and news.
+A: It marks a transition from the husband's complexity to the wife's simplicity, announcing the blunt summary of her character that follows.
+B: It suggests that Mrs. Bennet is more intelligent than her husband supposes.
+C: It explains why Mr. Bennet enjoys teasing his wife.
+D: It indicates that the narrator sympathizes with Mrs. Bennet's anxieties about her daughters.
+E: After a long sentence on Mr. Bennet's puzzling "mixture," the short underlined sentence pivots to his wife: her mind is "less difficult to develop" (that is, to make out). The three brisk sentences that follow deliver that easy summary. A captures this function. B reverses the judgment ("mean understanding"); C and D attribute motives or sympathy the narrator does not express.
+Z: 在描寫班奈特先生令人費解的「混合體」的長句之後，簡短的畫線句轉向他的妻子：她的心思「沒那麼難以弄清」。接下來三個俐落的句子就給出了那個輕易可得的總結。A 抓到這個功能。B 與評價相反（「見識淺薄」）；C、D 加入敘述者並未表達的動機或同情。
+T: 以下摘自珍．奧斯汀 1813 年小說《傲慢與偏見》的第一章。班奈特夫婦是一對體面的夫妻，有五個未嫁的女兒，家產不豐；他們剛為一位租下附近莊園的富有單身漢拌嘴，班奈特先生故意對妻子焦躁的央求裝作漠不關心，以此自娛。接著，奧斯汀的敘述者對兩人作了冷面幽默而一針見血的總結。
+班奈特先生是機智、愛挖苦人的幽默、矜持與任性的古怪混合體，二十三年的相處經驗都不足以讓他的妻子了解他的性格。「她的心思就沒那麼難以弄清了。」她是個見識淺薄、知識貧乏、脾氣不定的女人。一不如意，她就以為自己神經衰弱。她人生的正事是把女兒們嫁出去；她的慰藉則是串門子和打聽消息。
+TA: 它標示從丈夫的複雜轉到妻子的簡單，並預告接下來對她性格直率的總結。
+TB: 它暗示班奈特太太比她丈夫以為的更聰明。
+TC: 它解釋班奈特先生為何喜歡逗弄妻子。
+TD: 它表示敘述者同情班奈特太太對女兒們的焦慮。
+
+@@ fn-023 soc A
+P: The following text is from the speech that President John F. Kennedy delivered at Rice University in September 1962. Congress had balked at the exorbitant cost of a lunar landing, and skeptics derided the venture as a frivolous stunt. Kennedy, an eloquent and astute speaker, chose to confront the objection rather than evade it; the football rivalry he mentions was notoriously lopsided, which elicited laughter from the Houston crowd.
+
+<u>But why, some say, the Moon? Why choose this as our goal?</u> And they may well ask, why climb the highest mountain? Why, 35 years ago, fly the Atlantic? Why does Rice play Texas?
+
+We choose to go to the Moon. We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.
+S: Which choice best describes the function of the underlined portion in the text as a whole?
+A: It voices the skeptics' question, which the speaker then reframes by comparing the lunar goal with other deliberately difficult undertakings.
+B: It reveals that Kennedy himself is uncertain whether the Moon is a worthwhile goal.
+C: It introduces a list of the scientific benefits expected from a lunar landing.
+D: It criticizes members of the audience for failing to support the space program.
+E: Kennedy attributes the question to others ("some say") and answers with parallel questions about mountain climbing, a transatlantic flight, and a lopsided football rivalry—all challenges undertaken because they are hard, the reason he then states outright. A captures this. B confuses reported doubt with his own; C and D describe benefits or criticism that do not appear.
+Z: 甘迺迪把這個問題歸於他人（「有人說」），並以一連串平行的問題回答——登山、飛越大西洋、實力懸殊的美式足球對抗——這些都是因為困難才去做的挑戰，而這正是他隨後直接說出的理由。A 抓到這點。B 把轉述的懷疑與他自己的想法混為一談；C、D 描述的益處或批評並未出現。
+T: 以下摘自約翰．甘迺迪總統 1962 年 9 月在萊斯大學的演說。國會曾對登月的高昂費用裹足不前，懷疑者也嘲笑這項計畫是輕浮的噱頭。甘迺迪是雄辯而精明的講者，選擇正面迎戰這個反對意見，而不是迴避；他提到的美式足球對抗是出了名的實力懸殊，引來休士頓群眾的笑聲。
+「但是，有人說，為什麼是月球？為什麼選它作為我們的目標？」他們大可以再問：為什麼要爬最高的山？為什麼在三十五年前要飛越大西洋？為什麼萊斯要和德州大學比賽？
+我們選擇登上月球。我們選擇在這十年內登上月球，並完成其他的事，不是因為它們容易，而是因為它們困難。
+TS: 哪個選項最能描述畫線部分在全文中的功能？
+TA: 它說出懷疑者的問題，而講者接著把登月目標與其他刻意挑戰困難的事業相比，重新界定了這個問題。
+TB: 它顯示甘迺迪自己也不確定月球是不是值得追求的目標。
+TC: 它引出一份登月預期帶來的科學益處清單。
+TD: 它批評聽眾未能支持太空計畫。
+
+@@ fn-024 sci A
+P: When wolves were reintroduced to a mountain valley after an absence of seventy years, willows along the streams, long stunted by voracious elk, began to flourish, and ecologists hailed the recovery as a textbook "trophic cascade": predators curb grazers, and vegetation rebounds. Ecologist Hana Kobayashi does not dispute that the wolves' return was auspicious. <u>She notes, however, that the same years brought a string of unusually wet summers and a sharp decline in elk caused by hunting outside the valley.</u> In fenced plots where no elk could browse, willows grew only marginally faster than in open plots nearby. The cascade narrative, she concludes, is compelling but may ascribe to one conspicuous predator an effect that had several concurrent causes.
+A: It identifies other factors that complicate the attribution of the willows' recovery to the wolves alone.
+B: It provides further evidence that wolves were the principal cause of the willows' recovery.
+C: It explains how ecologists define the term "trophic cascade."
+D: It describes the experiment that Kobayashi performed with fenced plots.
+E: "However" signals a qualification: wet summers and hunting-driven elk declines coincided with the wolves' return, so the willows' growth has "several concurrent causes." A captures this complicating role. B reverses it; C refers to the first sentence; D refers to the sentence that follows.
+Z: 「然而」表示限定：多雨的夏季與狩獵造成的麋鹿減少，都與狼的回歸同時發生，所以柳樹的生長有「數個同時並存的原因」。A 抓到這個使歸因複雜化的作用。B 與之相反；C 指的是第一句；D 指的是下一句。
+T: 狼在缺席七十年後被重新引入一座山谷，溪邊長期被貪吃的麋鹿啃得矮小的柳樹開始茂盛生長，生態學家把這次復甦譽為教科書式的「營養瀑布」：掠食者抑制草食動物，植被隨之恢復。生態學家小林花並不否認狼的回歸是吉兆。「然而她指出，同樣那幾年也出現了一連串異常多雨的夏季，而且谷外的狩獵使麋鹿數量銳減。」在麋鹿無法啃食的圍籬樣區裡，柳樹只比附近開放樣區長得稍快一點。她的結論是：營養瀑布的說法很有說服力，卻可能把一個由數個同時並存的原因造成的結果，歸給了一種顯眼的掠食者。
+TA: 它指出其他因素，使「柳樹復甦全歸功於狼」的說法變得複雜。
+TB: 它進一步提供證據，說明狼是柳樹復甦的主因。
+TC: 它解釋生態學家如何定義「營養瀑布」一詞。
+TD: 它描述小林以圍籬樣區進行的實驗。
+
+@@ fn-025 soc B
+P: Historians once took it as axiomatic that the printing press, by making books copious and inexpensive, swiftly produced a literate public in early modern Europe. Economic historian Bettina Krauss finds the chronology dubious. <u>Parish registers from the German town she studied show that the share of brides and grooms able to sign their names scarcely rose for nearly a century after a press was established there.</u> Literacy climbed steeply only when municipal authorities, galvanized by religious reformers, began to subsidize schooling for artisans' children. Krauss does not disparage the press, without which the schools would have had little to teach from; she contends merely that technology was a prerequisite, not a sufficient cause, and that the catalyst was institutional.
+A: It states the long-standing assumption that Krauss's research calls into question.
+B: It presents evidence that undermines the claim that printing by itself quickly produced widespread literacy.
+C: It describes the role that religious reformers played in funding schools.
+D: It concedes that Krauss's evidence comes from an unrepresentative town.
+E: The registers show signing ability "scarcely rose for nearly a century" after the press arrived—data inconsistent with the "axiomatic" view that printing "swiftly produced a literate public." B captures this evidentiary role. A describes the first sentence; C describes the next one; D invents a concession the passage does not make.
+Z: 登記冊顯示，印刷機到來後「將近一個世紀」，能簽名的比例「幾乎沒有上升」——這與「印刷術迅速造就識字大眾」這個「不證自明」的觀點不符。B 抓到這個作為證據的角色。A 描述的是第一句；C 描述的是下一句；D 捏造了文中沒有的讓步。
+T: 歷史學家曾把以下說法視為不證自明：印刷機使書籍大量而便宜，因而在近代早期的歐洲迅速造就了識字的大眾。經濟史學家貝蒂娜．克勞斯認為這個時間順序站不住腳。「她所研究的那座德國城鎮的教區登記冊顯示，在當地設立印刷機之後將近一個世紀，能夠簽下自己名字的新娘與新郎所占的比例幾乎沒有上升。」直到市政當局在宗教改革者的推動下，開始補助工匠子女就學，識字率才急遽攀升。克勞斯並不貶低印刷機——沒有它，學校就沒什麼教材可教；她只是主張，技術是先決條件，而非充分原因，真正的催化劑是制度。
+TA: 它陳述克勞斯的研究所質疑的長久假設。
+TB: 它提出證據，削弱了「印刷術本身迅速造就普遍識字」的主張。
+TC: 它描述宗教改革者在資助學校方面扮演的角色。
+TD: 它承認克勞斯的證據來自一座不具代表性的城鎮。
+
+@@ fn-026 sci A
+P: Why sleep should improve memory has long been an enigma. <u>Neuroscientist Paolo Serra hypothesized that during deep sleep the brain "replays" the day's experiences, reactivating the same neurons in the same sequence and thereby consolidating what would otherwise be ephemeral traces.</u> To test the idea, he recorded neural activity in rats as they learned a maze and again while they slept. The sleeping brains did reproduce the waking patterns, albeit some twenty times faster. More tellingly, when Serra used faint electrical pulses to disrupt replay without rousing the animals, their recall the next day was drastically impaired, whereas pulses delivered at random moments were innocuous. The finding lends credence to replay as a mechanism, not a mere correlate, of memory.
+A: It states the hypothesis that the experiment described in the rest of the text was designed to test.
+B: It reports the principal finding of Serra's experiment.
+C: It identifies a limitation of research conducted on rats.
+D: It explains why the electrical pulses did not wake the animals.
+E: The sentence says what Serra "hypothesized"—that sleep "replays" experience and consolidates memory. "To test the idea" in the next sentence confirms that the rest describes the test. A captures this. B confuses hypothesis with result; C and D describe points the passage does not make.
+Z: 這個句子說明塞拉「提出的假說」——睡眠「重播」經驗並鞏固記憶。下一句的「為了檢驗這個想法」證實其餘部分是在描述檢驗。A 抓到這點。B 把假說與結果混為一談；C、D 描述的是文中沒有提出的論點。
+T: 睡眠為何能增進記憶，長久以來是個謎。「神經科學家保羅．塞拉提出假說：在深度睡眠期間，大腦會『重播』白天的經驗，以相同的順序重新活化同一批神經元，從而鞏固原本轉瞬即逝的痕跡。」為了檢驗這個想法，他在大鼠學習走迷宮時、以及牠們睡覺時，都記錄了神經活動。睡眠中的大腦確實重現了清醒時的模式，只是快了約二十倍。更能說明問題的是，當塞拉用微弱的電脈衝在不驚醒動物的情況下打斷重播時，牠們隔天的回憶能力大幅受損；而在隨機時刻施加的脈衝則毫無影響。這項發現使「重播是記憶的機制，而不只是伴隨現象」的說法更為可信。
+TA: 它陳述文章其餘部分所描述的實驗所要檢驗的假說。
+TB: 它報告塞拉實驗的主要發現。
+TC: 它指出以大鼠進行研究的一項限制。
+TD: 它解釋電脈衝為何沒有驚醒動物。
+
+@@ fn-027 lit A
+P: The following text is from Mary Shelley's 1818 novel Frankenstein. Victor Frankenstein, an ardent young scientist, has labored for nearly two years, with meticulous care and at the cost of his health, to animate a being assembled from lifeless matter. He recounts the night on which his arduous toil at last succeeded; his elation proved ephemeral.
+
+It was on a dreary night of November that I beheld the accomplishment of my toils. . . . I saw the dull yellow eye of the creature open; it breathed hard, and a convulsive motion agitated its limbs.
+
+<u>How can I describe my emotions at this catastrophe, or how delineate the wretch whom with such infinite pains and care I had endeavoured to form?</u> His limbs were in proportion, and I had selected his features as beautiful. Beautiful! Great God!
+S: Which choice best describes the function of the underlined question in the text as a whole?
+A: It registers the narrator's horrified reversal of feeling toward his achievement and leads into his description of the being he has made.
+B: It expresses the narrator's pride in the being that he has succeeded in creating.
+C: It asks the reader for advice about what the narrator should do next.
+D: It explains the scientific method by which the narrator animated the creature.
+E: Victor calls the long-sought success a "catastrophe" and its product a "wretch," though he had worked with "infinite pains and care"; the question conveys that his feelings overwhelm description, and the next sentences begin describing the creature with bitter irony ("Beautiful! Great God!"). A captures this. B reverses the emotion; C and D mistake a rhetorical outcry for a request or an explanation.
+Z: 維克多把夢寐以求的成功稱為「災難」，把成果稱為「可憐蟲」，儘管他曾付出「無盡的辛苦與細心」；這個問句傳達出他的感受已超出言語所能形容，接下來的句子便開始以苦澀的反諷描寫那個生物（「美！天啊！」）。A 抓到這點。B 與情緒相反；C、D 把修辭性的呼喊誤當成請求或解釋。
+T: 以下摘自瑪麗．雪萊 1818 年的小說《科學怪人》。熱切的年輕科學家維克多．法蘭肯斯坦辛苦了將近兩年，一絲不苟，甚至賠上健康，只為讓一個以無生命物質拼成的生物活過來。他敘述艱苦的努力終於成功的那一夜；他的狂喜轉瞬即逝。
+那是十一月一個陰沉的夜晚，我目睹了自己辛勞的成果。……我看見那生物暗黃的眼睛睜開了；它粗重地呼吸，四肢抽搐般地顫動。
+「我該如何形容我面對這場災難時的心情，又該如何描繪我費盡無盡的辛苦與細心想要造出的這個可憐蟲？」他的四肢比例勻稱，他的五官是我特意挑選的美麗五官。美！天啊！
+TS: 哪個選項最能描述畫線問句在全文中的功能？
+TA: 它顯示敘述者對自己的成就驚恐地翻轉了感受，並引出他對所造之物的描述。
+TB: 它表達敘述者對成功造出這個生物的自豪。
+TC: 它向讀者徵詢敘述者下一步該怎麼做的建議。
+TD: 它解釋敘述者使那個生物活過來的科學方法。
+
+@@ fn-028 sci C
+P: Concrete is ubiquitous, durable, and cheap, but it has an inherent flaw: minute cracks inevitably form, admit water, and corrode the steel reinforcement within. Repairs are onerous and costly. Materials scientist Aroha Tane has devised a concrete that mends itself. <u>Mixed into it are dormant bacterial spores, sealed in clay pellets together with a nutrient; when a crack lets in water, the spores revive, consume the nutrient, and excrete limestone that plugs the gap.</u> In trials, fissures half a millimeter wide closed within three weeks. Tane concedes that the additive raises the initial price appreciably, yet she contends that for bridges and tunnels, where inspection is arduous, the savings in maintenance would be ample compensation.
+A: It acknowledges a drawback of the new material.
+B: It reports the results of trials conducted on the new material.
+C: It explains the mechanism by which the new material repairs its own cracks.
+D: It describes the flaw in ordinary concrete that prompted Tane's research.
+E: The sentence tells what is in the concrete (dormant spores and nutrient in clay pellets) and what happens when water enters a crack: the spores "revive… and excrete limestone that plugs the gap." That is the mechanism. C captures this. D describes the first sentence, B the next sentence, and A the final one.
+Z: 這個句子說明混凝土裡有什麼（黏土顆粒中休眠的孢子與養分），以及水進入裂縫時會發生什麼：孢子「甦醒……並排出填補縫隙的石灰石」。這就是機制。C 抓到這點。D 描述的是第一句，B 是下一句，A 是最後一句。
+T: 混凝土無所不在、耐用又便宜，卻有一個與生俱來的缺陷：細微的裂縫必然會形成、讓水滲入，並腐蝕內部的鋼筋。修補既費事又昂貴。材料科學家阿羅哈．塔內研發出一種能自我修補的混凝土。「混在其中的是休眠的細菌孢子，與養分一起封在黏土顆粒裡；當裂縫讓水滲入時，孢子甦醒、消耗養分，並排出填補縫隙的石灰石。」在試驗中，半毫米寬的裂縫在三週內閉合。塔內承認這種添加物使初期價格明顯提高，但她主張，對於檢查不易的橋樑與隧道而言，省下的維護費用足以彌補。
+TA: 它承認這種新材料的一項缺點。
+TB: 它報告對這種新材料進行試驗的結果。
+TC: 它解釋這種新材料修補自身裂縫的機制。
+TD: 它描述促使塔內進行研究的、普通混凝土的缺陷。
+
+@@ fn-029 soc D
+P: The following text is from Abraham Lincoln's second inaugural address, delivered in March 1865 as the protracted Civil War drew to a close. Many in the jubilant Northern audience expected the president to vilify the nearly vanquished South. Instead Lincoln, in a somber and magnanimous speech, candidly reflected on the conduct of both sides; "wringing their bread from the sweat of other men's faces" refers to slavery.
+
+Both read the same Bible and pray to the same God, and each invokes His aid against the other. <u>It may seem strange that any men should dare to ask a just God's assistance in wringing their bread from the sweat of other men's faces, but let us judge not, that we be not judged.</u> The prayers of both could not be answered. That of neither has been answered fully. The Almighty has His own purposes.
+A: It argues that the North's prayers were more sincere than those of the South.
+B: It introduces a passage from the Bible that the rest of the text analyzes.
+C: It expresses doubt about whether prayer can influence the outcome of a war.
+D: It registers a moral objection to slavery while immediately restraining any impulse to condemn those who defended it.
+E: The first clause voices disapproval—it "may seem strange" to ask "a just God's assistance" in profiting from others' forced labor—and the second clause, "but let us judge not," checks that judgment. D captures both halves. A contradicts "That of neither has been answered fully"; B and C misdescribe a sentence that makes a moral remark, not a textual analysis or a claim about prayer's power.
+Z: 第一個子句表達不以為然——請求「公義的上帝協助」自己從他人被迫的勞動中獲利，「似乎很奇怪」——第二個子句「但我們不要論斷人」則抑制了這個評判。D 兩者兼顧。A 與「雙方的祈禱都沒有完全得到回應」相矛盾；B、C 錯誤描述了這個句子——它是道德評論，而非經文分析或對禱告效力的主張。
+T: 以下摘自林肯 1865 年 3 月的第二次就職演說，當時曠日持久的南北戰爭已近尾聲。歡欣鼓舞的北方聽眾中，許多人期待總統痛斥幾乎已被擊敗的南方。林肯卻以沉鬱而寬大的演說，反思雙方的作為；「從他人臉上的汗水中榨取自己的麵包」指的是奴隸制。
+雙方讀同一本聖經，向同一位上帝祈禱，並且各自祈求祂幫助自己對抗對方。「竟有人敢請求公義的上帝協助他們從他人臉上的汗水中榨取自己的麵包，這似乎很奇怪，但我們不要論斷人，免得我們被論斷。」雙方的祈禱不可能都得到回應。任何一方的祈禱都沒有完全得到回應。全能者自有祂的旨意。
+TA: 它主張北方的祈禱比南方的更真誠。
+TB: 它引入一段聖經經文，供文章其餘部分分析。
+TC: 它對禱告能否影響戰爭結果表示懷疑。
+TD: 它表達了對奴隸制的道德異議，同時立刻克制了譴責其辯護者的衝動。
+
+@@ fn-030 sci B
+P: Paleontologist Yusuf Demir contends that a slender dinosaur whose fossils he excavated in Mongolia was nocturnal. The bony ring that supported its eye is exceptionally wide, implying a large pupil suited to dim light, and the inner-ear canal associated with hearing is elongated, as in owls that hunt by sound. <u>A skeptic might object that a wide eye ring could equally serve a diurnal animal that needed acute vision to pursue swift prey at a distance.</u> Demir's retort is that in such animals the ring is wide but its central opening is narrow, restricting the light admitted, whereas in his specimen the opening is capacious. Coupled with the auditory evidence, he argues, the anatomy is cogent evidence of a predator that prowled after dusk.
+A: It presents the evidence on which Demir originally based his claim.
+B: It raises a possible objection to Demir's interpretation, which the following sentence then answers.
+C: It concludes that the dinosaur was probably active during the day.
+D: It explains how the inner ear of owls differs from that of dinosaurs.
+E: "A skeptic might object" introduces a counterargument: a wide eye ring might also fit a day-active hunter. "Demir's retort" in the next sentence replies to it. B captures this objection-and-answer structure. A describes the second sentence; C mistakes the hypothetical objection for the passage's conclusion; D is not discussed.
+Z: 「懷疑者可能會反對」引入一個反論：寬大的眼環也可能適用於白天活動的獵食者。下一句的「德米爾的反駁」則回應了它。B 抓到「反對—回應」的結構。A 描述的是第二句；C 把假設性的反對誤當成文章的結論；D 文中沒有討論。
+T: 古生物學家尤蘇夫．德米爾主張，他在蒙古挖掘出的一種纖細恐龍是夜行性的。支撐其眼睛的骨環異常寬大，意味著有適合昏暗光線的大瞳孔；而與聽覺有關的內耳管道很長，就像靠聲音獵食的貓頭鷹一樣。「懷疑者可能會反對說，寬大的眼環同樣可能適用於一種日行性動物——牠需要敏銳的視力來追逐遠處敏捷的獵物。」德米爾的反駁是：在那類動物身上，眼環雖寬，中央的開口卻窄，限制了進入的光線；而在他的標本中，開口十分寬闊。他主張，再加上聽覺方面的證據，這種解剖構造指向一種在黃昏後出沒的掠食者。
+TA: 它提出德米爾最初據以提出主張的證據。
+TB: 它對德米爾的詮釋提出一個可能的反對意見，而下一句隨即加以回應。
+TC: 它斷定這種恐龍很可能在白天活動。
+TD: 它解釋貓頭鷹的內耳與恐龍的內耳有何不同。
