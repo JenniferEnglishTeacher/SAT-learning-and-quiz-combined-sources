@@ -1,0 +1,262 @@
+# Cross-text connections — opposed scientific views; political statements and speeches with diverse views on one topic.
+# Science/social-science texts are hypothetical practice scenarios with fictional researchers. Historical texts are adapted (shortened and edited) from public-domain sources.
+
+@@ ct-001 sci C
+P: <b>Text 1</b>
+Why animals sleep remains a conundrum, but neuroscientist Odalys Brennan regards one answer as cogent: sleep exists to consolidate memory. In her experiments, rats that slept after learning a maze retained the route conspicuously better than rats kept awake, and recordings showed their brains "replaying" the day's path. Sleep, she contends, is when the brain strengthens the connections formed while awake.
+
+<b>Text 2</b>
+Physiologist Lazar Imanov finds the consolidation account dubious as a general explanation. Waking experience, he notes, bolsters synapses indiscriminately, at a metabolic cost no brain could sustain. His measurements show that synapses shrink by nearly a fifth during sleep. Sleep's function, he surmises, is to prune connections back, sparing only the most robust; improved recall is a mere corollary.
+S: Based on the texts, how would Imanov (Text 2) most likely respond to Brennan's interpretation of her maze experiments in Text 1?
+A: By contending that the rats kept awake actually remembered the maze as well as the rats that slept
+B: By arguing that sleep has no discernible effect on the brain's synapses
+C: By suggesting that the better recall she observed is a by-product of an overall weakening of connections rather than evidence that sleep strengthens them
+D: By conceding that replaying the day's path is the principal function of sleep
+E: Imanov holds that sleep prunes synapses and that "improved recall is a mere corollary." He would therefore accept Brennan's result but reinterpret it as a side effect of weakening, not strengthening (C). A denies her data, which he does not. B contradicts his own finding of shrinkage. D is Brennan's view, not his.
+Z: 伊馬諾夫認為睡眠是在修剪突觸，而「記憶改善只是附帶的結果」。因此他會接受布倫南的實驗結果，但把它重新解釋為連結減弱的副作用，而非增強（C）。A 否定了她的資料，他並沒有這麼做。B 與他自己發現突觸縮小相矛盾。D 是布倫南的觀點，不是他的。
+T: 文本一
+動物為何要睡覺仍是個謎，但神經科學家奧達莉絲．布倫南認為有一個答案很有說服力：睡眠是為了鞏固記憶。在她的實驗中，學會走迷宮後睡了覺的大鼠，記住路線的情況明顯比被迫保持清醒的大鼠好，而腦部紀錄顯示牠們的大腦在「重播」白天走過的路線。她主張，睡眠正是大腦強化清醒時所形成的連結的時候。
+
+文本二
+生理學家拉扎爾．伊馬諾夫認為，把鞏固說當作普遍的解釋很可疑。他指出，清醒時的經驗會不加區別地強化突觸，其代謝成本是任何大腦都無法負擔的。他的測量顯示，突觸在睡眠期間縮小了將近五分之一。他推測，睡眠的功能是把連結修剪回來，只留下最強固的；記憶改善只是附帶的結果。
+TS: 根據兩篇文本，伊馬諾夫（文本二）最可能如何回應布倫南在文本一中對迷宮實驗的詮釋？
+TA: 主張被迫保持清醒的大鼠其實與睡了覺的大鼠同樣記得迷宮
+TB: 主張睡眠對大腦的突觸沒有明顯影響
+TC: 指出她所觀察到的記憶改善是連結整體減弱的副產品，而非睡眠強化連結的證據
+TD: 承認重播白天的路線是睡眠的主要功能
+
+@@ ct-002 soc A
+P: <b>Text 1</b>
+<i>Adapted from James Madison, The Federalist No. 10 (1787).</i>
+The smaller the society, the fewer the distinct parties and interests, and the more easily a majority may concert its schemes of oppression. Extend the sphere, and you take in a greater variety of interests; you make it less probable that a majority will have a common motive to invade the rights of other citizens. A large republic is thus the most prudent remedy for the pernicious effects of faction.
+
+<b>Text 2</b>
+<i>Adapted from "Brutus," Essay No. 1 (1787).</i>
+In a republic, the manners, sentiments, and interests of the people should be similar. If they are not, there will be a constant clashing of opinions, and the representatives of one part will be continually striving against those of the other. A free republic cannot endure over a territory so immense, comprising such disparate climates, habits, and laws; its government will be feeble, or it must become despotic.
+S: Which choice best describes a difference in how the authors of Text 1 and Text 2 view the variety of interests found in a large republic?
+A: The author of Text 1 regards it as a safeguard against oppressive majorities, whereas the author of Text 2 regards it as a source of perpetual conflict that imperils free government.
+B: The author of Text 1 believes it can be eliminated by prudent laws, whereas the author of Text 2 believes it is permanent.
+C: The author of Text 1 considers it a threat to the rights of citizens, whereas the author of Text 2 considers it harmless.
+D: The author of Text 1 thinks it exists only in small societies, whereas the author of Text 2 thinks it exists only in large ones.
+E: Madison says a greater variety of interests makes an oppressive majority "less probable"; Brutus says dissimilar interests produce "constant clashing" and a feeble or despotic government (A). B misstates Madison, who wants to extend, not eliminate, variety. C reverses both. D contradicts Madison, who says small societies have fewer interests.
+Z: 麥迪遜說利益越多樣，壓迫性的多數就「越不可能」形成；布魯圖斯則說利益不同會造成「不斷的衝突」，政府不是軟弱就是專制（A）。B 曲解麥迪遜——他要的是擴大而非消除多樣性。C 把兩者都弄反了。D 與麥迪遜所說小社會利益較少相矛盾。
+T: 文本一
+（改寫自詹姆斯．麥迪遜《聯邦黨人文集》第十篇，1787 年。）
+社會越小，其中不同的黨派與利益就越少，多數人也就越容易協同執行壓迫的計畫。把範圍擴大，就納入了更多樣的利益；多數人擁有共同動機去侵犯其他公民權利的可能性也就更低。因此，大共和國是對付黨爭之害最審慎的良方。
+
+文本二
+（改寫自「布魯圖斯」第一篇，1787 年。）
+在共和國裡，人民的風俗、情感與利益應當相似。若非如此，意見就會不斷衝突，一方的代表會持續與另一方的代表相抗。一個自由的共和國無法在如此遼闊、包含如此不同的氣候、習慣與法律的疆域上長存；它的政府會軟弱無力，否則就必然走向專制。
+TS: 下列何者最能說明兩篇文本的作者對大共和國中利益之多樣的看法有何不同？
+TA: 文本一的作者視之為防範多數壓迫的保障，文本二的作者則視之為危及自由政府的永久衝突之源。
+TB: 文本一的作者認為可以用審慎的法律加以消除，文本二的作者則認為它是永久的。
+TC: 文本一的作者認為它威脅公民的權利，文本二的作者則認為它無害。
+TD: 文本一的作者認為它只存在於小社會，文本二的作者則認為它只存在於大社會。
+
+@@ ct-003 sci D
+P: <b>Text 1</b>
+Earth formed so near the Sun, planetary scientist Ingrid Solvang notes, that its building blocks should have been arid. She surmises that the oceans were delivered later by comets, icy bodies from the outer solar system that pelted the young planet. Comets are replete with frozen water, and the prodigious number of ancient craters on the Moon attests that such a bombardment occurred.
+
+<b>Text 2</b>
+Geochemist Tobias Nakagawa has scrutinized the ratio of heavy to ordinary hydrogen in water, a signature that varies with where a body formed. In most comets yet sampled, the ratio is roughly double that of Earth's seawater—a discrepancy too large to dismiss. In certain water-bearing asteroids, by contrast, it is virtually indistinguishable from the oceans'.
+S: Based on the texts, Nakagawa (Text 2) would most likely regard Solvang's account in Text 1 as
+A: persuasive, because comets contain a prodigious quantity of frozen water.
+B: irrelevant, because the Moon's craters were not produced by impacts.
+C: incomplete, because it fails to explain why Earth formed near the Sun.
+D: doubtful, because the chemical signature of most comets does not match that of Earth's water.
+E: Nakagawa's evidence is that comet water has about twice Earth's heavy-hydrogen ratio, while asteroid water matches; he would doubt a cometary origin (D). A is Solvang's own reasoning, which his data undercut. B and C raise points Nakagawa never makes.
+Z: 中川的證據是彗星水的重氫比例約為地球的兩倍，而小行星的水則相符；他會懷疑海水來自彗星（D）。A 是索爾旺自己的推理，正被他的資料削弱。B、C 提出中川從未說過的論點。
+T: 文本一
+行星科學家英格麗．索爾旺指出，地球形成的位置離太陽很近，構成它的材料應該是乾燥的。她推測，海洋是後來由彗星送來的——這些來自外太陽系的冰質天體轟擊了年輕的地球。彗星富含冰凍的水，而月球上數量驚人的古老隕石坑證明這樣的轟擊確實發生過。
+
+文本二
+地球化學家托比亞斯．中川仔細檢驗了水中重氫與普通氫的比例，這種特徵會隨天體形成的位置而不同。在目前取樣過的大多數彗星中，這個比例大約是地球海水的兩倍——這樣的落差大得無法忽視。相較之下，在某些含水的小行星中，這個比例與海洋幾乎無從區分。
+TS: 根據兩篇文本，中川（文本二）最可能認為索爾旺在文本一中的說法
+TA: 有說服力，因為彗星含有極大量的冰凍水。
+TB: 無關緊要，因為月球的隕石坑不是撞擊造成的。
+TC: 不完整，因為它沒有解釋地球為何形成於太陽附近。
+TD: 可疑，因為大多數彗星的化學特徵與地球的水不符。
+
+@@ ct-004 soc C
+P: <b>Text 1</b>
+<i>Statement by Council Member Hesper Okonkwo-Blythe.</i>
+Our present ballot lets a candidate triumph with a meager third of the vote while the majority's support is squandered on rivals. Ranked-choice voting is the prudent remedy. By ranking candidates, voters may back a favorite without dread of abetting the contender they abhor, and the eventual winner must command genuine, broad assent.
+
+<b>Text 2</b>
+<i>Statement by Council Member Thaddeus Marlowe.</i>
+I laud my colleague's aims, but the scheme is needlessly convoluted. In cities that adopted it, a conspicuous share of ballots were discarded because voters, bewildered, ranked too few candidates or marked them wrongly—and those errors were most rampant in our poorest wards. A reform that tacitly disenfranchises the vulnerable is no remedy at all.
+S: Based on the texts, how would Marlowe (Text 2) most likely respond to Okonkwo-Blythe's claim in Text 1 that ranked-choice voting ensures the winner commands "genuine, broad assent"?
+A: By arguing that the present ballot already guarantees that winners receive a majority of the vote
+B: By denying that candidates can currently win with only a third of the vote
+C: By pointing out that assent is not truly broad if the system causes many ballots, especially from poorer wards, to go uncounted
+D: By proposing that voters be required to rank every candidate on the ballot
+E: Marlowe's objection is that confusion leads to discarded ballots concentrated in the poorest wards—so the "broad" consent is undermined by exclusion (C). A and B contradict nothing he says; he grants her aims and does not defend the current system's results. D is a proposal he never makes.
+Z: 馬洛的反對理由是：選民困惑導致選票作廢，而且集中在最貧困的選區——所以所謂「廣泛」的同意因排除了某些人而打了折扣（C）。A、B 他都沒有主張；他認同她的目標，也沒有為現行制度的結果辯護。D 是他從未提出的建議。
+T: 文本一
+（市議員赫斯珀．奧孔克沃－布萊斯的發言。）
+我們現行的選票讓候選人只憑區區三分之一的票數就能勝出，多數人的支持卻浪費在其他對手身上。排序複選制是審慎的補救之道。選民把候選人排序，就可以支持自己最屬意的人，而不必擔心助長了自己最厭惡的人，最後的勝選者也必須獲得真正而廣泛的認可。
+
+文本二
+（市議員撒迪厄斯．馬洛的發言。）
+我讚賞同事的用意，但這套制度複雜得毫無必要。在採行它的城市，有相當顯眼比例的選票被作廢，因為選民不知所措，排序的候選人太少或圈選錯誤——而這些錯誤在我們最貧困的選區最為猖獗。一項默默剝奪弱勢者投票權的改革，根本算不上補救。
+TS: 根據兩篇文本，對於奧孔克沃－布萊斯在文本一中所說排序複選制能確保勝選者獲得「真正而廣泛的認可」，馬洛（文本二）最可能如何回應？
+TA: 主張現行選票已經保證勝選者獲得過半選票
+TB: 否認候選人目前只憑三分之一的票數就能當選
+TC: 指出如果這套制度使許多選票——尤其是較貧困選區的選票——不被計入，這種認可就算不上真正廣泛
+TD: 提議要求選民把選票上的每位候選人都排序
+
+@@ ct-005 sci A
+P: <b>Text 1</b>
+Neanderthals vanished from Europe within a few millennia of the arrival of modern humans, and paleoanthropologist Corwin Ashgrove deems the coincidence no accident. The newcomers, he argues, were more adroit hunters with more ingenious tools; competing for the same game, they simply outdid the indigenous population, which dwindled into oblivion.
+
+<b>Text 2</b>
+Geneticist Marisela Onwuachi notes that people of non-African descent today carry roughly two percent Neanderthal DNA, a vestige of repeated interbreeding. Neanderthal bands, moreover, were always sparse. A meager population absorbed into a far larger one, she contends, would disappear as a distinct group without any contest at all: Neanderthals were assimilated rather than vanquished.
+S: Based on the texts, Ashgrove and Onwuachi would most likely disagree about whether
+A: the disappearance of Neanderthals is best explained by their having been outcompeted.
+B: Neanderthals and modern humans ever inhabited Europe at the same time.
+C: Neanderthal populations in Europe eventually ceased to exist as a distinct group.
+D: modern humans arrived in Europe after Neanderthals were already living there.
+E: Ashgrove attributes the disappearance to competition; Onwuachi says they were "assimilated rather than vanquished" (A). Both accept coexistence (B), the eventual disappearance as a distinct group (C), and the order of arrival (D).
+Z: 阿什格羅夫把消失歸因於競爭；翁瓦奇則說他們是「被同化，而非被擊敗」（A）。兩人都接受曾經共存（B）、最終不再是獨立的群體（C），以及到達的先後順序（D）。
+T: 文本一
+尼安德塔人在現代人類到達歐洲後的幾千年內就從歐洲消失了，古人類學家科文．阿什格羅夫認為這絕非巧合。他主張，新來者是更嫻熟的獵人，擁有更巧妙的工具；雙方爭奪同樣的獵物，新來者就是勝過了原住的族群，後者逐漸衰微，終至湮滅。
+
+文本二
+遺傳學家瑪麗塞拉．翁瓦奇指出，今天非洲以外血統的人身上帶有大約百分之二的尼安德塔人 DNA，這是多次通婚留下的痕跡。此外，尼安德塔人的群體一向稀少。她主張，一個人數稀少的族群被吸收進一個大得多的族群，根本不需要任何競爭，就會不再是一個獨立的群體：尼安德塔人是被同化，而非被擊敗。
+TS: 根據兩篇文本，阿什格羅夫與翁瓦奇最可能在下列哪一點上意見不同？
+TA: 尼安德塔人的消失是否最適合用「在競爭中落敗」來解釋。
+TB: 尼安德塔人與現代人類是否曾同時居住在歐洲。
+TC: 歐洲的尼安德塔人族群最終是否不再是一個獨立的群體。
+TD: 現代人類是否在尼安德塔人已經居住於歐洲之後才到達。
+
+@@ ct-006 soc C
+P: <b>Text 1</b>
+<i>Adapted from Booker T. Washington, address at the Atlanta Exposition (1895).</i>
+Our greatest danger is that in the great leap from slavery to freedom we may overlook the fact that the masses of us are to live by the productions of our hands. No race can prosper till it learns that there is as much dignity in tilling a field as in writing a poem. The agitation of questions of social equality is the extremest folly; progress must be the result of arduous and constant toil, of frugal and prudent habits, rather than of artificial forcing.
+
+<b>Text 2</b>
+<i>Adapted from W. E. B. Du Bois, The Souls of Black Folk (1903).</i>
+Mr. Washington distinctly asks that black people give up, at least for the present, three things: political power, insistence on civil rights, and higher education of youth. Is it tenable that nine millions of men can make effective progress in economic lines if they are deprived of political rights and allowed only the most meager chance for developing their exceptional men? If history and reason give any distinct answer to these questions, it is an emphatic No.
+S: Based on the texts, how would Du Bois (Text 2) most likely respond to Washington's assertion in Text 1 that progress must come from "toil rather than… artificial forcing"?
+A: By agreeing that manual labor is the only reliable path to dignity
+B: By arguing that economic progress is unimportant compared with the writing of poetry
+C: By contending that economic advancement cannot be secured by people who are denied political rights and higher education
+D: By claiming that Washington secretly favored the agitation of questions of social equality
+E: Du Bois asks whether economic progress is possible without political rights and opportunity for education, and answers "an emphatic No" (C). A is Washington's emphasis, not Du Bois's. B distorts Du Bois, who values economic progress. D contradicts both texts.
+Z: 杜波依斯問道：沒有政治權利與受教育的機會，經濟進步是否可能？他的回答是「斷然的不」（C）。A 是華盛頓的重點，不是杜波依斯的。B 曲解了杜波依斯，他是重視經濟進步的。D 與兩篇文本都矛盾。
+T: 文本一
+（改寫自布克．華盛頓在亞特蘭大博覽會的演說，1895 年。）
+我們最大的危險，是在從奴役到自由的大躍進中，忽略了我們大多數人終究要靠雙手的生產過活。任何種族都要等到明白耕田與寫詩同樣有尊嚴，才能興旺。鼓動社會平等的問題是極端的愚行；進步必須是艱辛而持續的勞動、節儉而審慎的習慣的結果，而非人為強求而來。
+
+文本二
+（改寫自杜波依斯《黑人的靈魂》，1903 年。）
+華盛頓先生明白要求黑人至少在目前放棄三件事：政治權力、對公民權利的堅持，以及青年的高等教育。九百萬人如果被剝奪政治權利，又只得到極其微薄的機會去培養其中的傑出人才，有可能在經濟上取得有效的進步嗎？如果歷史與理性對這些問題有任何明確的答案，那就是斷然的「不」。
+TS: 根據兩篇文本，對於華盛頓在文本一中所說進步必須來自「辛勞……而非人為強求」，杜波依斯（文本二）最可能如何回應？
+TA: 同意體力勞動是獲得尊嚴唯一可靠的途徑
+TB: 主張與寫詩相比，經濟進步並不重要
+TC: 主張被剝奪政治權利與高等教育的人，無法確保經濟上的進展
+TD: 聲稱華盛頓暗中贊成鼓動社會平等的問題
+
+@@ ct-007 sci A
+P: <b>Text 1</b>
+How did birds first take wing? Paleontologist Evander Rask favors the "trees-down" account: small feathered dinosaurs, he surmises, clambered into the canopy and glided between branches, and gliding was gradually refined into powered flight. Gravity, on this view, supplied the energy that feeble early wings could not.
+
+<b>Text 2</b>
+Biomechanist Soraya Lindgren, having scrutinized the fossils at hand, finds the arboreal account dubious. The feet of the earliest feathered dinosaurs, she observes, lack the reversed toe that perching demands, and their limb proportions are conspicuously those of adroit ground runners. Her experiments with young partridges show that flapping rudimentary wings helps a running animal scramble up steep inclines—a plausible precursor of flight that requires no tree.
+S: Based on the texts, what would Lindgren (Text 2) most likely say about the account that Rask favors in Text 1?
+A: It is at odds with the anatomy of the earliest feathered dinosaurs, which appear ill-suited to life in trees.
+B: It correctly identifies gliding as the stage that immediately preceded powered flight.
+C: It underestimates how strong the wings of early feathered dinosaurs were.
+D: It is corroborated by experiments on young partridges.
+E: Lindgren's objection is anatomical: no perching toe, and limbs built for running—so the animals were not tree-dwellers (A). B is Rask's claim. C is not her point; she calls the wings "rudimentary." D reverses her use of the partridge experiments.
+Z: 林德格倫的反對理由在解剖構造：沒有可供棲停的反向趾，四肢是為奔跑而生——所以這些動物並非樹棲（A）。B 是拉斯克的主張。C 不是她的論點；她稱那些翅膀為「雛形的」。D 把她引用鷓鴣實驗的用意弄反了。
+T: 文本一
+鳥類最初是怎麼飛起來的？古生物學家伊凡德．拉斯克贊成「由樹而下」的說法：他推測，有羽毛的小型恐龍攀上樹冠，在樹枝間滑翔，而滑翔逐漸改良成了動力飛行。依這種看法，重力提供了早期孱弱的翅膀所無法提供的能量。
+
+文本二
+生物力學家索拉雅．林德格倫仔細檢視現有的化石之後，認為樹棲說很可疑。她觀察到，最早的有羽恐龍的腳缺少棲停所需的反向趾，四肢的比例則屬於善於在地面奔跑的動物。她以幼年鷓鴣所做的實驗顯示，拍動雛形的翅膀能幫助奔跑中的動物爬上陡坡——這是飛行一種合理的前身，而且不需要樹。
+TS: 根據兩篇文本，對於拉斯克在文本一中所贊成的說法，林德格倫（文本二）最可能怎麼說？
+TA: 它與最早的有羽恐龍的解剖構造不合，那些恐龍看來並不適合在樹上生活。
+TB: 它正確地指出滑翔是緊接在動力飛行之前的階段。
+TC: 它低估了早期有羽恐龍的翅膀有多強壯。
+TD: 它得到幼年鷓鴣實驗的佐證。
+
+@@ ct-008 soc C
+P: <b>Text 1</b>
+<i>Adapted from Edmund Burke, Reflections on the Revolution in France (1790).</i>
+Society is indeed a contract, but it is a partnership not only between those who are living, but between those who are living, those who are dead, and those who are to be born. A prudent people look both ways: those who never look backward to their ancestors will not look forward to posterity. An astute statesman reforms in order to preserve. To alter venerable institutions by the capricious whim of the moment is a grievous folly: it is to squander an inheritance we hold only in trust.
+
+<b>Text 2</b>
+<i>Adapted from Thomas Paine, Rights of Man (1791).</i>
+Every age and generation must be as free to act for itself, in all cases, as the ages and generations which preceded it. The vanity and presumption of governing beyond the grave is the most ridiculous and insolent of all tyrannies. Man has no property in man; neither has any generation a property in the generations which are to follow.
+S: Based on the texts, how would Paine (Text 2) most likely respond to Burke's description in Text 1 of society as a partnership that includes "those who are dead"?
+A: By agreeing that the living hold their institutions only in trust for posterity
+B: By arguing that ancestors understood government better than the living do
+C: By rejecting the notion that earlier generations have any authority to bind the choices of the living
+D: By insisting that institutions should never be altered once they are established
+E: Paine calls "governing beyond the grave" the "most ridiculous and insolent of all tyrannies" and says each generation is free to act for itself (C). A and D are Burke's position. B is contrary to Paine's argument.
+Z: 潘恩把「從墳墓裡統治」稱為「一切暴政中最荒謬、最蠻橫的」，並說每一代都可以自由地為自己行事（C）。A、D 是柏克的立場。B 與潘恩的論點相反。
+T: 文本一
+（改寫自艾德蒙．柏克《法國大革命反思》，1790 年。）
+社會確實是一種契約，但它不只是在世者之間的合夥，而是在世者、已逝者與尚未出生者之間的合夥。審慎的民族會瞻前顧後：從不回顧祖先的人，也不會前瞻後代。精明的政治家是為了保存而改革。憑一時反覆無常的念頭去更動可敬的制度，是嚴重的愚行：那是揮霍一份我們只是受託保管的遺產。
+
+文本二
+（改寫自托馬斯．潘恩《人的權利》，1791 年。）
+每一個時代、每一代人，在一切事情上都必須像先前的時代與世代一樣，有為自己行事的自由。妄想從墳墓裡統治的虛榮與狂妄，是一切暴政中最荒謬、最蠻橫的。人對人沒有所有權；任何一代人對後來的世代也沒有所有權。
+TS: 根據兩篇文本，對於柏克在文本一中把社會描述為包含「已逝者」的合夥，潘恩（文本二）最可能如何回應？
+TA: 同意在世者只是為後代受託保管制度
+TB: 主張祖先比在世者更懂得治理
+TC: 否定先前的世代有任何權威可以約束在世者的選擇
+TD: 堅持制度一旦建立就絕不應更動
+
+@@ ct-009 sci C
+P: <b>Text 1</b>
+Some thirteen thousand years ago, mammoths, giant sloths, and dozens of other colossal mammals vanished from the Americas. Ecologist Bartholomew Yates lays the blame on people: the extinctions followed hard upon the arrival of adroit human hunters, and animals that had never encountered such predators would have been conspicuously easy quarry. Similar die-offs, he notes, attended human arrival in Australia and on remote islands.
+
+<b>Text 2</b>
+Paleoclimatologist Mirela Okoye is wary of the "overkill" thesis. Sites that preserve unequivocal evidence of butchery are meager—a handful for mammoths, none at all for most of the vanished species. The extinctions coincided, moreover, with an abrupt and severe cold snap that transformed vegetation across the continent. A dearth of forage, she surmises, was the more potent culprit.
+S: Based on the texts, which choice best describes how Okoye (Text 2) would most likely respond to the reasoning Yates presents in Text 1?
+A: She would accept it, since the extinctions occurred soon after people arrived in the Americas.
+B: She would dismiss it, since she doubts that people had reached the Americas before the large mammals vanished.
+C: She would question it, since direct evidence that people hunted most of the vanished species is lacking and a climatic upheaval occurred at the same time.
+D: She would extend it, since she believes that people also transformed the continent's vegetation.
+E: Okoye stresses the scarcity of butchery sites and the simultaneous cold snap as an alternative cause (C). A ignores her doubts. B invents a claim about timing she does not make. D misattributes the vegetation change, which she ties to climate.
+Z: 奧科耶強調屠宰遺址稀少，以及同時發生的急遽寒冷可作為另一種原因（C）。A 忽略了她的疑慮。B 捏造了她並未提出的時間先後主張。D 把植被的改變歸錯了原因——她認為那是氣候造成的。
+T: 文本一
+大約一萬三千年前，猛獁象、大地懶和其他數十種巨型哺乳動物從美洲消失了。生態學家巴塞洛繆．耶茨把責任歸於人類：這些滅絕緊接在技術嫻熟的人類獵人到來之後，而從未遇過這種掠食者的動物，顯然是極容易得手的獵物。他指出，人類到達澳洲與偏遠島嶼時，也伴隨著類似的大量死亡。
+
+文本二
+古氣候學家米雷拉．奧科耶對「過度獵殺」說存疑。保存了明確屠宰證據的遺址寥寥無幾——猛獁象只有少數幾處，大多數消失的物種則完全沒有。此外，這些滅絕與一場突如其來的嚴寒同時發生，那場嚴寒改變了整個大陸的植被。她推測，草料匱乏才是更強有力的元兇。
+TS: 根據兩篇文本，下列何者最能說明奧科耶（文本二）最可能如何回應耶茨在文本一中提出的推理？
+TA: 她會接受，因為滅絕發生在人類到達美洲之後不久。
+TB: 她會否定，因為她懷疑人類在大型哺乳動物消失之前是否已到達美洲。
+TC: 她會質疑，因為缺乏人類獵殺大多數消失物種的直接證據，而且同時發生了氣候劇變。
+TD: 她會加以延伸，因為她認為人類也改變了這個大陸的植被。
+
+@@ ct-010 soc D
+P: <b>Text 1</b>
+<i>Statement by Senator Ignatia Voss.</i>
+Voting is not merely a privilege; it is a civic duty, like jury service. Where attendance at the polls is compulsory, turnout exceeds ninety percent, and candidates must court the whole electorate rather than pander to zealous factions. A modest fine for abstention is a frugal price for a legislature that genuinely reflects the people.
+
+<b>Text 2</b>
+<i>Statement by Senator Lucan Ferreira.</i>
+I share the senator's dismay at meager turnout, but coercion is a dubious cure. A ballot cast under threat of a fine conveys no conviction; it merely swells the tally with indifferent or capricious choices. The right to speak, moreover, comprises the right to remain silent. Let us instead abolish the tedious obstacles—scarce polling places, arduous registration—that keep willing citizens away.
+S: Based on the texts, both senators would most likely agree with which statement?
+A: Citizens who abstain from voting should be fined.
+B: Compulsory voting compels candidates to appeal to a wider range of voters.
+C: Ballots cast by reluctant voters are as meaningful as those cast by enthusiastic ones.
+D: The present level of participation in elections is regrettably low.
+E: Voss wants to raise turnout by compulsion; Ferreira "share[s] the senator's dismay at meager turnout" (D). Only Voss endorses fines (A) and makes the claim in B; Ferreira rejects C by saying a coerced ballot "conveys no conviction."
+Z: 沃斯想用強制手段提高投票率；費雷拉則「同樣為投票率低迷感到憂心」（D）。只有沃斯贊成罰款（A）並提出 B 的主張；費雷拉說被迫投下的票「不代表任何信念」，等於否定了 C。
+T: 文本一
+（參議員伊格娜提亞．沃斯的發言。）
+投票不只是特權；它是公民義務，就像擔任陪審員一樣。在強制到場投票的地方，投票率超過九成，候選人必須爭取全體選民，而不是討好狂熱的派系。對棄權者處以小額罰款，換來一個真正反映民意的立法機關，代價十分低廉。
+
+文本二
+（參議員盧坎．費雷拉的發言。）
+我與這位參議員同樣為投票率低迷感到憂心，但強迫是一帖可疑的藥方。在罰款威脅下投出的票不代表任何信念；它只是用漠不關心或隨興所至的選擇來灌水。況且，發言的權利也包含保持沉默的權利。我們不如廢除那些把有意投票的公民擋在門外的繁瑣障礙——投票所太少、登記手續艱難。
+TS: 根據兩篇文本，兩位參議員最可能都同意下列哪一項陳述？
+TA: 不去投票的公民應該被罰款。
+TB: 強制投票迫使候選人訴諸更廣泛的選民。
+TC: 不情願的選民所投的票，與熱心的選民所投的票同樣有意義。
+TD: 目前選舉的參與程度低得令人遺憾。
