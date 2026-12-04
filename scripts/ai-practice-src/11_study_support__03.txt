@@ -3,7 +3,7 @@
 @@ sup-021 soc A
 P: Words that are read aloud are generally remembered better than words read silently, a robust advantage that psychologists have long attributed to the extra effort that speaking demands. Cognitive psychologist Ingrid Solheim finds that account dubious. She hypothesizes that vocalizing a word confers no inherent benefit on memory; rather, a spoken word becomes conspicuous only by contrast with the silently read words around it, and it is this distinctiveness that later helps a person retrieve it. To test her conjecture, Solheim had volunteers study lists of commonplace nouns under several conditions and then, after a tedious ten-minute distraction task, write down every word they could recall.
 S: Which finding, if true, would most directly support Solheim's hypothesis?
-A: Spoken words were recalled better than silent words only when both kinds were mixed within one list; volunteers who read an entire list aloud recalled no more than volunteers who read an entire list silently.
+A: Spoken words were remembered better than silent ones only in lists mixing the two kinds; volunteers who read a whole list aloud recalled no more than those who read one silently.
 B: Volunteers took noticeably longer to read a word aloud than to read it silently, and the words on which they lingered longest were the ones that they most often went on to recall.
 C: In lists that mixed the two kinds of words, volunteers recalled a considerably larger share of the words they had read aloud than of the words they had read silently.
 D: Volunteers who read an entire list aloud recalled considerably more words than did volunteers who read an entire list silently, whether the test came at once or a full week later.
@@ -13,12 +13,12 @@ T: 朗讀出聲的字詞通常比默讀的字詞記得更牢，心理學家長�
 TS: 下列哪一項發現若為真，最能直接支持索爾海姆的假說？
 TA: 只有當朗讀與默讀的字混在同一份字表裡時，朗讀的字才記得比較好；整份字表都朗讀的受試者，回想出的字並不比整份都默讀的受試者多。
 TB: 受試者朗讀一個字所花的時間明顯比默讀來得長，而他們停留最久的那些字，正是他們後來最常回想起來的字。
-TC: 在兩類字詞混合的字表裡，受試者回想出的朗讀字詞所占比例，遠高於默讀字詞所占比例。
+TC: 在兩類字詞混合的字表裡，受試者朗讀過的字詞被回想出來的比例，遠高於默讀過的字詞被回想出來的比例。
 TD: 整份字表都朗讀的受試者，回想出的字遠多於整份都默讀的受試者，不論測驗是立刻進行還是整整一週後才進行。
 L: The rival accounts differ only for a list read entirely aloud｜兩種解釋只有在「整份朗讀」時預測不同
 
 @@ sup-022 sci D
-P: A consolidated memory was once presumed to be immutable, but neuroscientist Davor Kelemen suspects otherwise. He hypothesizes that recalling a memory renders it briefly malleable: for a few hours after retrieval the memory must be stabilized anew, and only during that fleeting interval can it be lastingly altered. Kelemen trained rats to fear a tone by pairing it with a mild shock. The next day, some rats heard the tone once, a reminder intended to reactivate the memory. All the rats later underwent "extinction" training, in which the tone sounds repeatedly without any shock. Extinction ordinarily abates fear only transiently; within weeks the dread of the tone returns.
+P: A consolidated memory was once presumed to be immutable, but neuroscientist Davor Kelemen suspects otherwise. He hypothesizes that recalling a memory renders it briefly malleable: for an hour or so after retrieval the memory must be stabilized anew, and only during that fleeting interval can it be lastingly altered. Kelemen trained rats to fear a tone by pairing it with a mild shock. The next day, some rats heard the tone once, a reminder intended to reactivate the memory. All the rats later underwent "extinction" training, in which the tone sounds repeatedly without any shock. Extinction ordinarily abates fear only transiently; within weeks the dread of the tone returns.
 S: Which finding, if true, would most directly support Kelemen's hypothesis?
 A: Rats given extinction training showed far less fear of the tone on the following day than did rats given no extinction training, whether or not they had heard the reminder.
 B: In rats that heard the reminder and received extinction training six hours later, fear of the tone returned within a month, just as it did in rats that heard no reminder at all.
@@ -26,7 +26,7 @@ C: Rats that heard the reminder froze at the tone for longer than did rats that 
 D: Fear of the tone never returned in rats given extinction training ten minutes after the reminder, but it returned within a month in rats trained six hours afterward or with no reminder.
 E: The hypothesis is a claim about timing: a memory can be lastingly changed only within a short window after it is recalled. D matches that prediction point for point. Extinction soon after the reminder removed the fear for good, while the same training given after the window had closed, or with no reminder at all, brought only the usual temporary relief. B is the tempting choice, since it shows that late extinction fails; but fear also returns after ordinary extinction, so without the ten-minute group it cannot show that a recalled memory is ever open to lasting change. A merely confirms that extinction works in the short term, and C suggests that the reminder strengthens fear.
 Z: 這個假說談的是「時機」：記憶只有在被回想之後的短暫窗口內，才可能被持久地改變。D 與這項預測完全吻合：提示後不久就進行消除訓練，恐懼便永久消失；同樣的訓練若在窗口關閉之後才做，或根本沒有提示，就只帶來平常那種暫時的緩解。B 最容易誤選，因為它顯示延後的消除訓練無效；但一般的消除訓練之後恐懼本來就會復發，少了「十分鐘組」作對照，它無法證明被回想的記憶真的有可能被持久改變。A 只證實消除訓練短期有效；C 則暗示提示會加強恐懼。
-T: 人們曾經認定，已經鞏固的記憶是不可改變的，但神經科學家達沃．凱萊門並不這麼想。他提出假說：回想一段記憶會使它短暫地變得可塑——在提取之後的幾個小時內，這段記憶必須重新穩定下來，而只有在這段稍縱即逝的期間內，它才可能被持久地改變。凱萊門把一個聲音與輕微電擊配對，訓練大鼠害怕這個聲音。第二天，部分大鼠聽到一次這個聲音，這是用來重新活化記憶的提示。之後所有大鼠都接受「消除」訓練，也就是讓聲音反覆響起卻不伴隨任何電擊。消除訓練通常只能暫時減輕恐懼；幾週之內，對那個聲音的恐懼又會回來。
+T: 人們曾經認定，已經鞏固的記憶是不可改變的，但神經科學家達沃．凱萊門並不這麼想。他提出假說：回想一段記憶會使它短暫地變得可塑——在提取之後大約一小時內，這段記憶必須重新穩定下來，而只有在這段稍縱即逝的期間內，它才可能被持久地改變。凱萊門把一個聲音與輕微電擊配對，訓練大鼠害怕這個聲音。第二天，部分大鼠聽到一次這個聲音，這是用來重新活化記憶的提示。之後所有大鼠都接受「消除」訓練，也就是讓聲音反覆響起卻不伴隨任何電擊。消除訓練通常只能暫時減輕恐懼；幾週之內，對那個聲音的恐懼又會回來。
 TS: 下列哪一項發現若為真，最能直接支持凱萊門的假說？
 TA: 不論有沒有聽過提示，接受消除訓練的大鼠在隔天對聲音的恐懼，都遠低於沒有接受消除訓練的大鼠。
 TB: 聽過提示、六小時後才接受消除訓練的大鼠，對聲音的恐懼在一個月內復發，情形和完全沒有聽過提示的大鼠一樣。
@@ -42,7 +42,7 @@ B: Toddlers taught through a live video call learned no more words than toddlers
 C: Toddlers taught through a live video call, with the adult responding in real time, learned as many words as toddlers taught in person and far more than toddlers shown a recording.
 D: Toddlers who watched more hours of recorded programs at home knew fewer words at the start of the study than did toddlers who watched fewer hours of such programs.
 E: Mokoena holds that the screen is beside the point and that responsiveness is what matters. A live video call separates the two factors: the adult is still a flat image on a screen but now reacts to the child. If toddlers learn from the call as well as they do in person, and better than from a recording, the deficit must stem from the lack of a contingent response, not from the medium, which is exactly what C reports. A is tempting because it rules out inattention, yet a recording is both on a screen and unresponsive, so the result fits the medium account equally well. B would contradict her, and D is a correlation about home viewing that says nothing about why screens teach poorly.
-Z: 莫科埃納認為螢幕無關緊要，關鍵在於對方是否有回應。即時視訊通話把這兩個因素拆開：大人仍是螢幕上的平面影像，卻能對孩子做出反應。如果幼兒透過視訊學得和面對面一樣好，又比看錄影好，那麼缺損必定來自缺乏隨之而來的回應，而不是媒介——這正是 C 所說的。A 很誘人，因為它排除了「不專心」；但錄影既在螢幕上、又沒有回應，所以這個結果同樣符合「媒介說」。B 會與她的假說牴觸；D 只是關於在家看節目的相關性，並未說明螢幕為何教不好。
+Z: 莫科埃納認為螢幕無關緊要，關鍵在於對方是否有回應。即時視訊通話把這兩個因素拆開：大人仍是螢幕上的平面影像，卻能對孩子做出反應。如果幼兒透過視訊學得和面對面一樣好，又比看錄影好，那麼缺損必定來自缺乏針對孩子行為而做出的回應，而不是媒介——這正是 C 所說的。A 很誘人，因為它排除了「不專心」；但錄影既在螢幕上、又沒有回應，所以這個結果同樣符合「媒介說」。B 會與她的假說牴觸；D 只是關於在家看節目的相關性，並未說明螢幕為何教不好。
 T: 幼兒很容易從在場的大人身上學會新字詞，卻很難從螢幕上的同一位大人那裡學到什麼。許多研究者把這種「影片缺損」歸咎於媒介本身，主張平面而微小的影像太過貧乏，年紀很小的孩子根本無法解讀。發展心理學家娜萊蒂．莫科埃納對此存疑。她提出假說：螢幕只是附帶因素；她堅稱，幼兒需要的是一個會隨著他們的反應而回應的夥伴——在他們牙牙學語時回話、順著他們的目光看過去的人。在她的研究中，兩歲幼兒在各種條件下學習陌生物品的名稱，並在隔天接受測驗。
 TS: 下列哪一項出自該研究的發現若為真，最能有力支持莫科埃納的假說？
 TA: 由在場大人教學的幼兒，學會的字詞比看這位大人錄影的幼兒多，儘管兩組幼兒在整堂課中注視這位大人的專注程度相同。
@@ -60,7 +60,7 @@ C: Volunteers assured beforehand that a pack has no effect on how steep a hill l
 D: Volunteers told that their pack held equipment for monitoring their muscles gave the same estimates as volunteers who wore no pack.
 E: Aliyev's hypothesis is that burdened volunteers inflate their estimates because they have guessed what the pack is for, not because the weight alters what they see. D tests this by leaving the weight in place while removing the reason to guess: given an innocent explanation for the pack, volunteers no longer overestimate, which the perceptual account cannot explain. A is the most tempting choice, but a heavier pack would raise estimates under either account, since it is both a greater burden and a more obvious hint. B is non-diagnostic for the same reason, and C, in which volunteers overestimate even after being told to expect no effect, would favor the perceptual account.
 Z: 阿利耶夫的假說是：負重的受試者之所以高估，是因為猜到了背包的用意，而不是重量改變了他們所見。D 的做法是保留重量、拿掉猜測的理由：一旦背包有了無關緊要的解釋，受試者就不再高估，這是「知覺說」無法解釋的。A 最容易誤選，但無論依哪一種說法，較重的背包都會拉高估計值，因為它既是更大的負擔，也是更明顯的暗示。B 基於同樣的理由無法區分兩種說法；至於 C，受試者被告知不會有影響卻仍然高估，反而有利於「知覺說」。
-T: 在一項常被引用的實驗中，背著沉重背包站在山丘腳下的受試者，比什麼都沒背的受試者把坡度判斷得更陡。原來的研究者把這解讀為知覺並不公正的證明：他們主張，身體覺得爬起來費力的斜坡，眼睛會把它誇大。心理學家魯斯塔姆．阿利耶夫懷疑負重的受試者是否真的看到了什麼不同的景象。他假定，受試者猜到了那個笨重背包的用意——不然研究者何必要他們背呢？——而且因為樂於配合，便順勢把估計值往上加。阿利耶夫重做了這項實驗，並做了幾處修改。
+T: 在一項常被引用的實驗中，背著沉重背包站在山丘腳下的受試者，比什麼都沒背的受試者把坡度判斷得更陡。原來的研究者把這解讀為知覺並非客觀中立的證明：他們主張，身體覺得爬起來費力的斜坡，眼睛會把它誇大。心理學家魯斯塔姆．阿利耶夫懷疑負重的受試者是否真的看到了什麼不同的景象。他假定，受試者猜到了那個笨重背包的用意——不然研究者何必要他們背呢？——而且因為樂於配合，便順勢把估計值往上加。阿利耶夫重做了這項實驗，並做了幾處修改。
 TS: 下列哪一項出自阿利耶夫重做的實驗的發現若為真，最能直接支持他的假說？
 TA: 背最重背包的受試者所判斷的坡度，比背包重量只有一半的受試者所判斷的更陡。
 TB: 卸下背包後再估計一次坡度的受試者，第二次的估計值比他們背著背包時的估計值低。
@@ -93,8 +93,8 @@ B: On trials when volunteers failed to report the tone, a late surge of brain ac
 C: Volunteers who had failed to report the tone while searching the cluttered displays detected the very same tone without difficulty once the search task was over.
 D: The auditory cortex's earliest response, a tenth of a second after the tone, was markedly weaker when volunteers searched the cluttered displays than when they searched the sparse ones.
 E: The rival accounts differ about when the sound is lost. If it is heard normally and then forgotten, the brain's first sensory response to the tone should be intact; if hearing shares capacity with vision, that response should already be weakened under a heavy visual load. D reports a weaker earliest response in the auditory cortex during the hard search, just as Obiora predicts. A is the tempting trap: it describes inattentional deafness itself, which both accounts accept and are trying to explain. B concerns a late signal of awareness that is missing whenever a tone goes unreported, whatever the reason, and C shows only that the volunteers' hearing is normal when their attention is free.
-Z: 兩種說法的差別在於聲音是「何時」流失的。如果聲音被正常聽見、之後才被遺忘，大腦對它最初的感覺反應應該完好無損；如果聽覺與視覺共用容量，那麼在沉重的視覺負荷下，這個反應應該一開始就已減弱。D 指出在困難的搜尋中，聽覺皮質最早的反應較弱，正如奧比奧拉所預測。A 是誘人的陷阱：它描述的就是「不注意聽盲」這個現象本身，兩種說法都承認它、也都想解釋它。B 談的是後期的覺察訊號，只要聲音沒被回報（不論原因為何），它都不會出現；C 只顯示受試者在注意力空出來時聽力正常。
-T: 全神貫注於吃力的視覺作業的人，常常沒注意到平時輕易就能聽見的聲音，這種疏漏稱為「不注意聽盲」。有一種解釋認為，聲音其實被正常聽見了，只是因為與作業無關，還來不及報告就被遺忘。神經科學家埃梅卡．奧比奧拉提出更激進的說法。他提出假說：視覺與聽覺取用的是同一個有限的容量庫，因此當視覺作業耗盡這個容量庫時，大腦對聲音的感覺反應本身從一開始就被削弱了。在他的實驗中，受試者在雜亂或稀疏的畫面中搜尋一個目標字母，同時偶爾會響起一個微弱而無關的音，電極則記錄他們的腦部活動。
+Z: 兩種說法的差別在於聲音是「何時」流失的。如果聲音被正常聽見、之後才被遺忘，大腦對它最初的感覺反應應該完好無損；如果聽覺與視覺共用容量，那麼在沉重的視覺負荷下，這個反應應該一開始就已減弱。D 指出在困難的搜尋中，聽覺皮質最早的反應較弱，正如奧比奧拉所預測。A 是誘人的陷阱：它描述的就是「不注意耳聾」這個現象本身，兩種說法都承認它、也都想解釋它。B 談的是後期的覺察訊號，只要聲音沒被回報（不論原因為何），它都不會出現；C 只顯示受試者在注意力空出來時聽力正常。
+T: 全神貫注於吃力的視覺作業的人，常常沒注意到平時輕易就能聽見的聲音，這種疏漏稱為「不注意耳聾」。有一種解釋認為，聲音其實被正常聽見了，只是因為與作業無關，還來不及報告就被遺忘。神經科學家埃梅卡．奧比奧拉提出更激進的說法。他提出假說：視覺與聽覺取用的是同一個有限的容量庫，因此當視覺作業耗盡這個容量庫時，大腦對聲音的感覺反應本身從一開始就被削弱了。在他的實驗中，受試者在雜亂或稀疏的畫面中搜尋一個目標字母，同時偶爾會響起一個微弱而無關的音，電極則記錄他們的腦部活動。
 TS: 下列哪一項發現若為真，最能直接支持奧比奧拉的假說？
 TA: 正在搜尋雜亂畫面的受試者回報聽到那個音的次數，遠少於正在搜尋稀疏畫面的受試者。
 TB: 在受試者沒有回報聽到那個音的嘗試中，不論所搜尋的畫面雜亂或稀疏，與意識覺察有關的後期腦部活動高峰都沒有出現。
@@ -122,8 +122,8 @@ L: Reproduce the proposed cause in isolation and the effect appears｜單獨重�
 @@ sup-028 soc A
 P: It is hardly surprising that people remember the answers to questions that pique their curiosity better than the answers to questions that leave them indifferent. Psychologist Tavita Leaupepe suspects, however, that curiosity does more than make particular facts memorable. She hypothesizes that the anticipation of a coveted answer induces a transient state in which the brain retains whatever it happens to encounter, however extraneous. In her study, volunteers first rated how eager they were to learn the answer to each of a series of trivia questions. Each question then reappeared, followed by a prolonged pause during which a photograph of a stranger's face flashed inconspicuously on the screen, and then by the answer.
 S: Which finding, if true, would most directly support Leaupepe's hypothesis?
-A: In a surprise test, volunteers recognized more of the faces shown while they awaited answers they were eager to learn than of the faces shown while they awaited answers that scarcely interested them.
-B: In a test a day later, volunteers recalled more of the answers to questions that had strongly aroused their curiosity than of the answers to questions that had scarcely interested them.
+A: In a surprise test, volunteers recognized more of the faces shown while they awaited answers they were eager to learn than of those shown while they awaited answers that scarcely interested them.
+B: In a written test given a day later, volunteers recalled more of the answers to questions that had strongly aroused their curiosity than of the answers to questions that had scarcely interested them.
 C: Volunteers who described themselves as curious about the world in general recognized more of the faces in a surprise test than did volunteers who described themselves as incurious.
 D: In a surprise test, volunteers recognized the faces shown during the pauses equally often, whether or not they had been eager to learn the answer that followed.
 E: Leaupepe's claim goes beyond the familiar fact that we remember what we are curious about: she holds that a curious state improves memory even for unrelated material met during it. The faces are such material, so better recognition of faces seen while awaiting eagerly desired answers (A) is exactly what she predicts. B is the tempting trap; it confirms only the narrower, uncontroversial point that the answers themselves are better remembered, which the passage calls "hardly surprising." C compares curious and incurious people, a lasting trait, whereas the hypothesis concerns a passing state within one person. D reports no difference at all and so would count against her.
@@ -131,7 +131,7 @@ Z: 萊奧佩佩的主張超出了「我們記得住自己好奇的事」這個�
 T: 人們對激起自己好奇心的問題，比對那些讓自己無動於衷的問題，更能記住答案，這並不令人意外。不過，心理學家塔維塔．萊奧佩佩猜想，好奇心的作用不只是讓特定的事實容易記住。她提出假說：對一個渴望得知的答案的期待，會引發一種短暫的狀態，在這種狀態下，大腦會留住它碰巧遇到的任何東西，不論那東西多麼無關。在她的研究中，受試者先評定自己有多想知道一系列冷知識問題的答案。接著每個問題再次出現，之後是一段拉長的停頓，停頓期間螢幕上會不顯眼地閃過一張陌生人臉孔的照片，然後才出現答案。
 TS: 下列哪一項發現若為真，最能直接支持萊奧佩佩的假說？
 TA: 在一次事先未告知的測驗中，對於在等待「很想知道的答案」時出現的臉孔，受試者認出的比例高於在等待「不太感興趣的答案」時出現的臉孔。
-TB: 在一天後的測驗中，對於曾強烈激起其好奇心的問題，受試者回想起答案的比例高於那些他們不太感興趣的問題。
+TB: 在一天後進行的筆試中，對於曾強烈激起其好奇心的問題，受試者回想起答案的比例高於那些他們不太感興趣的問題。
 TC: 自認對世界普遍感到好奇的受試者，在事先未告知的測驗中認出的臉孔，比自認缺乏好奇心的受試者多。
 TD: 在一次事先未告知的測驗中，不論受試者是否很想知道接下來的答案，他們認出停頓期間出現的臉孔的頻率都一樣。
 L: Scope: memory for UNRELATED material, not for the answers themselves｜範圍：對「無關材料」的記憶，而非答案本身
@@ -139,9 +139,9 @@ L: Scope: memory for UNRELATED material, not for the answers themselves｜範圍
 @@ sup-029 soc A
 P: Adolescents take more risks in the company of friends than they do alone, an observation usually attributed to overt goading: the dares and taunts with which teenagers incite one another. Developmental psychologist Marek Zielonka hypothesizes that no such prodding is needed. In his view, the mere awareness of being watched by peers amplifies an adolescent's craving for immediate rewards, making a gamble more enticing whether or not anyone says a word. Zielonka had sixteen-year-olds play a driving game in which running a yellow light saved time but risked a costly crash. Some played unobserved; others played under conditions that Zielonka varied.
 S: Which finding, if true, would most directly support Zielonka's hypothesis?
-A: Players who believed that friends were silently watching from another room ran more yellow lights than did players who believed themselves unobserved.
+A: Players who believed friends were silently watching from another room ran more yellow lights than did players who believed themselves unobserved.
 B: Players whose friends sat beside them and shouted advice throughout the game ran more yellow lights than did players who sat alone in the room.
-C: Adults who played the same game ran equally many yellow lights whether or not friends of theirs were watching them from another room.
+C: Adults who played the same game ran the same number of yellow lights whether or not friends of theirs were watching them from another room.
 D: Players ran more yellow lights than unobserved players did only when their watching friends were permitted to call out encouragement during the game.
 E: Zielonka claims that peers increase risk-taking simply by being known to watch, without any encouragement. A removes encouragement entirely: the friends are silent and out of sight, yet risk-taking still rises, which is what the hypothesis predicts and what the goading account cannot explain. B is the tempting trap. It shows that friends raise risk-taking, but because those friends are shouting advice, the result fits the goading account just as well. C concerns adults, about whom the hypothesis says nothing, and D would indicate that spoken encouragement is necessary after all.
 Z: 杰隆卡主張，同儕只要讓青少年知道有人在看，就會增加冒險行為，完全不需要慫恿。A 把慫恿徹底排除：朋友不出聲、也不在眼前，冒險行為卻仍然增加，這正是假說所預測、而「慫恿說」無法解釋的。B 是誘人的陷阱：它顯示朋友會提高冒險程度，但那些朋友正在大聲出主意，所以這個結果同樣符合「慫恿說」。C 談的是成年人，而假說對成年人並未表示任何意見；D 則表示出聲鼓勵終究是必要的。
