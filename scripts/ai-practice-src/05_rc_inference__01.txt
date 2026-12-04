@@ -1,0 +1,141 @@
+# Inference — "Which choice most logically completes the text?" (various genres)
+
+@@ in-001 sci C
+P: Desert ants foraging on featureless salt flats return to their inconspicuous nest in a nearly straight line, an adroit feat given the dearth of landmarks. To ascertain how the ants gauge distance, entomologist Rahim Qasimi captured foragers at a feeder and altered their legs before releasing them: some were fitted with stilts of pig bristle, while others had their legs slightly truncated. Ants on stilts consistently overshot the nest and began searching well beyond it, whereas ants with shortened legs stopped conspicuously short. Because all the ants had walked out to the feeder on normal legs, the discrepancy suggests that _______
+A: desert ants locate their nest chiefly by recognizing the odor of the soil around it.
+B: ants with longer legs are better adapted to foraging in the desert than ants with shorter legs.
+C: the ants estimate how far they have traveled by keeping count of their steps.
+D: the ants measure distance by the amount of time that has elapsed since they left the feeder.
+E: If an ant counts steps, then longer strides (stilts) carry it too far and shorter strides leave it short—exactly what happened. C follows. D is the key trap: if elapsed time were the measure, altered legs would also change walking speed, but the passage's systematic over- and undershooting in proportion to leg length points to stride count; in any case nothing about time is given. A would predict no effect of leg length; B concerns adaptation, not distance estimation.
+Z: 如果螞蟻是數步數，那麼步幅變長（踩高蹺）會走過頭，步幅變短則走不到——正是實驗結果。因此選 C。D 是主要陷阱：文中的過頭與不足與腿長相對應，指向步數；而且文中完全沒有提供關於時間的資訊。A 會預測腿長沒有影響；B 談的是適應，而非距離估計。
+T: 在毫無特徵的鹽灘上覓食的沙漠螞蟻，能幾乎沿直線回到不起眼的巢穴；在缺乏地標的情況下，這是很靈巧的本領。為了確定螞蟻如何估算距離，昆蟲學家拉希姆．卡西米在餵食點捕捉覓食的螞蟻，並在放走前改動牠們的腿：有些被裝上豬鬃做的高蹺，有些的腿則被稍微截短。踩高蹺的螞蟻總是走過頭，在遠超過巢穴的地方才開始搜尋，而腿被截短的螞蟻則明顯提前停下。由於所有螞蟻都是用正常的腿走到餵食點的，這種差異顯示 _______
+TA: 沙漠螞蟻主要靠辨認巢穴周圍土壤的氣味來找到巢穴。
+TB: 腿較長的螞蟻比腿較短的螞蟻更適應在沙漠中覓食。
+TC: 螞蟻靠著計算自己的步數來估計走了多遠。
+TD: 螞蟻以離開餵食點後經過的時間來衡量距離。
+
+@@ in-002 hum D
+P: A small landscape long attributed to a venerated Dutch master, who died in 1669, hung for decades in a provincial museum, its provenance never rigorously scrutinized. When conservator Mathilde Vos analyzed minute samples of paint, she detected Prussian blue throughout the sky—not as a later retouching on the surface but in the lowest layers, beneath the original varnish. Prussian blue is a synthetic pigment whose invention, in a Berlin workshop, is securely dated to the first decade of the eighteenth century. Vos is circumspect about who actually made the picture, but she regards one conclusion as incontrovertible: _______
+A: the Dutch master must have obtained Prussian blue from a workshop in Berlin.
+B: the painting was probably damaged and then restored during the nineteenth century.
+C: Prussian blue was more widely used by landscape painters than by portrait painters.
+D: the landscape cannot have been painted by the artist to whom it has been attributed.
+E: The pigment did not exist until decades after the master's death, and it lies in the lowest layers, so it is part of the original painting. Hence the master cannot be the painter (D). A is impossible chronologically; B is the trap the passage rules out by stating the blue is "not… a later retouching"; C is irrelevant.
+Z: 這種顏料在大師死後數十年才問世，而且位於最底層，所以是原畫的一部分。因此畫家不可能是那位大師（D）。A 在年代上不可能；B 是文中已排除的陷阱——那片藍「並非……後來的補筆」；C 與此無關。
+T: 一幅小型風景畫長期被歸在一位備受尊崇、卒於 1669 年的荷蘭大師名下，在一座地方博物館掛了數十年，來歷從未被嚴格審查。修復師瑪蒂德．福斯分析微量的顏料樣本時，在整片天空中都檢測到普魯士藍——並非表面後來的補筆，而是在最底層、原始凡尼斯之下。普魯士藍是一種合成顏料，它在柏林一間工坊被發明的時間，可確切定在十八世紀的頭十年。對於這幅畫究竟出自誰手，福斯很謹慎，但她認為有一個結論無可辯駁：_______
+TA: 那位荷蘭大師必定是從柏林的一間工坊取得普魯士藍的。
+TB: 這幅畫很可能在十九世紀受損後被修復過。
+TC: 風景畫家比肖像畫家更廣泛使用普魯士藍。
+TD: 這幅風景畫不可能出自它被歸屬的那位畫家之手。
+
+@@ in-003 soc A
+P: Seeking to alleviate a shortage of affordable housing, a city council imposed a stringent ceiling on rents in its central district. Tenants already in place plainly benefited. Economist Wilhelmina Aldous, however, tracked the district's housing stock over the ensuing decade and found that landlords, deprived of lucrative returns, had converted a considerable share of rental apartments into offices or sold them as private homes, while construction of new rental buildings dwindled to almost nothing. Meanwhile the number of households seeking to rent in the district continued to burgeon. Aldous therefore contends that, however benevolent its intent, the ceiling _______
+A: ultimately made rental housing in the district scarcer for people who were seeking it.
+B: encouraged landlords to build more rental apartments than the district needed.
+C: raised the rents paid by tenants who already lived in the district.
+D: had no discernible effect on the district's supply of housing.
+E: Supply shrank (conversions, sales, almost no new construction) while demand kept growing, so rental housing became harder to find for newcomers (A). B and D contradict the evidence of dwindling supply; C contradicts "Tenants already in place plainly benefited."
+Z: 供給縮減（改建、出售、幾乎沒有新建），需求卻持續成長，所以對新來的人而言出租住宅更難找（A）。B、D 與供給減少的證據相矛盾；C 與「原本就住在那裡的房客顯然受益」相矛盾。
+T: 為了緩解平價住宅的短缺，一個市議會對市中心區的房租設下嚴格的上限。原本就住在那裡的房客顯然受益。然而，經濟學家威廉明娜．奧爾德斯追蹤該區此後十年的住宅存量，發現房東失去了豐厚的報酬，便把相當比例的出租公寓改成辦公室，或當作私人住宅賣掉，而新出租建築的興建幾乎停擺。同時，想在該區租屋的家庭數量仍持續快速增加。因此奧爾德斯主張，無論用意多麼良善，這項上限 _______
+TA: 最終使該區的出租住宅對尋屋者而言變得更稀少。
+TB: 鼓勵房東興建超出該區需求的出租公寓。
+TC: 提高了原本就住在該區的房客所付的租金。
+TD: 對該區的住宅供給沒有明顯影響。
+
+@@ in-004 sci D
+P: Whether the microbes inhabiting the gut merely accompany obesity or actually contribute to it has been a contentious question. To resolve the conundrum, microbiologist Anouk Vermeer obtained gut bacteria from pairs of human twins in which one sibling was obese and the other lean, and transplanted each sample into mice that had been raised in sterile conditions and so harbored no microbes of their own. The mice were genetically identical, were housed alike, and were fed identical quantities of the same frugal diet. Within five weeks a conspicuous discrepancy emerged: those given bacteria from the obese twins had accumulated markedly more fat than those given bacteria from the lean twins. Vermeer regards the result as cogent evidence that _______
+A: obese people consume substantially more food than their lean siblings do.
+B: gut microbes are transmitted from parents to offspring through shared genes.
+C: mice raised in sterile conditions are unusually susceptible to gaining weight.
+D: differences in gut microbes can themselves produce differences in body fat.
+E: Genes, housing, and diet were held constant; the only difference was the source of the transplanted bacteria, and fat gain differed accordingly. So microbes can themselves cause differences in fat (D). A is ruled out by identical feeding; B concerns inheritance, which was not tested; C does not explain the difference between the two groups, both raised sterile.
+Z: 基因、飼養環境與飲食都保持不變；唯一的差別是移植細菌的來源，而脂肪增加的情況也隨之不同。所以微生物本身就能造成脂肪的差異（D）。A 因餵食量相同而被排除；B 談的是遺傳，並未受到檢驗；C 無法解釋兩組之間的差異——兩組都是無菌飼養的。
+T: 腸道中的微生物只是伴隨肥胖出現，還是確實促成了肥胖，一直是個爭論不休的問題。微生物學家阿努克．費爾梅爾從多對人類雙胞胎——其中一人肥胖、另一人清瘦——取得腸道細菌，並把每份樣本移植到在無菌環境中飼養、因此體內沒有任何微生物的小鼠身上。這些小鼠基因完全相同，飼養方式一樣，餵食的也是等量的同一種簡單飲食。五週內，接受肥胖雙胞胎細菌的小鼠累積的脂肪，明顯多於接受清瘦雙胞胎細菌的小鼠。費爾梅爾認為這個結果有力地證明 _______
+TA: 肥胖的人吃的食物比他們清瘦的手足多得多。
+TB: 腸道微生物是透過共同的基因由父母傳給子女的。
+TC: 在無菌環境中飼養的小鼠特別容易變胖。
+TD: 腸道微生物的差異本身就能造成體脂肪的差異。
+
+@@ in-005 hum D
+P: A satirical novel published anonymously in 1760 has been ascribed by tradition to a celebrated essayist, largely because its caustic wit resembles his. Literary scholar Peregrine Ashdown notes that wit is easy to emulate, whereas a writer's use of inconspicuous function words—"upon" versus "on," "whilst" versus "while"—is habitual and largely involuntary. Comparing the novel with the undisputed works of the essayist and of an obscure contemporary pamphleteer, Ashdown found that the novel's pattern of function words diverged sharply from the essayist's but was virtually indistinguishable from the pamphleteer's. While conceding that such analysis is not infallible, Ashdown concludes that _______
+A: the essayist deliberately altered his style in order to conceal his authorship of the novel.
+B: the pamphleteer's other works must also have been written by the essayist.
+C: function words are less reliable than wit as an indicator of who wrote a text.
+D: the traditional attribution is dubious and the pamphleteer is the more plausible author.
+E: The involuntary stylistic markers match the pamphleteer and not the essayist, so the evidence favors the pamphleteer (D). A is the trap: the passage says function-word habits are "largely involuntary," making deliberate disguise unlikely; B reverses the inference; C contradicts Ashdown's premise.
+Z: 不由自主的文體標記與小冊子作者吻合，而與散文家不符，所以證據偏向小冊子作者（D）。A 是陷阱：文中說虛詞習慣「大多不由自主」，使刻意偽裝不太可能；B 把推論方向弄反了；C 與阿什當的前提相矛盾。
+T: 一部 1760 年匿名出版的諷刺小說，傳統上被歸於一位著名的散文家，主要是因為它尖刻的機智與他相似。文學學者佩里格林．阿什當指出，機智容易模仿，而作家對不起眼的虛詞的用法——用 upon 還是 on、用 whilst 還是 while——則是習慣性的，而且大多不由自主。阿什當把這部小說與那位散文家及一位默默無聞的同時代小冊子作者確定無疑的作品相比較，發現小說的虛詞使用模式與散文家的大相逕庭，卻與那位小冊子作者的幾乎無從區分。阿什當雖然承認這種分析並非萬無一失，仍斷定 _______
+TA: 散文家為了隱瞞自己是小說的作者，刻意改變了文風。
+TB: 小冊子作者的其他作品必定也是散文家寫的。
+TC: 作為判斷作者的指標，虛詞不如機智可靠。
+TD: 傳統的歸屬很可疑，小冊子作者才是更可能的作者。
+
+@@ in-006 soc B
+P: Graves in a Bronze Age cemetery fall into two conspicuous classes: a few are crammed with ornate bronze daggers and amber beads, while most contain a single plain pot. Archaeologists have customarily construed such disparities as proof of a rigid hierarchy in which an affluent elite lived far more comfortably than everyone else. Bioarchaeologist Zofia Wrona examined the skeletons themselves. Chemical signatures in the bones, which record lifelong diet, were uniform across both classes of grave, as were stature and the frequency of the ailments that attend malnutrition and arduous labor. Wrona does not deny that the lavishly buried individuals enjoyed prestige, but her findings imply that _______
+A: the individuals buried with daggers and beads were foreigners who had recently arrived in the community.
+B: opulent grave goods at this site may not reflect any marked difference in how people lived day to day.
+C: the community buried its dead in two separate cemeteries according to their rank.
+D: Bronze Age societies were generally more hierarchical than archaeologists have supposed.
+E: Diet, height, and signs of hardship were the same in rich and poor graves, so burial wealth did not correspond to different living conditions (B). D reverses the implication; A and C introduce claims (foreign origin, separate cemeteries) with no support—the uniform lifelong diet actually counts against A.
+Z: 飲食、身高與勞苦的跡象在富墓與貧墓中都一樣，所以陪葬的豐厚並不對應於不同的生活條件（B）。D 與這個意涵相反；A、C 引入毫無根據的主張（外來者、分開的墓地）——一生飲食相同其實不利於 A。
+T: 一處青銅時代墓地的墳墓明顯分為兩類：少數塞滿了華麗的青銅匕首與琥珀珠子，大多數則只有一只樸素的陶罐。考古學家向來把這種懸殊解讀為嚴格階級制度的證據——富裕的菁英過得遠比其他人舒適。生物考古學家佐菲亞．弗羅納檢視了骨骸本身。骨頭中記錄一生飲食的化學特徵，在兩類墳墓中是一致的；身高，以及伴隨營養不良與繁重勞動而來的疾病的頻率，也是如此。弗羅納並不否認那些厚葬者享有聲望，但她的發現意味著 _______
+TA: 與匕首和珠子同葬的人是剛來到這個社群的外來者。
+TB: 這個遺址中華麗的陪葬品，可能並不反映人們日常生活方式有任何明顯的差異。
+TC: 這個社群依照階級把死者葬在兩處不同的墓地。
+TD: 青銅時代的社會普遍比考古學家所以為的更有階級之分。
+
+@@ in-007 sci C
+P: When a distant planet passes in front of its star, the star dims by a minute fraction, and the depth of the dip discloses the planet's size. Astronomer Leocadia Brandt scrutinized one such transit simultaneously at several wavelengths. If the planet were a bare, opaque ball of rock, it would block the same fraction of starlight at every wavelength. Instead, the dip was appreciably deeper in a narrow band of infrared light that water vapor is known to absorb, and uniform elsewhere. Brandt rules out an instrumental artifact, since a neighboring star monitored at the same time showed no such anomaly. The most tenable interpretation, she argues, is that _______
+A: the planet is considerably larger than its star.
+B: the star emits less infrared light than astronomers had assumed.
+C: the planet is enveloped by an atmosphere that contains water vapor.
+D: the planet's orbit carries it farther from its star than was previously believed.
+E: Extra dimming only at wavelengths absorbed by water vapor means something around the planet absorbs that light—an atmosphere containing water vapor (C). A is absurd given a "minute" dip; B would affect the light at all times, not specifically during transit; D has no bearing on wavelength-dependent depth.
+Z: 只有在水蒸氣會吸收的波長上變得更暗，表示行星周圍有東西吸收了那種光——也就是含有水蒸氣的大氣（C）。A 就「極微小」的變暗而言很荒謬；B 會隨時影響星光，而不只在凌星期間；D 與變暗深度隨波長而異無關。
+T: 當遙遠的行星從它的恆星前方經過時，恆星會變暗極微小的一點，而變暗的深度透露了行星的大小。天文學家萊奧卡迪亞．布蘭特在數個波長同時觀測了一次這樣的凌星。如果這顆行星是一顆光禿而不透明的岩石球，它在每個波長擋住的星光比例應該相同。然而，在已知會被水蒸氣吸收的一段狹窄紅外波段上，變暗明顯更深，其他波段則一致。布蘭特排除了儀器誤差的可能，因為同時監測的一顆鄰近恆星並沒有出現這種異常。她主張，最站得住腳的解釋是 _______
+TA: 這顆行星比它的恆星大得多。
+TB: 這顆恆星發出的紅外光比天文學家原先假定的少。
+TC: 這顆行星被含有水蒸氣的大氣包圍。
+TD: 這顆行星的軌道使它離恆星比先前認為的更遠。
+
+@@ in-008 hum B
+P: Languages tend to retain inherited words for things their speakers have always known and to assimilate foreign words for things encountered later. Historical linguist Sunniva Haugland applied this axiom to an archaic language whose speakers, when they enter the historical record, were adroit mariners. Its vocabulary for trees, cattle, wheeled vehicles, and snow consists of venerable words inherited from the remote ancestral tongue. By contrast, nearly all of its terms for the sea, for ships and their rigging, and for marine fish are loanwords, demonstrably taken from an unrelated language once spoken along the coast. Haugland regards the incongruous pattern as a vestige of prehistory, suggesting that _______
+A: the coastal people learned agriculture from the speakers of the ancient language.
+B: the ancestors of these mariners originally lived inland and acquired seafaring only after reaching the coast.
+C: the ancient language is more closely related to the coastal language than scholars have assumed.
+D: the speakers of the ancient language had no interest in trees, cattle, or wheeled vehicles.
+E: Inherited words for land things and borrowed words for sea things imply the speakers knew the land first and met the sea later, adopting coastal people's terms (B). C contradicts "an unrelated language"; A reverses the direction of borrowing discussed; D contradicts the retained inherited vocabulary.
+Z: 陸地事物用的是承襲的詞，海洋事物用的是借詞，意味著說這種語言的人先認識陸地、後來才接觸海洋，並採用了沿海民族的用語（B）。C 與「一種無親緣關係的語言」相矛盾；A 把所討論的借用方向弄反了；D 與保留下來的承襲詞彙相矛盾。
+T: 語言往往保留承襲而來的詞，來指稱說話者一向熟悉的事物，而對後來才接觸到的事物則借用外來詞。歷史語言學家桑妮瓦．豪格蘭把這條公理應用在一種古代語言上——這種語言的使用者進入歷史記載時，已是技術嫻熟的航海者。它用來指稱樹木、牛、有輪車輛與雪的詞彙，都承襲自遙遠的祖語。相較之下，它幾乎所有關於海、船與索具、以及海魚的用語都是借詞，可以證明取自一種曾在沿海通行、與之毫無親緣關係的語言。豪格蘭把這個模式視為史前時代的遺跡，它顯示 _______
+TA: 沿海民族是向這種古代語言的使用者學會農耕的。
+TB: 這些航海者的祖先原本住在內陸，到達海岸之後才學會航海。
+TC: 這種古代語言與沿海語言的親緣關係，比學者所假定的更近。
+TD: 這種古代語言的使用者對樹木、牛或有輪車輛毫無興趣。
+
+@@ in-009 soc C
+P: It is commonly presumed that a sudden windfall would make anyone lastingly happier, and that a grievous misfortune would leave lasting misery. Psychologist Ignatius Okoro interviewed three groups: newly affluent winners of substantial lottery prizes, people who had lately suffered a debilitating injury, and neighbors who had experienced neither. Within months of the event, winners were euphoric and the injured despondent. When Okoro returned two years later, however, the winners rated their everyday contentment no higher than the neighbors did, and the injured, though still somewhat below the others, had recovered most of the ground they had lost. Okoro takes these findings to indicate that _______
+A: people who win lotteries tend to squander their winnings within two years.
+B: happiness depends chiefly on a person's income relative to that of neighbors.
+C: people adapt to dramatic changes in circumstance, so that the emotional effects of such changes tend to fade.
+D: misfortune has no effect on a person's contentment at any point.
+E: Both groups' feelings moved back toward the neighbors' level over two years, showing adaptation and fading effects (C). D overstates—injured people were "despondent" at first and remained "somewhat below"; A and B introduce spending and relative income, which were not measured.
+Z: 兩年之間，兩組人的感受都回到接近鄰居的水準，顯示人會適應、影響會消退（C）。D 過度推論——受傷者起初「沮喪」，後來仍「略低於」他人；A、B 引入了並未測量的花費與相對收入。
+T: 一般認為，突如其來的橫財會讓任何人持久地更快樂，而嚴重的不幸則會留下長久的痛苦。心理學家伊格內修斯．奧科羅訪談了三組人：最近贏得高額彩金的人、不久前受了使人衰弱之傷的人，以及兩者都沒經歷過的鄰居。事件發生後幾個月內，中獎者欣喜若狂，受傷者灰心喪志。然而兩年後奧科羅再度訪談時，中獎者對日常滿足感的評分並不高於鄰居，而受傷者雖然仍略低於其他人，卻已收復了大部分失地。奧科羅認為這些發現顯示 _______
+TA: 中樂透的人往往在兩年內把獎金揮霍一空。
+TB: 快樂主要取決於一個人相對於鄰居的收入。
+TC: 人會適應處境的劇烈變化，因此這類變化在情緒上的影響往往會消退。
+TD: 不幸在任何時候都不會影響一個人的滿足感。
+
+@@ in-010 sci C
+P: Fossils of a small reptile that lived some 270 million years ago have been unearthed in only two places: a basin in southern Africa and another in eastern South America, now separated by thousands of kilometers of ocean. The animal's anatomy attests that it inhabited freshwater lakes; its feeble limbs and delicate skull would have made it incapable of enduring a protracted voyage across open sea, and no fossils of it occur in marine sediments. Nor are there vestiges of the creature on other continents, as one would expect had it been ubiquitous. Geologist Thandeka Zulu considers the distribution inexplicable unless _______
+A: the reptile evolved independently on two separate continents.
+B: the reptile was carried across the ocean on rafts of floating vegetation.
+C: the two regions were joined in a single landmass when the reptile was alive.
+D: sea levels were much higher 270 million years ago than they are today.
+E: A freshwater animal unable to cross the sea, found only on two facing coasts, is best explained if those lands were once connected (C). B is ruled out by its inability to survive at sea; A is highly improbable for an identical species and is not suggested; D would make crossing harder, not easier.
+Z: 一種無法渡海的淡水動物，只在兩處相對的海岸被發現，最好的解釋是這兩塊陸地曾經相連（C）。B 因牠無法在海上存活而被排除；A 對同一物種而言極不可能，文中也沒有暗示；D 只會使渡海更難，而非更容易。
+T: 一種生活在約兩億七千萬年前的小型爬行動物，化石只在兩個地方出土：非洲南部的一個盆地，以及南美洲東部的另一個盆地，兩地如今相隔數千公里的海洋。這種動物的解剖構造證明牠棲息在淡水湖中；牠孱弱的四肢與脆弱的頭骨，使牠無法承受橫越開闊海洋的漫長航程，而海相沉積物中也沒有牠的化石。其他大陸上也沒有這種生物的遺跡——如果牠曾經無所不在，應該會有。地質學家坦黛卡．祖魯認為，這種分布無法解釋，除非 _______
+TA: 這種爬行動物在兩個不同的大陸上各自獨立演化出來。
+TB: 這種爬行動物是乘著漂浮的植物筏被帶過海洋的。
+TC: 這種爬行動物在世時，這兩個地區同屬一塊陸地。
+TD: 兩億七千萬年前的海平面比今天高得多。
