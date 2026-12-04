@@ -23,7 +23,7 @@ S: Which finding, if true, would most directly weaken Nwosu's hypothesis?
 A: Zebra populations living in the hottest parts of Africa tend to have bolder and more sharply defined stripes than do populations living in cooler, cloudier regions.
 B: Blood-feeding flies landed far less often on horses draped in zebra-striped cloth than they did on the same horses when draped in plain gray cloth.
 C: On windless afternoons, the black stripes of living zebras were measured at temperatures more than ten degrees Celsius above those of the neighboring white stripes.
-D: Barrels of water wrapped in zebra-striped hide grew just as warm in full sun as barrels wrapped in plain gray hide that reflected the same total amount of light.
+D: Barrels of water wrapped in zebra-striped hide grew just as warm in full sun as barrels wrapped in equally reflective plain gray hide.
 E: Nwosu's hypothesis predicts that a striped surface sheds heat better than an unstriped one. D tests that prediction and finds no difference: striped and plain hides that reflect equal amounts of light became equally warm, so the eddies, if they exist, carry off no meaningful heat. B is the most tempting distractor because it favors a rival account, but Nwosu's claim holds "whatever else stripes may do"; stripes could repel flies and still cool the animal, so B leaves her hypothesis untouched. A fits her view, since bolder stripes occur where it is hotter, and C merely confirms the temperature difference on which her proposed mechanism depends.
 Z: 恩沃蘇的假說預測：有條紋的表面比沒有條紋的表面更能散熱。D 正是檢驗這項預測，結果毫無差別——反射光量相同的條紋皮與素色皮升溫程度一樣，可見那些渦流即使存在，也帶不走多少熱。B 是最誘人的干擾項，因為它支持的是另一派說法；但恩沃蘇的主張是「不論條紋還有什麼別的作用」，條紋都能降溫——條紋可以既驅蠅又降溫，所以 B 並未動搖她的假說。A 符合她的看法（越熱的地方條紋越鮮明），C 只是證實了她的機制所依據的溫差。
 T: 斑馬為什麼有條紋，至今仍是個爭論不休的問題；生物學家曾分別主張，條紋能迷惑掠食者或驅趕叮咬的蠅類。生理學家阿瑪拉．恩沃蘇則主張，不論條紋還有什麼別的作用，它都能讓斑馬保持涼爽。她指出，在莽原的烈日下，斑馬的黑色條紋會明顯比白色條紋熱。她推測，這種差異會帶動空氣流動：每一道黑條紋上方被加熱的空氣，上升得比相鄰白條紋上方的空氣快，而由此產生的微小渦流，據她推想，會把熱從皮膚表面帶走——這是一種巧妙的降溫裝置，是毛色均一的皮毛所沒有的。
@@ -31,7 +31,7 @@ TS: 下列哪一項發現若為真，最能直接削弱恩沃蘇的假說？
 TA: 生活在非洲最炎熱地區的斑馬族群，條紋往往比生活在較涼爽、多雲地區的族群更鮮明、界線更清楚。
 TB: 吸血蠅類停在披著斑馬條紋布的馬身上的次數，遠少於停在同一批馬披著素灰色布時的次數。
 TC: 在無風的午後，活斑馬身上黑色條紋測得的溫度，比相鄰白色條紋高出攝氏十度以上。
-TD: 在大太陽下，包著斑馬條紋皮的水桶，升溫程度和包著反射光總量相同的素灰色皮的水桶一樣。
+TD: 在大太陽下，包著斑馬條紋皮的水桶，升溫程度和包著反光程度相同的素灰色皮的水桶一樣。
 L: Prediction fails: striped and plain surfaces heat up equally｜預測落空：有條紋與無條紋的表面升溫相同
 
 @@ wkn-003 sci B
@@ -107,7 +107,7 @@ P: Seedlings of Douglas fir often survive for years in the murky understory of a
 S: Which finding, if true, would most directly undermine Rajagopal's hypothesis?
 A: Seedlings growing within a few meters of a large tree were linked to it by more fungal threads than were seedlings growing farther away from it.
 B: Carbon fed in labeled form to the needles of a mature tree was later detected in fungal threads attached to the roots of seedlings growing nearby.
-C: Seedlings enclosed in fine mesh that admitted water but severed every fungal link to other trees survived and grew as well as nearby seedlings whose links remained intact.
+C: Seedlings enclosed in fine mesh that admitted water but severed every fungal link survived and grew as well as nearby seedlings whose links remained intact.
 D: Seedlings of the same age growing in sunlit clearings were several times taller than seedlings growing in the deep shade of the old forest.
 E: Rajagopal claims that sugar delivered through the fungal network is what keeps shaded seedlings alive. If so, seedlings cut off from the network should fare worse. C reports that isolated seedlings survived and grew just as well, so the network cannot be what sustains them. D is the tempting distractor: it shows that shade stunts seedlings, but the hypothesis never says that networked seedlings grow as fast as sunlit ones, only that the network keeps them from dying; slow growth in shade is fully compatible with that. A and B, which report more links near big trees and labeled carbon reaching the fungal threads on seedling roots, are what one would expect if she were right.
 Z: 拉賈戈帕爾主張，經由真菌網絡輸送的糖，是遮蔭下的幼苗得以存活的原因。若是如此，被切斷網絡的幼苗應該長得比較差。C 卻指出，被隔離的幼苗存活與生長的情況完全一樣，可見維繫幼苗的並不是這個網絡。D 是誘人的干擾項：它顯示遮蔭會使幼苗長不高，但假說從未說連上網絡的幼苗能長得和陽光下的一樣快，只說網絡讓它們不至於死亡；在陰影中長得慢與此完全相容。A 與 B（靠近大樹的幼苗連結較多、標記的碳抵達幼苗根上的菌絲）正是她若說對了就該出現的結果。
@@ -115,14 +115,14 @@ T: 花旗松的幼苗常能在老森林幽暗的林下層存活多年，而穿�
 TS: 下列哪一項發現若為真，最能直接動搖拉賈戈帕爾的假說？
 TA: 長在大樹周圍幾公尺內的幼苗，與大樹之間相連的菌絲比長在較遠處的幼苗多。
 TB: 以標記形式餵給成熟大樹針葉的碳，後來在附近幼苗根部所附著的菌絲中被偵測到。
-TC: 用細網圍住的幼苗（細網讓水通過，卻切斷了通往其他樹木的所有真菌連結），存活與生長的情況和附近連結完好的幼苗一樣好。
+TC: 用細網圍住的幼苗（細網讓水通過，卻切斷了所有的真菌連結），存活與生長的情況和附近連結完好的幼苗一樣好。
 TD: 長在陽光充足的林間空地上的同齡幼苗，比長在老森林濃蔭下的幼苗高出好幾倍。
 L: Cut the proposed supply line and the seedlings do just as well｜切斷所稱的補給線，幼苗照樣長得一樣好
 
 @@ wkn-008 sci A
 P: Bacteria that settle on a surface—a tooth, a catheter, a water pipe—often encase themselves in a viscous slime of their own making. Such communities, called biofilms, are notoriously resilient: an antibiotic dose that readily kills free-floating cells of a species may leave a biofilm of the same species all but intact. Microbiologist Tariq Mansouri imputes this tolerance to the slime itself. He hypothesizes that the dense matrix impedes the drug's passage, so that the antibiotic permeates only the outermost layer, while cells in the interior are never exposed to a potent concentration and therefore survive.
 S: Which finding, if true, would most directly weaken Mansouri's hypothesis?
-A: An antibiotic tagged with a fluorescent dye reached the deepest cells of a biofilm within minutes, at a concentration lethal to free-floating cells, yet most of those deep cells survived.
+A: An antibiotic tagged with a fluorescent dye reached the deepest cells of a biofilm within minutes, at a concentration lethal to free-floating cells, yet most of those cells survived.
 B: Biofilms that had been growing for a week tolerated higher doses of the antibiotic than did biofilms of the same species that had been growing for only a day.
 C: Cells shaken loose from a biofilm and dispersed in liquid for several hours became as vulnerable to the antibiotic as cells that had never formed a biofilm.
 D: Several antibiotics with quite different chemical structures all proved less effective against the biofilm than against free-floating cells of the same bacterial species.
@@ -130,7 +130,7 @@ E: Mansouri's hypothesis rests on one mechanism: the slime keeps the drug from r
 Z: 曼蘇里的假說只靠一個機制：黏液讓藥物無法以足夠的濃度抵達內部的細胞。A 卻顯示藥物很快就深入內部，而且達到足以致死的濃度，細胞卻照樣存活——因此它們的耐受性不可能是因為藥物被擋在外面。D 是誘人的干擾項，因為結構各異的藥物全都失效，看似不利於「單純的物理屏障」之說；但 D 只是把有待解釋的現象換成更多種藥物再說一次，而緻密的基質本來就可能阻礙所有藥物。B（較老、較厚的生物膜耐受性更高）與 C（脫離黏液的細胞失去耐受性）都正是屏障假說會預測的結果。
 T: 附著在物體表面（牙齒、導管、水管）的細菌，常會用自己分泌的黏稠黏液把自己包裹起來。這樣的群落稱為生物膜，以頑強著稱：某個劑量的抗生素能輕易殺死同一菌種的浮游細胞，卻可能讓該菌種的生物膜幾乎毫髮無傷。微生物學家塔里克．曼蘇里把這種耐受性歸因於黏液本身。他提出假說：緻密的基質阻礙了藥物通過，因此抗生素只能滲入最外層，而內部的細胞從未接觸到足夠強的濃度，所以得以存活。
 TS: 下列哪一項發現若為真，最能直接削弱曼蘇里的假說？
-TA: 一種標上螢光染料的抗生素在幾分鐘內就抵達生物膜最深處的細胞，濃度足以殺死浮游細胞，但那些深處的細胞大多存活了下來。
+TA: 一種標上螢光染料的抗生素在幾分鐘內就抵達生物膜最深處的細胞，濃度足以殺死浮游細胞，但那些細胞大多存活了下來。
 TB: 已生長一週的生物膜，能耐受的抗生素劑量高於同菌種只生長一天的生物膜。
 TC: 從生物膜上搖落、在液體中分散數小時的細胞，變得和從未形成生物膜的細胞一樣容易被該抗生素殺死。
 TD: 幾種化學結構截然不同的抗生素，對這種生物膜的效果全都不如對同一菌種的浮游細胞。
@@ -139,7 +139,7 @@ L: The proposed mechanism is absent: the drug does reach the inner cells｜所�
 @@ wkn-009 sci A
 P: Many orb-weaving spiders adorn the center of their webs with conspicuous zigzag bands of thick white silk. These garish, ornate bands present a paradox, since a web is a trap that ought to elude notice. Arachnologist Bronwyn Tate observes, however, that the decorative silk reflects ultraviolet light, as do many of the flowers that pollinating insects seek out. She hypothesizes that the bands are lures: hapless flying insects, mistaking the ultraviolet glint for a blossom, are enticed toward the web and blunder into its sticky threads. Far from being a liability, she maintains, the bands augment the catch of a voracious predator.
 S: Which finding, if true, would most directly weaken Tate's hypothesis?
-A: Webs from which the bands had been carefully removed captured more insects per hour than did webs of the same size and location whose bands were left in place.
+A: Webs whose bands had been removed captured more insects per hour than webs of the same size and location whose bands were left intact.
 B: Insects that do not visit flowers, such as grasshoppers, made up a large share of the prey found in decorated webs and in undecorated webs alike.
 C: Spiders of the same species that live in dim forest undergrowth build decorative bands less often than do those that live in sunny, open meadows.
 D: Bees and flies released in a laboratory chamber approached a patch of the decorative silk more often than they approached a patch of ordinary web silk.
@@ -147,7 +147,7 @@ E: If the bands lure insects, webs with bands should catch more prey than webs w
 Z: 如果絲帶能引誘昆蟲，有絲帶的網應該比沒有絲帶的網捕到更多獵物。A 的結果恰恰相反：把絲帶移除之後，同樣的網反而捕到更多昆蟲，可見絲帶是讓蜘蛛損失獵物，而不是吸引獵物。B 是誘人的干擾項：它看似顯示獵物並不是找花的昆蟲，但它描述的是在兩種網裡同樣常見的獵物，完全沒有說明絲帶是否額外引來了授粉昆蟲。C 符合假說，因為紫外線誘餌在強烈日照下效果最好；D 則直接支持假說。
 T: 許多結圓網的蜘蛛會在網的中央加上醒目的鋸齒狀白色粗絲帶。這些豔麗而繁複的絲帶構成一個弔詭，因為網是陷阱，理應不引人注意。不過，蜘蛛學家布朗溫．泰特觀察到，這種裝飾絲會反射紫外線，而授粉昆蟲尋找的許多花朵也是如此。她提出假說：這些絲帶是誘餌——倒楣的飛行昆蟲把紫外線的閃光誤認為花朵，被吸引到網邊，一頭撞進黏絲裡。她主張，絲帶非但不是累贅，還能增加這種貪婪掠食者的捕獲量。
 TS: 下列哪一項發現若為真，最能直接削弱泰特的假說？
-TA: 絲帶被小心移除的網，每小時捕到的昆蟲比大小與位置相同、但保留絲帶的網還多。
+TA: 絲帶被移除的網，每小時捕到的昆蟲比大小與位置相同、但保留絲帶的網還多。
 TB: 蚱蜢之類不訪花的昆蟲，在有裝飾的網和沒有裝飾的網裡，同樣都占了獵物的一大部分。
 TC: 同種蜘蛛中，住在昏暗林下灌叢的個體，織裝飾絲帶的頻率低於住在陽光充足的開闊草地的個體。
 TD: 在實驗室的箱子裡放出的蜜蜂與蠅類，飛向一片裝飾絲的次數多於飛向一片普通蛛絲的次數。
