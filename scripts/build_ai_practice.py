@@ -11,7 +11,11 @@ Source format (one block per question):
     T: 中文翻譯（文章）
     TS: 中文題幹 (only when S is custom)
     TA: / TB: / TC: / TD: 選項翻譯
-    L: logic tag (methodology set only)
+    L: logic tag shown after answering (optional)
+    G: rhetorical goal (Student's Notes only)
+    F: figure as ONE line of JSON (Graphs & Tables only) — same shapes official-categories.js draws:
+       {"type":"table","title":"..","cols":[..],"rows":[[..],..],"note":".."}
+       {"type":"bar"|"line","title":"..","x":[..],"series":[{"name":"..","values":[..]}],"ymin":0,"ymax":100,"step":20,"ylab":"..","xlab":".."}
 
 The file name decides category + question type:  <order>_<cat>_<sub>.txt
 Every passage must contain at least 6 SAT words (TK_VOCAB words with Zipf frequency < 4.0).
@@ -48,13 +52,17 @@ STEM_ZH = {  # translations for frequent custom stems
 }
 SKIP = set("""according common simple people water large small great place point state number order power change light level story study world house group party company system public present general special current process result effect nature natural figure period object subject matter course force account direct certain clear close early fine free full hard high human late likely local long major minor modern open plain poor rich right short single strong whole rather quite really return support include involve provide require consider continue create describe explain example research social important different possible popular complete final recent original actual serious useful notice share spread follow focus handle imagine improve manage mention prepare protect raise range record report search seek solve species structure surface theory thought value variety version volume student school question answer choice sentence text word phrase passage information idea main most best function logical precise conventions standard english underlined following notes topic audience goal relevant data table graph statement finding researchers experiment results technology""".split())
 EXCLUDE = {"adapt"}  # appears in "adapted from" intros; not counted
-CATS = {"rc", "study"}
-SUBS = {"rc": {"main_idea", "purpose", "function", "detail", "inference", "cross_text", "structure"}, "study": {"support", "weaken", "method"}}
+CATS = {"rc", "study", "graph", "notes"}
+MIN_SAT = {"rc": 6, "study": 6, "graph": 6, "notes": 4}  # SAT words required per passage
 GENRES = {"lit", "sci", "soc", "hum"}
 ALLOWED_TAGS = ("u", "i", "b", "br")
 
 
 def load_vocab():
+    if not VOCAB_JS.exists():  # fetch the shared SAT word list from the sibling repo
+        import urllib.request
+        VOCAB_JS.parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve("https://raw.githubusercontent.com/JenniferEnglishTeacher/digital-sat-mock-quizzes/main/assets/sat-vocab.js", VOCAB_JS)
     s = VOCAB_JS.read_text(encoding="utf-8")
     return json.loads(s[s.index("{"): s.rindex("}") + 1])
 
@@ -112,7 +120,7 @@ def plain(s):
     return re.sub(r"<[^>]+>", "", s)
 
 
-FIELD = re.compile(r"^(P|S|A|B|C|D|E|Z|T|TS|TA|TB|TC|TD|L):\s?(.*)$")
+FIELD = re.compile(r"^(P|S|A|B|C|D|E|Z|T|TS|TA|TB|TC|TD|L|F|G):\s?(.*)$")
 
 
 def parse(path):
@@ -143,11 +151,10 @@ def main():
     out, problems = [], []
     seen, count = set(), Counter()
     for path in sorted(SRC.glob("*.txt")):
-        m = re.match(r"\d+_(rc|study)_([a-z_]+?)(?:__\d+)?\.txt$", path.name)
+        m = re.match(r"\d+_(rc|study|graph|notes)_([a-z_]+?)(?:__\d+)?\.txt$", path.name)
         if not m:
             continue
         cat, sub = m.groups()
-        assert sub in SUBS[cat], path.name
         for it in parse(path):
             count[sub] += 1; n = count[sub]
             qid = "ai-" + it["id"]
@@ -166,7 +173,7 @@ def main():
             if not stem or not stem_zh:
                 problems.append(f"{where} missing stem or stem translation")
             sw = sat_words(it["P"], V)
-            if len(sw) < 6:
+            if len(sw) < MIN_SAT[cat]:
                 problems.append(f"{where} only {len(sw)} SAT words: {sw}")
             if sub == "function" and "<u>" not in it["P"]:
                 problems.append(f"{where} no underline")
@@ -184,6 +191,15 @@ def main():
             }
             if it.get("L"):
                 q["lt"] = it["L"]
+            if it.get("G"):
+                q["goal"] = it["G"]
+            if it.get("F"):
+                try:
+                    q["fig"] = json.loads(it["F"])
+                except ValueError as e:
+                    problems.append(f"{where} bad figure JSON: {e}")
+            if cat == "graph" and not q.get("fig"):
+                problems.append(f"{where} graph question without F: figure")
             out.append(q)
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     by = Counter((q["cat"], q["sub"]) for q in out)
