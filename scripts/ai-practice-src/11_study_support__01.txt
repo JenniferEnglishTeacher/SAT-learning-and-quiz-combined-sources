@@ -3,7 +3,7 @@
 @@ sup-001 sci A
 P: Leafcutter ants do not eat the foliage they harvest; they feed it to a fungus cultivated in subterranean chambers, and that fungus is the colony's sole sustenance. Entomologist Renata Okafor noticed that foragers in a Panamanian colony would abruptly forsake a tree they had been stripping assiduously, even though its leaves remained copious. She hypothesizes that the foragers are not reacting to anything they perceive in the leaves themselves. Rather, when a tree's foliage contains compounds deleterious to the fungus, workers tending the garden detect the fungus's decline and relay a warning to the foragers, who thereafter shun that kind of tree.
 S: Which finding, if true, would most directly support Okafor's hypothesis?
-A: Foragers kept harvesting leaves laced with a fungicide they could neither smell nor taste until those leaves had been added to the fungus garden; only afterward did they reject leaves of that kind.
+A: Foragers kept harvesting leaves laced with a fungicide they could neither smell nor taste until those leaves reached the fungus garden; only afterward did they reject such leaves.
 B: Chemical analysis showed that leaves from the abandoned tree contained far higher concentrations of antifungal compounds than did leaves from the neighboring trees that the foragers continued to strip.
 C: Foragers that were offered leaves coated with a harmless but bitter substance dropped them at once, before a single one of the leaves had been carried into the nest.
 D: The trees that the foragers abandoned stood, on average, considerably farther from the colony's nest entrance than did the trees that they went on harvesting.
@@ -11,7 +11,7 @@ E: Okafor's hypothesis has two parts: the foragers are not reacting to the leave
 Z: 奧卡福的假說有兩個部分：覓食蟻並不是對葉子本身起反應；迴避行為是由衰弱的真菌所傳回的訊息引發。A 正好把這個機制獨立出來：殺真菌劑螞蟻聞不到也嚐不出，所以牠們不可能直接判斷葉子；而且拒收是在葉子進入菌圃、真菌受害之後才開始。B 是最誘人的陷阱：它只證實被棄的葉子可能傷害真菌，但這同樣符合另一種說法——螞蟻直接嚐到或聞到葉中的化合物；它完全沒有說明螞蟻「如何」學會避開那棵樹。C 顯示螞蟻直接判斷葉子，D 則提出「距離」這個替代解釋，兩者反而會削弱假說。
 T: 切葉蟻並不吃牠們採收的葉子；牠們把葉子餵給養在地下巢室裡的真菌，而那種真菌是蟻群唯一的食物來源。昆蟲學家蕾娜塔．奧卡福注意到，巴拿馬某個蟻群的覓食蟻會突然捨棄一棵牠們原本勤奮剝葉的樹，儘管樹上的葉子仍然很多。她提出假說：覓食蟻並不是對牠們在葉子本身察覺到的任何東西起反應；而是當某棵樹的葉子含有對真菌有害的化合物時，照料菌圃的工蟻會察覺真菌衰弱，並把警訊傳給覓食蟻，覓食蟻此後便避開那一種樹。
 TS: 下列哪一項發現若為真，最能直接支持奧卡福的假說？
-TA: 覓食蟻持續採收摻有牠們聞不到也嚐不出的殺真菌劑的葉子，直到這些葉子被加入菌圃；在那之後，牠們才開始拒收那一種葉子。
+TA: 覓食蟻持續採收摻有牠們聞不到也嚐不出的殺真菌劑的葉子，直到這些葉子進入菌圃；在那之後，牠們才開始拒收這類葉子。
 TB: 化學分析顯示，被捨棄那棵樹的葉子所含的抗真菌化合物濃度，遠高於覓食蟻繼續剝葉的鄰近樹木的葉子。
 TC: 覓食蟻拿到塗有無害但帶苦味物質的葉子時，立刻把葉子丟下，連一片都還沒被搬進巢裡。
 TD: 平均而言，被覓食蟻捨棄的樹離蟻巢入口的距離，比牠們繼續採收的樹遠得多。
@@ -89,17 +89,17 @@ L: Response test: more fiber only when live parasites are present｜反應檢驗
 P: In spring, egrets nesting above the ponds of a Louisiana swamp scour the area for twigs, which are in such short supply that the birds squabble over them. Herpetologist Mateus Lindgren observed that alligators floating beneath the rookeries sometimes lay inert with sticks balanced across their snouts, and that an egret stooping to snatch such a stick was occasionally seized by the predator. Skeptics retort that the alligators are not hunting with bait at all: an animal that floats for hours amid drifting debris is bound, now and then, to end up with a stick across its snout. Lindgren hypothesizes that the behavior is nonetheless deliberate—that the alligators position the sticks as lures, and do so precisely when and where egrets are seeking nest material.
 S: Which finding, if true, would most directly support Lindgren's hypothesis?
 A: Egrets that approached an alligator bearing sticks on its snout were captured more often than were egrets that approached an alligator bearing no sticks.
-B: Drifting debris was most plentiful in the ponds lying directly beneath the rookeries, where nesting egrets frequently let twigs fall into the water.
+B: Drifting debris was most plentiful in the ponds lying directly beneath the rookeries, where nesting egrets frequently let twigs and feathers fall into the water.
 C: Alligators in ponds beneath the rookeries were, on average, larger and better fed than were alligators in ponds that had no nesting birds nearby.
-D: Alligators bore sticks mainly in ponds near rookeries and mainly during the weeks of egret nest-building, although drifting debris was equally plentiful in all ponds throughout the year.
+D: Alligators bore sticks mainly in ponds near rookeries and mainly during egret nest-building, although drifting debris was equally plentiful in all ponds year-round.
 E: The skeptics say that sticks land on alligators by accident; Lindgren says that the alligators place them deliberately, "precisely when and where" egrets want twigs. If chance were responsible, stick-bearing should simply track the amount of debris. D shows instead that it tracks the egrets' nest-building season and the rookeries' locations even though debris is constant, which is what deliberate luring predicts and accident does not. A is the most tempting distractor: it shows that a stick on the snout does draw birds to their deaths, but an accidental stick would do the same, so it cannot tell design from luck. B actually favors the skeptics by tying sticks to the supply of debris, and C says nothing about sticks.
 Z: 懷疑者說樹枝是碰巧落在短吻鱷身上；林格倫則說短吻鱷是刻意擺放，而且「正好」選在白鷺需要細枝的時間與地點。如果只是碰巧，擱樹枝的情形應該單純隨雜物多寡而變。D 卻顯示，儘管雜物量不變，這種行為仍隨白鷺的築巢季節與營巢地的位置而變——這正是「刻意引誘」所預測、而「偶然」無法預測的結果。A 是最誘人的干擾項：它顯示吻部上的樹枝確實會把鳥引來送命，但碰巧擱上的樹枝也有同樣效果，所以無法分辨是設計還是運氣。B 把樹枝與雜物的供應量連在一起，其實有利於懷疑者；C 完全沒有談到樹枝。
 T: 春天，在路易斯安那州一處沼澤的池塘上方築巢的白鷺，會四處搜尋細枝；細枝供不應求，鳥兒甚至為此爭吵。爬蟲學家馬特烏斯．林格倫觀察到，漂浮在鷺鷥營巢地下方的短吻鱷，有時會一動也不動，吻部上橫擱著樹枝，而俯身想叼走樹枝的白鷺，偶爾反被這掠食者一口咬住。懷疑者反駁說，短吻鱷根本不是在用餌打獵：一隻在漂流雜物之間浮上好幾個小時的動物，吻部上遲早會碰巧擱上一根樹枝。林格倫則提出假說：這種行為仍是刻意的——短吻鱷把樹枝擺好當作誘餌，而且正好是在白鷺尋找巢材的時間與地點這麼做。
 TS: 下列哪一項發現若為真，最能直接支持林格倫的假說？
 TA: 接近吻部上擱著樹枝的短吻鱷的白鷺，比接近吻部上沒有樹枝的短吻鱷的白鷺更常被捕食。
-TB: 漂流雜物在位於鷺鷥營巢地正下方的池塘裡最多，因為築巢的白鷺常讓細枝掉進水裡。
+TB: 漂流雜物在位於鷺鷥營巢地正下方的池塘裡最多，因為築巢的白鷺常讓細枝和羽毛掉進水裡。
 TC: 平均而言，營巢地下方池塘裡的短吻鱷，比附近沒有鳥類築巢的池塘裡的短吻鱷體型更大、吃得更好。
-TD: 短吻鱷吻部擱著樹枝的情形，主要出現在營巢地附近的池塘，而且主要出現在白鷺築巢的那幾週，儘管漂流雜物全年在所有池塘裡都一樣多。
+TD: 短吻鱷吻部擱著樹枝的情形，主要出現在營巢地附近的池塘，而且主要出現在白鷺築巢期間，儘管漂流雜物全年在所有池塘裡都一樣多。
 L: Rules out chance: the behavior tracks the birds' need, not the debris｜排除偶然：行為隨鳥的需求而變，不隨雜物而變
 
 @@ sup-007 sci C
