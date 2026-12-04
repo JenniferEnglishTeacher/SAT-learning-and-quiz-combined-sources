@@ -49,3 +49,14 @@
 .oc-tr-o{list-style:none;padding:0;margin:.3rem 0 0}
 .oc-tr-o li{padding:.15rem 0}
 .oc-legend .ln.dot{border-top-style:dotted;border-top-width:3px}
+/* AI hard-practice set */
+.oc-schips{align-items:center;margin:.4rem 0 .2rem}
+.oc-schips a.oc-ai-chip:not(.active){border-color:#e6bd5d;background:#fffaf0;color:#704b00}
+.oc-ai-note{font-size:.8rem;line-height:1.55;color:#6b5a2a;background:#fffaf0;border:1px dashed #e6bd5d;border-radius:10px;padding:.55rem .8rem;margin:.6rem 0 1rem}
+.oc-sw{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .45rem;margin:-.2rem 0 .7rem;font-size:.82rem}
+.oc-sw-label{font-size:.72rem;font-weight:800;color:#8a6d1f;letter-spacing:.02em}
+.oc-sw .sat{font-weight:600}
+.oc-lt{display:inline-block;margin-left:.6rem;font-size:.75rem;font-weight:700;background:#fff;border:1px solid currentColor;border-radius:999px;padding:.12rem .55rem}
+.oc-q .question-passage b{color:#153a4a}
+.question-passage.oc-paper{background:#f7f9fa;border:1px solid var(--line);border-left:4px solid #153a4a;border-radius:10px;padding:.8rem 1rem}
+.question-passage.oc-paper b{display:inline-block;font:700 .72rem/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#153a4a;border-radius:4px;padding:.22rem .4rem;margin-right:.25rem}
