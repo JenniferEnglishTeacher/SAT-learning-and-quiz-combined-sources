@@ -1,0 +1,171 @@
+# Studies & Arguments — finding that SUPPORTS a hypothesis / claim (hypothetical practice scenarios; researcher names are fictional)
+
+@@ sup-001 sci A
+P: Leafcutter ants do not eat the foliage they harvest; they feed it to a fungus cultivated in subterranean chambers, and that fungus is the colony's sole sustenance. Entomologist Renata Okafor noticed that foragers in a Panamanian colony would abruptly forsake a tree they had been stripping assiduously, even though its leaves remained copious. She hypothesizes that the foragers are not reacting to anything they perceive in the leaves themselves. Rather, when a tree's foliage contains compounds deleterious to the fungus, workers tending the garden detect the fungus's decline and relay a warning to the foragers, who thereafter shun that kind of tree.
+S: Which finding, if true, would most directly support Okafor's hypothesis?
+A: Foragers kept harvesting leaves laced with a fungicide they could neither smell nor taste until those leaves had been added to the fungus garden; only afterward did they reject leaves of that kind.
+B: Chemical analysis showed that leaves from the abandoned tree contained far higher concentrations of antifungal compounds than did leaves from the neighboring trees that the foragers continued to strip.
+C: Foragers that were offered leaves coated with a harmless but bitter substance dropped them at once, before a single one of the leaves had been carried into the nest.
+D: The trees that the foragers abandoned stood, on average, considerably farther from the colony's nest entrance than did the trees that they went on harvesting.
+E: Okafor's hypothesis has two parts: the foragers are not reacting to the leaves themselves, and their avoidance is triggered by feedback from the ailing fungus. Choice A isolates exactly that mechanism: because the fungicide is undetectable, the foragers cannot be judging the leaves directly, and rejection begins only after the fungus has been exposed. B is the tempting trap. It confirms that the abandoned leaves could harm the fungus, but it is equally consistent with the rival idea that foragers simply taste or smell those compounds in the leaf; it says nothing about how the ants come to avoid the tree. C shows foragers judging leaves directly, and D offers distance as a competing explanation, so both would weaken the hypothesis rather than support it.
+Z: 奧卡福的假說有兩個部分：覓食蟻並不是對葉子本身起反應；迴避行為是由衰弱的真菌所傳回的訊息引發。A 正好把這個機制獨立出來：殺真菌劑螞蟻聞不到也嚐不出，所以牠們不可能直接判斷葉子；而且拒收是在葉子進入菌圃、真菌受害之後才開始。B 是最誘人的陷阱：它只證實被棄的葉子可能傷害真菌，但這同樣符合另一種說法——螞蟻直接嚐到或聞到葉中的化合物；它完全沒有說明螞蟻「如何」學會避開那棵樹。C 顯示螞蟻直接判斷葉子，D 則提出「距離」這個替代解釋，兩者反而會削弱假說。
+T: 切葉蟻並不吃牠們採收的葉子；牠們把葉子餵給養在地下巢室裡的真菌，而那種真菌是蟻群唯一的食物來源。昆蟲學家蕾娜塔．奧卡福注意到，巴拿馬某個蟻群的覓食蟻會突然捨棄一棵牠們原本勤奮剝葉的樹，儘管樹上的葉子仍然很多。她提出假說：覓食蟻並不是對牠們在葉子本身察覺到的任何東西起反應；而是當某棵樹的葉子含有對真菌有害的化合物時，照料菌圃的工蟻會察覺真菌衰弱，並把警訊傳給覓食蟻，覓食蟻此後便避開那一種樹。
+TS: 下列哪一項發現若為真，最能直接支持奧卡福的假說？
+TA: 覓食蟻持續採收摻有牠們聞不到也嚐不出的殺真菌劑的葉子，直到這些葉子被加入菌圃；在那之後，牠們才開始拒收那一種葉子。
+TB: 化學分析顯示，被捨棄那棵樹的葉子所含的抗真菌化合物濃度，遠高於覓食蟻繼續剝葉的鄰近樹木的葉子。
+TC: 覓食蟻拿到塗有無害但帶苦味物質的葉子時，立刻把葉子丟下，連一片都還沒被搬進巢裡。
+TD: 平均而言，被覓食蟻捨棄的樹離蟻巢入口的距離，比牠們繼續採收的樹遠得多。
+L: Mechanism test: avoidance starts only after the fungus is harmed｜機制檢驗：真菌受害後才出現迴避
+
+@@ sup-002 sci D
+P: Young sunflowers swivel to follow the sun across the sky, but once they mature and bloom, their heads cease moving and remain fixed toward the east. Many growers have dismissed this orientation as an inconsequential vestige of the plant's juvenile habit. Plant physiologist Amara Villanueva demurs. She hypothesizes that the orientation is advantageous in its own right: because an east-facing head is warmed by the earliest sunlight, it reaches a temperature conducive to insect activity sooner than a head facing any other direction, and it is this morning warmth—not the direction as such—that draws the copious early visits from bees on which seed production depends.
+S: Which finding, if true, would most directly support Villanueva's hypothesis?
+A: Sunflower heads that researchers had turned to face west at the start of flowering attracted far fewer bees before noon than did east-facing heads growing in the same field.
+B: East-facing sunflower heads went on to produce heavier and more numerous seeds than did heads that researchers had rotated to face west at the start of flowering.
+C: Young sunflowers that were tethered so that they could not follow the sun grew more slowly and produced smaller leaves than did untethered plants of the same age.
+D: West-facing heads that were warmed each morning with portable heaters to the temperature of east-facing heads received as many early bee visits as the east-facing heads did.
+E: Villanueva claims more than that facing east pays off: she claims that morning warmth, "not the direction as such," is what attracts the bees. D tests that mechanism by separating the two factors: heads that face the "wrong" way but are artificially warmed draw just as many early bees, so temperature must be what matters. A is the most tempting distractor. It confirms that east-facing heads get more morning visits, but that is the very pattern to be explained, and it would be equally expected if bees responded to the direction itself, for instance because sunlit heads are easier to see. B shows a benefit without showing its cause, and C concerns sun-tracking in young plants, not the fixed orientation of mature ones.
+Z: 比亞努埃瓦的主張不只是「朝東有好處」；她主張吸引蜜蜂的是早晨的溫暖，「而不是方向本身」。D 把這兩個因素拆開來檢驗這個機制：朝「錯」方向、但以人工加溫的花盤，清晨吸引到的蜜蜂一樣多，可見關鍵是溫度。A 是最誘人的干擾項：它證實朝東的花盤早上有較多蜜蜂造訪，但這正是有待解釋的現象；如果蜜蜂是對方向本身起反應（例如被陽光照亮的花盤比較容易看見），也會出現同樣的結果。B 只顯示有好處，卻沒有顯示原因；C 談的是幼株的追日行為，而不是成熟花盤的固定朝向。
+T: 幼小的向日葵會轉動，跟著太陽橫越天空；但一旦成熟開花，花盤就不再移動，固定朝向東方。許多種植者認為這種朝向只是植株幼年習性留下的殘跡，無關緊要。植物生理學家阿瑪拉．比亞努埃瓦不以為然。她提出假說：這種朝向本身就有好處——因為朝東的花盤最早被晨光曬暖，比朝任何其他方向的花盤更快達到有利於昆蟲活動的溫度；而吸引大量蜜蜂在清晨來訪（種子的生產有賴於此）的，正是這份早晨的溫暖，而不是方向本身。
+TS: 下列哪一項發現若為真，最能直接支持比亞努埃瓦的假說？
+TA: 研究人員在開花初期把花盤轉向西方的向日葵，在中午以前吸引到的蜜蜂，遠少於生長在同一塊田裡、花盤朝東的向日葵。
+TB: 與研究人員在開花初期轉向西方的花盤相比，朝東的向日葵花盤後來結出的種子更重，數量也更多。
+TC: 被繫住而無法跟著太陽轉動的幼小向日葵，比同齡而未被繫住的植株長得慢，長出的葉子也比較小。
+TD: 每天早晨用可攜式加熱器加溫到與朝東花盤相同溫度的朝西花盤，清晨得到的蜜蜂造訪次數和朝東的花盤一樣多。
+L: Mechanism isolated: warmth without the direction still draws the bees｜把機制獨立出來：只有溫暖、沒有朝東，蜜蜂照樣來
+
+@@ sup-003 sci C
+P: After drifting for weeks in open water, the larvae of many reef fishes must find a reef on which to settle, and those that settle on a degraded reef rarely thrive. A healthy reef is a clamorous place: snapping shrimp, grunting fish, and grazing urchins generate an incessant crackle that carries for kilometers, whereas a reef denuded by storms or bleaching falls nearly silent. Marine biologist Isaura Benedetti hypothesizes that this cacophony itself, rather than any odor or visible feature of a flourishing reef, is the cue by which larvae discern where to settle. To test the idea, her team built dozens of identical patches of dead coral rubble on a barren stretch of sand.
+S: Which finding from the team's experiment, if true, would most strongly support Benedetti's hypothesis?
+A: Analysis of the team's underwater recordings confirmed that a healthy reef nearby produced far more shrimp snaps and fish calls per minute than a degraded reef did.
+B: Larvae collected near the patches swam toward seawater taken from a healthy reef more readily than they swam toward seawater taken from a degraded reef.
+C: Patches equipped with loudspeakers that broadcast recordings of a healthy reef attracted twice as many settling larvae as did patches equipped with identical but silent loudspeakers.
+D: Patches on which the team had placed a few colonies of live coral attracted more settling larvae than did patches that consisted only of dead rubble.
+E: Benedetti's hypothesis singles out sound, "rather than any odor or visible feature," as the cue that larvae use. C isolates sound: the patches are identical in everything except whether the loudspeaker is playing, so the doubled settlement can be credited only to reef noise. B is the most tempting distractor because it does show larvae preferring a healthy reef, but the preference is for the water's chemistry, the very kind of cue that Benedetti discounts; it would support a rival, odor-based explanation. D likewise points to something larvae could see or smell, and A merely confirms the difference in noise that the passage already describes without showing that larvae respond to it.
+Z: 貝內德蒂的假說特別指出，幼體依據的線索是聲音，「而不是任何氣味或看得見的特徵」。C 把聲音獨立出來：各個小礁區除了擴音器有沒有播放之外完全相同，所以定居數量加倍只能歸因於珊瑚礁的聲響。B 最容易誤選，因為它確實顯示幼體偏好健康的珊瑚礁，但牠們偏好的是海水的化學成分，正是貝內德蒂所排除的那一類線索；它支持的是以氣味為主的對立解釋。D 同樣指向幼體看得見或聞得到的東西；A 只是證實文中已經描述的聲響差異，並未顯示幼體會對聲音起反應。
+T: 許多珊瑚礁魚類的幼體在開闊海域漂流數週之後，必須找到一座礁來定居，而定居在退化礁石上的幼體很少能長得好。健康的珊瑚礁是個喧鬧的地方：槍蝦彈螯、魚類咕嚕作響、海膽啃食，發出連綿不絕、可傳到數公里外的劈啪聲；而被風暴或白化剝光的礁石則幾乎一片寂靜。海洋生物學家伊紹拉．貝內德蒂提出假說：幼體用來辨別該在何處定居的線索，正是這片嘈雜聲本身，而不是興旺礁石的任何氣味或看得見的特徵。為了檢驗這個想法，她的團隊在一片荒蕪的沙地上，用死珊瑚碎塊堆出數十個完全相同的小礁區。
+TS: 下列哪一項來自該團隊實驗的發現若為真，最能有力支持貝內德蒂的假說？
+TA: 分析團隊的水下錄音後證實，附近一座健康的珊瑚礁每分鐘發出的槍蝦彈螯聲與魚類叫聲，遠多於一座退化的珊瑚礁。
+TB: 在小礁區附近採集的幼體，游向取自健康珊瑚礁的海水時，比游向取自退化珊瑚礁的海水時更為踴躍。
+TC: 裝有擴音器、播放健康珊瑚礁錄音的小礁區，吸引到的定居幼體數量，是裝有相同但不發聲的擴音器的小礁區的兩倍。
+TD: 團隊放上幾株活珊瑚群體的小礁區，吸引到的定居幼體多於只由死珊瑚碎塊構成的小礁區。
+L: Isolate the cue: identical patches, only the sound differs｜把線索獨立出來：礁區完全相同，只有聲音不同
+
+@@ sup-004 sci A
+P: The earthy scent that rises from soil after rain comes largely from geosmin, a volatile compound released by soil bacteria of the genus Streptomyces. Because producing geosmin consumes energy yet seems to do nothing for the cell, microbiologists long deemed it a superfluous by-product of metabolism. Microbiologist Emeka Lindahl disagrees. Noting that Streptomyces colonies are sedentary and that their spores are sticky rather than wind-borne, he hypothesizes that geosmin is a lure: its odor entices springtails, minute soil arthropods that feed on the colonies, and the departing springtails then disseminate spores that adhere to their bodies or survive passage through their guts.
+S: Which finding, if true, would most directly support Lindahl's hypothesis?
+A: Springtails in soil traps flocked to ordinary Streptomyces colonies, from which they carried off viable spores, but ignored colonies of an engineered strain that could not make geosmin.
+B: Nearly every known species of Streptomyces produces geosmin, including species that live in habitats as dissimilar as desert sand and the sediment of the deep seafloor.
+C: Streptomyces colonies release geosmin continuously throughout their growth, in amounts that rise and fall with the supply of nutrients in the surrounding soil.
+D: Springtails raised on a diet of Streptomyces colonies grew more slowly than did springtails raised on the fungi that make up most of their natural diet.
+E: Lindahl's hypothesis has two links: geosmin attracts springtails, and the springtails then carry spores away. A supplies both: colonies that differ only in lacking geosmin draw no springtails, and the visitors to normal colonies leave bearing live spores. B is the most tempting distractor. That almost all species make geosmin hints that the compound is useful rather than superfluous, but it does not reveal what the use is; it fits any function at all and says nothing about springtails or spores. C suggests that geosmin simply tracks metabolism, which favors the by-product view, and D concerns how nourishing the bacteria are, not what the odor does.
+Z: 林達爾的假說有兩個環節：土臭素吸引彈尾蟲；彈尾蟲再把孢子帶走。A 兩者都提供了：只差在不能製造土臭素的菌落引不來彈尾蟲，而造訪一般菌落的彈尾蟲離開時帶著活孢子。B 是最誘人的干擾項：幾乎所有菌種都製造土臭素，暗示這種化合物有用、並非多餘，但它沒有說明用途是什麼；它符合任何一種功能，也完全沒有提到彈尾蟲或孢子。C 暗示土臭素只是隨代謝起伏，反而有利於「副產品」的看法；D 談的是這種細菌有多少營養，而不是氣味的作用。
+T: 雨後土壤散發的泥土氣味，主要來自土臭素——一種由鏈黴菌屬土壤細菌釋放的揮發性化合物。由於製造土臭素要消耗能量，卻似乎對細胞毫無用處，微生物學家長久以來把它視為代謝過程中多餘的副產品。微生物學家埃梅卡．林達爾不同意。他注意到鏈黴菌的菌落固定不動，孢子又帶黏性、不靠風傳播，因此提出假說：土臭素是一種誘餌——它的氣味引來彈尾蟲（以菌落為食的微小土壤節肢動物），而離開的彈尾蟲隨後把黏附在身上、或通過腸道後仍存活的孢子散播出去。
+TS: 下列哪一項發現若為真，最能直接支持林達爾的假說？
+TA: 土壤陷阱中的彈尾蟲蜂擁到一般的鏈黴菌菌落，並從那裡帶走有活力的孢子，卻對無法製造土臭素的基因改造菌株的菌落毫不理會。
+TB: 幾乎每一種已知的鏈黴菌都會產生土臭素，包括生活在沙漠砂土與深海海床沉積物這類迥然不同棲地中的菌種。
+TC: 鏈黴菌菌落在整個生長期間持續釋放土臭素，釋放量隨周圍土壤的養分供應而增減。
+TD: 以鏈黴菌菌落為食飼養的彈尾蟲，長得比以構成其天然食物主體的真菌飼養的彈尾蟲慢。
+L: Two-link claim: the odor attracts, and the visitors carry spores away｜兩個環節：氣味吸引、訪客帶走孢子
+
+@@ sup-005 sci C
+P: In Mexico City, house finches routinely weave fibers pulled from discarded cigarette butts into the lining of their nests. Smoked butts retain nicotine, a potent insecticide, and nests that contain more butt fiber tend to harbor fewer blood-sucking mites. Some ornithologists nonetheless presume that the birds are indifferent to this benefit and merely exploit a ubiquitous material that happens to resemble the plant down they would otherwise gather. Ornithologist Citlali Brennan rejects that view. She hypothesizes that the finches' use of butts is a deliberate response to parasites: the birds seek out the fibers specifically when their nests are infested, much as some animals consume medicinal plants only when ill.
+S: Which finding, if true, would most directly support Brennan's hypothesis?
+A: Finch nests lined with large amounts of fiber from smoked butts contained only half as many mites as did nests lined with little or none of it.
+B: Finches nesting beside busy sidewalks, where butts are plentiful, wove more butt fiber into their nests than did finches nesting in the interior of large parks.
+C: Finches added far more smoked-butt fiber to their nests after researchers placed live mites in them than after researchers placed dead mites in them.
+D: Finches offered both kinds of filter wove fiber from unsmoked butts, which contain no nicotine, into their nests as readily as fiber from smoked ones.
+E: The passage already grants that butt fiber reduces mites; what Brennan adds is that the finches collect it in response to infestation rather than out of convenience. C tests exactly that: with everything else equal, birds whose nests receive live parasites gather much more nicotine-laden fiber than birds whose nests receive harmless dead ones. A is the most tempting distractor, but it only repeats the benefit described in the passage, and that benefit would arise even if the birds were indifferent to it and used butts simply because they are everywhere. B fits that rival view, since use follows availability, and D suggests that the birds do not care whether nicotine is present at all.
+Z: 文章已經承認菸蒂纖維能減少蟎蟲；布倫南新增的主張是：家朱雀是因為巢受到侵擾才去蒐集，而不是圖方便。C 檢驗的正是這一點：其他條件相同時，巢裡被放入活寄生蟲的鳥，蒐集的含尼古丁纖維遠多於巢裡被放入無害死蟎的鳥。A 最容易誤選，但它只是重複文中已述的好處；即使這些鳥對此毫不在意、只因菸蒂到處都是才使用，這種好處照樣會出現。B 符合那種對立看法，因為使用量隨取得的難易而變；D 則暗示這些鳥根本不在乎有沒有尼古丁。
+T: 在墨西哥市，家朱雀經常把從丟棄的菸蒂抽出的纖維編進巢的內襯。抽過的菸蒂殘留尼古丁，那是一種強效殺蟲劑，而含菸蒂纖維較多的巢，吸血蟎蟲往往較少。儘管如此，有些鳥類學家仍推定這些鳥對這項好處毫不在意，只是利用一種隨處可見、碰巧類似牠們原本會蒐集的植物絨毛的材料。鳥類學家西特拉莉．布倫南不接受這種看法。她提出假說：家朱雀使用菸蒂是針對寄生蟲的刻意反應——這些鳥是在巢受到侵擾時才特地去找這種纖維，就像有些動物只在生病時才吃藥用植物一樣。
+TS: 下列哪一項發現若為真，最能直接支持布倫南的假說？
+TA: 內襯含有大量抽過的菸蒂纖維的家朱雀巢，蟎蟲數量只有內襯含量很少或完全不含這種纖維的巢的一半。
+TB: 在菸蒂很多的繁忙人行道旁築巢的家朱雀，編進巢裡的菸蒂纖維比在大型公園深處築巢的家朱雀多。
+TC: 研究人員在巢中放入活蟎蟲之後，家朱雀添加到巢裡的抽過的菸蒂纖維，遠多於研究人員放入死蟎蟲之後所添加的量。
+TD: 同時拿到兩種濾嘴的家朱雀，把不含尼古丁的未抽過菸蒂的纖維編進巢裡，和編入抽過菸蒂的纖維一樣踴躍。
+L: Response test: more fiber only when live parasites are present｜反應檢驗：有活寄生蟲時才增加纖維
+
+@@ sup-006 sci D
+P: In spring, egrets nesting above the ponds of a Louisiana swamp scour the area for twigs, which are in such short supply that the birds squabble over them. Herpetologist Mateus Lindgren observed that alligators floating beneath the rookeries sometimes lay inert with sticks balanced across their snouts, and that an egret stooping to snatch such a stick was occasionally seized by the predator. Skeptics retort that the alligators are not hunting with bait at all: an animal that floats for hours amid drifting debris is bound, now and then, to end up with a stick across its snout. Lindgren hypothesizes that the behavior is nonetheless deliberate—that the alligators position the sticks as lures, and do so precisely when and where egrets are seeking nest material.
+S: Which finding, if true, would most directly support Lindgren's hypothesis?
+A: Egrets that approached an alligator bearing sticks on its snout were captured more often than were egrets that approached an alligator bearing no sticks.
+B: Drifting debris was most plentiful in the ponds lying directly beneath the rookeries, where nesting egrets frequently let twigs fall into the water.
+C: Alligators in ponds beneath the rookeries were, on average, larger and better fed than were alligators in ponds that had no nesting birds nearby.
+D: Alligators bore sticks mainly in ponds near rookeries and mainly during the weeks of egret nest-building, although drifting debris was equally plentiful in all ponds throughout the year.
+E: The skeptics say that sticks land on alligators by accident; Lindgren says that the alligators place them deliberately, "precisely when and where" egrets want twigs. If chance were responsible, stick-bearing should simply track the amount of debris. D shows instead that it tracks the egrets' nest-building season and the rookeries' locations even though debris is constant, which is what deliberate luring predicts and accident does not. A is the most tempting distractor: it shows that a stick on the snout does draw birds to their deaths, but an accidental stick would do the same, so it cannot tell design from luck. B actually favors the skeptics by tying sticks to the supply of debris, and C says nothing about sticks.
+Z: 懷疑者說樹枝是碰巧落在短吻鱷身上；林格倫則說短吻鱷是刻意擺放，而且「正好」選在白鷺需要細枝的時間與地點。如果只是碰巧，擱樹枝的情形應該單純隨雜物多寡而變。D 卻顯示，儘管雜物量不變，這種行為仍隨白鷺的築巢季節與營巢地的位置而變——這正是「刻意引誘」所預測、而「偶然」無法預測的結果。A 是最誘人的干擾項：它顯示吻部上的樹枝確實會把鳥引來送命，但碰巧擱上的樹枝也有同樣效果，所以無法分辨是設計還是運氣。B 把樹枝與雜物的供應量連在一起，其實有利於懷疑者；C 完全沒有談到樹枝。
+T: 春天，在路易斯安那州一處沼澤的池塘上方築巢的白鷺，會四處搜尋細枝；細枝供不應求，鳥兒甚至為此爭吵。爬蟲學家馬特烏斯．林格倫觀察到，漂浮在鷺鷥營巢地下方的短吻鱷，有時會一動也不動，吻部上橫擱著樹枝，而俯身想叼走樹枝的白鷺，偶爾反被這掠食者一口咬住。懷疑者反駁說，短吻鱷根本不是在用餌打獵：一隻在漂流雜物之間浮上好幾個小時的動物，吻部上遲早會碰巧擱上一根樹枝。林格倫則提出假說：這種行為仍是刻意的——短吻鱷把樹枝擺好當作誘餌，而且正好是在白鷺尋找巢材的時間與地點這麼做。
+TS: 下列哪一項發現若為真，最能直接支持林格倫的假說？
+TA: 接近吻部上擱著樹枝的短吻鱷的白鷺，比接近吻部上沒有樹枝的短吻鱷的白鷺更常被捕食。
+TB: 漂流雜物在位於鷺鷥營巢地正下方的池塘裡最多，因為築巢的白鷺常讓細枝掉進水裡。
+TC: 平均而言，營巢地下方池塘裡的短吻鱷，比附近沒有鳥類築巢的池塘裡的短吻鱷體型更大、吃得更好。
+TD: 短吻鱷吻部擱著樹枝的情形，主要出現在營巢地附近的池塘，而且主要出現在白鷺築巢的那幾週，儘管漂流雜物全年在所有池塘裡都一樣多。
+L: Rules out chance: the behavior tracks the birds' need, not the debris｜排除偶然：行為隨鳥的需求而變，不隨雜物而變
+
+@@ sup-007 sci C
+P: Most land plants live in partnership with mycorrhizal fungi, whose threadlike filaments permeate the soil and deliver phosphorus to roots in exchange for sugars. A single fungal network commonly connects many plants at once, and biologists long presumed that the fungus dispensed phosphorus indiscriminately, as a kind of communal subsidy to every host it touched. Mycologist Thandiwe Aaltonen proposes a less altruistic picture. She hypothesizes that the fungus behaves like a shrewd trader: it detects how much sugar each root supplies and allocates more of its phosphorus to the roots that reciprocate most generously, so that a miserly host is, in effect, penalized.
+S: Which finding, if true, would most directly support Aaltonen's hypothesis?
+A: Plants grown with a mycorrhizal fungus took up more phosphorus and grew considerably taller than did plants of the same species grown in sterilized soil.
+B: A fungus linked to two plants, one in full light and one kept in deep shade, delivered equal amounts of traceable phosphorus to the two of them.
+C: A fungus linked to two root systems, one supplied with ample sugar and one with little, delivered most of its traceable phosphorus to the well-supplied roots.
+D: A fungus linked to two plants obtained more sugar from the larger plant, which had more leaves, than it obtained from the smaller one.
+E: Aaltonen's hypothesis is about how the fungus distributes phosphorus: not evenly, but in proportion to the sugar that each root pays. C shows precisely this discrimination: one network, two partners differing only in the sugar they offer, and the generous partner receives most of the phosphorus. D is the most tempting distractor because it uses the same two-partner design, but it measures the wrong side of the exchange. That a bigger plant yields more sugar says nothing about whether the fungus rewards it in return. A shows only that the partnership benefits plants, which the indiscriminate-subsidy view also expects, and B describes equal sharing between unequal partners, which would undercut the hypothesis.
+Z: 阿爾托寧的假說談的是真菌如何分配磷：不是平均分送，而是按每條根付出的糖來分。C 顯示的正是這種差別待遇：同一張網絡、兩個只差在供糖多寡的夥伴，而慷慨的一方得到大部分的磷。D 是最誘人的干擾項，因為它採用同樣的「兩個夥伴」設計，但量錯了交易的方向：較大的植株供應較多的糖，並不能說明真菌是否以磷回報。A 只顯示共生對植物有益，這也是「不加區別的補貼」觀點所預期的；B 描述的是夥伴不對等卻平均分配，反而會削弱假說。
+T: 大多數陸生植物都與菌根真菌共生；這些真菌的絲狀菌絲遍布土壤，把磷送到根部，換取糖分。一張真菌網絡通常同時連結許多植物，生物學家長久以來推定真菌會不加區別地分送磷，等於是給它所接觸的每一個宿主一種共同的補貼。真菌學家坦迪薇．阿爾托寧提出一幅不那麼利他的圖像。她提出假說：真菌的行為像個精明的商人——它能察覺每條根供應多少糖，並把較多的磷分配給回報最慷慨的根，於是吝嗇的宿主實際上等於受到懲罰。
+TS: 下列哪一項發現若為真，最能直接支持阿爾托寧的假說？
+TA: 與菌根真菌一起栽種的植物，比種在滅菌土壤中的同種植物吸收了更多的磷，也長得高出許多。
+TB: 一株真菌同時連結兩棵植物，一棵在充足光照下，一棵置於濃蔭中，而真菌送給這兩棵植物的可追蹤磷的量相等。
+TC: 一株真菌同時連結兩組根系，一組獲得充足的糖，一組只獲得少量的糖，而真菌把大部分可追蹤的磷送給了糖分充足的那組根。
+TD: 一株真菌同時連結兩棵植物，它從葉子較多的大植株取得的糖，比從小植株取得的多。
+L: Measure the right side of the trade: what the fungus gives back｜量對交易的方向：真菌「回饋」了什麼
+
+@@ sup-008 sci B
+P: Lions that kill cattle are often shot in retaliation, so reducing such attacks is imperative for the conservation of the cats and for the livelihoods of herders alike. Lions are ambush predators: they stalk prey furtively and typically desist once the quarry has evidently spotted them. Reasoning from this habit, conservation biologist Kagiso Whitlock painted large eyespots on the rumps of cattle in several herds in northern Botswana and found that painted animals were seldom attacked. A colleague objected that any unfamiliar marking might make a wary lion hesitate. Whitlock hypothesizes that the protection stems specifically from the illusion of being watched, not from the mere novelty of the paint.
+S: Which finding, if true, would most directly support Whitlock's hypothesis?
+A: Herds in which some cattle had been painted with eyespots lost fewer animals to lions over four years than did neighboring herds in which no cattle had been painted.
+B: Within the same herds, cattle painted with eyespots were attacked far less often than were cattle painted with cross marks of the same size and colors as the eyespots.
+C: Cattle painted with eyespots were attacked less often during the first year of the study than during later years, after the lions had grown accustomed to seeing them.
+D: Leopards, which also hunt by ambush, attacked cattle painted with eyespots about as often as they attacked unpainted cattle that belonged to the same herds.
+E: The colleague's objection is that any strange mark could deter a lion; Whitlock answers that eyes in particular do the work. To support her, a finding must hold novelty constant while varying only whether the mark looks like eyes. B does so: crosses are just as unfamiliar as eyespots, yet cattle bearing eyespots are attacked far less. A is the most tempting distractor. It shows that painted herds fared better, but since it compares eyespots only with no paint at all, the benefit could equally come from novelty, which is the colleague's point. C suggests that the effect fades as the paint becomes familiar, which favors novelty, and D reports that another ambush hunter ignores the eyespots.
+Z: 同事的異議是：任何奇怪的記號都可能嚇阻獅子；惠特洛克的回答是：起作用的是「眼睛」本身。要支持她，一項發現必須讓新奇程度保持不變，只改變記號像不像眼睛。B 做到了：十字記號和眼斑一樣陌生，但畫了眼斑的牛遭攻擊的次數卻少得多。A 是最誘人的干擾項：它顯示有畫記的牛群損失較少，但它只拿眼斑和「完全沒畫」相比，這份好處同樣可能來自新奇感——這正是同事的論點。C 暗示效果隨顏料變得熟悉而減弱，有利於新奇說；D 則說另一種伏擊型獵食者對眼斑視若無睹。
+T: 殺死牛隻的獅子常遭人射殺報復，因此，減少這類攻擊對於保育這種大貓、以及維護牧民的生計，都是當務之急。獅子是伏擊型的掠食者：牠們會悄悄跟蹤獵物，一旦獵物顯然已發現牠們，通常就會罷手。保育生物學家卡吉索．惠特洛克從這個習性推想，在波札那北部幾個牛群的牛臀部畫上大大的眼斑，結果發現畫了眼斑的牛很少遭到攻擊。一位同事提出異議：任何陌生的記號都可能讓警覺的獅子猶豫。惠特洛克則提出假說：這種保護效果明確來自「被注視」的錯覺，而不只是顏料帶來的新奇感。
+TS: 下列哪一項發現若為真，最能直接支持惠特洛克的假說？
+TA: 四年之間，部分牛隻被畫上眼斑的牛群，被獅子奪走的牛比鄰近完全沒有牛隻被畫記的牛群少。
+TB: 在同一個牛群裡，畫了眼斑的牛遭到攻擊的次數，遠少於畫了與眼斑大小、顏色相同的十字記號的牛。
+TC: 畫了眼斑的牛在研究第一年遭到攻擊的次數，比獅子看慣了牠們之後的那幾年少。
+TD: 同樣以伏擊方式獵食的花豹，攻擊畫了眼斑的牛的頻率，與攻擊同一牛群中未畫記的牛差不多。
+L: Control for novelty: equally unfamiliar marks, only the eyes differ｜控制新奇感：記號同樣陌生，只差在是不是眼睛
+
+@@ sup-009 sci B
+P: Along stretches of the New England coast, the cordgrass that binds salt-marsh mud has withered, leaving creek banks bare and prone to erosion. Surveys reveal that the denuded banks are teeming with the burrows of a herbivorous crab, far more than are found where the grass remains lush. Ecologist Solveig Marchetti hypothesizes that the crabs are the culprit: their relentless grazing, she contends, is what kills the cordgrass. Her critics find the evidence inconclusive. Soil in the afflicted zones is also waterlogged and unusually salty, conditions known to debilitate cordgrass, and crabs, they note, burrow most readily in soft, bare mud—so the animals may simply have moved in after the grass had already died.
+S: Which finding, if true, would most directly support Marchetti's hypothesis?
+A: Across twenty marshes, the proportion of creek bank that had lost its cordgrass rose steadily with the number of crab burrows per square meter of mud.
+B: Cordgrass transplanted into bare zones flourished inside cages that excluded crabs but was eaten down to the roots in uncaged plots a few steps away.
+C: Cordgrass planted in the bare zones' waterlogged, salty soil grew more slowly in a greenhouse than did cordgrass planted in soil taken from healthy marsh.
+D: Crabs released onto two experimental mudflats, one of them bare and the other planted with cordgrass, dug most of their burrows in the bare one.
+E: The critics offer two alternatives: poor soil killed the grass, or the crabs arrived only after it had died. B answers both. Transplants in caged and uncaged plots share the same waterlogged, salty soil, yet the grass thrives wherever crabs are kept out and is destroyed wherever they have access, so grazing, not soil, must be lethal. A is the most tempting distractor: more burrows where more grass is gone sounds like proof, but it is the same kind of correlation that the passage already reports, and it is just what one would see if crabs merely colonized mud that was already bare. C supports the soil explanation, and D supports the critics' claim that crabs prefer bare mud.
+Z: 批評者提出兩種替代解釋：是惡劣的土壤殺死了米草；或者螃蟹是在米草死後才來的。B 同時回應了這兩點。有籠與無籠樣區裡的移植米草，長在同樣積水含鹽的土壤中，但只要把螃蟹擋在外面米草就茂盛，螃蟹進得來米草就被毀掉，可見致命的是啃食，而不是土壤。A 是最誘人的干擾項：米草消失越多的地方洞穴越多，聽起來像是鐵證，但這和文中已提到的是同一類相關性；如果螃蟹只是進駐原本就已裸露的泥地，也會看到一模一樣的現象。C 支持土壤說，D 則支持批評者「螃蟹偏好裸露泥地」的說法。
+T: 在新英格蘭海岸的某些地段，固定鹽沼泥灘的米草已經枯萎，使溪岸裸露、容易受到侵蝕。調查顯示，光禿的溪岸上滿是一種草食性螃蟹的洞穴，數量遠多於米草仍然茂盛之處。生態學家索薇格．馬爾凱蒂提出假說：螃蟹就是元凶——她主張，正是牠們毫不停歇的啃食殺死了米草。批評者認為證據並不確鑿。受害地帶的土壤同時也積水、鹽分異常高，這些條件已知會使米草衰弱；他們還指出，螃蟹最喜歡在鬆軟裸露的泥地挖洞——所以這些動物可能只是在米草已經死掉之後才搬進來。
+TS: 下列哪一項發現若為真，最能直接支持馬爾凱蒂的假說？
+TA: 在二十處鹽沼中，溪岸失去米草的比例，隨著每平方公尺泥地上螃蟹洞穴的數量而穩定上升。
+TB: 移植到裸露地帶的米草，在把螃蟹隔絕在外的籠子裡長得很茂盛，但在幾步之外沒有籠子的樣區裡卻被啃到只剩根部。
+TC: 在溫室中，種在裸露地帶積水含鹽土壤裡的米草，長得比種在取自健康鹽沼的土壤裡的米草慢。
+TD: 被放到兩塊實驗泥灘（一塊裸露、另一塊種了米草）上的螃蟹，把大部分的洞穴挖在裸露的那一塊。
+L: Correlation vs. causation: an exclusion experiment settles the direction｜相關不等於因果：隔離實驗確定因果方向
+
+@@ sup-010 sci A
+P: Many orb-weaving spiders adorn the center of their webs with conspicuous zigzag bands of thick white silk. Since a web presumably works best when prey cannot see it, these ornamental additions have long baffled arachnologists. One conjecture holds that the bands make the web visible to birds, which might otherwise blunder through and wreck it. Arachnologist Ifeoma Strand favors a different account. The silk of the bands, unlike ordinary web silk, reflects ultraviolet light strongly, as many flowers do, and pollinating insects are innately drawn to ultraviolet-bright objects. Strand hypothesizes that the bands are bait: they mimic a floral signal and thereby lure insects into the web.
+S: Which finding, if true, would most directly support Strand's hypothesis?
+A: Webs whose bands were left untouched caught more insects per hour than did nearby webs whose bands had been coated with a clear film that absorbs ultraviolet light.
+B: Birds flew into webs with bands less often than into webs without them, so the banded webs stayed intact and went on trapping insects for more days.
+C: Webs with bands were more common in sunny clearings, where flowers and flying insects abound, than they were in the shaded interior of the forest.
+D: Spiders that had recently eaten spun larger bands than did spiders of the same species that had gone several days without capturing any insects.
+E: Strand's account is specific: the bands attract insects because they reflect ultraviolet light as flowers do. A tests that mechanism directly. Coating the bands with an ultraviolet-absorbing film leaves them in place but removes the supposed floral signal, and the catch drops. C is the most tempting distractor: bands being commoner where flowers and insects abound sounds like a link to pollinators, yet it shows only where spiders build decorated webs, not that the decorations bring in prey; sunny clearings are also where birds would most need a warning. B supports the rival bird-warning conjecture, and D ties the size of the bands to how well fed the spider is, which says nothing about luring.
+Z: 斯特蘭德的解釋很具體：絲帶之所以吸引昆蟲，是因為它們像花一樣反射紫外線。A 直接檢驗這個機制：替絲帶塗上吸收紫外線的薄膜，絲帶仍在原處，但所謂的「花的訊號」消失了，捕獲量也隨之下降。C 是最誘人的干擾項：絲帶在花和昆蟲多的地方較常見，聽起來好像和授粉昆蟲有關，但它只說明蜘蛛在哪裡織有裝飾的網，並沒有顯示裝飾能引來獵物；向陽的空地也正是鳥類最需要警示的地方。B 支持對立的「警告鳥類」推測；D 把絲帶大小與蜘蛛吃得好不好連在一起，與引誘無關。
+T: 許多結圓網的蜘蛛會在網的中央加上醒目的鋸齒狀粗白絲帶。既然網照理說在獵物看不見時效果最好，這些裝飾性的添加物長久以來令蜘蛛學家困惑。有一種推測認為，絲帶讓鳥類看得見蛛網，否則鳥可能誤闖而把網撞壞。蜘蛛學家伊菲歐瑪．斯特蘭德則偏好另一種解釋。絲帶的絲與一般蛛絲不同，會強烈反射紫外線，許多花也是如此，而授粉昆蟲天生就會被紫外線明亮的物體吸引。斯特蘭德提出假說：絲帶是誘餌——它們模仿花的訊號，藉此把昆蟲引入網中。
+TS: 下列哪一項發現若為真，最能直接支持斯特蘭德的假說？
+TA: 絲帶保持原狀的蛛網，每小時捕到的昆蟲，多於附近絲帶被塗上一層會吸收紫外線的透明薄膜的蛛網。
+TB: 鳥類飛進有絲帶的蛛網的次數，少於飛進沒有絲帶的蛛網，因此有絲帶的蛛網能保持完整，繼續捕捉昆蟲更多天。
+TC: 有絲帶的蛛網，在花與飛蟲很多的向陽林間空地，比在陰暗的森林深處更為常見。
+TD: 剛進食過的蜘蛛所織的絲帶，比好幾天沒有捕到任何昆蟲的同種蜘蛛所織的更大。
+L: Mechanism test: remove the ultraviolet signal, keep the bands｜機制檢驗：去掉紫外線訊號，保留絲帶
