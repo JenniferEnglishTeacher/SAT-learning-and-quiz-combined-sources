@@ -1,0 +1,182 @@
+# Graphs & Tables — trends & implications in the data (圖表趨勢與意涵): which statement best describes a trend, pattern, exception or implication shown by the figure.
+# Hypothetical practice scenarios; researchers, places and data are fictional. Every number in an option can be checked against the figure.
+
+@@ gtr-001 sci C
+F: {"type":"line","title":"Surface Area of the Meltwater Lake at the Foot of Skardal Glacier, 1995–2020","x":["1995","2000","2005","2010","2015","2020"],"series":[{"name":"lake surface area","values":[0.5,1.0,2.0,2.5,2.5,2.5]}],"ymin":0,"ymax":3,"step":0.5,"dec":1,"ylab":"Surface area (square kilometers)","xlab":"Year"}
+P: As Skardal Glacier receded, meltwater pooled behind a ridge of rocky debris at its foot, and glaciologist Britta Engstrom began to monitor the nascent lake in satellite images. Because the ice went on retreating at an unabated pace through 2020, Engstrom had anticipated that the lake would keep swelling until it breached its fragile dam, a prospect that officials in the valley below deemed ominous. Her measurements attest to a different history. Engstrom attributes it to the shape of the bedrock basin that confines the lake: once the basin is full, any surplus meltwater simply spills over a low rock sill into the river.
+S: Which choice best describes how the lake's surface area changed over the period shown in the graph?
+A: It increased by about 0.5 square kilometers in each five-year interval, reaching about 2.5 square kilometers by 2020.
+B: It increased only slightly before 2005 and then expanded more and more rapidly through 2020.
+C: It increased fivefold between 1995 and 2010 and then stayed at about 2.5 square kilometers through 2020.
+D: It doubled between 1995 and 2000, reached its greatest extent in 2010, and had begun to shrink by 2020.
+L: Rise, then plateau｜先升後持平
+E: The line climbs from 0.5 square kilometers in 1995 to 2.5 in 2010, five times the starting area, and is flat at 2.5 in 2010, 2015 and 2020, so C is accurate. A is the tempting trap: the gain was 0.5 from 1995 to 2000 and again from 2005 to 2010, but it was 1.0 from 2000 to 2005 and zero after 2010, so the lake did not grow in "each" interval. B reverses the shape (growth stopped rather than accelerated), and D begins correctly but ends with a decline that the graph does not show.
+Z: 折線從 1995 年的 0.5 平方公里升到 2010 年的 2.5 平方公里，是起始面積的五倍，之後 2010、2015、2020 三個點都停在 2.5，所以 C 正確。A 是最誘人的陷阱：1995–2000 與 2005–2010 確實各增加 0.5，但 2000–2005 增加了 1.0，2010 年以後則是 0，因此並非「每個」五年區間都增加 0.5。B 把形狀說反了（成長是停止而不是加速）；D 前半正確，結尾卻說面積開始縮小，圖中並沒有下降。
+T: 隨著斯卡達爾冰川後退，融水在冰川腳下一道岩屑堆成的脊後方匯聚，冰川學家布麗塔．恩斯特倫開始用衛星影像監測這座剛形成的湖。由於冰川到 2020 年為止一直以不減的速度後退，恩斯特倫原本預期湖會不斷擴大，直到沖破脆弱的天然壩體——下游谷地的官員認為這種前景令人不安。她的測量結果卻證實了另一段歷史。恩斯特倫認為原因在於圍住湖水的基岩盆地的形狀：盆地一旦蓄滿，多餘的融水就會越過低矮的岩檻流入河中。
+TS: 哪個選項最能描述圖中所示期間內湖面面積的變化？
+TA: 每個五年區間都增加約 0.5 平方公里，到 2020 年達到約 2.5 平方公里。
+TB: 2005 年以前只略微增加，之後到 2020 年擴張得越來越快。
+TC: 1995 至 2010 年間增為五倍，之後到 2020 年都維持在約 2.5 平方公里。
+TD: 1995 至 2000 年間增為兩倍，2010 年達到最大範圍，到 2020 年已開始縮小。
+
+@@ gtr-002 soc A
+F: {"type":"line","title":"Median Rent and Median Wage in Port Calder, 2010–2020 (Index: 2010 = 100)","x":["2010","2012","2014","2016","2018","2020"],"series":[{"name":"median rent index","values":[100,110,120,130,150,170]},{"name":"median wage index","values":[100,110,110,120,120,130],"dash":true}],"ymin":80,"ymax":180,"step":20,"ylab":"Index value (2010 = 100)","xlab":"Year"}
+P: When tenants in the harbor city of Port Calder complained that housing had become exorbitant, a council member dismissed the grievance as exaggerated, asserting that rents had merely kept pace with local earnings. Economist Chidinma Ezeokoli found the assertion dubious. To scrutinize it, she converted the city's median monthly rent and its median monthly wage into indexes, setting each equal to 100 in 2010 so that the two could be compared directly. A value of 120, for instance, denotes a figure 20 percent above its 2010 level. Ezeokoli contends that the resulting graph refutes the council member, although it also shows that the discrepancy was not conspicuous at the outset of the decade.
+S: Which choice best describes the relationship between the two indexes over the period shown in the graph?
+A: The two indexes were equal in 2010 and 2012; rent was higher in every later year shown, and the gap between them was widest in 2020.
+B: The rent index rose by more points than the wage index did in every two-year interval shown, so the gap widened throughout the decade.
+C: The wage index did not rise after 2012, whereas the rent index rose in every interval, so the gap grew by the same amount every two years.
+D: Both indexes had risen by about 30 percent by 2020, but the rent index reached that level several years earlier than the wage index did.
+L: Widening gap (not in every interval)｜差距擴大，但並非每一段都擴大
+E: Both lines sit at 100 in 2010 and 110 in 2012; from 2014 on the rent line is above the wage line, and the gap grows from 10 points (2014, 2016) to 30 (2018) and 40 (2020), its maximum. That is exactly A. B is the tempting trap because the gap does widen overall, but "in every two-year interval" is false: from 2010 to 2012 and from 2014 to 2016 both indexes rose by 10 points. C is wrong because wages rose to 120 and then 130, and D understates rent, which ended at 170, or 70 percent above its 2010 level.
+Z: 兩條線在 2010 年都是 100、2012 年都是 110；從 2014 年起租金線一直高於薪資線，差距由 10 點（2014、2016）擴大到 30 點（2018）與 40 點（2020，最大），正是 A 的描述。B 最誘人，因為整體差距確實在擴大，但「每一個兩年區間」並不正確：2010–2012 與 2014–2016 兩段，兩個指數都同樣上升 10 點。C 錯在薪資後來升到 120、130；D 低估了租金——租金指數最後是 170，比 2010 年高出 70%。
+T: 港口城市卡爾德港的房客抱怨住房貴得離譜時，一位市議員認為這種不滿言過其實，並斷言租金只不過是跟著當地收入一起漲。經濟學家齊汀瑪．埃澤奧科利覺得這個說法可疑。為了仔細檢驗，她把該市的月租金中位數與月薪中位數都換算成指數，並把 2010 年的數值都設為 100，以便直接比較。例如，120 表示比 2010 年的水準高出 20%。埃澤奧科利主張，畫出來的圖反駁了那位議員的說法，不過圖也顯示，這十年剛開始時兩者的落差並不明顯。
+TS: 哪個選項最能描述圖中所示期間內兩個指數之間的關係？
+TA: 兩個指數在 2010 與 2012 年相等；此後圖中每一年租金指數都較高，而兩者的差距在 2020 年最大。
+TB: 在圖中每一個兩年區間，租金指數上升的點數都比薪資指數多，因此差距在整個十年間持續擴大。
+TC: 薪資指數在 2012 年之後就沒有再上升，而租金指數每一段都上升，因此差距每兩年擴大的幅度都相同。
+TD: 到 2020 年兩個指數都上升了約 30%，但租金指數比薪資指數早幾年達到這個水準。
+
+@@ gtr-003 sci D
+F: {"type":"bar","title":"Net Photosynthesis of Two Lichens at Five Levels of Water Content","x":["50","100","150","200","250"],"series":[{"name":"beard lichen","values":[2,5,6,4,2]},{"name":"jelly lichen","values":[0,1,3,5,6]}],"ymin":0,"ymax":7,"step":1,"ylab":"Net photosynthesis (µmol CO2 per kg per second)","xlab":"Water content of the lichen (% of its dry mass)"}
+P: Lichens have no roots and cannot regulate how much water they hold: they soak up rain and dew and then dry out again, lying dormant in between. Too little water halts photosynthesis, yet botanists have long conjectured that too much can also hinder it, because a film of water in a saturated lichen impedes the diffusion of carbon dioxide to the algal cells inside. To ascertain whether this detrimental effect is ubiquitous, plant physiologist Eero Lahtinen moistened samples of a wispy beard lichen and of a gelatinous jelly lichen to five levels of water content and measured the net photosynthesis of each sample under identical light.
+S: Which choice best describes the relationship between water content and net photosynthesis shown in the graph?
+A: For both lichens, net photosynthesis was lowest at the lowest water content tested, 50% of dry mass, and highest at the highest water content tested, 250%.
+B: For both lichens, net photosynthesis rose as water content increased to 150% of dry mass and then declined as water content increased further.
+C: At every water content tested, the beard lichen's net photosynthesis exceeded the jelly lichen's, although the difference narrowed as water content rose.
+D: The beard lichen's net photosynthesis peaked at 150% of dry mass and then fell, whereas the jelly lichen's rose across the whole range tested.
+L: Two series, two different shapes｜兩組數據、兩種不同的走勢
+E: The beard lichen's bars rise from 2 to 5 to 6 (at 150%) and then drop to 4 and 2, while the jelly lichen's bars rise at every step, from 0 to 6, so D is accurate. B is the tempting trap because it describes the beard lichen correctly and matches the conjecture in the text, but the jelly lichen shows no decline within the range tested. A is true only of the jelly lichen (the beard lichen was highest at 150%), and C fails at 200% (4 versus 5) and at 250% (2 versus 6).
+Z: 鬚狀地衣的長條由 2 升到 5、再到 6（含水量 150%），之後降為 4 和 2；膠質地衣的長條則每一級都上升，由 0 升到 6，所以 D 正確。B 最誘人，因為它正確描述了鬚狀地衣，也符合文中的推測，但膠質地衣在測試範圍內完全沒有下降。A 只對膠質地衣成立（鬚狀地衣的最高值在 150%）；C 在 200%（4 對 5）和 250%（2 對 6）時不成立。
+T: 地衣沒有根，也無法調節自己含有多少水分：它們吸收雨水和露水，然後又乾掉，其間處於休眠狀態。水太少會使光合作用停止，但植物學家長期以來推測，水太多也會妨礙光合作用，因為吸飽水的地衣體內有一層水膜，會阻礙二氧化碳擴散到內部的藻類細胞。為了確定這種不利影響是否普遍存在，植物生理學家埃羅．拉赫蒂寧把一種絲狀的鬚狀地衣和一種膠狀的膠質地衣樣本濕潤到五種含水量，並在相同光照下測量每個樣本的淨光合作用。
+TS: 哪個選項最能描述圖中含水量與淨光合作用之間的關係？
+TA: 兩種地衣的淨光合作用都在測試的最低含水量（乾重的 50%）時最低，在測試的最高含水量（250%）時最高。
+TB: 兩種地衣的淨光合作用都隨含水量增加到乾重的 150% 而上升，含水量再增加時則下降。
+TC: 在每一種測試的含水量下，鬚狀地衣的淨光合作用都高於膠質地衣，不過差距隨含水量上升而縮小。
+TD: 鬚狀地衣的淨光合作用在乾重的 150% 時達到高峰，之後下降；膠質地衣的淨光合作用則在整個測試範圍內持續上升。
+
+@@ gtr-004 hum B
+F: {"type":"table","title":"Volume, Seating and Reverberation Time of Five Concert Halls","cols":["Concert hall","Volume (cubic meters)","Number of seats","Reverberation time (seconds)"],"rows":[["Aldermoor Hall","9,000","900","1.4"],["Brennick Hall","12,000","1,400","1.6"],["Castell Hall","15,000","1,300","1.9"],["Dunmere Hall","18,000","2,100","1.7"],["Eastlake Hall","24,000","2,000","2.2"]]}
+P: Reverberation time, the interval during which a sound lingers in a room before it becomes inaudible, largely determines whether an orchestra sounds sumptuous or muddy. Acoustician Jomo Wekesa tells architecture students that, as a rudimentary rule, the larger a hall's volume, the longer its reverberation time, since sound travels farther between reflections off the walls. He cautions, however, that the rule is not infallible. Plush seats and the audience itself absorb sound, so a hall with ample seating may prove conspicuously "drier" than its volume alone would predict. To illustrate both the rule and its limits, Wekesa meticulously compiled figures for five halls, listed here from the smallest in volume to the largest.
+S: Which choice best describes an exception in the table to the rule relating a hall's volume to its reverberation time?
+A: Brennick Hall, though it has more seats than Castell Hall (1,400 versus 1,300), has a shorter reverberation time (1.6 seconds versus 1.9 seconds).
+B: Dunmere Hall, though larger in volume than Castell Hall, has a shorter reverberation time (1.7 seconds versus 1.9 seconds).
+C: Eastlake Hall, though it has fewer seats than Dunmere Hall, has a longer reverberation time (2.2 seconds versus 1.7 seconds).
+D: Castell Hall, though smaller in volume than Brennick Hall, has a longer reverberation time (1.9 seconds versus 1.6 seconds).
+L: Find the one case that breaks the pattern｜找出唯一違反規律的例子
+E: The rule predicts that reverberation time rises with volume. It does from Aldermoor (1.4) to Brennick (1.6) to Castell (1.9), but Dunmere, with 18,000 cubic meters, has only 1.7 seconds, less than the smaller Castell Hall; B identifies this break. C is the tempting trap: its numbers are accurate, but Eastlake is also the larger hall in volume, so its longer reverberation time obeys the rule rather than violating it. A fails for the same reason (Brennick is the smaller hall, so a shorter time is what the rule predicts), and D misreads the table, since Castell (15,000) is larger than Brennick (12,000).
+Z: 這條規則預測殘響時間隨容積增加而變長。從奧德摩爾廳（1.4）到布倫尼克廳（1.6）再到卡斯特爾廳（1.9）都符合，但容積 18,000 立方公尺的鄧米爾廳只有 1.7 秒，比容積較小的卡斯特爾廳還短，B 指出的正是這個例外。C 最誘人：數字都正確，但伊斯特雷克廳同時也是容積較大的廳，殘響較長正好符合規則，而不是違反它。A 錯的理由相同（布倫尼克廳容積較小，殘響較短正是規則所預測的）；D 讀錯表格——卡斯特爾廳（15,000）比布倫尼克廳（12,000）大。
+T: 殘響時間是指聲音在室內持續到聽不見為止的時間長短，它在很大程度上決定了管弦樂團聽起來是飽滿華麗還是混濁不清。聲學家喬莫．韋克薩告訴建築系學生，有一條粗略的規則：音樂廳的容積越大，殘響時間越長，因為聲音在牆面之間反射一次所走的距離更遠。不過他提醒，這條規則並非萬無一失。絨布座椅和觀眾本身都會吸收聲音，因此座位充裕的音樂廳，聲音可能比單看容積所預測的明顯「乾」得多。為了同時說明這條規則及其限制，韋克薩仔細整理了五座音樂廳的數據，依容積由小到大排列。
+TS: 哪個選項最能描述表中違反「容積與殘響時間關係」這條規則的例外？
+TA: 布倫尼克廳的座位雖然比卡斯特爾廳多（1,400 對 1,300），殘響時間卻比較短（1.6 秒對 1.9 秒）。
+TB: 鄧米爾廳的容積雖然比卡斯特爾廳大，殘響時間卻比較短（1.7 秒對 1.9 秒）。
+TC: 伊斯特雷克廳的座位雖然比鄧米爾廳少，殘響時間卻比較長（2.2 秒對 1.7 秒）。
+TD: 卡斯特爾廳的容積雖然比布倫尼克廳小，殘響時間卻比較長（1.9 秒對 1.6 秒）。
+
+@@ gtr-005 sci A
+F: {"type":"bar","title":"Recall on a Final Test, by Gap Between Two Study Sessions and by Delay Before the Test","x":["no gap","1 day","7 days","21 days"],"series":[{"name":"tested 7 days after the second session","values":[40,70,55,45]},{"name":"tested 35 days after the second session","values":[20,40,55,50]}],"ymin":0,"ymax":80,"step":10,"ylab":"Facts recalled correctly (%)","xlab":"Gap between the first and second study sessions"}
+P: Students are routinely told that spreading study sessions apart is more advantageous than cramming, but how far apart should the sessions be? Hoping for a definitive answer, cognitive psychologist Oriel Ben-Haim had volunteers learn a set of obscure facts in one session and review them in a second session held immediately afterward or after a gap of 1, 7 or 21 days. Half of each group took a final test 7 days after the second session; the other half took it 35 days afterward. Ben-Haim concedes that her premise, that a single optimal gap exists, was naive: the data yield a more nuanced, and for teachers more pertinent, answer.
+S: Which choice best describes what the data in the graph imply about the best gap between study sessions?
+A: The best gap depends on when the test is taken: recall on the test given after 7 days was highest with a 1-day gap, but recall on the test given after 35 days was highest with a 7-day gap.
+B: A longer gap is always better: on the test given after 7 days and on the test given after 35 days alike, recall rose steadily as the gap lengthened from no gap to 21 days.
+C: The gap matters only when the test comes soon: recall on the test given after 35 days was about the same whether the sessions were separated by no gap, 1 day, 7 days or 21 days.
+D: A 1-day gap is best whenever the test is taken: it produced the highest recall both on the test given after 7 days and on the test given after 35 days, with longer gaps trailing on each.
+L: The peak shifts between series｜兩組數據的高峰位置不同
+E: For the 7-day test the tallest bar is at the 1-day gap (70%); for the 35-day test it is at the 7-day gap (55%). The best gap therefore lengthens as the test is delayed, which is A. D is the tempting trap because the 1-day bar for the 7-day test is the tallest in the whole graph, but on the 35-day test a 1-day gap (40%) did worse than gaps of 7 days (55%) or 21 days (50%). B ignores the decline after each peak, and C is false because recall on the 35-day test ranged from 20% to 55%.
+Z: 在 7 天後的測驗中，最高的長條出現在間隔 1 天（70%）；在 35 天後的測驗中，最高的長條出現在間隔 7 天（55%）。可見測驗越晚，最佳間隔越長，這就是 A。D 最誘人，因為「間隔 1 天、7 天後測驗」是全圖最高的長條；但在 35 天後的測驗中，間隔 1 天（40%）不如間隔 7 天（55%）或 21 天（50%）。B 忽略了兩組數據在高峰之後都下降；C 錯誤，因為 35 天後測驗的答對率介於 20% 到 55% 之間。
+T: 學生常聽人說，把讀書時段分散開來比臨時抱佛腳更有利，但兩次讀書究竟該隔多久？認知心理學家奧瑞爾．本海姆希望找到明確的答案，於是讓受試者在第一個時段學習一組冷僻的事實，再於第二個時段複習——第二個時段可能緊接著進行，也可能隔 1 天、7 天或 21 天。每組有一半的人在第二個時段結束 7 天後接受最終測驗，另一半則在 35 天後接受測驗。本海姆承認，她原先「存在單一最佳間隔」的前提太天真：數據給出的答案更細緻，對教師來說也更切合實際。
+TS: 哪個選項最能描述圖中數據對「兩次讀書之間的最佳間隔」所隱含的意義？
+TA: 最佳間隔取決於何時測驗：在 7 天後的測驗中，間隔 1 天的答對率最高；在 35 天後的測驗中，則是間隔 7 天的答對率最高。
+TB: 間隔越長一定越好：不論是 7 天後還是 35 天後的測驗，隨著間隔從零拉長到 21 天，答對率都穩定上升。
+TC: 只有測驗來得早時間隔才重要：不論兩次讀書是沒有間隔、隔 1 天、7 天還是 21 天，35 天後測驗的答對率都差不多。
+TD: 不論何時測驗，間隔 1 天都最好：它在 7 天後與 35 天後的測驗中答對率都最高，更長的間隔在兩種測驗中都落後。
+
+@@ gtr-006 soc C
+F: {"type":"bar","title":"Residents of Hexby Who Use the Dialect Word \"Spelk\" (Splinter), by Decade of Birth","x":["1940s","1950s","1960s","1970s","1980s","1990s"],"series":[{"name":"residents who report using the word","values":[80,65,45,30,20,35]}],"ymin":0,"ymax":100,"step":10,"ylab":"Residents who use the word (%)","xlab":"Decade in which the residents were born"}
+P: Regional vocabulary often withers as each generation adopts the standard words heard at school and in the media. In the northern English town of Hexby, the vernacular word "spelk," meaning a splinter of wood, seemed destined for such a fate, and sociolinguist Quentin Laforge fully expected to find it obsolete among the town's young adults. In a survey of 600 lifelong residents, he asked which word they would ordinarily use for a splinter. Laforge now speculates that younger speakers, proud of a local identity that their parents were once ridiculed for, have deliberately revived a term that had become a relic. Whatever the cause, the survey results did not conform to his prediction.
+S: Which choice best describes the pattern shown in the graph?
+A: Use of the word fell by a larger amount with each successive group and was lowest among residents born in the 1990s.
+B: Use of the word fell from 80% among residents born in the 1940s to 20% among those born in the 1980s and stayed at that level among those born in the 1990s.
+C: Use of the word fell with each successive group through those born in the 1980s but was higher among residents born in the 1990s than among those born in the 1970s or the 1980s.
+D: Use of the word fell by half between the 1940s and 1960s groups and by half again between the 1960s and 1980s groups before returning to its 1960s level among those born in the 1990s.
+L: Decline, then partial reversal｜下降後部分回升
+E: The bars fall from 80% to 65%, 45%, 30% and 20% and then rise to 35% for residents born in the 1990s, which is above both the 1980s group (20%) and the 1970s group (30%); C says exactly this. B is the tempting trap because it reads the first five bars correctly, but the last bar is 35%, not 20%. A is wrong twice: the drops shrink (15, 20, 15, 10 points) and the lowest value belongs to the 1980s group. D's arithmetic fails (80 to 45 and 45 to 20 are not halvings) and 35% is below the 1960s level of 45%.
+Z: 長條由 80% 降到 65%、45%、30%、20%，到 1990 年代出生者又升到 35%，高於 1980 年代組（20%）和 1970 年代組（30%），C 的描述完全相符。B 最誘人，因為前五根長條它都讀對了，但最後一根是 35% 而不是 20%。A 錯了兩處：降幅並未逐組變大（15、20、15、10 個百分點），而且最低值屬於 1980 年代組。D 的算術不成立（80 到 45、45 到 20 都不是減半），而且 35% 也低於 1960 年代組的 45%。
+T: 隨著每一代人改用在學校和媒體上聽到的標準詞彙，地方詞彙往往逐漸凋零。在英格蘭北部的赫克斯比鎮，意指「木刺」的方言詞 spelk 似乎注定走上這條路，社會語言學家昆汀．拉福吉原本完全預期，這個詞在鎮上的年輕成人當中已經廢棄不用。他調查了 600 位在當地土生土長的居民，問他們平常會用哪個詞來指木刺。拉福吉現在推測，年輕一輩以在地認同為榮——他們的父母當年曾因這種認同遭人嘲笑——因而刻意讓這個已成遺跡的詞復活。不論原因為何，調查結果並不符合他的預測。
+TS: 哪個選項最能描述圖中呈現的型態？
+TA: 這個詞的使用率逐組下降得越來越多，並且在 1990 年代出生的居民當中最低。
+TB: 這個詞的使用率從 1940 年代出生者的 80% 降到 1980 年代出生者的 20%，並在 1990 年代出生者當中維持在這個水準。
+TC: 到 1980 年代出生者為止，這個詞的使用率逐組下降，但 1990 年代出生者的使用率高於 1970 年代或 1980 年代出生者。
+TD: 這個詞的使用率在 1940 年代組與 1960 年代組之間減半，在 1960 年代組與 1980 年代組之間再減半，之後在 1990 年代出生者當中回到 1960 年代組的水準。
+
+@@ gtr-007 sci B
+F: {"type":"line","title":"Capacity Retained by Battery Cells with Two Electrolytes over 1,000 Charging Cycles","x":["0","200","400","600","800","1,000"],"series":[{"name":"liquid electrolyte","values":[100,95,90,85,80,75]},{"name":"polymer electrolyte","values":[100,100,100,95,75,55],"dash":true}],"ymin":50,"ymax":100,"step":10,"ylab":"Capacity retained (% of original capacity)","xlab":"Number of charging cycles completed"}
+P: Every time a rechargeable battery is charged and drained, a little of its capacity is lost for good, and the cumulative loss eventually degrades the battery until it is useless. Materials engineer Ulviye Karadag compared cells built with a conventional liquid electrolyte to otherwise identical cells built with a novel polymer electrolyte, which its proponents deem far more robust. She put both kinds through 1,000 cycles, pausing every 200 cycles to gauge the capacity each retained. Karadag reports that the polymer cells' performance was impeccable at first but that the polymer eventually cracked, a latent flaw that would jeopardize any device expected to endure years of daily charging.
+S: Which choice best describes a difference between the two trends shown in the graph?
+A: The polymer cells retained more capacity than the liquid cells at every measurement after the start of the test, and their advantage grew as the test went on.
+B: The polymer cells retained more capacity than the liquid cells through 600 cycles but less at 800 and 1,000 cycles.
+C: Both kinds of cell lost capacity at a constant rate throughout the test, but the polymer cells' rate of loss was the lower of the two.
+D: The liquid cells lost capacity faster and faster as the test went on, whereas the polymer cells lost the same amount every 200 cycles.
+L: Crossover: the leader changes｜交叉：領先者易位
+E: At 200, 400 and 600 cycles the polymer line (100, 100, 95) is above the liquid line (95, 90, 85), but at 800 cycles it has fallen to 75 against 80, and at 1,000 cycles to 55 against 75. The lines cross between 600 and 800 cycles, as B states. A is the tempting trap for a reader who looks only at the first half of the graph. C and D assign the wrong shapes: it is the liquid cells that lost a constant 5 points every 200 cycles, while the polymer cells lost nothing at first and then 20 points per interval.
+Z: 在 200、400、600 次循環時，聚合物電解質的線（100、100、95）高於液態電解質的線（95、90、85）；但到 800 次時前者跌到 75、後者為 80，到 1,000 次時是 55 對 75。兩條線在 600 與 800 次之間交叉，正如 B 所述。只看圖的前半段的讀者容易誤選 A。C、D 把兩種走勢配錯了：每 200 次固定損失 5 個百分點的是液態電池，聚合物電池一開始毫無損失，之後每段損失 20 個百分點。
+T: 充電電池每充放電一次，就會永久損失一點點容量，累積下來的損失最終會讓電池劣化到無法使用。材料工程師烏爾維耶．卡拉達把使用傳統液態電解質的電池，與其他條件完全相同、但使用新型聚合物電解質的電池加以比較——支持者認為後者堅固耐用得多。她讓兩種電池都經歷 1,000 次循環，每 200 次暫停一下，測量各自保有的容量。卡拉達報告說，聚合物電池起初的表現無可挑剔，但聚合物最後出現裂痕——這是一種潛在的缺陷，會危及任何需要承受多年每日充電的裝置。
+TS: 哪個選項最能描述圖中兩條趨勢線之間的差異？
+TA: 測試開始之後的每一次測量，聚合物電池保有的容量都比液態電池多，而且領先幅度隨測試進行而擴大。
+TB: 到 600 次循環為止，聚合物電池保有的容量比液態電池多；但在 800 次與 1,000 次循環時則較少。
+TC: 兩種電池在整個測試期間都以固定的速率損失容量，但聚合物電池的損失速率較低。
+TD: 隨著測試進行，液態電池損失容量的速度越來越快，而聚合物電池每 200 次循環損失的量都相同。
+
+@@ gtr-008 soc D
+F: {"type":"table","title":"Population, Post Offices and Weekly Newspapers in Marrow County, 1850–1890","cols":["Year","Population","Post offices","Weekly newspapers"],"rows":[["1850","4,000","4","1"],["1860","8,000","10","2"],["1870","16,000","30","6"],["1880","32,000","40","16"],["1890","40,000","44","20"]]}
+P: In the nineteenth-century United States, country newspapers reached most of their subscribers not through shops or newsboys but through the mail, at postage rates that Congress kept deliberately meager. Historian Vashti Ramnarine therefore conjectures that in sparsely settled districts the press could not flourish until a postal network was in place to disseminate it: post offices had to come first. To see whether county records are compatible with that sequence, she tallied the post offices and the weekly newspapers operating in Marrow County, a farming district on the prairie, at the time of each census from 1850 to 1890. She also recorded the county's burgeoning population in each of those years.
+S: Which choice best describes the timing of growth shown in the table?
+A: The number of post offices increased most between 1870 and 1880, the same decade in which the number of weekly newspapers increased most.
+B: The number of weekly newspapers increased most between 1860 and 1870, a decade before the number of post offices increased most.
+C: The population, the number of post offices and the number of weekly newspapers each at least doubled in every one of the four decades shown in the table.
+D: The number of post offices increased most between 1860 and 1870; the number of weekly newspapers did so a decade later, between 1870 and 1880.
+L: Compare the size of each step, not the totals｜比較各段的增幅，而不是總數
+E: Post offices rose by 6, 20, 10 and 4 from one census to the next, so their largest gain came between 1860 and 1870; newspapers rose by 1, 4, 10 and 4, so their largest gain came between 1870 and 1880. D states this sequence. A is the tempting trap because both columns do rise by 10 between 1870 and 1880, but for post offices that is only half the gain of the previous decade. B reverses the order, and C fails for 1880–1890, when the population rose only from 32,000 to 40,000 and neither other count came close to doubling.
+Z: 郵局數每十年分別增加 6、20、10、4，最大增幅出現在 1860–1870 年；報紙數分別增加 1、4、10、4，最大增幅出現在 1870–1880 年，D 說的就是這個先後順序。A 最誘人，因為 1870–1880 年兩欄確實都增加 10，但對郵局來說，這只有前一個十年增幅的一半。B 把順序顛倒了；C 在 1880–1890 年不成立——當時人口只從 32,000 增加到 40,000，其他兩項也遠遠沒有加倍。
+T: 在十九世紀的美國，鄉村報紙主要不是靠商店或報童，而是靠郵寄送到大多數訂戶手中，而國會刻意把郵資壓得很低。歷史學家瓦什蒂．拉姆納林因此推測，在人口稀疏的地區，必須先有郵政網絡來傳播報紙，報業才可能興盛：郵局必須先出現。為了檢視郡的紀錄是否與這個先後順序相符，她統計了大草原上的農業區馬羅郡在 1850 至 1890 年每次人口普查時營運中的郵局與週報數量，並記錄了該郡在這些年份迅速增長的人口。
+TS: 哪個選項最能描述表中各項成長發生的時間先後？
+TA: 郵局數量在 1870 至 1880 年間增加最多，週報數量也是在同一個十年增加最多。
+TB: 週報數量在 1860 至 1870 年間增加最多，比郵局數量增加最多的時期早了十年。
+TC: 人口、郵局數量與週報數量在表中四個十年的每一個十年都至少加倍。
+TD: 郵局數量在 1860 至 1870 年間增加最多，而週報數量則晚了十年，在 1870 至 1880 年間增加最多。
+
+@@ gtr-009 sci A
+F: {"type":"line","title":"Field Voles Trapped and Barn Owl Nests Occupied in the Tarn Valley, 2015–2020","x":["2015","2016","2017","2018","2019","2020"],"series":[{"name":"voles caught per 100 trap-nights","values":[10,30,50,20,10,40]},{"name":"owl nest boxes occupied","values":[10,10,30,50,20,10],"dash":true}],"ymin":0,"ymax":60,"step":10,"ylab":"Voles per 100 trap-nights; nest boxes occupied","xlab":"Year"}
+P: Barn owls in the Tarn Valley subsist almost entirely on field voles, small rodents whose numbers fluctuate erratically from one year to the next. Ecologist Xiomara Villalobos wanted to discern how closely the owls' breeding tracks this volatile food supply. Each April for six years she set traps to estimate the abundance of voles, and each June she counted how many of the valley's 80 nest boxes were occupied by breeding pairs. Villalobos points out that a female owl's condition at the onset of breeding hinges on how well she fed during the preceding year, and that young owls fledged in a year of plenty do not themselves nest until the following spring.
+S: Which choice best describes what the data in the graph imply about the relationship between vole abundance and owl nesting?
+A: Changes in the number of occupied nest boxes followed changes in vole abundance by about a year: the vole count peaked in 2017 and the nest-box count in 2018.
+B: The number of occupied nest boxes rose and fell in the same years as vole abundance did: both counts were at their highest in 2017 and at their lowest in 2019.
+C: The number of occupied nest boxes moved in the opposite direction from vole abundance: in every year in which the vole count rose, the count of occupied nest boxes fell.
+D: The number of occupied nest boxes was largely unaffected by vole abundance: it stayed within a narrow range in all six years while the vole count swung between 10 and 50.
+L: One series lags the other by a year｜一組數據比另一組晚一年
+E: Shift the vole line one year to the right and it lies exactly on the owl line: voles ran 10, 30, 50, 20, 10 from 2015 to 2019, and nest boxes ran 10, 30, 50, 20, 10 from 2016 to 2020. The peaks fall in 2017 (voles) and 2018 (nests), as A states, which fits the remark that owls respond to the previous year's feeding. C is the tempting trap because the lines do diverge in 2018 and 2020, but in 2016 voles rose while nest boxes stayed at 10, and in 2017 both rose. B misplaces the nest peak, and D ignores a swing in nest boxes from 10 to 50.
+Z: 把田鼠那條線向右平移一年，就會和貓頭鷹那條線完全重合：田鼠在 2015–2019 年依序是 10、30、50、20、10，被佔用的巢箱在 2016–2020 年也依序是 10、30、50、20、10。高峰分別落在 2017 年（田鼠）與 2018 年（巢箱），正如 A 所述，也符合文中「貓頭鷹反映的是前一年的進食狀況」這個說法。C 最誘人，因為兩條線在 2018 和 2020 年確實走向相反；但 2016 年田鼠增加而巢箱維持在 10，2017 年兩者則同時上升。B 把巢箱的高峰放錯年份；D 忽略了巢箱數在 10 到 50 之間大幅擺動。
+T: 塔恩谷的倉鴞幾乎完全以田鼠為食，而這種小型齧齒動物的數量每年起伏不定。生態學家希歐瑪拉．比利亞洛沃斯想弄清楚，倉鴞的繁殖與這種變化劇烈的食物供應究竟有多密切的對應關係。六年間，她每年四月設置陷阱估計田鼠的多寡，每年六月則清點谷中 80 個巢箱有多少個被繁殖配對佔用。比利亞洛沃斯指出，母鴞在繁殖季開始時的身體狀況，取決於前一年吃得好不好；而在食物充足的年份離巢的幼鴞，要到隔年春天才會自己築巢繁殖。
+TS: 哪個選項最能描述圖中數據對「田鼠數量與倉鴞築巢之間的關係」所隱含的意義？
+TA: 被佔用巢箱數的變化比田鼠數量的變化晚大約一年：田鼠數在 2017 年達到高峰，被佔用的巢箱數則在 2018 年達到高峰。
+TB: 被佔用的巢箱數與田鼠數量在同一年升降：兩者都在 2017 年最高、在 2019 年最低。
+TC: 被佔用的巢箱數與田鼠數量走向相反：凡是田鼠數上升的年份，被佔用的巢箱數都下降。
+TD: 被佔用的巢箱數大致不受田鼠數量影響：田鼠數在 10 到 50 之間擺動時，巢箱數六年來始終維持在很窄的範圍內。
+
+@@ gtr-010 soc C
+F: {"type":"bar","title":"Average Maize Yield on Smallholder Plots in Kisanga District, by Amount of Fertilizer Applied","x":["0","25","50","75","100"],"series":[{"name":"average maize yield","values":[1.0,2.0,2.5,2.75,2.75]}],"ymin":0,"ymax":3.5,"step":0.5,"dec":1,"ylab":"Average yield (metric tons per hectare)","xlab":"Fertilizer applied (kilograms per hectare)"}
+P: Kisanga District subsidizes 50 kilograms of fertilizer per hectare for every smallholder who grows maize, and farmers' associations have vehemently urged the district to double that allotment, predicting that harvests would double as well. Before endorsing so costly a measure, agricultural economist Ciaran Molloy assigned 500 comparable plots at random to receive one of five amounts of fertilizer and recorded the average yield at each. Molloy regards the associations' forecast as untenable. The prudent course, he argues, is to allocate any additional funds to irrigation or to sturdier seed rather than to fertilizer that the district's depleted soils evidently cannot convert into grain.
+S: Which choice best describes the pattern in the graph that bears on the proposal to raise the subsidized amount from 50 to 100 kilograms per hectare?
+A: Yield rose by about the same amount with each additional 25 kilograms of fertilizer, so plots that received 100 kilograms yielded twice as much as plots that received 50 kilograms.
+B: Yield rose with each additional 25 kilograms of fertilizer up to 50 kilograms per hectare and then fell as more fertilizer was applied.
+C: Each additional 25 kilograms of fertilizer raised yield by less than the previous 25 kilograms had, and raising the amount from 75 to 100 kilograms brought no gain at all.
+D: The largest gain in yield came from raising the amount of fertilizer from 50 to 75 kilograms per hectare, and the smallest came from the first 25 kilograms.
+L: Diminishing returns｜報酬遞減
+E: The gains shrink step by step: 1.0 ton for the first 25 kilograms (1.0 to 2.0), then 0.5 (to 2.5), then 0.25 (to 2.75), then nothing (2.75 at both 75 and 100 kilograms). Doubling the subsidy from 50 to 100 kilograms would thus add only 0.25 ton, far from a doubled harvest; C captures this. B is the tempting trap because it senses that fertilizer stops paying off beyond 50 kilograms, but the bars level off rather than fall. A describes the associations' forecast, not the data, and D reverses the order of the gains.
+Z: 增幅一段比一段小：最初 25 公斤增加 1.0 公噸（1.0 到 2.0），接著是 0.5（到 2.5）、0.25（到 2.75），最後是零（75 與 100 公斤都是 2.75）。因此把補貼量從 50 公斤加倍到 100 公斤，只會多出 0.25 公噸，離「收成加倍」差得很遠，C 抓住了這一點。B 最誘人，因為它察覺到超過 50 公斤後肥料的效益不再明顯，但長條是持平而不是下降。A 描述的是農民協會的預測而非數據；D 把增幅的大小順序說反了。
+T: 基桑加區為每一位種玉米的小農補貼每公頃 50 公斤的肥料，農民協會強烈要求區政府把配額加倍，並預測收成也會跟著加倍。農業經濟學家基倫．莫洛伊在支持這項所費不貲的措施之前，先把 500 塊條件相近的田地隨機分配到五種施肥量之一，並記錄每種施肥量的平均產量。莫洛伊認為農民協會的預測站不住腳。他主張，審慎的做法是把任何額外經費撥給灌溉或更強健的種子，而不是撥給肥料——該區貧瘠的土壤顯然無法把更多肥料轉化為穀物。
+TS: 圖中哪一種型態與「把補貼量從每公頃 50 公斤提高到 100 公斤」這項提議最相關？哪個選項描述得最好？
+TA: 每多施 25 公斤肥料，產量增加的幅度大致相同，因此施 100 公斤的田地產量是施 50 公斤的兩倍。
+TB: 在每公頃 50 公斤以內，每多施 25 公斤肥料產量都上升，之後施得越多產量反而下降。
+TC: 每多施 25 公斤肥料所增加的產量都比前 25 公斤少，而從 75 公斤提高到 100 公斤則完全沒有增產。
+TD: 產量增加最多的是把施肥量從每公頃 50 公斤提高到 75 公斤的那一段，增加最少的則是最初的 25 公斤。

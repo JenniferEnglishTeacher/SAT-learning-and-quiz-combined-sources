@@ -1,7 +1,7 @@
 /* Official Digital SAT questions (Practice Tests 1–10) regrouped by category — official-categories.html */
 (() => {
   const DATA_URL = 'data/official-by-category.json?v=20261204b';
-  const AI_URL = 'data/ai-practice-by-category.json?v=20261205s';
+  const AI_URL = 'data/ai-practice-by-category.json?v=20261205g1';
   const SRCS = { off: ['📘 Official', '官方試題'], ai: ['🤖 AI Hard Practice', 'AI 高難度練習'], all: ['All', '全部'] };
   const KEY = 'sat-official-categories-v1';
   const QUIZ_BASE = 'https://jenniferenglishteacher.github.io/digital-sat-mock-quizzes/';
@@ -37,7 +37,9 @@
       ['method', 'Scientific methodology: logic & loopholes', '研究方法：邏輯與漏洞（支持／削弱）'] ] },
     { id: 'graph', n: '⑤', en: 'Graphs & Tables', zh: '圖表理解與分析', subs: [
       ['g_complete', 'Use data to complete a statement / example', '用圖表數據完成敘述'],
-      ['g_support', 'Data that support or weaken a claim', '圖表數據支持或削弱主張'] ] },
+      ['g_support', 'Data that support or weaken a claim', '圖表數據支持或削弱主張'],
+      ['g_trend', 'Trends & implications in the data', '圖表趨勢與意涵'],
+      ['g_limit', 'What the data can and cannot show', '數據的限制與所需證據'] ] },
     { id: 'notes', n: '⑥', en: 'Student’s Notes', zh: '學生筆記（修辭綜合）', subs: [
       ['n_compare', 'Compare / contrast (similarity, difference)', '比較或對比'],
       ['n_introduce', 'Introduce / describe to an audience', '向（不）熟悉的讀者介紹'],
@@ -53,7 +55,7 @@
   const $ = s => document.querySelector(s);
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const blanks = h => h.replace(/_{3,}/g, '<span class="gb-blank">______</span>');
-  const AI_SHORT = { main_idea: 'Main idea', purpose: 'Main purpose', function: 'Function', detail: 'Detail', inference: 'Inference', cross_text: 'Cross-text', method: 'Methodology', support: 'Support a claim', weaken: 'Weaken a claim', quote_lit: 'Literary quotation', quote_source: 'Quotation / survey' };
+  const AI_SHORT = { main_idea: 'Main idea', purpose: 'Main purpose', function: 'Function', detail: 'Detail', inference: 'Inference', cross_text: 'Cross-text', method: 'Methodology', support: 'Support a claim', weaken: 'Weaken a claim', quote_lit: 'Literary quotation', quote_source: 'Quotation / survey', g_trend: 'Trends in the data', g_limit: 'Limits of the data' };
   const src = q => q.ai ? `AI Practice · ${AI_SHORT[q.sub] || q.sub} #${q.n}` : `Test ${q.test} · M${q.mod} · Q${q.n}`;
   const srcOK = (q, s) => s === 'all' || (s === 'ai' ? !!q.ai : !q.ai);
   const href = o => '#' + new URLSearchParams(Object.fromEntries(Object.entries(o).filter(([k, v]) => v && !(k === 'src' && v === 'off'))));
@@ -283,7 +285,7 @@
       ALL = d; BYID = Object.fromEntries(d.map(q => [q.id, q]));
       if (window.ocAddGloss) d.forEach(q => q.gl && Object.entries(q.gl).forEach(([w, g]) => window.ocAddGloss(w, g[0], g[1], g[2])));
       const uniq = new Set(off.map(q => [q.id].concat(q.dup).sort()[0])).size;
-      $('#oc-sub').textContent = `${off.length} official Reading & Writing questions (${uniq} unique) from Practice Tests 1–10, Module 1 & 2 — regrouped into 6 categories and ${CATS.reduce((n, c) => n + c.subs.length, 0)} question types${ai.length ? ` · plus ${ai.length} 🤖 AI hard-practice questions (Reading Comprehension & Studies)` : ''}. 點選項立即顯示對錯與中英解析；黃底字＝SAT 單字（滑過發音＋中英解釋＋字卡連結，可加入複習清單之後測驗）；每題可展開中文翻譯。`;
+      $('#oc-sub').textContent = `${off.length} official Reading & Writing questions (${uniq} unique) from Practice Tests 1–10, Module 1 & 2 — regrouped into 6 categories and ${CATS.reduce((n, c) => n + c.subs.length, 0)} question types${ai.length ? ` · plus ${ai.length} 🤖 AI hard-practice questions (Reading Comprehension, Studies & Graphs)` : ''}. 點選項立即顯示對錯與中英解析；黃底字＝SAT 單字（滑過發音＋中英解釋＋字卡連結，可加入複習清單之後測驗）；每題可展開中文翻譯。`;
       $('#oc-wrong-n').textContent = Object.keys(state.wrong).filter(id => BYID[id]).length;
       render();
     }).catch(() => { $('#oc-main').innerHTML = '<div class="gb-empty">題目載入失敗，請重新整理頁面。</div>'; });

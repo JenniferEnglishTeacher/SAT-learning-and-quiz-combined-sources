@@ -1,0 +1,182 @@
+# Graphs & Tables — what the data can and cannot show (數據的限制與所需證據): the text draws a conclusion from the figure; the question asks which additional data are most needed, which conclusion the data do NOT support, or which choice identifies the limitation.
+# Hypothetical practice scenarios; researchers, places and data are fictional. Every number in an option can be checked against the figure.
+
+@@ glm-001 soc B
+F: {"type":"table","title":"Bicycle Thefts Reported in Four Towns in 2023, by Whether the Stolen Bicycle Was Locked","cols":["Town","Thefts reported","Bicycle was locked","Bicycle was not locked"],"rows":[["Marlow","480","300","180"],["Dunby","120","90","30"],["Tessel","240","150","90"],["Orrin","60","40","20"]]}
+P: Police in four neighboring towns record, for every bicycle reported stolen, whether the owner had locked it. Citing the 2023 figures, a newspaper columnist pointed out that in each town most of the stolen bicycles had been locked, and from this he inferred that locks do little to deter thieves; buying one, he wrote, is a futile expense. Criminologist Dilnoza Yusupova regards the inference as rash. The table, she observes, describes only the bicycles that were stolen, and a count of victims cannot by itself reveal how vulnerable a locked bicycle is relative to an unlocked one. Before deeming locks superfluous, she argues, one would need to consult a further, pertinent statistic.
+S: Which additional information would be most useful in evaluating the columnist's conclusion?
+A: The number of bicycle thefts that were reported in each of the four towns in 2022
+B: The percentage of all the bicycles parked in public places in the four towns that are locked
+C: The percentage of each town's reported thefts in which the bicycle was not locked
+D: The number of locked bicycles stolen in each town after the lock had been cut
+L: Base rate: what share of ALL bicycles are locked?｜基本比率：所有腳踏車中有多少上了鎖？
+E: Locked bicycles made up most of the thefts (for example, 300 of 480 in Marlow), but that shows locks are useless only if locked bicycles are no more common among parked bicycles than among stolen ones. If, say, 95 percent of parked bicycles are locked, then locked bicycles are stolen far less often than their numbers would predict. B supplies this missing base rate. C is the tempting trap: it sounds like the needed comparison, but it merely restates the table (180 of 480, 30 of 120, and so on). A and D add detail about thefts without saying how many locked and unlocked bicycles were at risk.
+Z: 失竊車中上鎖的佔多數（例如馬洛鎮 480 輛中有 300 輛），但只有當「上鎖的車在所有停放車輛中的比例」不高於「在失竊車中的比例」時，才能說鎖沒有用。假如停放的車有 95% 都上了鎖，那麼上鎖的車被偷的機率其實遠低於按其數量所預期的。B 提供的正是這個缺少的基本比率。C 最誘人：聽起來像是所需的比較，其實只是把表中數字換個說法（480 輛中 180 輛、120 輛中 30 輛等）。A、D 只增加了失竊案的細節，卻沒有說明有多少上鎖與未上鎖的車暴露在風險中。
+T: 四個相鄰城鎮的警方對每一輛報失的腳踏車，都會記錄車主是否上了鎖。一位報紙專欄作家引用 2023 年的數據指出，每個鎮的失竊腳踏車大多數都上了鎖，並由此推論鎖幾乎嚇阻不了小偷；他寫道，買鎖是白花錢。犯罪學家迪爾諾札．尤蘇波娃認為這個推論太草率。她指出，這張表只描述了被偷的腳踏車，而光是清點受害者，並不能看出上鎖的車相對於沒上鎖的車有多容易遭竊。她主張，在斷定鎖是多餘的之前，還需要查閱另一項切題的統計數字。
+TS: 下列哪一項額外資訊，對於評估專欄作家的結論最有幫助？
+TA: 2022 年四個鎮各自報案的腳踏車失竊件數
+TB: 四個鎮所有停放在公共場所的腳踏車當中，上了鎖的佔多少百分比
+TC: 各鎮報案的失竊案當中，腳踏車沒有上鎖的佔多少百分比
+TD: 各鎮在鎖被剪斷之後遭竊的上鎖腳踏車數量
+
+@@ glm-002 sci D
+F: {"type":"bar","title":"Average Winter Gas Use of Homes Insulated in Summer 2022 Under the Warm Homes Scheme","x":["Ashgrove","Millbank","Quayside"],"series":[{"name":"winter before the work (2021–22)","values":[1600,1400,1200]},{"name":"winter after the work (2022–23)","values":[1300,1200,1000]}],"ymin":0,"ymax":1800,"step":200,"ylab":"Average gas use per home (cubic meters)","xlab":"Neighborhood (150 insulated homes in each)"}
+P: Under the Warm Homes Scheme, a city council paid to insulate the lofts and walls of 450 drafty houses in three neighborhoods during the summer of 2022. A year later the council published the graph above and proclaimed the scheme a resounding success: the insulation, it asserted, had cut the gas that a typical household burns for heating by roughly a sixth. Energy analyst Lucian Petrescu does not doubt that insulation can mitigate the loss of heat, and he has no quarrel with the meter readings, which were collected rigorously. He nevertheless deems the council's inference questionable, because the graph is deficient in one crucial respect.
+S: Which choice best identifies a limitation of using the data in the graph to support the council's conclusion?
+A: The graph reports gas use after the work for only one of the three neighborhoods, so a decrease cannot be confirmed for the other two.
+B: The graph reports average rather than total gas use, so it cannot show whether the insulated homes used less gas after the work than before it.
+C: The graph shows that the neighborhoods used different amounts of gas before the work, so the decreases in the three neighborhoods cannot all be genuine.
+D: The graph includes no homes that were left uninsulated, so it cannot show how gas use would have changed between the two winters without the work.
+L: No comparison group｜沒有對照組
+E: The bars show that gas use fell in all three neighborhoods (1,600 to 1,300, 1,400 to 1,200, 1,200 to 1,000), but every home in the graph was insulated. If the second winter was milder, or if gas prices rose and everyone turned the heating down, use would have fallen without insulation; only uninsulated homes measured over the same two winters could rule that out, as D says. B is the tempting trap: averages are perfectly able to show a decrease, and with 150 homes in each group in both winters they are the fair comparison. A misreads the graph, which shows both winters for all three neighborhoods, and C treats unequal starting levels as if they cast doubt on each neighborhood's own before-and-after change.
+Z: 長條顯示三個社區的用氣量都下降了（1,600 降到 1,300、1,400 降到 1,200、1,200 降到 1,000），但圖中每一戶都做了隔熱。如果第二個冬天比較暖，或瓦斯漲價使大家都調低暖氣，就算沒有隔熱，用氣量也會下降；只有在同樣兩個冬天測量未隔熱的住家，才能排除這種可能，這正是 D 所說的。B 最誘人：平均值完全可以顯示下降，而且兩個冬天每組都是 150 戶，平均值正是公平的比較方式。A 讀錯了圖——三個社區兩個冬天的數據都有；C 把「起點不同」當成質疑各社區自身前後變化的理由。
+T: 在「暖家計畫」之下，某市議會在 2022 年夏天出資，為三個社區 450 棟漏風的房屋做了閣樓與牆壁的隔熱。一年後，市議會公布了上面這張圖，並宣稱該計畫大獲成功：它斷言，隔熱工程使一般家庭用於取暖的瓦斯減少了大約六分之一。能源分析師盧西安．佩特雷斯庫並不懷疑隔熱能減少熱量散失，對於瓦斯表的讀數也沒有異議，這些讀數是嚴謹蒐集而來的。儘管如此，他仍認為市議會的推論值得商榷，因為這張圖在一個關鍵方面有所不足。
+TS: 以圖中數據來支持市議會的結論有何限制？哪個選項指出得最好？
+TA: 圖中只有三個社區之一有施工後的用氣量，因此無法確認另外兩個社區是否下降。
+TB: 圖中呈現的是平均用氣量而非總用氣量，因此無法顯示隔熱後的住家用氣是否比施工前少。
+TC: 圖中顯示各社區在施工前的用氣量不同，因此三個社區的降幅不可能全都是真的。
+TD: 圖中沒有任何未做隔熱的住家，因此無法顯示若沒有這項工程，兩個冬天之間的用氣量會如何變化。
+
+@@ glm-003 soc A
+F: {"type":"table","title":"Visitors to Four Destinations in the Lakeland Region Before and After a 2023 Advertising Grant","cols":["Destination","Visitors in 2022","Visitors in 2023","Change from 2022 to 2023"],"rows":[["Aldwick","400","600","+50%"],["Brent Harbor","20,000","22,000","+10%"],["Carrow","5,000","5,500","+10%"],["Dunlow","1,000","1,300","+30%"]]}
+P: Early in 2023 the Lakeland tourism board gave each of four destinations an identical grant to spend on advertising, and at the end of the year it tallied the visitors that each had received. One board member, struck by the figures for the tiny village of Aldwick, declared that the grant had evidently been most lucrative there: nowhere else, she said, had the same sum of money attracted so many new visitors. Economist Malika Benhaddou, whom the board had hired to scrutinize the results, called this reading of the table superficial. The board member's enthusiasm, Benhaddou noted, was warranted by one column of the table but refuted by the two columns beside it.
+S: Which choice best explains why the data in the table do not support the board member's conclusion?
+A: Aldwick received 200 more visitors in 2023 than in 2022, a smaller gain in visitors than any of the other three destinations recorded.
+B: The table reports each destination's visitors only for 2023, so there is no earlier count against which the effect of the grant can be gauged.
+C: The percentage changes are calculated from very different starting counts, so none of them accurately reflects how a destination's visitor numbers changed.
+D: Aldwick's increase of 50 percent was matched by Dunlow, which began with more visitors and therefore attracted more new visitors with the same grant.
+L: Percentage change vs. absolute change｜百分比變化≠絕對數量變化
+E: The board member's claim is about the number of new visitors per grant, and each grant was the same size. Aldwick's 50 percent rise amounts to only 200 additional visitors (400 to 600), whereas Dunlow gained 300, Carrow 500 and Brent Harbor 2,000; A states this. C is the tempting trap because it notices the right issue, the unequal starting counts, but draws the wrong moral: each percentage is an accurate description of that destination's own change; it simply does not measure how many visitors were added. B is false (the 2022 counts are given), and D misreads the table, since Dunlow's rise was 30 percent.
+Z: 這位委員的主張談的是「同樣一筆補助帶來多少新遊客」，而各地的補助金額相同。奧德威克增加 50%，其實只多了 200 人（400 到 600）；鄧洛多了 300 人、卡羅多了 500 人、布倫特港多了 2,000 人，A 說的就是這一點。C 最誘人，因為它注意到了正確的問題（起始人數差很多），卻得出錯誤的教訓：每個百分比都準確描述了該地自身的變化，只是它衡量的不是增加了多少人。B 與表不符（表中有 2022 年的人數）；D 讀錯了表，鄧洛的增幅是 30%。
+T: 2023 年初，湖區觀光委員會給四個景點各一筆金額相同的廣告補助，年底再統計各地接待的遊客人數。一位委員對小村莊奧德威克的數字印象深刻，宣稱這筆補助顯然在那裡效益最高：她說，沒有別的地方用同樣的錢吸引到這麼多新遊客。委員會聘來仔細檢視成果的經濟學家瑪莉卡．本哈杜認為，這樣解讀表格太過表面。本哈杜指出，這位委員的熱情固然有表中某一欄數字作為依據，卻被旁邊的兩欄數字推翻了。
+TS: 哪個選項最能說明表中數據為何不支持這位委員的結論？
+TA: 奧德威克 2023 年的遊客比 2022 年多 200 人，增加的人數比其他三個景點都少。
+TB: 表中只列出各景點 2023 年的遊客人數，因此沒有更早的數字可用來衡量補助的效果。
+TC: 各個百分比變化是根據差異很大的起始人數算出來的，因此沒有一個能準確反映景點遊客人數的變化。
+TD: 鄧洛的增幅同樣是 50%，而它原本的遊客較多，因此用同樣的補助吸引到更多新遊客。
+
+@@ glm-004 sci C
+F: {"type":"bar","title":"Coral Fragments Still Alive One Year After Planting at Two Nurseries, 2021–2023","x":["2021","2022","2023"],"series":[{"name":"frame nursery","values":[80,80,85]},{"name":"rope nursery","values":[60,65,60]}],"ymin":0,"ymax":100,"step":10,"ylab":"Fragments alive after one year (%)","xlab":"Year in which the fragments were planted"}
+P: To replenish a damaged reef, a conservation group raises coral fragments in two underwater nurseries, each of which plants about 2,000 fragments a year. In one nursery the fragments are cemented to rigid steel frames; in the other they dangle from ropes. The frame nursery is stocked chiefly with boulder corals, which are hardy and slow-growing, whereas the rope nursery is stocked chiefly with branching corals, which are fragile and susceptible to disease. Pointing to the survival figures, the group's manager proposes to abandon ropes altogether, asserting that frames are the superior method. Marine biologist Nikolai Vasenko deems the proposal hasty and has asked to see one further set of figures first.
+S: Which additional information would be most useful in evaluating the manager's assertion?
+A: The total number of coral fragments that were planted at each nursery in each of the three years
+B: The percentage of the fragments planted at each nursery that were still alive after two years rather than one
+C: The one-year survival rates at each nursery for boulder corals and for branching corals separately
+D: The percentage of the fragments planted at each nursery in each year that died within one year
+L: Confounded comparison: the groups differ in more than the method｜混淆：兩組的差別不只在方法
+E: The frame nursery's fragments survived better in every year (80–85 percent versus 60–65 percent), but the two nurseries also hold different kinds of coral, and the text says that boulder corals are hardy and branching corals fragile. The gap could therefore reflect the species rather than the method. Comparing like with like, each kind of coral at each nursery, would separate the two explanations, so C is most useful. D is the tempting trap: it sounds like new evidence but is just 100 percent minus the survival rates already graphed. A is already known from the text (about 2,000 a year at each), and B lengthens the follow-up without untangling species from method.
+Z: 框架苗圃的珊瑚斷枝每一年的存活率都較高（80–85% 對 60–65%），但兩個苗圃養的珊瑚種類也不同，而文中說團塊珊瑚強韌、分枝珊瑚脆弱。因此差距反映的可能是物種，而不是方法。把同類相比——每一種珊瑚在兩個苗圃各自的存活率——才能把兩種解釋分開，所以 C 最有用。D 最誘人：聽起來像新證據，其實只是用 100% 減去圖中已有的存活率。A 已經可從文中得知（每個苗圃每年約 2,000 枝）；B 只是拉長追蹤時間，仍無法把物種與方法的影響分開。
+T: 為了讓受損的珊瑚礁恢復生機，一個保育團體在兩個水下苗圃培育珊瑚斷枝，每個苗圃每年種植約 2,000 枝。其中一個苗圃把斷枝用水泥固定在堅硬的鋼架上；另一個則讓斷枝懸掛在繩索上。框架苗圃主要培育團塊珊瑚，這類珊瑚強韌而生長緩慢；繩索苗圃主要培育分枝珊瑚，這類珊瑚脆弱且容易染病。該團體的經理指著存活率數字，提議完全放棄繩索，並斷言框架是較優越的方法。海洋生物學家尼古拉．瓦先科認為這項提議過於倉促，並要求先看另一組數據。
+TS: 下列哪一項額外資訊，對於評估經理的主張最有幫助？
+TA: 三年中每一年各苗圃種植的珊瑚斷枝總數
+TB: 各苗圃種植的斷枝在兩年後（而非一年後）仍然存活的百分比
+TC: 各苗圃的團塊珊瑚與分枝珊瑚各自的一年存活率
+TD: 各苗圃每年種植的斷枝在一年內死亡的百分比
+
+@@ glm-005 soc A
+F: {"type":"line","title":"Noise Complaints Received Each Month by Harrowgate District Council, January–June 2024","x":["Jan","Feb","Mar","Apr","May","Jun"],"series":[{"name":"complaints received during the month","values":[20,20,60,70,80,80]}],"ymin":0,"ymax":100,"step":20,"ylab":"Number of noise complaints","xlab":"Month of 2024"}
+P: Until this year, residents of Harrowgate who wished to complain about noise had to fill in a cumbersome paper form and mail it to the district council. On the first of March the council replaced the form with a telephone hotline and a phone application that lodges a complaint in under a minute. In July a residents' association published the graph above. Contending that the district had become four times as noisy since winter, the association blamed the incessant din on three bars that opened in March and demanded stringent limits on their hours. Urban sociologist Santiago Urrutia, who was asked to mediate, considers the grievance sincere but deems the evidence for it tenuous.
+S: Which choice best identifies a limitation of using the data in the graph to support the association's contention?
+A: Complaining became far easier in March, so the rise in complaints may reflect a greater readiness to report noise rather than a greater amount of noise.
+B: The graph shows complaints for only one month before the hotline was introduced, so it provides no earlier level with which later months can be compared.
+C: The graph shows a running total of the complaints received since January, so the number received in any single month may not have risen at all.
+D: The number of complaints was the same in May as in June, so the graph indicates that the district had grown quieter by the start of summer.
+L: The measuring stick changed｜量尺本身改變了
+E: Complaints jumped from 20 a month in January and February to 60 in March and 80 by May, but March is also when lodging a complaint went from a mailed form to a one-minute call. A count of complaints measures willingness and ability to report as well as noise, so the jump cannot be credited to louder streets alone; A names this limitation. B is the tempting trap because a missing baseline would indeed be a flaw, but the graph shows two months, January and February, before the change. C contradicts the title and axis, which give complaints received each month, and D mistakes a level number of complaints for a decrease.
+Z: 投訴件數從 1、2 月的每月 20 件，跳到 3 月的 60 件，到 5 月達 80 件；但 3 月也正是投訴方式從郵寄表格變成一分鐘電話的時候。投訴件數衡量的不只是噪音，也包括人們願不願意、方不方便投訴，因此不能把這次躍升完全歸因於街道變吵，A 指出的正是這項限制。B 最誘人，因為缺少基準確實會是缺陷，但圖中在改變之前有 1 月和 2 月兩個月的數據。C 與標題和座標軸矛盾——圖中是「每月收到的件數」；D 把件數持平誤當成下降。
+T: 在今年以前，哈洛蓋特的居民若想投訴噪音，必須填寫一份繁瑣的紙本表格並郵寄給區議會。3 月 1 日，區議會用一條電話專線和一款手機應用程式取代了表格，不到一分鐘就能提出投訴。7 月，一個居民協會公布了上面這張圖。協會主張本區比冬天時吵了四倍，把不絕於耳的喧鬧歸咎於 3 月開張的三家酒吧，並要求嚴格限制它們的營業時間。受邀居中調解的都市社會學家聖地牙哥．烏魯蒂亞認為，居民的不滿是真誠的，但支持這項主張的證據很薄弱。
+TS: 以圖中數據來支持協會的主張有何限制？哪個選項指出得最好？
+TA: 3 月起投訴變得容易得多，因此投訴增加可能反映的是人們更願意通報噪音，而不是噪音變多。
+TB: 圖中只有專線啟用前一個月的投訴數據，因此沒有較早的水準可與之後的月份比較。
+TC: 圖中顯示的是 1 月以來累計的投訴總數，因此任何單一月份收到的件數可能根本沒有增加。
+TD: 5 月與 6 月的投訴件數相同，因此圖中顯示本區到夏初已經變得比較安靜。
+
+@@ glm-006 soc C
+F: {"type":"bar","title":"Survey Respondents Who Report Writing a Letter by Hand at Least Once a Month, by Age Group","x":["18–29","30–44","45–59","60–74","75+"],"series":[{"name":"respondents in the age group who report doing so","values":[10,20,30,40,60]}],"ymin":0,"ymax":70,"step":10,"ylab":"Respondents in the age group (%)","xlab":"Age group (years)"}
+P: Is the handwritten letter obsolete? To find out who still writes one, sociologist Yaretzi Coyotl telephoned 2,000 adults in one postal region and asked whether they write a letter by hand at least once a month. She reports the answers as percentages of each age group, and she is candid about a quirk of her sample: because young adults seldom answer calls from unfamiliar numbers, the five age groups are far from equal in size, and her report does not disclose how many respondents each group contains. Coyotl therefore urges readers to interpret the graph prudently and to refrain from sweeping pronouncements about the dwindling ranks of letter writers.
+S: Which statement about the survey respondents is NOT supported by the data in the graph?
+A: Respondents aged 75 and over were six times as likely as respondents aged 18 to 29 to report writing a letter by hand at least once a month.
+B: In each of the four age groups under 75, fewer than half of the respondents reported writing a letter by hand at least once a month.
+C: Among the respondents who reported writing a letter by hand at least once a month, those aged 75 and over outnumbered those in any other age group.
+D: The percentage of respondents who reported writing a letter by hand at least once a month was higher in each age group than in the group just younger.
+L: Percentages of groups of unknown size｜各組人數不明時的百分比
+E: The graph gives the percentage of each age group, not the number of people. A (60 percent versus 10 percent), B (10, 20, 30 and 40 percent) and D (each bar taller than the one before) can all be read directly from the bars. C, however, is a claim about head counts: 60 percent of a small group can be fewer people than 30 percent of a large one, and the text says the groups are unequal and their sizes undisclosed. C is also the tempting choice precisely because the 75+ bar is the tallest; the tallest bar shows the highest rate, not the most letter writers.
+Z: 這張圖給的是各年齡組的「百分比」，不是人數。A（60% 對 10%）、B（10%、20%、30%、40%）、D（每根長條都比前一根高）都可以直接從長條讀出。但 C 講的是人數：小組的 60% 可能比大組的 30% 人數還少，而文中說明各組人數不等，且沒有公布各組人數。C 之所以誘人，正因為 75 歲以上那根長條最高；但最高的長條代表比率最高，不代表寫信的人最多。
+T: 手寫信已經過時了嗎？為了了解誰還在寫信，社會學家亞瑞茲．科約特爾打電話訪問了某郵遞區的 2,000 名成年人，問他們是否每月至少親手寫一封信。她以各年齡組的百分比來呈現答案，並坦承樣本有個特點：由於年輕人很少接聽陌生號碼的來電，五個年齡組的人數相差甚遠，而她的報告並未公布各組有多少受訪者。因此科約特爾呼籲讀者審慎解讀這張圖，不要對寫信人口日漸凋零一事妄下籠統的斷語。
+TS: 關於受訪者的下列敘述，哪一項「無法」由圖中數據得到支持？
+TA: 75 歲以上的受訪者表示每月至少親手寫一封信的可能性，是 18 至 29 歲受訪者的六倍。
+TB: 在 75 歲以下的四個年齡組中，每一組表示每月至少親手寫一封信的受訪者都不到一半。
+TC: 在表示每月至少親手寫一封信的受訪者當中，75 歲以上的人數比其他任何年齡組都多。
+TD: 每個年齡組中表示每月至少親手寫一封信的受訪者百分比，都高於比它年輕一級的那一組。
+
+@@ glm-007 sci A
+F: {"type":"table","title":"Average Apple Yield per Tree in Pellow Orchard in 2022 and 2023, by Group of Trees","cols":["Group of trees","Pruning method used in winter 2022–23","Average yield in 2022 (kg per tree)","Average yield in 2023 (kg per tree)"],"rows":[["The 20 trees with the lowest yields in 2022","new method","30","45"],["The 20 trees with the highest yields in 2022","usual method","90","75"],["The other 360 trees","usual method","60","60"]]}
+P: A tree's harvest fluctuates from year to year for reasons that have nothing to do with its care: a late frost, a poor spring for bees or sheer chance can make a vigorous tree look feeble for a season. After the 2022 harvest, the manager of Pellow Orchard singled out the 20 trees that had borne the least fruit and pruned them by an unconventional method touted in a trade magazine; every other tree was pruned as usual. When those 20 trees bore half as much fruit again in 2023, he declared the method's efficacy proven and resolved to use it throughout the orchard. Horticulturist Zainab Al-Farouq finds his reasoning dubious and has urged him to defer the decision.
+S: Which additional information would be most useful in evaluating the manager's conclusion?
+A: The 2023 yields of equally low-yielding trees in a similar orchard that were pruned by the usual method
+B: The 2023 yields of the trees in Pellow Orchard that bore the most fruit in 2022 and that were pruned by the usual method
+C: The total weight of the apples that were harvested from all 400 trees in Pellow Orchard in 2023
+D: The number of hours that workers needed to prune each tree by the new method and by the usual method
+L: Regression toward the mean｜均值回歸
+E: Trees chosen because they did unusually badly in one year tend to do better the next year whatever is done to them, just as the table's 20 best trees fell from 90 to 75 kilograms under the usual method. The rise from 30 to 45 kilograms therefore proves little unless equally poor trees pruned the usual way failed to recover as much, which is the comparison A provides. B is the tempting trap: it offers a group pruned by the usual method, but those trees started from the opposite extreme and are already in the table. C can be computed from the table and blends all groups together, and D concerns labor, not yield.
+Z: 因為某一年表現特別差而被挑出來的樹，不論怎麼處理，隔年通常都會變好——就像表中 2022 年產量最高的 20 棵樹，用平常的方法修剪，產量卻從 90 公斤降到 75 公斤。因此從 30 公斤升到 45 公斤說明不了什麼，除非同樣低產、但照平常方法修剪的樹沒有回升這麼多，而 A 提供的正是這項比較。B 最誘人：它提供了一組用平常方法修剪的樹，但那些樹的起點是另一個極端，而且數據已經在表中。C 可以從表中算出，而且把各組混在一起；D 談的是人力，不是產量。
+T: 一棵樹的收成每年都會起伏，原因往往與照顧方式無關：一場晚霜、蜜蜂不活躍的春天，或純粹的運氣，都可能讓一棵健壯的樹在某一季顯得衰弱。2022 年收成之後，佩洛果園的經理挑出結果最少的 20 棵樹，用一本業界雜誌大力推薦的非傳統方法修剪；其他的樹則照平常的方式修剪。當這 20 棵樹在 2023 年的產量增加了一半時，他宣布這種方法的功效已獲證實，並決定在整座果園採用。園藝學家扎伊娜布．法魯克認為他的推理可疑，並力勸他暫緩決定。
+TS: 下列哪一項額外資訊，對於評估經理的結論最有幫助？
+TA: 在條件相近的另一座果園裡，產量同樣低、但用平常方法修剪的樹，在 2023 年的產量
+TB: 佩洛果園中 2022 年結果最多、並用平常方法修剪的樹，在 2023 年的產量
+TC: 2023 年從佩洛果園全部 400 棵樹採收的蘋果總重量
+TD: 工人用新方法和平常方法修剪每棵樹各需要多少小時
+
+@@ glm-008 soc B
+F: {"type":"table","title":"Employment in Tarrow County by Sector, 2000 and 2020","cols":["Sector","Share of all employed residents in 2000","Share of all employed residents in 2020"],"rows":[["Farming","30%","20%"],["Manufacturing","25%","25%"],["Retail and hospitality","20%","25%"],["Other services","25%","30%"]],"note":"Total number of employed residents: 20,000 in 2000; 40,000 in 2020."}
+P: An editorial in the Tarrow Courier recently lamented the demise of agriculture in the county, insisting that farm work has been in relentless decline for a generation. Economic historian Casimir Wojnar, who compiled the table from census returns, concedes that the editorial's nostalgia is understandable, since farming is no longer the predominant occupation it once was. He contends, however, that readers who glance only at the percentages are apt to draw a fallacious conclusion. A sector's share of employment, Wojnar notes, can diminish even while the sector hires more people, provided that the workforce as a whole expands briskly enough; the note beneath the table is therefore indispensable to interpreting it.
+S: Which conclusion is NOT supported by the data in the table?
+A: Twice as many county residents were employed in manufacturing in 2020 as in 2000.
+B: Fewer county residents were employed in farming in 2020 than had been employed in farming in 2000.
+C: Farming's share of county employment fell by 10 percentage points between 2000 and 2020.
+D: In 2020, more county residents were employed in retail and hospitality than in farming.
+L: Share of the total vs. number of people｜占比≠人數
+E: Shares must be multiplied by the totals in the note. Farming employed 30 percent of 20,000, or 6,000 residents, in 2000 and 20 percent of 40,000, or 8,000, in 2020: its share fell, but the number of farm workers rose, so B is not supported. B is tempting because the farming row is the only one in which the percentage drops. A holds (25 percent of 20,000 is 5,000; 25 percent of 40,000 is 10,000), C is read directly from the row (30 percent to 20 percent), and D holds because 25 percent of the 2020 workforce exceeds 20 percent of it (10,000 versus 8,000).
+Z: 占比必須乘上附註中的總人數。2000 年務農者是 20,000 的 30%，即 6,000 人；2020 年是 40,000 的 20%，即 8,000 人：占比下降了，務農人數卻增加，所以 B 得不到支持。B 之所以誘人，是因為農業是唯一百分比下降的一列。A 成立（20,000 的 25% 是 5,000；40,000 的 25% 是 10,000）；C 可直接從該列讀出（30% 降到 20%）；D 成立，因為 2020 年就業人口的 25% 多於 20%（10,000 對 8,000）。
+T: 《塔羅信使報》最近的一篇社論哀嘆該郡農業的消亡，堅稱農業工作一個世代以來不斷衰退。根據人口普查資料編製這張表的經濟史學家卡西米爾．沃伊納承認，社論的懷舊之情可以理解，因為務農已不再像從前那樣是最主要的職業。不過他主張，只瞄一眼百分比的讀者很容易得出謬誤的結論。沃伊納指出，只要整體就業人口擴張得夠快，一個部門的就業占比即使下降，它雇用的人數仍可能增加；因此，表格下方的附註對於解讀這張表不可或缺。
+TS: 下列哪一項結論「無法」由表中數據得到支持？
+TA: 2020 年該郡受雇於製造業的居民人數是 2000 年的兩倍。
+TB: 2020 年該郡受雇於農業的居民人數比 2000 年少。
+TC: 2000 至 2020 年間，農業占該郡就業的比例下降了 10 個百分點。
+TD: 2020 年，該郡受雇於零售與餐旅業的居民比受雇於農業的多。
+
+@@ glm-009 sci C
+F: {"type":"line","title":"Average Monthly Concentration of Fine Particles at the Kessel Road Air Monitor, January–June 2024","x":["Jan","Feb","Mar","Apr","May","Jun"],"series":[{"name":"fine particles (PM2.5)","values":[40,35,30,25,20,20]}],"ymin":0,"ymax":50,"step":10,"ylab":"Concentration (micrograms per cubic meter)","xlab":"Month of 2024"}
+P: On the first of January 2024, the transit agency of a city that lies in a deep mountain valley retired every diesel bus at its Kessel Road depot and deployed electric buses in their place. Six months later the agency issued a jubilant press release: fine-particle pollution at the air monitor beside the depot had been halved, it announced, and the new buses deserved the credit. Atmospheric chemist Eitan Sharabi does not dispute that diesel exhaust is noxious or that the monitor is accurate. He points out, however, that in valley cities stagnant winter air traps smoke near the ground and that particle levels ordinarily subside as the weather warms, so he regards the agency's verdict as premature.
+S: Which additional information would be most useful in evaluating the agency's claim?
+A: The average concentration of fine particles at the monitor for each week, rather than each month, from January to June 2024
+B: The number of passengers who rode the electric buses from the depot in each month from January to June 2024
+C: The average monthly concentrations of fine particles at the monitor from January to June of earlier years
+D: The average monthly concentrations of a different pollutant, ozone, at the monitor from January to June 2024
+L: Seasonal trend vs. effect of the change｜季節性變化，還是措施的效果？
+E: The line falls from 40 to 20 micrograms per cubic meter between January and June, but the text says that particle levels in such a city fall every spring anyway. To know how much of the drop the buses caused, one must see the same six months in earlier years: if the concentration also fell from about 40 to about 20 when diesel buses were running, the buses explain little. C provides that seasonal baseline. A is the tempting trap because finer detail sounds more rigorous, yet weekly values for the same period would trace the same decline without separating season from buses. B and D measure other things altogether.
+Z: 從 1 月到 6 月，折線由每立方公尺 40 微克降到 20 微克，但文中說，這類城市的懸浮微粒濃度本來每年春天都會下降。要知道降幅有多少是公車造成的，必須看往年同樣這六個月的數據：如果柴油公車還在行駛時，濃度同樣從大約 40 降到大約 20，那麼電動公車能解釋的就很少。C 提供的正是這條季節性基準線。A 最誘人，因為更細的數據聽起來更嚴謹，但同一期間的每週數值只會描出同樣的下降，無法把季節和公車的影響分開。B、D 量的根本是別的東西。
+T: 2024 年 1 月 1 日，一座位於深邃山谷中的城市，其運輸局把凱索路車廠的柴油公車全數汰除，改派電動公車上路。六個月後，運輸局發布了一份歡欣鼓舞的新聞稿：它宣布，車廠旁空氣監測站測得的懸浮微粒污染已經減半，而這要歸功於新公車。大氣化學家艾坦．沙拉比並不否認柴油廢氣有害，也不質疑監測站的準確性。不過他指出，在山谷城市，冬季停滯的空氣會把煙塵困在近地面，而微粒濃度通常會隨著天氣回暖而下降，因此他認為運輸局的論斷下得太早。
+TS: 下列哪一項額外資訊，對於評估運輸局的說法最有幫助？
+TA: 2024 年 1 月至 6 月該監測站每週（而非每月）的懸浮微粒平均濃度
+TB: 2024 年 1 月至 6 月每個月搭乘該車廠電動公車的乘客人數
+TC: 往年 1 月至 6 月該監測站每月的懸浮微粒平均濃度
+TD: 2024 年 1 月至 6 月該監測站另一種污染物（臭氧）的每月平均濃度
+
+@@ glm-010 hum D
+F: {"type":"table","title":"Roman Coins Recovered at Four Excavated Sites in the Vale of Ebor","cols":["Site","Area excavated (square meters)","Roman coins recovered"],"rows":[["Castle Field","1,200","240"],["Mill Lane","150","60"],["Abbey Garth","600","90"],["Sedge Rise","300","30"]]}
+P: Coins dropped and never retrieved are among the most abundant relics of Roman commerce, and archaeologists often treat a profusion of them as a sign that a place once bustled with trade. In a pamphlet for visitors, a local antiquarian society asserts that Castle Field must have been the busiest marketplace in the Vale of Ebor, since excavators there have recovered far more Roman coins than at any other site in the district. Archaeologist Folasade Adegoke, who directed two of the four excavations, considers the pamphlet's claim plausible but its reasoning flawed. The society, she remarks, has overlooked a disparity among the excavations that the table makes conspicuous.
+S: Which choice best explains why the data in the table do not, by themselves, justify the society's claim?
+A: Castle Field yielded fewer coins than the other three sites combined, so most of the Roman coins found in the district came from elsewhere.
+B: The table does not report how much ground was excavated at each of the four sites, so their coin counts cannot be meaningfully compared with one another.
+C: Mill Lane, the smallest excavation, yielded twice as many coins as Sedge Rise, an excavation twice its size.
+D: Far more ground was excavated at Castle Field than elsewhere, and Mill Lane yielded twice as many coins per square meter as Castle Field did.
+L: Counts depend on effort: coins per square meter｜數量取決於發掘面積：每平方公尺的錢幣數
+E: Castle Field's 240 coins came from 1,200 square meters, or 0.2 coin per square meter; Mill Lane's 60 coins came from only 150 square meters, or 0.4 per square meter. Because the bigger total may simply reflect the bigger dig, the raw count cannot show that Castle Field was the busiest site; D states this. C is the tempting trap: its numbers are accurate and it hints at the same idea, but it compares two sites that the society never mentioned and says nothing about Castle Field. A is false (240 exceeds 60 + 90 + 30 = 180), and B is false because the area excavated is the table's second column.
+Z: 城堡田的 240 枚錢幣出自 1,200 平方公尺，相當於每平方公尺 0.2 枚；磨坊巷的 60 枚只出自 150 平方公尺，相當於每平方公尺 0.4 枚。總數較多可能只是因為挖得比較大，所以單看數量無法證明城堡田是最繁忙的地點，D 說的正是這一點。C 最誘人：數字正確，也暗示了同樣的想法，但它比較的是協會根本沒提到的兩個地點，完全沒有談到城堡田。A 錯誤（240 大於 60 + 90 + 30 = 180）；B 也錯誤，因為發掘面積就是表中的第二欄。
+T: 掉落後再也沒有被撿回的錢幣，是羅馬商業活動留下的最豐富的遺物之一，考古學家常把大量出土的錢幣視為某地曾經貿易繁忙的跡象。在一本給遊客的小冊子裡，當地的古物學會斷言，城堡田必定是埃博谷最繁忙的市集，因為考古人員在那裡找到的羅馬錢幣遠多於該地區任何其他遺址。主持過四處發掘中兩處的考古學家芙拉莎德．阿德戈克認為，小冊子的說法有其可能，但推理有瑕疵。她指出，學會忽略了各處發掘之間的一項懸殊差異，而這張表把它顯示得很清楚。
+TS: 哪個選項最能說明，為什麼單憑表中數據並不足以證明學會的說法？
+TA: 城堡田出土的錢幣比其他三處遺址加起來還少，因此該地區發現的羅馬錢幣大多來自別處。
+TB: 表中沒有列出四處遺址各自發掘了多大的面積，因此它們的錢幣數量無法彼此做有意義的比較。
+TC: 發掘面積最小的磨坊巷，出土的錢幣是面積為其兩倍的莎草坡的兩倍。
+TD: 城堡田的發掘面積遠大於其他遺址，而磨坊巷每平方公尺出土的錢幣是城堡田的兩倍。
