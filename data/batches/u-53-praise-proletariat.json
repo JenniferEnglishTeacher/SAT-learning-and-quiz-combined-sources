@@ -4,7 +4,7 @@
   "part_label": "未歸類 Unclassified",
   "name": "Unclassified 53 (praise–proletariat)",
   "subtitle": "Alphabetical batch",
-  "count": 50,
+  "count": 49,
   "words": [
     {
       "word": "praise",
@@ -268,25 +268,6 @@
         {
           "en": "The team faced a serious ______ with only one player left uninjured.",
           "zh": "這支隊伍面臨嚴重的困境,只剩下一名球員未受傷。"
-        }
-      ],
-      "category": null
-    },
-    {
-      "word": "presbycisis",
-      "pos": "n.",
-      "pos_key": "n.",
-      "defn_en": "a variant spelling of presbycusis, age-related hearing loss:",
-      "defn_zh": "老年性聽力損失(異體拼法)",
-      "root_note": "presbys (old) + akousis (hearing), from Greek",
-      "sentences": [
-        {
-          "en": "Her grandfather's gradual ______ made phone calls increasingly difficult.",
-          "zh": "她祖父逐漸加重的老年性聽力損失讓講電話變得越來越困難。"
-        },
-        {
-          "en": "Doctors fitted him with hearing aids to manage his ______ .",
-          "zh": "醫生為他配戴了助聽器,以應對他的老年性聽力損失。"
         }
       ],
       "category": null

@@ -103,11 +103,11 @@
       }
     },
     {
-      "word": "reoccurance",
+      "word": "reoccurrence",
       "pos": "n.",
       "pos_key": "n.",
-      "defn_en": "a variant spelling of reoccurrence, the act of happening again:",
-      "defn_zh": "再次發生(異體拼法)",
+      "defn_en": "the act of happening again:",
+      "defn_zh": "再次發生",
       "root_note": "re- (again) + occur, from Latin occurrere (to run to meet)",
       "sentences": [
         {
@@ -703,12 +703,12 @@
       }
     },
     {
-      "word": "reseme^",
+      "word": "resume",
       "pos": "v.",
       "pos_key": "v.",
-      "defn_en": "a rare or nonstandard term meaning to resume or begin again:",
-      "defn_zh": "重新開始(異體字)",
-      "root_note": "re- (again) + sumere (to take up), from Latin, altered form",
+      "defn_en": "to begin again after a pause:",
+      "defn_zh": "重新開始;繼續",
+      "root_note": "re- (again) + sumere (to take up), from Latin",
       "sentences": [
         {
           "en": "The committee agreed to ______ discussions after the winter break.",

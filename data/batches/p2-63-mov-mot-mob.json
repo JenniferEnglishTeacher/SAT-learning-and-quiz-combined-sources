@@ -4,7 +4,7 @@
   "part_label": "Part 2 字根篇 (Roots)",
   "name": "mov；mot；mob",
   "subtitle": "動",
-  "count": 12,
+  "count": 11,
   "words": [
     {
       "word": "remote",
@@ -141,30 +141,6 @@
         {
           "en": "He was ______ in his decision, no matter the pressure.",
           "zh": "無論壓力多大,他在這項決定上始終不動搖。"
-        }
-      ],
-      "category": {
-        "part": 2,
-        "num": "63",
-        "spelling": "mov；mot；mob",
-        "meaning": "動"
-      }
-    },
-    {
-      "word": "leitmoff",
-      "pos": "n.",
-      "pos_key": "n.",
-      "defn_en": "a variant spelling of leitmotif, a recurring musical or thematic theme:",
-      "defn_zh": "主導動機(leitmotif異體拼法)",
-      "root_note": "leiten (to lead) + Motiv (motif), from German",
-      "sentences": [
-        {
-          "en": "The composer wove a haunting ______ throughout the entire opera.",
-          "zh": "這位作曲家在整齣歌劇中編織了一個縈繞不去的主導動機。"
-        },
-        {
-          "en": "Critics noted how the film's ______ echoed the hero's inner conflict.",
-          "zh": "評論家注意到這部電影的主導動機呼應了主角內心的衝突。"
         }
       ],
       "category": {

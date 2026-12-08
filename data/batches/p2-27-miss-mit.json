@@ -391,12 +391,12 @@
       }
     },
     {
-      "word": "missle",
+      "word": "missile",
       "pos": "n.",
       "pos_key": "n.",
-      "defn_en": "a common misspelling of missile, a weapon or object propelled toward a target:",
-      "defn_zh": "飛彈;拋擲物(missile的誤拼)",
-      "root_note": "mittere (to send), from Latin, variant spelling",
+      "defn_en": "a weapon or object propelled toward a target:",
+      "defn_zh": "飛彈;拋擲物",
+      "root_note": "mittere (to send), from Latin",
       "sentences": [
         {
           "en": "The military tested a new long-range ______ in the desert.",

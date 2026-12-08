@@ -4,7 +4,7 @@
   "part_label": "未歸類 Unclassified",
   "name": "Unclassified 38 (limber–luddite)",
   "subtitle": "Alphabetical batch",
-  "count": 50,
+  "count": 49,
   "words": [
     {
       "word": "limber",
@@ -900,30 +900,11 @@
       "category": null
     },
     {
-      "word": "lucubucration",
-      "pos": "n.",
-      "pos_key": "n.",
-      "defn_en": "a variant or archaic form of lucubration, laborious nighttime study or writing:",
-      "defn_zh": "苦讀;夜間鑽研寫作(異體字)",
-      "root_note": "lucubrare (to work by lamplight), from Latin lux (light)",
-      "sentences": [
-        {
-          "en": "The old journal was filled with his private ______ s on philosophy.",
-          "zh": "這本舊日記裡滿是他對哲學私下苦心鑽研的紀錄。"
-        },
-        {
-          "en": "Years of solitary ______ shaped his eccentric writing style.",
-          "zh": "多年孤獨的苦讀鑽研塑造了他古怪的寫作風格。"
-        }
-      ],
-      "category": null
-    },
-    {
-      "word": "lucuburatory",
+      "word": "lucubratory",
       "pos": "adj.",
       "pos_key": "adj.",
       "defn_en": "relating to laborious study or writing, especially at night:",
-      "defn_zh": "苦讀鑽研的(異體字)",
+      "defn_zh": "苦讀鑽研的",
       "root_note": "lucubrare (to work by lamplight), from Latin lux (light)",
       "sentences": [
         {
