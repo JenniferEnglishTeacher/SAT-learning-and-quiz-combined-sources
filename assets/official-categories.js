@@ -1,7 +1,7 @@
 /* Official Digital SAT questions (Practice Tests 1–10) + AI practice questions, grouped by category — official-categories.html */
 (() => {
   const DATA_URL = 'data/official-by-category.json?v=20261204b';
-  const AI_URL = 'data/ai-practice-by-category.json?v=20261231b';
+  const AI_URL = 'data/ai-practice-by-category.json?v=20261231n';
   const AI_VG_URL = 'data/ai-vocab-grammar-by-category.json?v=20261231b';
   const SRCS = { all: ['全部 All', '官方題＋AI 模擬題'], off: ['📘 官方題 Official', '官方試題'], ai: ['🤖 AI 模擬題', 'AI 模擬試題'], b1100: ['📗 Barron’s 1100', 'Barron’s 1100 Words 第 1–46 回選擇題'] };
   const kind = q => q.b ? 'b1100' : q.ai ? 'ai' : 'off';
@@ -59,7 +59,7 @@
   const $ = s => document.querySelector(s);
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const blanks = h => h.replace(/_{3,}/g, '<span class="gb-blank">______</span>');
-  const AI_SHORT = { main_idea: 'Main idea', purpose: 'Main purpose', function: 'Function', detail: 'Detail', inference: 'Inference', cross_text: 'Cross-text', method: 'Methodology', support: 'Support a claim', weaken: 'Weaken a claim', quote_lit: 'Literary quotation', quote_source: 'Quotation / survey', paper_view: 'Two papers', study_infer: 'Study inference', g_complete: 'Complete with data', g_support: 'Data & claims', g_trend: 'Trends', g_limit: 'Data limits' };
+  const AI_SHORT = { main_idea: 'Main idea', purpose: 'Main purpose', function: 'Function', detail: 'Detail', inference: 'Inference', cross_text: 'Cross-text', method: 'Methodology', support: 'Support a claim', weaken: 'Weaken a claim', quote_lit: 'Literary quotation', quote_source: 'Quotation / survey', paper_view: 'Two papers', study_infer: 'Study inference', g_complete: 'Complete with data', g_support: 'Data & claims', g_trend: 'Trends', g_limit: 'Data limits', n_compare: 'Compare / contrast', n_introduce: 'Introduce', n_study: 'Present a study', n_explain: 'Explain', n_emphasize: 'Emphasize', n_specify: 'Specific fact' };
   const src = q => q.b ? q.from : q.from ? `AI · ${q.from}` : q.ai ? `AI Practice · ${AI_SHORT[q.sub] || q.sub} #${q.n}` : `Test ${q.test} · M${q.mod} · Q${q.n}`;
   const srcOK = (q, s) => s === 'all' || kind(q) === s;
   const href = o => '#' + new URLSearchParams(Object.fromEntries(Object.entries(o).filter(([k, v]) => v && !(k === 'src' && v === 'all'))));
