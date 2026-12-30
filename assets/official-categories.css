@@ -64,3 +64,5 @@
 .oc-split{display:block;margin-top:.15rem;font-weight:600}
 .oc-group{margin:1.4rem 0 .7rem;padding-bottom:.35rem;border-bottom:2px solid var(--line);font-size:1.05rem;color:var(--ink)}
 .oc-group:first-child{margin-top:.2rem}
+.oc-b1100{background:#e6f3e8;color:#22613a;border:1px solid #9cc9a8}
+.oc-set{padding:.35rem .6rem;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit}
