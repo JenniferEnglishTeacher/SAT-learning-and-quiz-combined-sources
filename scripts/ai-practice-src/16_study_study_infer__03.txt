@@ -1,0 +1,171 @@
+# Studies & Arguments — what can be inferred from a study whose result challenges a common belief or earlier work (hypothetical practice scenarios; researcher names are fictional)
+
+@@ si-021 sci D
+P: Textbooks have long asserted that large hailstones acquire their concentric layers by oscillating within a thunderstorm—swept upward by updrafts, falling, and lofted again—with each round trip adding a layer. Atmospheric scientist Rosalind Gill tested this premise by analyzing the isotopic composition of every layer in 3,000 hailstones; because the ratio of heavy to light hydrogen in the ice varies with the altitude at which it freezes, each layer records the height at which it formed. Her painstaking analysis revealed that most stones, even those with five or more conspicuous layers, had made at most one or two ascents; the alternating layers formed instead as the stones traversed pockets of air containing disparate amounts of supercooled water. Gill's findings suggest that ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: hailstones that make repeated round trips within a storm grow larger than those that make only one or two ascents.
+B: the isotopic composition of a hailstone's layers is an unreliable indicator of the altitude at which each layer formed.
+C: most hailstones form in storms whose updrafts are too weak to loft a stone upward more than once or twice during its growth.
+D: the number of layers in a hailstone does not reliably indicate how many times the stone rose and fell in the storm.
+E: The textbook view equates each layer with one up-and-down trip. Gill found that stones with five or more layers had made only one or two ascents, and that layers formed as stones passed through air with different amounts of supercooled water—so counting layers does not count trips (D). C is the most tempting distractor because it offers a reason why stones rose so few times, but the text never discusses updraft strength; C supplies an unsupported cause. A compares stone sizes, which Gill did not report, and B contradicts the method on which her findings depend.
+Z: 教科書的看法把每一層都等同於一次上下往返。吉爾發現，有五層以上的冰雹其實只上升過一兩次，而層次是冰雹穿過含有不同量過冷水的空氣團時形成的——所以數層數並不等於數往返次數（D）。C 是最誘人的干擾項，因為它為「冰雹上升次數這麼少」提供了一個理由，但文中從未討論上升氣流的強弱，C 提出的是沒有根據的原因。A 比較冰雹大小，吉爾並沒有報告這一點；B 則與她的研究結果所依賴的方法相矛盾。
+T: 教科書長久以來斷言，大冰雹的同心層是在雷雨中上下擺盪而形成的——被上升氣流往上帶、落下、再被抬升——每一次往返就多一層。大氣科學家羅莎琳．吉爾分析了 3,000 顆冰雹每一層的同位素組成，以檢驗這個前提；由於冰中重氫與輕氫的比例會隨結冰時的高度而改變，每一層都記錄了它形成時的高度。她一絲不苟的分析顯示，大多數冰雹，即使是有五層以上明顯層次的，最多也只上升過一兩次；那些交替出現的層次，其實是冰雹穿過含有不同量過冷水的空氣團時形成的。吉爾的發現顯示，______
+TA: 在雷雨中多次往返的冰雹，會比只上升一兩次的冰雹長得更大。
+TB: 冰雹各層的同位素組成，並不是判斷各層形成高度的可靠指標。
+TC: 大多數冰雹形成於上升氣流太弱、在冰雹成長過程中無法把它往上帶超過一兩次的雷雨中。
+TD: 冰雹的層數，並不能可靠地顯示它在雷雨中上下了幾次。
+L: The assumed link (one layer = one trip) breaks｜假定的對應關係（一層＝一次往返）不成立
+
+@@ si-022 soc D
+P: The mundane lapse of walking into a room and forgetting why is ubiquitous, and it is commonly attributed to the mere passage of time. Psychologist Imani Hollis scrutinized this tacit assumption. Participants in her study carried objects through a virtual building, and she periodically probed their memory for the object they had most recently set down. When participants passed through a doorway into a new room, their recall was conspicuously worse than when they walked an identical distance, for an identical span of time, within a single room. In a follow-up, participants who passed through a doorway and then promptly returned to the original room fared no better than those who stayed in the new room: revisiting the setting in which the memory had been formed did not alleviate the lapse.
+S: Based on the text, what can most reasonably be inferred from Hollis's findings?
+A: Forgetting of this kind is more frequent in unfamiliar buildings than in buildings that a person knows well.
+B: Memories that are formed in a particular room can be fully recovered simply by walking back into that same room.
+C: The forgetting arises because a new room's surroundings differ from those in which the memory was formed.
+D: Passing through a doorway itself impairs recall, regardless of elapsed time or of the room one ends up in.
+E: Because time and distance were held equal, the worse recall after a doorway cannot be due to elapsed time alone; and because returning to the original room did not help, the deficit is not about being in a setting that differs from where the memory formed. What remains is the act of passing through the doorway (D). C is the most tempting distractor—it is a natural explanation—but the follow-up rules it out: participants back in the original surroundings fared no better. B is contradicted by the same follow-up, and A compares familiar and unfamiliar buildings, which the study never did.
+Z: 由於時間和距離都保持相同，穿過門之後記憶變差，就不可能只是時間流逝造成的；又由於回到原來的房間並沒有幫助，可見問題也不在於「所處環境與形成記憶的環境不同」。剩下的解釋就是「穿過門口」這個動作本身（D）。C 是最誘人的干擾項——它是很自然的解釋——但後續實驗排除了它：回到原來環境的受試者表現並沒有比較好。B 同樣被後續實驗推翻；A 比較熟悉與不熟悉的建築，但研究從未做這種比較。
+T: 走進一個房間卻忘了為什麼要進來，這種平凡的失誤無所不在，而人們通常把它歸因於單純的時間流逝。心理學家伊瑪妮．霍利斯仔細檢驗了這個不言而喻的假設。她的研究中，受試者在一棟虛擬建築裡搬運物品，她不時測試他們是否記得最近放下的是哪件物品。當受試者穿過門口進入另一個房間時，他們的回想明顯比在同一個房間內走同樣距離、花同樣時間時更差。在後續實驗中，穿過門口後立刻回到原來房間的受試者，表現並不比留在新房間的人好：重回形成記憶的環境，並沒有減輕這種失誤。
+TS: 根據本文，從霍利斯的發現中最能合理推論出什麼？
+TA: 這類遺忘在不熟悉的建築中，比在一個人熟悉的建築中更常發生。
+TB: 在某個房間中形成的記憶，只要走回同一個房間就能完全恢復。
+TC: 這種遺忘的原因在於：新房間的環境與形成記憶時的環境不同。
+TD: 穿過門口這件事本身就會妨礙回想，與經過的時間以及最後身處哪個房間無關。
+L: Eliminate rival causes with controls → the remaining cause｜用控制條件排除其他原因→剩下的原因
+
+@@ si-023 sci A
+P: Boulders weighing hundreds of tons perch precariously atop sea cliffs on several North Atlantic coasts, many meters above the high-tide line. Geologists have generally deemed such boulders vestiges of ancient tsunamis, reasoning that ordinary storm waves lack the robust force needed to hoist such prodigious masses. Coastal geologist Eamon Greer assiduously photographed one cliff-top boulder field by drone before and after each winter for five years. In that span—during which no tsunami struck the region—storm waves shifted dozens of boulders, including one weighing an estimated 600 tons, which was wrenched from its position and carried several meters inland. Greer's survey therefore suggests that ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: the mere presence of massive boulders atop a sea cliff cannot by itself establish that a tsunami once struck that coast.
+B: no tsunami has ever struck the North Atlantic coasts where massive boulders are found perched atop sea cliffs.
+C: storm waves along the North Atlantic have grown far more powerful in recent winters than they were in past centuries.
+D: boulders moved by winter storms are generally much smaller than the boulders that ancient tsunamis deposited on the tops of sea cliffs.
+E: The conventional reasoning was that only a tsunami could lift such heavy boulders. Greer watched storm waves move a 600-ton boulder in years with no tsunami, so storms can do the job and a boulder field alone does not prove a tsunami (A). B is the most tempting distractor, but it overreaches: showing that storms can move boulders does not show that tsunamis never did. C introduces a comparison with past centuries that Greer's five-year record cannot make, and D is undercut by the 600-ton boulder that storms moved.
+Z: 傳統推理認為只有海嘯才能抬起這麼重的巨石。格里爾在沒有海嘯的年份，親眼看到暴風浪移動一塊 600 噸的巨石，可見暴風浪也做得到，所以光有巨石群並不能證明發生過海嘯（A）。B 是最誘人的干擾項，但它推論過頭：證明暴風浪能移動巨石，並不等於證明海嘯從未移動過巨石。C 引入與過去幾世紀的比較，而格里爾五年的紀錄無法做出這種比較；D 則被暴風浪搬動的那塊 600 噸巨石推翻。
+T: 在北大西洋的幾處海岸，重達數百噸的巨石岌岌可危地棲在海崖頂上，高出滿潮線許多公尺。地質學家一般認為這些巨石是古代海嘯的遺跡，理由是普通的暴風浪缺乏舉起如此巨大石塊所需的強大力量。海岸地質學家伊蒙．格里爾連續五年，在每個冬天前後都用無人機孜孜不倦地拍攝一處崖頂巨石區。在這段期間——當地沒有發生任何海嘯——暴風浪移動了數十塊巨石，其中一塊估計重達 600 噸，被硬生生扯離原位，往內陸搬移了好幾公尺。因此，格里爾的調查顯示，______
+TA: 光是海崖頂上有巨大石塊存在，本身並不能證明那段海岸曾遭海嘯侵襲。
+TB: 在海崖頂上有巨石的北大西洋海岸，從未遭受過海嘯侵襲。
+TC: 近幾個冬天北大西洋沿岸的暴風浪，比過去幾世紀強大得多。
+TD: 冬季暴風雨所移動的巨石，通常比古代海嘯留在崖頂上的巨石小得多。
+L: A rival cause can produce the same evidence｜另一個原因也能產生同樣的證據
+
+@@ si-024 soc C
+P: Experts are popularly credited with prodigious, almost uncanny memories. To ascertain whether this reputation is deserved, psychologist Yusuf Hosseini showed veteran weather forecasters and novices a series of weather maps for ten seconds each and asked them to redraw every map from memory. When the maps depicted genuine atmospheric patterns, the forecasters reproduced roughly three times as many features—fronts, pressure centers, bands of rain—as the novices did. When the same features were scattered at random, in arrangements that could never occur in the actual atmosphere, the forecasters' advantage evaporated: their recall was as meager as the novices', and their reconstructions were just as riddled with errors and omissions.
+S: Based on the text, what can most reasonably be inferred about the forecasters in Hosseini's study?
+A: Their general capacity to retain visual information of any kind exceeds that of people without forecasting experience.
+B: They had already memorized the particular maps used in the study during the course of their professional work.
+C: Their advantage in recall depended on recognizing meaningful patterns rather than on a superior memory in general.
+D: They examined the randomly arranged maps less carefully because they recognized that the maps were implausible.
+E: The forecasters excelled only when the maps showed real atmospheric patterns; with the same features scrambled, they did no better than novices. Their advantage therefore came from knowledge of meaningful configurations, not from a stronger memory overall (C). A is the most tempting distractor because it matches the popular reputation the study set out to test, but the random-map condition refutes it: a generally superior memory would have helped there too. B is unsupported—nothing suggests the maps were ones they had seen—and D speculates about effort, which the text gives no reason to suspect.
+Z: 預報員只有在地圖呈現真實的大氣型態時表現出色；同樣的特徵一旦被打亂，他們就沒有比新手好。因此他們的優勢來自對有意義型態的知識，而不是整體記憶力比較強（C）。A 是最誘人的干擾項，因為它符合這項研究原本要檢驗的那種大眾印象，但隨機地圖的條件推翻了它：如果記憶力普遍較強，在隨機地圖上也應該有幫助。B 毫無根據——沒有跡象顯示那些地圖是他們看過的；D 則是在臆測他們的用心程度，文中沒有任何理由讓人這樣懷疑。
+T: 一般人普遍認為專家擁有驚人、近乎不可思議的記憶力。為了查明這種名聲是否名副其實，心理學家尤瑟夫．侯賽尼讓資深氣象預報員和新手觀看一系列天氣圖，每張十秒，再請他們憑記憶把每張圖重畫出來。當地圖呈現的是真實的大氣型態時，預報員重現的特徵——鋒面、氣壓中心、雨帶——大約是新手的三倍。當同樣的特徵被隨機散布、排成實際大氣中絕不可能出現的配置時，預報員的優勢就消失了：他們記得的內容和新手一樣貧乏，重畫的圖也同樣充滿錯誤和遺漏。
+TS: 根據本文，關於侯賽尼研究中的預報員，最能合理推論出什麼？
+TA: 他們保留任何種類視覺資訊的一般能力，都勝過沒有預報經驗的人。
+TB: 他們在職業工作的過程中，早已記住了研究中所使用的那些特定地圖。
+TC: 他們在回想上的優勢，取決於辨識有意義的型態，而非整體上較強的記憶力。
+TD: 他們因為看出隨機排列的地圖不合理，所以比較不仔細地檢視那些地圖。
+L: Advantage vanishes when meaning is removed → it was knowledge, not memory｜去除意義後優勢消失→靠的是知識而非記憶力
+
+@@ si-025 sci A
+P: Cities are generally assumed to be warmer than the land around them: asphalt and masonry absorb sunlight by day and release heat at night, a phenomenon so prevalent that it has its own name, the urban heat island. Climatologist Leilani Imai compared satellite measurements of daytime surface temperature for dozens of cities with those of the surrounding countryside. Cities ringed by forest or farmland were consistently warmer than their surroundings, as anticipated. But in cities set in arid deserts, where lawns, parks, and trees are sustained by copious irrigation, daytime surface temperatures were conspicuously lower than those of the sparse, sun-baked terrain encircling them—a discrepancy that, Imai notes, the conventional account cannot accommodate.
+S: Based on the text, what can most reasonably be inferred from Imai's study?
+A: Whether a city is warmer or cooler than its surroundings partly depends on the surrounding landscape.
+B: Irrigated vegetation lowers the temperatures of desert cities more at night than it does during the daytime.
+C: Desert cities have lower daytime surface temperatures than do cities that are surrounded by forest or farmland.
+D: Desert cities would become cooler still if they replaced their irrigated parks and lawns with bare ground.
+E: Imai found cities warmer than their surroundings when ringed by forest or farmland but cooler than their surroundings in deserts, where irrigated greenery contrasts with bare terrain. So the direction of the city–countryside difference depends on what the surroundings are like (A). C is the most tempting distractor, but Imai's comparisons are relative—each city against its own surroundings—so nothing shows that desert cities are cooler in absolute terms than cities elsewhere; a desert city cooler than scorching desert may still be hotter than a city amid forest. B concerns nighttime, which she did not measure, and D runs against the text's suggestion that irrigation helps keep desert cities cool.
+Z: 今井發現，被森林或農地包圍的城市比周圍地區熱，但位於沙漠中的城市卻比周圍涼——那裡有灌溉的綠地，與光禿的地表形成對比。所以城市與郊野之間溫差的方向，取決於周圍環境的性質（A）。C 是最誘人的干擾項，但今井的比較是相對的——每座城市都只和它自己的周圍地區比較——因此沒有任何證據顯示沙漠城市的絕對溫度比其他地方的城市低；一座比酷熱沙漠涼的沙漠城市，可能仍比森林環繞的城市熱。B 談的是夜間，而她並沒有測量夜間；D 與文中「灌溉有助於讓沙漠城市保持涼爽」的暗示相反。
+T: 一般認為城市比周圍的土地溫暖：柏油和磚石白天吸收陽光，夜晚釋放熱量，這種現象極為普遍，甚至有個專屬名稱：都市熱島。氣候學家今井蕾拉妮把數十座城市白天的衛星地表溫度測量值，與它們周圍鄉間的測量值互相比較。被森林或農地環繞的城市，一如預期地始終比周圍地區溫暖。但在位於乾燥沙漠中的城市——那裡的草坪、公園與樹木靠大量灌溉維持——白天的地表溫度明顯低於環繞城市、植被稀疏又被烈日烤乾的地面。今井指出，這種差異是傳統說法無法解釋的。
+TS: 根據本文，從今井的研究中最能合理推論出什麼？
+TA: 一座城市比周圍地區熱還是涼，部分取決於周圍的地景。
+TB: 灌溉的植被讓沙漠城市在夜間降溫的幅度，大於在白天降溫的幅度。
+TC: 沙漠城市白天的地表溫度，低於被森林或農地環繞的城市。
+TD: 沙漠城市若把灌溉的公園和草坪換成裸露的地面，會變得更涼爽。
+L: Relative comparison ≠ absolute comparison｜相對比較不等於絕對比較
+
+@@ si-026 sci B
+P: River deltas are commonly thought to be built chiefly during floods, when swollen rivers carry prodigious loads of sediment to the coast. Sedimentologist Rafael Guzmán assiduously tracked sediment along the Orlan River for a decade, using sensors at the river's mouth and across its delta. During the most torrential floods, he found, currents were so swift that much of the sediment bypassed the delta entirely and was flushed into the deep sea. During moderate high flows, which recur several times each year, the current slackened at the coast and deposited most of its load on the delta itself. Over the decade, these unremarkable flows accounted for nearly three-quarters of the sediment the delta retained, while the conspicuous floods contributed a comparatively paltry share. These results suggest that ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: the Orlan River delta grew faster during the decade than did the deltas of rivers that seldom experience large floods.
+B: a decline in moderate high flows, such as a dam might cause, could curtail the delta's growth more than fewer large floods would.
+C: the largest floods on the Orlan River carry less sediment to the river's mouth than the moderate high flows typically do over a year.
+D: the sediment flushed into the deep sea during the largest floods eventually drifts back to replenish the Orlan River delta.
+E: Guzmán found that moderate flows supplied about three-quarters of the sediment the delta kept, whereas the biggest floods sent much of their sediment past the delta. Losing moderate flows would therefore cost the delta more sediment than losing the largest floods (B). C is the most tempting distractor, but it confuses what reaches the river's mouth with what stays on the delta: the floods carry "prodigious loads" to the coast, yet much of it bypasses the delta. A compares the Orlan with other rivers that were not studied, and D contradicts the finding that the flushed sediment ended up in the deep sea.
+Z: 古茲曼發現，中等程度的高水位流量提供了三角洲所保留沉積物的約四分之三，而最大的洪水則把大部分沉積物送過三角洲。因此，失去中等流量對三角洲沉積物的損失，會大於失去最大洪水（B）。C 是最誘人的干擾項，但它把「抵達河口的量」和「留在三角洲的量」混為一談：洪水把「大量」沉積物帶到海岸，但其中許多繞過了三角洲。A 拿奧蘭河與沒有被研究的其他河流比較；D 與「被沖出去的沉積物最後到了深海」這個發現相矛盾。
+T: 一般認為，河流三角洲主要是在洪水期間形成的，那時暴漲的河流把大量沉積物帶到海岸。沉積學家拉斐爾．古茲曼在河口和三角洲各處設置感測器，孜孜不倦地追蹤奧蘭河的沉積物長達十年。他發現，在最猛烈的洪水期間，水流湍急到許多沉積物完全繞過三角洲，被沖進深海。而在每年會出現好幾次的中等高水位流量期間，水流在海岸處變緩，把大部分攜帶物沉積在三角洲本身。在這十年間，這些不起眼的流量占了三角洲所保留沉積物的將近四分之三，而引人注目的洪水貢獻的比例相對微不足道。這些結果顯示，______
+TA: 這十年間，奧蘭河三角洲的成長速度，比很少發生大洪水的河流的三角洲更快。
+TB: 中等高水位流量的減少（例如水壩可能造成的減少），對三角洲成長的抑制，可能比大洪水變少更嚴重。
+TC: 奧蘭河最大的洪水帶到河口的沉積物，比中等高水位流量通常在一年中帶來的少。
+TD: 最大洪水期間被沖入深海的沉積物，最終會漂回來補充奧蘭河三角洲。
+L: What arrives ≠ what is retained｜「抵達的量」不等於「留下的量」
+
+@@ si-027 soc A
+P: A widely publicized study once reported that students who read material printed in a hard-to-read font remembered it better, putatively because the awkward type compelled them to process the text more deliberately. Educators zealously embraced the finding, and some teachers began distributing handouts in conspicuously awkward fonts. Psychologist Priya Jha conducted a rigorous, exhaustive replication across 24 schools and more than 3,000 students, using the original materials and procedures. Students who read in the difficult font recalled no more than those who read in a clear one; in several schools, they recalled marginally less. Jha also found that students reading the difficult font spent no more time on the material than their peers did, a result that sits uneasily with the mechanism the original study proposed.
+S: Based on the text, what can most reasonably be inferred from Jha's study?
+A: Distributing handouts in hard-to-read fonts is unlikely to improve students' retention of the material.
+B: Hard-to-read fonts impair students' memory for printed material in every educational setting.
+C: The researchers who conducted the original study knowingly misrepresented their results.
+D: Students remember material better when they spend more time reading it than when they spend less.
+E: In a large replication using the original materials, the difficult font produced no gain in recall at all, so the classroom practice built on the earlier finding is unlikely to help (A). B is the most tempting distractor because recall was slightly lower in some schools, but "marginally less" in several schools does not show harm "in every educational setting." C imputes deliberate misconduct; a failed replication can result from chance or from differences between samples. D sounds plausible but was never tested: Jha found that reading time did not differ between the groups, so she could not have linked time to recall.
+Z: 在一項使用原始材料的大規模重複實驗中，難讀的字體完全沒有提升回想表現，所以建立在早期發現上的課堂做法，不太可能有幫助（A）。B 是最誘人的干擾項，因為有些學校的回想表現略低，但「在幾所學校略少」並不能證明「在每一種教育環境中」都有害。C 指控刻意造假；重複實驗失敗可能源於機率或樣本差異。D 聽起來合理，但從未被檢驗：賈發現兩組的閱讀時間並無差別，因此她不可能把時間和回想連結起來。
+T: 一項廣為宣傳的研究曾報告：閱讀以難讀字體印刷之材料的學生，記得比較清楚，據稱是因為彆扭的字體迫使他們更審慎地處理文字。教育工作者熱烈地接受了這項發現，有些教師開始發放用明顯彆扭的字體印製的講義。心理學家普莉雅．賈在 24 所學校、超過 3,000 名學生中，使用原始的材料與程序，進行了一次嚴謹而詳盡的重複實驗。閱讀難讀字體的學生記得的內容，並不比閱讀清晰字體的學生多；在幾所學校中，他們記得的還略少一些。賈也發現，閱讀難讀字體的學生花在材料上的時間並沒有比同儕多——這個結果與原研究所提出的機制難以相容。
+TS: 根據本文，從賈的研究中最能合理推論出什麼？
+TA: 用難讀的字體發放講義，不太可能提升學生對材料的記憶。
+TB: 在每一種教育環境中，難讀的字體都會損害學生對印刷材料的記憶。
+TC: 進行原研究的研究人員蓄意歪曲了他們的結果。
+TD: 學生花較多時間閱讀材料時，會比花較少時間時記得更清楚。
+L: Failed large replication → the practice built on the original lacks support｜大規模重複實驗失敗→建立在原研究上的做法缺乏根據
+
+@@ si-028 sci A
+P: In the mountains of the American West, the timing of spring snowmelt has conventionally been attributed to air temperature: warm springs, according to this venerable premise, bring early melt. Hydrologist Aurelio Juárez compiled twelve years of data from a high basin where sporadic gusts deposit dust, blown from deserts hundreds of kilometers away, onto the snowpack. Because the dark particles absorb sunlight that pristine snow would reflect, a dusty snowpack can absorb a copious amount of additional energy. In years of heavy dust deposition, the basin's snowpack vanished conspicuously earlier—by as much as a month—than in relatively dust-free years, even in dusty years whose spring air temperatures were cooler than average. Air temperature, Juárez concedes, still matters, but the pattern belies the notion that it alone governs the melt. Juárez's data suggest that ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: forecasts of snowmelt timing in the basin based solely on air temperature are likely to err markedly in some years.
+B: dust deposition affects the timing of snowmelt more than air temperature does in mountain basins throughout the world.
+C: years in which heavy dust is deposited on the basin's snowpack tend to have cooler springs than dust-free years do.
+D: the snowpack in the basin absorbs less sunlight in years of heavy dust deposition than in relatively dust-free years.
+E: Juárez found that dust alone could advance melt by up to a month, even in years with cool springs. A forecast based only on air temperature would miss this effect and could be badly wrong in dusty years (A). B is the most tempting distractor, but it generalizes from one basin to "mountain basins throughout the world," which twelve years of data from a single basin cannot support. C misreads "even in dusty years whose spring air temperatures were cooler," which describes some dusty years, not a tendency, and D reverses the stated effect of dark dust on absorption.
+Z: 華雷斯發現，光是沙塵就能讓融雪提早多達一個月，即使在春天涼爽的年份也是如此。只根據氣溫的預報會漏掉這個影響，因此在沙塵多的年份可能錯得很離譜（A）。B 是最誘人的干擾項，但它從一個集水區推論到「全世界的山區集水區」，單一集水區十二年的資料無法支持這種推論。C 誤讀了「即使在春季氣溫低於平均的沙塵年份」——這句話描述的是部分沙塵年份，而不是一種傾向；D 則與文中所說深色沙塵會增加吸收的效果相反。
+T: 在美國西部的山區，春季融雪的時間傳統上被歸因於氣溫：根據這個由來已久的前提，溫暖的春天會帶來較早的融雪。水文學家奧雷利奧．華雷斯彙整了一個高山集水區十二年的資料；那裡不時出現的陣風會把從數百公里外沙漠吹來的沙塵，沉積在積雪上。由於深色顆粒會吸收原本純淨的雪會反射掉的陽光，沾滿沙塵的積雪可能吸收大量額外的能量。在沙塵沉積嚴重的年份，該集水區的積雪消失的時間，明顯早於相對無沙塵的年份——早了多達一個月——即使在春季氣溫低於平均的沙塵年份也是如此。華雷斯承認氣溫仍有影響，但這個模式否定了「只有氣溫決定融雪」的看法。華雷斯的資料顯示，______
+TA: 該集水區只依據氣溫來預測融雪時間的預報，在某些年份很可能會明顯失準。
+TB: 在全世界的山區集水區中，沙塵沉積對融雪時間的影響都大於氣溫。
+TC: 該集水區積雪上有大量沙塵沉積的年份，春天往往比沒有沙塵的年份涼爽。
+TD: 在沙塵沉積嚴重的年份，該集水區的積雪吸收的陽光比相對無沙塵的年份少。
+L: A second factor can override the assumed one｜第二個因素可能壓過原本假定的因素
+
+@@ si-029 hum D
+P: Historians of climate have often been skeptical of the logbooks of eighteenth-century sailing ships, regarding them as dubious sources: entries were jotted by fatigued officers on pitching decks, wind directions were judged by eye, and nautical terminology varied from navy to navy. Historian Margit Ivarsson nevertheless painstakingly transcribed some 6,000 entries from Dutch, British, and Spanish logbooks and identified days on which vessels of different navies sailed within a few dozen kilometers of one another. On roughly 90 percent of those days, the wind directions that the officers had recorded independently agreed to within a single point of the compass, despite the disparate vocabularies they employed and the cursory manner in which many entries were evidently written.
+S: Based on the text, what can most reasonably be concluded from Ivarsson's study?
+A: Officers of different navies routinely compared observations with one another before recording the direction of the wind.
+B: Eighteenth-century logbooks are trustworthy records of every kind of weather observation they contain, including temperatures.
+C: Wind directions in the eighteenth century were more consistent from one day to the next than they are in the present day.
+D: The doubts historians have expressed about logbooks may be unwarranted, at least with regard to recorded wind directions.
+E: If logbook wind directions were as unreliable as historians feared, independent officers in nearby ships would often disagree; instead they agreed about 90 percent of the time. Ivarsson's study thus suggests that the doubts are misplaced at least for wind direction (D). B is the most tempting distractor because it also vindicates the logbooks, but Ivarsson checked only wind directions; her results say nothing about temperatures or other observations. A contradicts the statement that the officers recorded the winds independently, and C compares the eighteenth century with today, which the study never did.
+Z: 如果航海日誌中的風向真像歷史學家所擔心的那樣不可靠，那麼鄰近船隻上各自記錄的軍官應該常常意見不一；結果他們大約百分之九十的時候都一致。因此伊瓦松的研究顯示，至少就風向而言，這些懷疑可能是多餘的（D）。B 是最誘人的干擾項，因為它也為航海日誌平反，但伊瓦松只檢查了風向；她的結果完全沒有涉及氣溫或其他觀測。A 與「軍官各自獨立記錄風向」的說法矛盾；C 拿十八世紀與今日比較，而研究從未這樣做。
+T: 氣候史學家常對十八世紀帆船的航海日誌抱持懷疑，把它們視為可疑的史料：記錄是疲憊的軍官在顛簸的甲板上匆匆寫下的，風向是用肉眼判斷的，航海術語又因海軍而異。然而，歷史學家瑪吉特．伊瓦松不辭辛勞地抄錄了荷蘭、英國和西班牙航海日誌中約 6,000 筆紀錄，並找出不同國家海軍的船隻彼此相距僅數十公里航行的日子。在其中大約百分之九十的日子裡，軍官們各自獨立記錄的風向誤差都在羅盤的一個方位點之內——儘管他們使用的詞彙各不相同，而且許多紀錄顯然是草草寫成的。
+TS: 根據本文，從伊瓦松的研究中最能合理得出什麼結論？
+TA: 不同國家海軍的軍官在記錄風向之前，經常彼此比對觀測結果。
+TB: 十八世紀的航海日誌，對其中所含的每一種天氣觀測（包括氣溫）都是可信的紀錄。
+TC: 十八世紀的風向每天之間的變化，比現今更為穩定一致。
+TD: 歷史學家對航海日誌所表達的懷疑可能是沒有根據的，至少就所記錄的風向而言是如此。
+L: Independent agreement → reliability, but only for what was checked｜各自獨立卻一致→可靠，但僅限於被檢驗的部分
+
+@@ si-030 sci C
+P: Phytoplankton blooms sometimes follow volcanic eruptions, and the ash that settles on the sea is often credited with an indiscriminate fertilizing effect, since it contains a profusion of minerals. Oceanographer Chidi Iwu examined satellite records of chlorophyll, a proxy for phytoplankton abundance, after an eruption whose ash plume drifted over two adjacent regions. One region's waters are perpetually deficient in dissolved iron, a nutrient phytoplankton require in minute amounts; the other's are rich in iron but sparse in nitrate. The ash, which is laden with iron but contains negligible nitrate, settled on both regions in comparable quantities. A conspicuous bloom erupted only in the iron-poor region, suggesting that ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: volcanic ash contains considerably more nitrate than oceanographers had previously estimated.
+B: phytoplankton in the iron-rich region were harmed by the ash that settled on the surface there.
+C: the bloom occurred because the ash relieved a particular nutrient shortage rather than because ash fertilizes seawater generally.
+D: more ash from the eruption settled on the iron-poor region than on the region whose waters were rich in iron.
+E: Both regions received similar amounts of ash, but only the region lacking iron bloomed. Since the ash supplies iron and almost no nitrate, it helped only where iron was the missing nutrient—not everywhere (C). B is the most tempting distractor, but the absence of a bloom shows only that the ash did not help, not that it caused harm; phytoplankton there were still limited by nitrate, which the ash did not supply. A contradicts the statement that the ash contains negligible nitrate, and D contradicts "comparable quantities."
+Z: 兩個區域得到的火山灰數量相近，但只有缺鐵的區域出現藻華。由於火山灰提供鐵、卻幾乎不含硝酸鹽，它只在「鐵」是所缺養分的地方才有幫助——而不是到處都有效（C）。B 是最誘人的干擾項，但沒有出現藻華只表示火山灰沒有幫助，並不表示它造成傷害；那裡的浮游植物仍受限於火山灰無法提供的硝酸鹽。A 與「火山灰所含硝酸鹽微不足道」的說法矛盾；D 與「數量相當」矛盾。
+T: 火山爆發後有時會出現浮游植物藻華，人們常認為落在海面上的火山灰具有不分對象的施肥效果，因為它含有大量礦物質。海洋學家奇迪．伊伍檢視了一次火山爆發後的葉綠素衛星紀錄（葉綠素是浮游植物數量的替代指標）；那次爆發的火山灰煙流飄過了兩個相鄰的海域。其中一個海域的海水長期缺乏溶解鐵——浮游植物只需要極少量的一種養分；另一個海域的海水則富含鐵，但硝酸鹽稀少。火山灰富含鐵、卻只含微不足道的硝酸鹽，以相當的數量落在兩個海域。明顯的藻華只在缺鐵的海域爆發，顯示______
+TA: 火山灰所含的硝酸鹽遠比海洋學家先前估計的多。
+TB: 富含鐵的海域中的浮游植物，受到落在當地海面的火山灰傷害。
+TC: 藻華之所以出現，是因為火山灰解除了某種特定養分的短缺，而不是因為火山灰對海水普遍具有施肥效果。
+TD: 這次爆發落在缺鐵海域的火山灰，比落在富鐵海域的多。
+L: Effect appears only where the specific limitation exists｜效果只在特定限制存在之處出現

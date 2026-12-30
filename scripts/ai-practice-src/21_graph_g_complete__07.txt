@@ -1,0 +1,181 @@
+# Graphs & Tables — use data from the table / graph to COMPLETE a statement or example (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gc-061 sci D
+F: {"type":"line","title":"Scolding Calls by Colony Jackdaws Toward Two Masked Walkers in the Weeks After a Capture","x":["Week 1","Week 4","Week 8","Week 16","Week 26"],"series":[{"name":"Mask worn by the person who captured birds","values":[18,17,16,15,14]},{"name":"Unfamiliar neutral mask","values":[2,2,1,2,1]}],"ymin":0,"ymax":20,"step":4,"ylab":"Scolding calls per walk through the colony (average number)","xlab":"Time since the capture"}
+P: Corvids are celebrated for their cognitive prowess, and jackdaws in particular seem able to recognize individual human faces. Zoologist Esme Dorsey had a researcher wearing a distinctive rubber mask briefly capture and band several birds in a colony. Afterward, volunteers wearing either that mask or an unfamiliar "neutral" mask periodically walked through the colony, and Dorsey tallied the scolding calls each mask provoked. Skeptics surmised that the birds' wariness would be ephemeral, waning within a few weeks once the masked figure posed no further danger. Dorsey's data refute this supposition, however: _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: in Week 1, the capturer's mask provoked about 18 scolding calls per walk, compared with about 2 for the neutral mask.
+B: the neutral mask never provoked more than about 2 scolding calls per walk in any of the weeks shown.
+C: the number of scolding calls provoked by the capturer's mask fell by more than half between Week 1 and Week 26.
+D: even in Week 26, the capturer's mask provoked about 14 scolding calls per walk, while the neutral mask provoked about 1.
+E: To refute the prediction that the birds' wariness would fade "within a few weeks," the blank must show that the reaction to the capturer's mask was still strong long afterward. D does so: about 14 calls in Week 26 versus about 1 for the neutral mask. A is the most tempting distractor because its figures are accurate, but Week 1 data show only that the birds reacted at first, not that the reaction lasted. B is true but concerns only the neutral mask, and C misreads the graph, since the calls dropped only from about 18 to about 14.
+Z: 要反駁「鳥的戒心幾週內就會消退」的預測，空格必須顯示牠們對捕捉者面具的反應在很久之後仍然強烈。D 做到了：第 26 週約 14 次叫聲，中性面具只有約 1 次。A 最容易誤選，因為數字正確，但第 1 週的數據只說明鳥一開始有反應，不能說明反應持續。B 正確但只談中性面具；C 看錯圖表，叫聲只從約 18 次降到約 14 次。
+T: 鴉科鳥類以認知能力出眾聞名，而寒鴉尤其似乎能辨認個別的人臉。動物學家艾絲美．多西請一名戴著特殊橡膠面具的研究人員，短暫捕捉一個鳥群中的幾隻鳥並為牠們上腳環。之後，志工戴著那張面具或一張陌生的「中性」面具，定期走過鳥群，多西則統計每張面具所引發的斥責叫聲。懷疑者推測，一旦戴面具的人不再構成威脅，鳥的戒心會很短暫，幾週內就會消退。然而，多西的數據駁斥了這個推測：_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 在第 1 週，捕捉者的面具每次走過引發約 18 次斥責叫聲，中性面具約 2 次。
+TB: 在圖中任何一週，中性面具每次走過引發的斥責叫聲都沒有超過約 2 次。
+TC: 捕捉者的面具所引發的斥責叫聲，從第 1 週到第 26 週減少了一半以上。
+TD: 即使到了第 26 週，捕捉者的面具每次走過仍引發約 14 次斥責叫聲，而中性面具約 1 次。
+L: Refute "ephemeral" = reaction still strong at the last time point｜反駁「短暫」＝最後時間點反應仍強
+
+@@ gc-062 soc C
+F: {"type":"table","title":"Types of First Names Given to Children in One Immigrant Community, by Decade of Birth","cols":["Decade of birth","Heritage-language names (%)","Host-country names (%)","\"Bridge\" names usable in both languages (%)"],"rows":[["1980s","72","18","10"],["1990s","51","21","28"],["2000s","33","22","45"],["2010s","24","20","56"]]}
+P: When immigrant parents name their children, they make a decision freighted with cultural meaning. A common supposition holds that naming practices simply chart assimilation: as heritage names wane, names from the host country supplant them. Anthropologist Kemal Yilmaz, who scrutinized birth records and interviewed parents in one immigrant community, found a more nuanced picture. Many parents, he observed, deliberately chose "bridge" names, which are easy to pronounce in both languages and familiar in both cultures. The share of children given heritage names did decline steeply over four decades, yet this decline was not accompanied by a commensurate rise in host-country names; instead, _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: host-country names were given to 18% of children born in the 1980s and to 20% of those born in the 2010s.
+B: by the 1990s, bridge names had already become more common in the community than heritage names were.
+C: the share of children given bridge names climbed from 10% in the 1980s to 56% in the 2010s.
+D: in every decade shown, heritage names were more common in the community than host-country names were.
+E: "Instead" signals that the blank will identify what actually replaced the declining heritage names, and Yilmaz's observation points to bridge names. C supplies the data: the share of bridge names rose from 10% to 56%. A is the most tempting distractor because its figures are accurate, but they merely confirm the part of the sentence before "instead" (host-country names barely rose); they do not say what took the heritage names' place. B misreads the 1990s row (51% heritage versus 28% bridge), and D, though true, ignores bridge names entirely.
+Z: Instead 表示空格要指出真正取代衰退傳統名字的是什麼，而葉爾馬茲的觀察指向「橋梁名字」。C 提供了數據：橋梁名字的比例從 10% 升到 56%。A 最容易誤選，因為數字正確，但只是證實 instead 之前那部分（移居國名字幾乎沒增加），沒有說明是什麼取代了傳統名字。B 看錯 1990 年代那一列（傳統名字 51%，橋梁名字 28%）；D 雖然正確，卻完全沒提到橋梁名字。
+T: 移民父母為孩子取名時，所做的是一個充滿文化意涵的決定。一種常見的推測認為，取名習慣只是記錄同化的過程：隨著傳統語言名字減少，移居國的名字便取而代之。人類學家凱末爾．葉爾馬茲仔細審查了一個移民社群的出生紀錄並訪談父母，發現情況更為微妙。他觀察到，許多父母刻意選擇「橋梁」名字——在兩種語言中都容易發音、在兩種文化中都很熟悉的名字。四十年間，取傳統名字的孩子比例確實急遽下降，但這項下降並沒有伴隨移居國名字相應的增加；反而是 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 1980 年代出生的孩子有 18% 取移居國名字，2010 年代出生的孩子則有 20%。
+TB: 到了 1990 年代，橋梁名字在社群中已經比傳統名字更常見。
+TC: 取橋梁名字的孩子比例從 1980 年代的 10% 攀升到 2010 年代的 56%。
+TD: 在表中每一個年代，傳統名字在社群中都比移居國名字更常見。
+L: "Instead" → what actually replaced heritage names｜instead → 真正取代傳統名字的是什麼
+
+@@ gc-063 hum A
+F: {"type":"bar","title":"Share of Novel Text Consisting of Dialogue, by Decade and Original Publication Format","x":["1820s","1850s","1880s","1910s"],"series":[{"name":"First published in magazine installments","values":[38,43,47,45]},{"name":"First published as complete books","values":[30,31,33,41]}],"ymin":0,"ymax":50,"step":10,"ylab":"Text consisting of dialogue (%)","xlab":"Decade of first publication"}
+P: In the nineteenth century, many novels first reached readers in weekly or monthly magazine installments, a format that obliged even the most prolific authors to sustain interest with each brief episode. Literary scholar Marguerite Fairbrother postulates that this exigency left a discernible imprint on the novels themselves: to animate scenes quickly, serial novelists relied heavily on dialogue rather than on discursive narration. Meticulously analyzing hundreds of novels, Fairbrother found that in every decade she examined, serialized novels contained more dialogue than novels first published as complete books, and the disparity between the two formats was most salient in one decade: _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: in the 1880s, dialogue made up 47% of the text of serialized novels but only 33% of the text of book-first novels.
+B: in the 1910s, dialogue made up 45% of the text of serialized novels and 41% of the text of book-first novels.
+C: book-first novels contained a smaller share of dialogue in the 1880s than they had in the 1820s.
+D: the share of dialogue in serialized novels increased in each successive decade that Fairbrother examined.
+E: The blank must name the decade with the largest gap between the two formats. The gaps are 8 points (1820s), 12 points (1850s), 14 points (1880s), and 4 points (1910s), so A, which reports 47% versus 33% in the 1880s, is correct. B is the most tempting distractor because its figures are accurate, but the 1910s show the smallest gap, not the largest. C reverses the book-first bars (33% in the 1880s versus 30% in the 1820s), and D is false because the serialized share fell from 47% to 45% between the 1880s and the 1910s.
+Z: 空格必須指出兩種形式差距最大的年代。各年代差距為：1820 年代 8 個百分點、1850 年代 12、1880 年代 14、1910 年代 4，所以報告 1880 年代 47% 對 33% 的 A 正確。B 最容易誤選，因為數字正確，但 1910 年代的差距是最小而非最大。C 把單行本的長條看反了（1880 年代 33%，1820 年代 30%）；D 錯誤，因為連載小說的比例在 1880 到 1910 年代間從 47% 降到 45%。
+T: 十九世紀時，許多小說最初是以週刊或月刊雜誌連載的形式與讀者見面，這種形式迫使即使是最多產的作家，也必須在每一段短短的篇幅中維持讀者的興趣。文學學者瑪格麗特．費爾布拉澤假定，這種迫切需求在小說本身留下了明顯的印記：為了讓場景迅速生動起來，連載小說家大量仰賴對話，而不是冗長散漫的敘述。費爾布拉澤一絲不苟地分析了數百部小說，發現在她研究的每一個年代，連載小說的對話都多於以完整單行本首次出版的小說，而兩種形式之間的差距在某一個年代最為顯著：_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 在 1880 年代，對話占連載小說文本的 47%，但只占單行本首發小說文本的 33%。
+TB: 在 1910 年代，對話占連載小說文本的 45%，占單行本首發小說文本的 41%。
+TC: 單行本首發小說在 1880 年代的對話比例低於 1820 年代。
+TD: 在費爾布拉澤研究的每一個後續年代，連載小說的對話比例都在增加。
+L: "Most salient" disparity = compute every gap, pick the largest｜「最顯著」差距＝算出每個差距、選最大的
+
+@@ gc-064 sci D
+F: {"type":"table","title":"Rebound Height of Four Balls Dropped onto a Steel Plate at Three Temperatures","cols":["Ball","Rebound at 0°C (% of drop height)","Rebound at 20°C (% of drop height)","Rebound at 40°C (% of drop height)"],"rows":[["Squash ball (hollow rubber)","18","29","41"],["Solid rubber ball","62","66","68"],["Tennis ball (pressurized)","49","54","57"],["Steel ball","91","91","90"]]}
+P: Squash players know that a cold ball is sluggish, which is why they warm it up before a match. Physicist Joaquín Duarte attributes this salient phenomenon to the ball's thin rubber shell: as rubber cools, its long polymer chains become less pliant, so more of the energy of each impact is lost as heat instead of being returned as bounce. A rigid metal, whose elasticity is inherent in tightly bonded atoms rather than in mobile chains, should be largely impervious to such modest changes in temperature. Duarte's meticulous measurements corroborate this reasoning: the squash ball's rebound height more than doubled between 0°C and 40°C, whereas _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: at 20°C, the steel ball rebounded to a greater percentage of its drop height than any of the other three balls did.
+B: the solid rubber ball rebounded to a smaller percentage of its drop height at 40°C than it did at 0°C.
+C: at 0°C, the squash ball rebounded to only 18% of its drop height, the lowest rebound in the table.
+D: the steel ball's rebound height stayed at about 90% of its drop height at all three temperatures tested.
+E: Duarte predicts that a rigid metal will be "largely impervious" to temperature, so the contrast with the squash ball requires evidence that the steel ball's bounce barely changed. D provides it: 91%, 91%, and 90%. A is the most tempting distractor because it is accurate and concerns the steel ball, but it compares balls at a single temperature rather than showing how temperature affected the steel ball. C is also accurate but restates the squash ball's side of the contrast, and B reverses the table (62% at 0°C versus 68% at 40°C).
+Z: 杜阿爾特預測剛性金屬「大致不受」溫度影響，所以要與壁球形成對比，必須提供鋼球彈跳幾乎沒變的證據。D 提供了：91%、91%、90%。A 最容易誤選，因為內容正確且談的是鋼球，但它只是在單一溫度下比較各種球，沒有顯示溫度如何影響鋼球。C 也正確，但只是重述對比中壁球那一方；B 把表格看反了（0°C 為 62%，40°C 為 68%）。
+T: 壁球選手都知道冷的球彈性遲鈍，所以比賽前會先把球打熱。物理學家華金．杜阿爾特把這個顯著的現象歸因於球的薄橡膠外殼：橡膠變冷時，其長長的聚合物鏈會變得較不柔韌，因此每次撞擊的能量有更多以熱的形式流失，而不是轉為反彈。剛性金屬的彈性來自緊密鍵結的原子，而非可移動的分子鏈，因此應該大致不受這種幅度不大的溫度變化影響。杜阿爾特一絲不苟的測量證實了這項推論：壁球的反彈高度在 0°C 到 40°C 之間增加了一倍以上，而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 在 20°C 時，鋼球反彈高度占落下高度的百分比高於其他三種球。
+TB: 實心橡膠球在 40°C 時的反彈高度百分比低於 0°C 時。
+TC: 在 0°C 時，壁球只反彈到落下高度的 18%，是表中最低的反彈。
+TD: 鋼球的反彈高度在三種測試溫度下都維持在落下高度的約 90%。
+L: "Impervious" to temperature → steel's bounce barely changes｜「不受」溫度影響 → 鋼球彈跳幾乎不變
+
+@@ gc-065 soc B
+F: {"type":"table","title":"Hourly Earnings of App-Based Delivery Couriers in One City, by Weekly Hours Worked","cols":["Weekly hours worked on the app","Gross pay per hour (dollars)","Vehicle and fuel expenses per hour (dollars)","Net pay per hour (dollars)"],"rows":[["Fewer than 10","19.40","3.10","16.30"],["10–29","18.20","3.40","14.80"],["30–49","16.90","4.20","12.70"],["50 or more","15.60","4.90","10.70"]]}
+P: Delivery apps promote the flexibility of their work, and conventional wisdom holds that couriers who devote more hours to it become more adept and therefore earn more per hour. Economist Marek Kovacs, who scrutinized a year of earnings data from couriers in one city, contends that the opposite is true. Full-time couriers, he notes, often accept meager orders that part-timers can afford to spurn, and their vehicles suffer cumulative wear that erodes their income, making long hours far less lucrative than they appear. His data corroborate this counterintuitive pattern: a courier working fewer than 10 hours a week netted $16.30 per hour, whereas _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: a courier working fewer than 10 hours a week spent $3.10 per hour on vehicle and fuel expenses.
+B: a courier working 50 or more hours a week netted only $10.70 per hour after expenses.
+C: a courier working 30–49 hours a week earned more gross pay per hour than one working 10–29 hours.
+D: couriers in every group shown earned more than $15.00 per hour in gross pay.
+E: Kovacs claims that the couriers who work the most hours earn the least, so "whereas" must contrast the part-timers' $16.30 with the net pay of the heaviest workers. B does so: those working 50 or more hours netted only $10.70 per hour. A is the most tempting distractor because the figure is accurate, but it concerns the same part-time group already mentioned and describes expenses rather than net pay. C reverses the table ($16.90 versus $18.20), and D, though true, obscures the decline in earnings that the claim requires.
+Z: 科瓦奇主張工時最長的外送員每小時賺得最少，所以 whereas 必須把兼職者的 16.30 美元與工時最長者的淨收入對比。B 做到了：每週工作 50 小時以上者每小時淨賺只有 10.70 美元。A 最容易誤選，因為數字正確，但談的是已提過的同一個兼職群體，而且描述的是支出而非淨收入。C 把表格看反了（16.90 美元對 18.20 美元）；D 雖然正確，卻掩蓋了主張所需的收入下降。
+T: 外送平台宣傳這份工作的彈性，而一般看法認為，投入越多時數的外送員會越熟練，因此每小時賺得越多。經濟學家馬雷克．科瓦奇仔細審視了一座城市外送員一整年的收入資料，主張事實正好相反。他指出，全職外送員常接下兼職者可以拒絕的微薄訂單，而且他們的車輛承受累積的耗損，侵蝕了收入，使長工時遠不如表面上那樣有利可圖。他的數據證實了這個違反直覺的模式：每週工作不到 10 小時的外送員每小時淨賺 16.30 美元，而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 每週工作不到 10 小時的外送員，每小時花費 3.10 美元在車輛與燃料支出上。
+TB: 每週工作 50 小時以上的外送員，扣除支出後每小時淨賺只有 10.70 美元。
+TC: 每週工作 30–49 小時的外送員，每小時總收入高於工作 10–29 小時者。
+TD: 表中每一組外送員的每小時總收入都超過 15.00 美元。
+L: "Whereas" → the heaviest workers' net pay｜whereas → 工時最長者的淨收入
+
+@@ gc-066 hum C
+F: {"type":"line","title":"Photographic Portraits Showing a Smiling Subject, by Decade and Type of Photograph","x":["1890s","1900s","1910s","1920s","1930s"],"series":[{"name":"Formal studio portraits","values":[4,6,9,18,32]},{"name":"Amateur snapshots","values":[12,25,41,58,70]}],"ymin":0,"ymax":80,"step":20,"ylab":"Photographs showing a smiling subject (%)","xlab":"Decade the photograph was taken"}
+P: Early photographic portraits are famously somber, and the conventional explanation is technical: long exposures made a smile impractical to hold. Photography historian Celeste Hayashida finds this account inadequate. By the 1890s, she notes, exposures lasted only a fraction of a second, yet sitters in formal studio portraits remained grave for decades, adhering to a decorum inherited from painted portraiture. Amateurs using inexpensive handheld cameras, by contrast, were far less beholden to such conventions. Hayashida's survey of thousands of photographs reveals a conspicuous disparity between the two kinds of images; in the 1910s, for instance, _______
+S: Which choice most effectively uses data from the graph to complete the example?
+A: the share of studio portraits showing a smiling subject was about 9%, roughly double the share in the 1890s.
+B: studio portraits showed a smiling subject more often than amateur snapshots taken in the same decade did.
+C: about 41% of amateur snapshots showed a smiling subject, compared with only about 9% of studio portraits.
+D: more than half of all amateur snapshots showed a smiling subject, a far higher share than in studio portraits.
+E: The example must show a "disparity between the two kinds of images" in the 1910s, so it needs both the amateur and the studio figures for that decade. C supplies them: about 41% versus about 9%. A is the most tempting distractor because its figures are accurate, but it describes only studio portraits and compares them with an earlier decade, so it reveals nothing about the gap between the two types. B reverses the lines, and D overstates the amateur figure, which did not exceed half until the 1920s (about 58%).
+Z: 這個例子必須呈現 1910 年代「兩種影像之間的差距」，所以需要該年代業餘快照與照相館肖像兩者的數字。C 提供了：約 41% 對約 9%。A 最容易誤選，因為數字正確，但只描述照相館肖像，並與較早的年代比較，完全看不出兩種照片之間的差距。B 把兩條線看反了；D 誇大了業餘照片的數字，直到 1920 年代（約 58%）才超過一半。
+T: 早期的攝影肖像出了名地陰沉，而傳統的解釋是技術性的：曝光時間太長，讓人難以維持笑容。攝影史學者賽萊絲特．林田認為這種說法並不充分。她指出，到了 1890 年代，曝光只需幾分之一秒，但正式照相館肖像中的被拍攝者在之後數十年仍然表情嚴肅，遵循從肖像畫承襲而來的禮儀規範。相較之下，使用便宜手持相機的業餘攝影者則較不受這些慣例束縛。林田對數千張照片的調查顯示，這兩種影像之間存在明顯的差距；例如在 1910 年代，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這個例子？
+TA: 呈現微笑的照相館肖像比例約為 9%，大約是 1890 年代的兩倍。
+TB: 照相館肖像呈現微笑的頻率高於同一年代拍攝的業餘快照。
+TC: 約 41% 的業餘快照呈現微笑的人物，而照相館肖像只有約 9%。
+TD: 超過一半的業餘快照呈現微笑的人物，遠高於照相館肖像的比例。
+L: "Disparity between the two kinds" → both lines, same decade｜「兩種影像的差距」→ 同一年代的兩條線
+
+@@ gc-067 sci D
+F: {"type":"table","title":"Planets Detected in a Survey of 2,000 Nearby Stars, by Type of Star (Smallest to Largest)","cols":["Type of star","Stars surveyed (number)","Stars with at least one detected planet (%)","Detected planets roughly Earth's size (%)"],"rows":[["Red dwarf","900","41","63"],["Orange dwarf","500","33","38"],["Sun-like","400","27","22"],["F-type (hotter, larger)","200","19","9"]]}
+P: Astronomers find many exoplanets by watching for the slight dimming that occurs when a planet passes in front of its star. Because a small planet blocks a larger fraction of a small star's light, astronomer Kenji Ogasawara cautions that such surveys may be susceptible to a bias: they detect Earth-sized planets far more easily around diminutive stars, which could give a misleading impression of where such planets are prevalent. His own meticulous survey of 2,000 nearby stars underscores the concern, since the proportion of detected planets that were roughly Earth's size diminished conspicuously as stars grew larger. Among red dwarfs, the smallest stars surveyed, 63% of detected planets were Earth-sized, whereas _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: red dwarfs accounted for 900 of the 2,000 stars surveyed, more than any other type of star did.
+B: 41% of the red dwarfs surveyed had at least one planet that the survey was able to detect.
+C: a larger share of detected planets were Earth-sized around sun-like stars than around orange dwarfs.
+D: among F-type stars, the largest stars surveyed, only 9% of detected planets were Earth-sized.
+E: The sentence describes a decline in the share of Earth-sized planets as stars grow larger, so "whereas" should contrast the smallest stars (63%) with the largest ones. D does so: only 9% of planets detected around F-type stars were Earth-sized. A is the most tempting distractor because it is accurate, but the number of stars surveyed says nothing about what kinds of planets were found. B is also accurate but concerns how often red dwarfs had planets at all, and C reverses the table (22% for sun-like stars versus 38% for orange dwarfs).
+Z: 句子描述的是：恆星越大，類地大小行星的比例越低，所以 whereas 應該把最小的恆星（63%）和最大的恆星對比。D 做到了：在 F 型星周圍偵測到的行星只有 9% 與地球大小相近。A 最容易誤選，因為內容正確，但調查的恆星數量無法說明發現了哪一類行星。B 也正確，但談的是紅矮星有沒有行星，C 把表格看反了（類太陽恆星 22%，橙矮星 38%）。
+T: 天文學家發現許多系外行星的方法，是觀察行星從恆星前方經過時造成的輕微變暗。由於小行星遮住小恆星光線的比例較大，天文學家小笠原健二提醒，這類調查可能容易受到一種偏差影響：它們在小型恆星周圍偵測到地球大小的行星要容易得多，這可能讓人對這類行星在哪裡普遍存在產生誤導的印象。他自己對 2,000 顆鄰近恆星一絲不苟的調查突顯了這項疑慮，因為偵測到的行星中與地球大小相近的比例，隨恆星變大而明顯減少。在調查中最小的恆星紅矮星周圍，偵測到的行星有 63% 與地球大小相近，而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 在調查的 2,000 顆恆星中，紅矮星占 900 顆，多於其他任何類型。
+TB: 調查的紅矮星中有 41% 至少有一顆調查能偵測到的行星。
+TC: 類太陽恆星周圍偵測到的行星中，地球大小行星的比例高於橙矮星。
+TD: 在調查中最大的恆星 F 型星周圍，偵測到的行星只有 9% 與地球大小相近。
+L: Smallest stars vs. largest stars, same column｜最小恆星對最大恆星，同一欄比較
+
+@@ gc-068 hum A
+F: {"type":"bar","title":"Medieval Pilgrim Badges Recovered from a Port Town's Riverbank, by Century and Shrine of Origin","x":["1200s","1300s","1400s"],"series":[{"name":"From the town's own shrine","values":[40,95,160]},{"name":"From distant shrines","values":[70,75,45]}],"ymin":0,"ymax":180,"step":30,"ylab":"Badges recovered (number)","xlab":"Century in which the badges were made"}
+P: Devout medieval pilgrims often bought cheap metal badges at the shrines they visited and wore them as tokens of their journey; many were later lost or deliberately cast into rivers, where the silt preserved them. Historian Rosalind Navarro has catalogued hundreds of these artifacts dredged from the riverbank of a medieval port town. She argues that over the late Middle Ages, local devotion gradually eclipsed arduous long-distance pilgrimage, as townspeople increasingly venerated a nearby shrine rather than undertaking risky journeys abroad. Her data substantiate this trend: whereas badges from distant shrines outnumbered those from the town's own shrine in the 1200s, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: badges from the town's own shrine outnumbered those from distant shrines by more than three to one in the 1400s (160 versus 45).
+B: the number of badges from distant shrines rose slightly from the 1200s to the 1300s, increasing from 70 to 75.
+C: badges from distant shrines continued to outnumber those from the town's own shrine in the 1300s (95 versus 75).
+D: more badges in all were recovered from the 1400s than from either of the two earlier centuries.
+E: The "whereas" clause states that distant badges dominated in the 1200s, so the blank must show the reversal that Navarro's argument predicts: local badges coming to dominate later. A does so: by the 1400s, 160 local badges versus 45 from distant shrines. B is the most tempting distractor because it is accurate, but a slight rise in distant-shrine badges works against, rather than illustrates, the shift toward local devotion. C misreads the 1300s bars (95 is the local figure and 75 the distant one), and D, though true (205 badges versus 110 and 170), says nothing about local versus distant shrines.
+Z: Whereas 子句說明 1200 年代遠方聖地的徽章占多數，所以空格必須呈現納瓦羅的論點所預測的逆轉：後來本地徽章占優勢。A 做到了：到 1400 年代，本地徽章 160 枚，遠方聖地只有 45 枚。B 最容易誤選，因為內容正確，但遠方徽章略增反而與「轉向本地信仰」相牴觸，而非例證。C 看錯 1300 年代的長條（95 是本地、75 是遠方）；D 雖然正確（205 枚對 110 與 170 枚），卻沒有區分本地與遠方聖地。
+T: 虔誠的中世紀朝聖者常在造訪的聖地購買廉價的金屬徽章，佩戴它們作為旅程的紀念；許多徽章後來遺失，或被刻意拋入河中，而淤泥將它們保存了下來。歷史學家羅莎琳．納瓦羅為從一座中世紀港口城鎮河岸挖出的數百件這類文物編目。她主張，在中世紀晚期，本地信仰逐漸蓋過艱辛的長途朝聖，因為城鎮居民越來越常崇敬附近的聖地，而不是踏上危險的海外旅程。她的數據證實了這個趨勢：雖然在 1200 年代，來自遠方聖地的徽章多於來自本鎮聖地的徽章，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 到了 1400 年代，來自本鎮聖地的徽章是遠方聖地徽章的三倍以上（160 對 45）。
+TB: 來自遠方聖地的徽章數量從 1200 年代到 1300 年代略為增加，從 70 枚增加到 75 枚。
+TC: 在 1300 年代，來自遠方聖地的徽章仍多於來自本鎮聖地的徽章（95 對 75）。
+TD: 1400 年代出土的徽章總數多於前兩個世紀中的任何一個。
+L: "Whereas" distant led early → local leads later｜whereas 早期遠方領先 → 後期本地領先
+
+@@ gc-069 soc C
+F: {"type":"line","title":"Employment in Two Job Categories at a Container Port During Automation, 2010–2022","x":["2010","2013","2016","2019","2022"],"series":[{"name":"Manual cargo handlers","values":[1800,1650,1200,850,600]},{"name":"Equipment technicians","values":[150,200,300,420,500]}],"ymin":0,"ymax":2000,"step":250,"ylab":"Workers employed (number)","xlab":"Year"}
+P: Pundits often predict that automation will render human labor obsolete, while optimists retort that new technologies invariably create as many jobs as they destroy. Economist Amara Delgado tested both views by meticulously tracking employment at a container port that gradually installed automated cranes and vehicles, which have become ubiquitous in modern shipping, between 2010 and 2022. She found that the transformation was neither as cataclysmic as the pessimists feared nor as benign as the optimists claimed. Automation did generate new positions: the number of equipment technicians climbed from about 150 to about 500. Yet these gains offset only a fraction of the losses, since _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: in 2016, the port employed about 1,200 manual cargo handlers and about 300 equipment technicians.
+B: by 2022, equipment technicians outnumbered the manual cargo handlers still employed at the port.
+C: the number of manual cargo handlers fell from about 1,800 in 2010 to about 600 in 2022.
+D: the number of equipment technicians at the port increased in every period shown on the graph.
+E: To show that the technician gains (about 350 jobs) offset "only a fraction of the losses," the blank must report the size of the losses over the same period. C does so: cargo-handler jobs fell by about 1,200, from about 1,800 to about 600. A is the most tempting distractor because its figures are accurate, but a snapshot of a single year cannot show how large the losses were relative to the gains. B misreads the graph (about 500 technicians versus about 600 handlers in 2022), and D, though true, describes only the gains already mentioned.
+Z: 要說明技術人員增加的約 350 個職位「只抵銷了損失的一小部分」，空格必須呈現同一期間損失的規模。C 做到了：貨物搬運工從約 1,800 人降到約 600 人，減少約 1,200 人。A 最容易誤選，因為數字正確，但單一年份的數據無法顯示損失相對於增加有多大。B 看錯圖表（2022 年技術人員約 500 人，搬運工約 600 人）；D 雖然正確，但只描述了前文已提到的增加。
+T: 評論家常預言自動化將使人力勞動過時，而樂觀者則反駁說，新科技創造的工作總是和它摧毀的一樣多。經濟學家阿瑪拉．德爾加多為了檢驗這兩種看法，一絲不苟地追蹤一座貨櫃港在 2010 至 2022 年間的就業狀況；該港逐步裝設了如今在現代航運中隨處可見的自動化起重機與車輛。她發現，這場轉變既不像悲觀者擔心的那樣具災難性，也不像樂觀者宣稱的那樣無害。自動化確實創造了新職位：設備技術人員的人數從約 150 人攀升到約 500 人。然而這些增加只抵銷了損失的一小部分，因為 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 2016 年，港口僱用了約 1,200 名人工貨物搬運工與約 300 名設備技術人員。
+TB: 到了 2022 年，設備技術人員的人數已超過港口仍僱用的人工貨物搬運工。
+TC: 人工貨物搬運工的人數從 2010 年的約 1,800 人降至 2022 年的約 600 人。
+TD: 在圖中每一個時段，港口的設備技術人員人數都在增加。
+L: "Only a fraction of the losses" → give the size of the losses｜「只抵銷一小部分損失」→ 給出損失的規模
+
+@@ gc-070 hum B
+F: {"type":"table","title":"Catalogue and Borrowing Records of a Provincial Circulating Library, 1800–1810","cols":["Category of book","Titles in catalogue (number)","Share of catalogue (%)","Share of all loans (%)"],"rows":[["Novels","420","28","61"],["History and biography","380","25","14"],["Sermons and religious works","330","22","4"],["Travel","210","14","12"],["Poetry and drama","160","11","9"]]}
+P: Around 1800, circulating libraries lent books to paying members, and their proprietors were anxious to appear respectable at a time when moralists decried novels as frivolous and even pernicious. Book historian Felix Tamura argues that one provincial library's catalogue reflected this concern for propriety far more than its members' actual tastes. Comparing the catalogue with a decade of borrowing records, he found that weighty genres were abundant on the shelves but seldom borrowed, while novels, though a modest share of the collection, dominated the loans. The discrepancy was most conspicuous for religious works: _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: novels made up 28% of the titles in the catalogue, a larger share than any other category of book did.
+B: although sermons and religious works made up 22% of the catalogue, they accounted for only 4% of loans.
+C: history and biography accounted for a larger share of the library's loans than of its catalogue.
+D: travel books accounted for a larger share of the library's loans (12%) than poetry and drama did (9%).
+E: The colon introduces evidence about religious works specifically, and the "discrepancy" in question is between a genre's presence on the shelves and how often it was borrowed. B supplies it: religious works were 22% of the catalogue but only 4% of loans. A is the most tempting distractor because it is accurate, but it concerns novels, not religious works, and gives only their catalogue share. C reverses the history-and-biography row (25% of the catalogue versus 14% of loans), and D, though true, compares two other genres' loans without addressing the gap between catalogue and borrowing.
+Z: 冒號引出的是關於宗教著作的證據，而所謂「落差」是指某類書在書架上的比例與實際借閱頻率之間的差距。B 正好提供：宗教著作占館藏目錄 22%，卻只占借閱 4%。A 最容易誤選，因為內容正確，但談的是小說而非宗教著作，而且只提到目錄比例。C 把歷史與傳記那一列看反了（目錄 25%，借閱 14%）；D 雖然正確，卻是在比較另外兩類書的借閱量，沒有處理目錄與借閱之間的落差。
+T: 1800 年前後，流通圖書館把書借給付費會員；當時道德家譴責小說輕浮甚至有害，因此圖書館的經營者急於顯得體面。書籍史學者菲利克斯．田村主張，某座地方圖書館的館藏目錄所反映的，主要是對體面的顧慮，而不是會員真正的喜好。他把館藏目錄與十年的借閱紀錄相比較，發現內容嚴肅的類別在書架上數量充足，卻很少被借閱；而小說雖然只占館藏的一小部分，卻主導了借閱。這種落差在宗教著作上最為明顯：_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 小說占館藏目錄書目的 28%，比例高於其他任何類別。
+TB: 雖然講道集與宗教著作占館藏目錄的 22%，卻只占借閱的 4%。
+TC: 歷史與傳記在圖書館借閱中所占的比例，高於在館藏目錄中所占的比例。
+TD: 遊記在圖書館借閱中所占的比例（12%）高於詩歌與戲劇（9%）。
+L: Catalogue share vs. loan share for religious works｜宗教著作的目錄比例對借閱比例

@@ -1,0 +1,181 @@
+# Graphs & Tables — use data from the table / graph to COMPLETE a statement or example (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gc-051 sci C
+F: {"type":"table","title":"Responses of Foraging Meerkat Groups to Recorded Sentinel Calls, by Call Type","cols":["Call played","Groups that fled to burrows (%)","Groups that scanned the sky (%)","Median time to resume foraging (seconds)"],"rows":[["Aerial-predator alarm","34","88","41"],["Terrestrial-predator alarm","91","12","96"],["Low-urgency \"watchman's song\"","6","9","4"],["Control (recorded wind noise)","4","7","3"]]}
+P: Meerkats foraging in arid scrubland depend on a sentinel, a vigilant group member who watches for danger from a high perch and emits alarm calls. Zoologist Odile Wrenfield hypothesized that these calls are not merely generic expressions of fear but convey which kind of predator is approaching, so that listeners can choose a fitting escape. To substantiate this conjecture, she meticulously played recorded calls to unsuspecting groups and noted how they reacted. The results were salient: when she played the aerial-predator alarm, most groups scanned the sky, a response well suited to spotting an elusive hawk overhead, whereas _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: when she played the terrestrial-predator alarm, groups took a median of 96 seconds to resume foraging.
+B: when she played the terrestrial-predator alarm, 88% of groups also scanned the sky for danger.
+C: when she played the terrestrial-predator alarm, 91% of groups fled to burrows and only 12% scanned the sky.
+D: every call she played, even the low-urgency song, prompted at least some groups to flee to burrows.
+E: "Whereas" sets up a contrast with the sky-scanning response to the aerial alarm, and Wrenfield's hypothesis predicts that a different predator call will trigger a different, fitting escape. C supplies exactly that: after the terrestrial-predator alarm, 91% of groups fled to burrows while only 12% scanned the sky. A is the most tempting distractor because its figure is accurate and concerns the right call, but the time needed to resume foraging says nothing about which kind of escape the meerkats chose. B misreads the table (88% is the sky-scanning figure for the aerial alarm), and D, though true (34%, 91%, 6%, 4%), does not show any predator-specific response.
+Z: Whereas 要與「聽到空中掠食者警報時多數群體仰望天空」形成對比，而溫菲爾德的假說預測：不同掠食者的叫聲會引發不同且合適的逃避方式。C 正好提供這點：聽到地面掠食者警報後，91% 的群體逃進洞穴，只有 12% 仰望天空。A 最容易誤選，因為數字正確、也是同一種警報，但「恢復覓食所需時間」完全沒有說明狐獴選擇了哪一種逃避方式。B 看錯表格（88% 是空中警報的仰望天空比例）；D 雖然正確（34%、91%、6%、4%），卻沒有呈現任何針對特定掠食者的反應。
+T: 在乾旱灌木地覓食的狐獴仰賴哨兵——一名從高處守望危險、並發出警報叫聲的警覺成員。動物學家奧蒂兒．溫菲爾德假設，這些叫聲不只是一般性的恐懼表達，而是傳達了正在接近的是哪一種掠食者，讓聽到的同伴能選擇合適的逃生方式。為了證實這個推測，她一絲不苟地向毫無防備的狐獴群播放錄下的叫聲，並記錄牠們的反應。結果十分顯著：當她播放空中掠食者警報時，多數群體會仰望天空——這種反應很適合發現頭頂上難以捉摸的老鷹——而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 當她播放地面掠食者警報時，狐獴群恢復覓食所需時間的中位數為 96 秒。
+TB: 當她播放地面掠食者警報時，88% 的群體同樣仰望天空尋找危險。
+TC: 當她播放地面掠食者警報時，91% 的群體逃進洞穴，只有 12% 仰望天空。
+TD: 她播放的每一種叫聲，甚至低緊急度的歌聲，都讓至少一些群體逃進洞穴。
+L: "Whereas" → a different predator call, a different escape｜whereas → 不同掠食者叫聲、不同逃生方式
+
+@@ gc-052 soc A
+F: {"type":"bar","title":"Average Applications per Job Posting on a Regional Job Board, Before and After a Pay-Disclosure Law","x":["Retail cashier","Warehouse associate","Registered nurse","Software developer"],"series":[{"name":"Before the law (no pay range shown)","values":[27,22,18,31]},{"name":"After the law (pay range shown)","values":[49,41,20,33]}],"ymin":0,"ymax":60,"step":10,"ylab":"Applications per posting (average number)","xlab":"Occupation"}
+P: Across many labor markets, legislators have begun to mandate that employers disclose a salary range in every job advertisement. Proponents of such laws reason that transparency augments the pool of applicants, since job seekers are reluctant to invest effort in an application whose remuneration is a mystery. Economist Teodor Kettunen scrutinized thousands of postings on a regional job board before and after one such law took effect, and he ascertained that its consequences were strikingly disparate across occupations: for some jobs, showing the pay range dramatically increased interest, but for others the difference was negligible. For instance, _______
+S: Which choice most effectively uses data from the graph to complete the example?
+A: postings for retail cashiers drew an average of 49 applications after the law versus 27 before, while those for software developers drew 33 versus 31.
+B: after the law, postings for warehouse associates drew more applications on average (41) than postings for retail cashiers had drawn before it (27).
+C: the average number of applications per posting was higher after the law than before it for each of the four occupations shown.
+D: postings for registered nurses drew roughly twice as many applications on average after the law as they had before it took effect.
+E: The example must illustrate the "disparate" effect described just before it: a big increase for some jobs and a negligible one for others. A pairs a large jump (cashiers, 27 to 49) with a trivial one (software developers, 31 to 33), so it shows both halves of the contrast. C is the most tempting distractor because it is accurate (every occupation rose), but it stresses what the occupations have in common rather than how unevenly they were affected. B mixes a before figure with an after figure for different jobs, which reveals nothing about any one occupation's change, and D misreads the nurse bars (18 to 20, hardly a doubling).
+Z: 這個例子必須說明前文所說的「差異懸殊」：有些工作大幅增加，有些則微不足道。A 把大幅跳升（收銀員 27 → 49）和微小變化（軟體開發人員 31 → 33）放在一起，呈現對比的兩面。C 最容易誤選，因為內容正確（四種職業都增加），但它強調的是共同點，而不是影響有多不均。B 把不同職業的「法前」與「法後」數字混在一起比，無法說明任何單一職業的變化；D 看錯護理師的長條（18 → 20，遠不到兩倍）。
+T: 在許多勞動市場中，立法者開始規定雇主必須在每一則徵才廣告中公開薪資範圍。這類法律的支持者認為，透明化能擴大應徵者人數，因為求職者不願意為一份薪酬不明的工作費心應徵。經濟學家特奧多．凱圖寧仔細審視了某地區求職網站上數千則職缺，比較此類法律生效前後的情形，並確認其影響在不同職業之間差異懸殊：對某些工作而言，公開薪資範圍大幅提高了應徵意願，但對另一些工作，差別則微乎其微。例如，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這個例子？
+TA: 零售收銀員的職缺在法律實施後平均收到 49 份應徵，實施前為 27 份；而軟體開發人員的職缺則是 33 份對 31 份。
+TB: 法律實施後，倉儲人員職缺平均收到的應徵數（41 份）多於法律實施前零售收銀員職缺所收到的（27 份）。
+TC: 圖中四種職業中，每一種職缺在法律實施後的平均應徵數都高於實施前。
+TD: 註冊護理師的職缺在法律實施後平均收到的應徵數，約為實施前的兩倍。
+L: "Disparate" effect = one big jump paired with one tiny change｜「差異懸殊」＝大幅增加配上微小變化
+
+@@ gc-053 hum B
+F: {"type":"table","title":"Venue of First Publication for 240 Poets Active 1910–1940, by Later Reputation","cols":["Later reputation","Little magazines (%)","Newspapers (%)","Book collections (%)"],"rows":[["Widely anthologized","64","11","25"],["Occasionally anthologized","41","23","36"],["Never anthologized","18","37","45"]]}
+P: In the early twentieth century, a plethora of small, often ephemeral literary periodicals known as "little magazines" printed experimental verse that established publishers spurned as too unconventional. Literary historian Lucía Arvelo argues that these modest journals served as an indispensable incubator for nascent talent. To corroborate her claim, she painstakingly traced where 240 poets active between 1910 and 1940 had first published their work and compared those venues with each poet's eventual standing, as gauged by inclusion in later anthologies. The pattern she found is conspicuous: among poets who would later be widely anthologized, 64% made their debut in little magazines; by contrast, _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: 25% of the poets who would later be widely anthologized made their debut in book collections.
+B: only 18% of the poets who were never anthologized made their debut in little magazines.
+C: occasionally anthologized poets debuted in newspapers more often than in little magazines.
+D: newspapers were the least common debut venue for poets in each of the three groups.
+E: "By contrast" calls for a group whose reliance on little magazines differs sharply from the 64% of widely anthologized poets, which would support Arvelo's view that the magazines nurtured the most important talent. B provides it: only 18% of never-anthologized poets debuted there. A is the most tempting distractor because its figure is accurate, but it describes the same widely anthologized group already mentioned and concerns book collections, so it offers no contrast. C reverses the occasionally anthologized row (23% newspapers versus 41% little magazines), and D is false for never-anthologized poets, whose least common venue was little magazines (18%), not newspapers (37%).
+Z: By contrast 需要一個依賴小雜誌程度與「日後廣受選集收錄的詩人 64%」截然不同的群體，以支持阿爾維洛「小雜誌培育了最重要人才」的看法。B 正好提供：從未被選集收錄的詩人只有 18% 在小雜誌首次發表。A 最容易誤選，因為數字正確，但它描述的仍是已提過的「廣受收錄」群體，而且談的是詩集，沒有形成對比。C 把「偶爾收錄」那一列看反了（報紙 23%，小雜誌 41%）；D 對「從未收錄」的詩人不成立，他們最少見的首發管道是小雜誌（18%），而不是報紙（37%）。
+T: 二十世紀初，大量規模小、往往曇花一現的文學期刊——即所謂「小雜誌」——刊登了被大型出版社視為過於離經叛道而拒絕的實驗性詩作。文學史學者露西亞．阿爾維洛主張，這些不起眼的刊物是新生才華不可或缺的孵化器。為了證實她的主張，她煞費苦心地追溯 240 位活躍於 1910 至 1940 年間的詩人最初在哪裡發表作品，並與每位詩人日後的地位（以是否收錄於後來的選集衡量）作比較。她發現的模式十分明顯：在日後廣受選集收錄的詩人中，有 64% 是在小雜誌首次發表；相比之下，_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 日後廣受選集收錄的詩人中，有 25% 是以詩集首次發表。
+TB: 從未被選集收錄的詩人中，只有 18% 是在小雜誌首次發表。
+TC: 偶爾被選集收錄的詩人，在報紙首次發表的情形多於在小雜誌首次發表。
+TD: 在三個群體中，報紙都是最少見的首次發表管道。
+L: "By contrast" → a different group with a low little-magazine share｜by contrast → 另一個小雜誌比例很低的群體
+
+@@ gc-054 sci D
+F: {"type":"line","title":"Dust Production of a Comet Approaching the Sun: Model Prediction and Observations","x":["40 days before","30 days before","20 days before","10 days before","Closest approach"],"series":[{"name":"Predicted by model","values":[50,90,160,280,450]},{"name":"Observed","values":[60,100,340,230,210]}],"ymin":0,"ymax":500,"step":100,"ylab":"Dust produced (kilograms per second)","xlab":"Time relative to the comet's closest approach to the Sun"}
+P: As a comet nears the Sun, its icy surface warms and vaporizes, releasing copious dust that forms a luminous tail. Astronomer Rafael Echeverri built a model forecasting that a newly discovered comet's dust output would surge steadily until its closest approach. The comet initially behaved as anticipated, but it then underwent a brief, erratic outburst. Echeverri now conjectures that the outburst exposed and rapidly depleted the comet's supply of volatile ice, leaving a dwindling reservoir to fuel later activity. This hypothesis is consistent with the comet's behavior during the final stretch of its approach, since _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: at 40 days before closest approach, the comet produced about 60 kilograms of dust per second, slightly more than the model predicted.
+B: at 20 days before closest approach, the comet produced about 340 kilograms of dust per second, more than twice the predicted amount.
+C: the model predicted that the comet's dust production would reach its highest level at 20 days before closest approach.
+D: the comet's dust production fell from about 230 kilograms per second at 10 days before closest approach to about 210 at closest approach, far below the predicted 450.
+E: A depleted ice supply should show up as weakening activity late in the approach, so the blank needs data from the "final stretch" in which output falls short of the model. D gives that: output dropped from about 230 to about 210 kilograms per second while the model called for a rise to 450. B is the most tempting distractor because its numbers are accurate, but they describe the outburst itself, not the final stretch, and show activity exceeding the prediction rather than falling short. A is also accurate but concerns the early phase, when the comet behaved as expected, and C misreads the model line, which keeps rising to 450 at closest approach.
+Z: 冰的供應若已耗盡，接近過程後段的活動應該會減弱，所以空格需要「最後階段」低於模型預測的數據。D 正好提供：產塵量從約 230 降到約 210 公斤／秒，而模型預測會升到 450。B 最容易誤選，因為數字正確，但描述的是爆發本身，不是最後階段，而且呈現的是高於預測而非低於預測。A 也正確，但談的是彗星表現符合預期的早期階段；C 看錯模型線，模型預測值一路上升，在最接近太陽時達到 450。
+T: 當彗星接近太陽時，其冰冷的表面升溫並汽化，釋放出大量塵埃，形成明亮的彗尾。天文學家拉斐爾．埃切韋里建立了一個模型，預測一顆新發現彗星的產塵量會穩定激增，直到最接近太陽為止。這顆彗星起初表現如預期，隨後卻發生了一次短暫而不規則的爆發。埃切韋里現在推測，這次爆發使彗星的揮發性冰暴露出來並迅速耗盡，只剩下日漸減少的儲量來支撐之後的活動。這項假說與彗星在接近過程最後階段的表現相符，因為 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 在最接近太陽前 40 天，彗星每秒產生約 60 公斤塵埃，略高於模型預測。
+TB: 在最接近太陽前 20 天，彗星每秒產生約 340 公斤塵埃，是預測量的兩倍以上。
+TC: 模型預測彗星的產塵量會在最接近太陽前 20 天達到最高。
+TD: 彗星的產塵量從最接近太陽前 10 天的每秒約 230 公斤，降至最接近太陽時的約 210 公斤，遠低於預測的 450 公斤。
+L: Depleted ice → late-stage output falling short of the model｜冰耗盡 → 後段產量低於模型
+
+@@ gc-055 soc B
+F: {"type":"table","title":"Gifts Recorded Among Households in a Coastal Village over One Year, by Relationship Between Giver and Recipient","cols":["Relationship","Gifts recorded (number)","Gifts returned within 1 month (%)","Gifts never returned (%)"],"rows":[["Close kin","412","9","63"],["Distant kin","236","38","21"],["Neighbors (not kin)","188","71","4"],["Visiting traders","54","92","2"]]}
+P: Anthropologists have long posited that the obligations attached to a gift vary with the intimacy of the relationship: among the closest relatives, giving tends to be open-ended and a prompt return would seem almost churlish, whereas exchanges with more distant parties demand swift and scrupulous reciprocation. Anthropologist Mireille Obuya spent a year in a fishing village, meticulously documenting every gift of food, labor, or goods among its households. Her copious ledger corroborates this salient gradient. Gifts between close kin, for example, were seldom returned within a month (only 9% were), whereas _______
+S: Which choice most effectively uses data from the table to complete the example?
+A: close kin exchanged more gifts over the year (412) than did the members of any other relationship category.
+B: gifts to visiting traders were returned within a month 92% of the time, the highest rate in the table.
+C: most gifts exchanged between neighbors who were not kin were never returned at all during the year.
+D: 63% of the gifts exchanged between close kin were never returned at any point during the year.
+E: "Whereas" requires a contrast with the close-kin rate of 9%, and the gradient described in the passage predicts that the most distant relationship will show the swiftest return. B supplies it: gifts to visiting traders were returned within a month 92% of the time. A is the most tempting distractor because it is accurate, but the number of gifts says nothing about how promptly they were repaid. D is also accurate but merely restates the close-kin half of the example instead of providing the contrasting half, and C misreads the neighbor row, in which only 4% of gifts were never returned.
+Z: Whereas 需要與近親 9% 的比例形成對比，而文中描述的梯度預測：關係最疏遠的一方回禮最快。B 正好提供：給來訪商人的禮物有 92% 在一個月內得到回報。A 最容易誤選，因為內容正確，但禮物的數量無法說明回報有多迅速。D 也正確，但只是重述例子中「近親」那一半，沒有提供形成對比的另一半；C 看錯鄰居那一列，該列只有 4% 的禮物從未得到回報。
+T: 人類學家長久以來主張，禮物所附帶的義務會隨關係的親密程度而不同：在最親近的親屬之間，給予往往沒有期限，若立刻回禮反而顯得近乎無禮；而與較疏遠的對象交換時，則要求迅速而一絲不苟的回報。人類學家米瑞兒．歐布亞在一個漁村待了一年，一絲不苟地記錄家戶之間每一份食物、勞力或物品的贈與。她詳盡的紀錄證實了這個顯著的梯度。例如，近親之間的禮物很少在一個月內得到回報（只有 9%），而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這個例子？
+TA: 近親在這一年中交換的禮物數量（412 份）多於其他任何關係類別。
+TB: 給來訪商人的禮物有 92% 在一個月內得到回報，是表中最高的比例。
+TC: 非親屬鄰居之間交換的禮物，大多數在這一年中從未得到回報。
+TD: 近親之間交換的禮物有 63% 在這一年中從未得到回報。
+L: "Whereas" → the most distant tie, the fastest return｜whereas → 最疏遠的關係、最快的回報
+
+@@ gc-056 hum A
+F: {"type":"bar","title":"Average Shot Length in Feature Films from One National Film Industry, by Decade and Genre","x":["1950s","1970s","1990s","2010s"],"series":[{"name":"Action films","values":[10,6,4,2]},{"name":"Dramas","values":[11,10,9.5,9]}],"ymin":0,"ymax":12,"step":2,"ylab":"Average shot length (seconds)","xlab":"Decade of release"}
+P: Critics frequently lament that contemporary cinema has succumbed to frenetic editing, with cuts so incessant that viewers scarcely have time to discern what is on screen. Film scholar Aurelio Castagnoli contends that this complaint conflates a genre convention with a pervasive trend. Measuring the average shot length in hundreds of films from one national film industry, he found that the accelerating pace was largely confined to action films, while dramas, which rely on nuanced performances that need time to unfold, retained a far more leisurely rhythm. Thus, although the average shot length in action films plummeted from about 10 seconds in the 1950s to about 2 seconds in the 2010s, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: the average shot length in dramas declined only modestly, from about 11 seconds to about 9 seconds, over the same period.
+B: in the 1950s, dramas had a slightly longer average shot length (about 11 seconds) than action films did (about 10 seconds).
+C: the average shot length in action films was shorter in each successive decade shown, falling by more than half overall.
+D: by the 2010s, dramas had a shorter average shot length than action films had, reversing the earlier pattern.
+E: The concessive "although" sets the steep decline in action films against a contrasting fate for dramas, which Castagnoli says kept a leisurely rhythm. A completes the contrast: dramas fell only from about 11 to about 9 seconds over the same period. B is the most tempting distractor because its figures are accurate, but a comparison within the 1950s alone says nothing about whether dramas resisted the trend over time. C is also true but repeats the action-film decline already stated rather than supplying the contrast, and D misreads the graph, since in the 2010s dramas (about 9 seconds) still had far longer shots than action films (about 2).
+Z: 讓步的 although 把動作片的急遽下降與劇情片的不同命運對照起來，而卡斯塔紐利認為劇情片保持了從容的節奏。A 完成了這個對比：同一期間劇情片只從約 11 秒降到約 9 秒。B 最容易誤選，因為數字正確，但只比較 1950 年代，無法說明劇情片是否隨時間抵擋了這個趨勢。C 也正確，但只是重複前面已說的動作片下降，沒有提供對比；D 看錯圖表，2010 年代劇情片（約 9 秒）的鏡頭仍遠長於動作片（約 2 秒）。
+T: 評論家常感嘆當代電影已屈服於狂亂的剪接，鏡頭切換之頻繁，讓觀眾幾乎來不及看清畫面上的內容。電影學者奧雷利奧．卡斯塔紐利主張，這種抱怨把一種類型慣例和一個普遍趨勢混為一談。他測量了某國電影產業數百部影片的平均鏡頭長度，發現節奏加快的現象大致只限於動作片，而劇情片——仰賴需要時間展開的細膩表演——則保持了從容得多的節奏。因此，雖然動作片的平均鏡頭長度從 1950 年代的約 10 秒驟降到 2010 年代的約 2 秒，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 同一期間，劇情片的平均鏡頭長度只小幅下降，從約 11 秒降到約 9 秒。
+TB: 在 1950 年代，劇情片的平均鏡頭長度（約 11 秒）略長於動作片（約 10 秒）。
+TC: 動作片的平均鏡頭長度在圖中每一個後續年代都更短，整體下降超過一半。
+TD: 到了 2010 年代，劇情片的平均鏡頭長度已短於動作片，逆轉了先前的模式。
+L: "Although" action plummeted → dramas barely changed｜although 動作片驟降 → 劇情片幾乎沒變
+
+@@ gc-057 sci C
+F: {"type":"table","title":"Overnight Torpor in a Hummingbird Species at Four Elevations","cols":["Elevation of study site (meters)","Nights on which birds entered torpor (%)","Average body temperature during torpor (°C)","Body mass lost overnight (%)"],"rows":[["500","12","21","9"],["1,500","34","18","7"],["2,500","71","12","4"],["3,500","93","7","3"]]}
+P: Hummingbirds have a voracious metabolism, and on cold nights a sleeping bird can deplete its energy reserves before dawn. To avert this predicament, many species enter torpor, a state in which body temperature and metabolic rate plummet. Zoologist Priya Tiwari, who studied one species across a gamut of elevations, posits that torpor is a frugal, adaptive strategy whose benefit is readily discernible in the birds' overnight weight loss: the more often birds at a site resorted to torpor, the less of their mass they forfeited. At her highest site, for example, birds entered torpor on 93% of nights and lost only 3% of their mass overnight, whereas _______
+S: Which choice most effectively uses data from the table to complete the example?
+A: at her lowest site, birds that entered torpor maintained a relatively warm average body temperature of 21°C.
+B: at 1,500 meters, birds lost more of their mass overnight than did birds at the 500-meter site.
+C: at her lowest site, birds entered torpor on just 12% of nights and lost 9% of their mass overnight.
+D: birds at every one of the four sites entered torpor on more than 10% of the nights studied.
+E: The example must contrast the high-elevation birds (frequent torpor, little mass lost) with birds that used torpor rarely and lost more mass. C does this: at the 500-meter site, birds entered torpor on only 12% of nights and lost 9% of their mass. A is the most tempting distractor because the 21°C figure is accurate and comes from the right site, but body temperature during torpor does not show how torpor frequency relates to mass loss. B reverses the table (7% lost at 1,500 meters versus 9% at 500 meters), and D, though true, ignores mass loss altogether.
+Z: 這個例子必須把高海拔的鳥（常進入蟄伏、體重流失少）和很少蟄伏、流失較多的鳥作對比。C 做到了：在 500 公尺處，鳥只有 12% 的夜晚進入蟄伏，並流失 9% 的體重。A 最容易誤選，因為 21°C 正確且來自正確的地點，但蟄伏時的體溫無法說明蟄伏頻率與體重流失之間的關係。B 把表格看反了（1,500 公尺流失 7%，500 公尺流失 9%）；D 雖然正確，卻完全沒有提到體重流失。
+T: 蜂鳥的新陳代謝極為旺盛，在寒冷的夜晚，熟睡的鳥可能在天亮前就耗盡能量儲備。為了避免這種困境，許多種類會進入蟄伏狀態，此時體溫與代謝率都會驟降。動物學家普莉雅．蒂瓦里在一系列不同海拔研究了某種蜂鳥，她主張蟄伏是一種節約能量的適應策略，其好處在鳥兒夜間的體重流失上清晰可見：某地點的鳥越常進入蟄伏，流失的體重就越少。例如，在她最高的研究地點，鳥在 93% 的夜晚進入蟄伏，夜間只流失 3% 的體重，而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這個例子？
+TA: 在她最低的研究地點，進入蟄伏的鳥維持相對溫暖的平均體溫 21°C。
+TB: 在 1,500 公尺處，鳥夜間流失的體重比 500 公尺處的鳥更多。
+TC: 在她最低的研究地點，鳥只有 12% 的夜晚進入蟄伏，夜間流失 9% 的體重。
+TD: 四個地點的鳥都在超過 10% 的研究夜晚中進入蟄伏。
+L: Contrast needs both variables: rare torpor + more mass lost｜對比需要兩個變項：少蟄伏＋多流失
+
+@@ gc-058 soc B
+F: {"type":"line","title":"Annual Job-Switching Rate Among Software Workers in Two Neighboring States","x":["2015","2017","2019","2021","2023"],"series":[{"name":"State that banned noncompete agreements in 2019","values":[8,9,9,14,16]},{"name":"Neighboring state (no ban)","values":[8,8,9,9,10]}],"ymin":0,"ymax":20,"step":4,"ylab":"Workers who switched employers during the year (%)","xlab":"Year"}
+P: Many employers require workers to sign noncompete agreements, which bar them from joining a rival firm for a stipulated period. Critics decry these contracts, arguing that they stifle labor mobility and keep wages stagnant, while defenders insist that their effect is negligible. Economist Nils Bergqvist scrutinized two neighboring states with similar software industries, one of which proscribed noncompete agreements in 2019. Because job-switching rates in the two states had been nearly identical before the ban, any later divergence would be a compelling indication of the law's impact, and Bergqvist found just such a divergence: _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: in 2015, 8% of software workers in each of the two states switched employers during the year.
+B: in 2023, 16% of software workers in the state with the ban switched employers, compared with 10% in the neighboring state.
+C: the job-switching rate in the neighboring state rose from 9% in 2021 to 10% in 2023, even without a ban.
+D: in 2019, the year of the ban, the state with the ban had a job-switching rate nearly double that of its neighbor.
+E: The colon promises evidence of a "divergence" after the ban, so the blank needs a post-ban gap between states that had previously been alike. B supplies it: by 2023, 16% versus 10%. A is the most tempting distractor because it is accurate, but it describes the pre-ban similarity that the passage has already established, not the later divergence. C is also accurate but describes a small rise in the state without a ban, which, if anything, narrows the gap, and D misreads the graph, since both states stood at 9% in 2019.
+Z: 冒號預告的是禁令後出現「分歧」的證據，所以空格需要原本相似的兩州在禁令後出現差距。B 正好提供：到 2023 年，16% 對 10%。A 最容易誤選，因為內容正確，但它描述的是文章已經交代過的禁令前相似狀態，而非後來的分歧。C 也正確，但說的是沒有禁令的州小幅上升，若有影響也只會縮小差距；D 看錯圖表，2019 年兩州都是 9%。
+T: 許多雇主要求員工簽署競業禁止協議，禁止他們在規定期間內加入競爭對手。批評者譴責這類契約，認為它們扼殺了勞動流動性，使工資停滯不前；辯護者則堅稱其影響微不足道。經濟學家尼爾斯．貝里奎斯特仔細研究了兩個軟體產業相似的相鄰州，其中一州於 2019 年禁止了競業禁止協議。由於禁令實施前兩州的轉職率幾乎相同，之後出現的任何分歧都會是法律影響的有力證據，而貝里奎斯特確實發現了這樣的分歧：_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 2015 年，兩州各有 8% 的軟體工作者在該年轉換雇主。
+TB: 2023 年，實施禁令的州有 16% 的軟體工作者轉換雇主，而相鄰州為 10%。
+TC: 即使沒有禁令，相鄰州的轉職率也從 2021 年的 9% 上升到 2023 年的 10%。
+TD: 2019 年，也就是禁令實施當年，實施禁令的州轉職率將近相鄰州的兩倍。
+L: "Divergence" = a post-ban gap, not the pre-ban match｜「分歧」＝禁令後的差距，不是禁令前的一致
+
+@@ gc-059 hum D
+F: {"type":"table","title":"Books Bequeathed in 1,150 Wills from a Medieval Trading City, 1350–1500, by Occupation of the Person Making the Will","cols":["Occupation","Wills mentioning at least one book (%)","Average number of books per will that mentions books","Bequeathed books written in the local language rather than Latin (%)"],"rows":[["Clergy","68","7.4","12"],["Nobility","44","5.1","39"],["Merchants","31","2.6","58"],["Artisans","9","1.3","71"]]}
+P: For most of the Middle Ages, books were costly artifacts copied by hand, and their ownership was largely the prerogative of the clergy, whose libraries were dominated by Latin texts. Historian Ilse Rautio contends that as literacy permeated the urban laity in the late medieval period, it was driven by works in the vernacular rather than by Latin learning. To substantiate this claim, she painstakingly examined 1,150 wills from a prosperous trading city and recorded every book that testators bequeathed. Her data illuminate a stark divergence: among the clergy, only 12% of bequeathed books were in the local language, but _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: wills made by clergy mentioned an average of 7.4 books, more than the wills of any other occupation.
+B: merchants' wills were more likely to mention at least one book than were the wills of nobles.
+C: only 9% of the wills made by artisans mentioned at least one book of any kind.
+D: among artisans and merchants, 71% and 58% of bequeathed books, respectively, were in the local language.
+E: The contrast introduced by "but" must show that urban laypeople's books, unlike the clergy's, were mainly in the vernacular. D does so: 71% of artisans' books and 58% of merchants' books were in the local language, compared with the clergy's 12%. C is the most tempting distractor because it is accurate and concerns townspeople, but it measures how often artisans owned books, not what language those books were in. A is also accurate but concerns the size of collections, and B reverses the table (31% of merchants' wills versus 44% of nobles').
+Z: But 引出的對比必須顯示：城市平信徒的書和神職人員不同，主要是方言書。D 做到了：工匠的書有 71%、商人的書有 58% 使用當地語言，而神職人員只有 12%。C 最容易誤選，因為內容正確且談的是城市居民，但它衡量的是工匠擁有書的頻率，而不是書的語言。A 也正確，但談的是藏書數量；B 把表格看反了（商人遺囑 31%，貴族 44%）。
+T: 在中世紀的大部分時間裡，書是手工抄寫的昂貴器物，擁有書籍大致是神職人員的特權，而他們的藏書以拉丁文文本為主。歷史學家伊爾莎．勞提奧主張，在中世紀晚期，當識字能力滲透到城市的平信徒之中時，推動它的是方言作品，而不是拉丁文學問。為了證實這個主張，她煞費苦心地檢視了一座繁榮貿易城市的 1,150 份遺囑，記錄立遺囑人遺贈的每一本書。她的數據呈現出鮮明的分歧：在神職人員中，遺贈的書只有 12% 使用當地語言，但 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 神職人員的遺囑平均提到 7.4 本書，多於其他任何職業的遺囑。
+TB: 商人的遺囑比貴族的遺囑更可能提到至少一本書。
+TC: 工匠所立的遺囑中，只有 9% 提到任何一本書。
+TD: 在工匠與商人中，遺贈的書分別有 71% 與 58% 使用當地語言。
+L: "But" → urban laypeople's books mostly vernacular｜but → 城市平信徒的書以方言為主
+
+@@ gc-060 sci A
+F: {"type":"bar","title":"Sound Absorbed by Three Wall Treatments at Three Frequencies","x":["125 Hz (low)","500 Hz (middle)","2,000 Hz (high)"],"series":[{"name":"Heavy curtain","values":[10,50,70]},{"name":"Foam panel","values":[15,75,95]},{"name":"Perforated wood panel","values":[70,40,15]}],"ymin":0,"ymax":100,"step":20,"ylab":"Sound energy absorbed (%)","xlab":"Sound frequency (hertz)"}
+P: Recording studios and concert halls rely on wall treatments to quell unwanted echoes, but physicist Hana Morioka cautions that no single material is a panacea. Porous materials such as foam dissipate sound as air jostles through their tiny pores, a mechanism that works admirably for short, high-frequency waves but is largely ineffectual against long, low-frequency ones. Perforated wood panels, by contrast, act as tuned resonators, so their efficacy is typically greatest at low frequencies. Morioka's laboratory measurements corroborate this complementary pattern. For example, _______
+S: Which choice most effectively uses data from the graph to complete the example?
+A: the foam panel absorbed 95% of sound at 2,000 Hz but only 15% at 125 Hz, a frequency at which the perforated wood panel absorbed 70%.
+B: the heavy curtain absorbed 70% of sound at 2,000 Hz, a considerably higher share than the 50% it absorbed at 500 Hz.
+C: the perforated wood panel absorbed a larger share of sound at 500 Hz than the foam panel absorbed at that frequency.
+D: each of the three wall treatments absorbed at least 10% of the sound energy at every frequency that was tested.
+E: The example must illustrate the "complementary pattern": foam excels at high frequencies but fails at low ones, while the perforated wood panel does the reverse. A captures both halves: foam absorbed 95% at 2,000 Hz but only 15% at 125 Hz, where the wood panel absorbed 70%. B is the most tempting distractor because its figures are accurate, but the curtain is not one of the two materials whose complementary behavior the passage describes. C reverses the 500 Hz bars (40% for wood versus 75% for foam), and D, though true, says nothing about which material works best at which frequency.
+Z: 這個例子必須說明「互補模式」：泡棉擅長吸收高頻、對低頻幾乎無效，而穿孔木板則相反。A 兩面都呈現：泡棉在 2,000 Hz 吸收 95%，在 125 Hz 只吸收 15%，而木板在該頻率吸收 70%。B 最容易誤選，因為數字正確，但厚窗簾並不是文章描述互補表現的那兩種材料之一。C 把 500 Hz 的長條看反了（木板 40%，泡棉 75%）；D 雖然正確，卻沒說明哪種材料在哪個頻率表現最好。
+T: 錄音室和音樂廳依靠牆面處理來平息不必要的回音，但物理學家森岡花提醒，沒有任何單一材料是萬靈丹。泡棉之類的多孔材料，是在空氣推擠穿過其微小孔隙時消散聲音，這種機制對短的高頻聲波效果極佳，但對長的低頻聲波則大多無效。相較之下，穿孔木板就像調諧過的共振器，因此其效能通常在低頻時最高。森岡的實驗室測量證實了這種互補模式。例如，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這個例子？
+TA: 泡棉板在 2,000 Hz 吸收了 95% 的聲音，但在 125 Hz 只吸收 15%，而穿孔木板在該頻率吸收了 70%。
+TB: 厚窗簾在 2,000 Hz 吸收了 70% 的聲音，比它在 500 Hz 吸收的 50% 高出許多。
+TC: 在 500 Hz 時，穿孔木板吸收的聲音比例大於泡棉板。
+TD: 三種牆面處理在每一個測試頻率都吸收了至少 10% 的聲能。
+L: "Complementary" = foam high-only, wood low-only｜「互補」＝泡棉擅長高頻、木板擅長低頻

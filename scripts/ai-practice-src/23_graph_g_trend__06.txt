@@ -1,0 +1,181 @@
+# Graphs & Tables — TRENDS & IMPLICATIONS in the data, set 6 (hypothetical practice scenarios; researcher names are fictional)
+
+@@ trd-051 sci B
+P: A thick blanket of snow is a remarkably effective insulator: the air trapped among its crystals impedes the escape of heat from the ground below, so soil beneath deep snow may remain unfrozen even during frigid weather. Soil scientist Aiyana Pettersen meticulously monitored the depth to which frost penetrated three adjacent plots during one winter. Snow was cleared from a bare plot and from a mowed grass plot after every storm, while a third plot kept its snowpack, which began to accumulate in earnest only in late December. Skeptical of the notion that even a thin dusting of snow confers protection, Pettersen contends that the snow's insulating effect was negligible at first and became conspicuous only after the snowpack had built up: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"line","title":"Depth of Frost Penetration Under Three Ground Covers During One Winter","x":["December","January","February","March"],"xlab":"Month","ylab":"Depth of frozen soil (cm)","ymin":0,"ymax":60,"step":10,"series":[{"name":"Bare soil (snow cleared)","values":[15,38,52,30]},{"name":"Mowed grass (snow cleared)","values":[10,24,33,18]},{"name":"Undisturbed snowpack","values":[12,14,15,9]}]}
+A: in every month shown, frost penetrated more deeply in the bare plot than in either of the other two plots, reaching 52 cm in February.
+B: in December frost had reached between 10 and 15 cm in all three plots, but by February it had reached 52 cm in the bare plot and only 15 cm in the plot that kept its snowpack.
+C: the plot that kept its snowpack had the shallowest frost of the three plots in every month shown, including December.
+D: frost depth decreased in all three plots between February and March, falling to 30 cm in the bare plot and 9 cm in the plot that kept its snowpack.
+E: Pettersen's claim has two parts: little difference at first, then a large difference once the snow had built up. B supplies both: in December the three plots were bunched between 10 and 15 cm, but by February the bare plot had frozen to 52 cm while the snow-covered plot reached only 15 cm. C is the most tempting choice because the snow-covered plot does have the shallowest frost from January on, but in December its frost (12 cm) was deeper than the grass plot's (10 cm), so C is false and would in any case contradict the "negligible at first" half of the claim. A and D are accurate but describe the bare plot's lead or the spring thaw, not an effect that emerges over time.
+Z: 佩特森的主張有兩部分：一開始差異不大，積雪增厚之後差異才變大。B 同時提供兩者：12 月時三塊地的結凍深度都集中在 10 到 15 公分之間，但到了 2 月，裸土地結凍到 52 公分，保留積雪的地只有 15 公分。C 最誘人，因為從 1 月起，保留積雪的地確實結凍最淺，但 12 月時它的結凍深度（12 公分）比草地（10 公分）深，所以 C 是錯的，而且也與「一開始影響微不足道」那一半主張矛盾。A 和 D 的數據正確，但描述的是裸土地一直領先或春季解凍，而不是隨時間浮現的效果。
+T: 厚厚的積雪是效果極佳的隔熱層：困在雪晶之間的空氣會阻礙熱從下方地面散失，所以即使天氣嚴寒，深雪底下的土壤仍可能不會結凍。土壤科學家艾雅娜．佩特森在一個冬季仔細監測了三塊相鄰土地的結凍深度。每場暴風雪過後，研究人員都會清除裸土地和修剪過的草地上的雪，第三塊地則保留積雪，而那裡的積雪要到 12 月下旬才真正開始累積。佩特森懷疑「即使薄薄一層雪也能提供保護」的說法；她主張，積雪的隔熱效果起初微不足道，要等積雪增厚之後才變得明顯：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 在圖中每個月份，裸土地的結凍深度都比另外兩塊地深，並在 2 月達到 52 公分。
+TB: 12 月時，三塊地的結凍深度都在 10 到 15 公分之間；但到了 2 月，裸土地結凍到 52 公分，保留積雪的地只有 15 公分。
+TC: 在圖中每個月份（包括 12 月），保留積雪的地結凍深度都是三塊地中最淺的。
+TD: 2 月到 3 月間，三塊地的結凍深度都減少了，裸土地降到 30 公分，保留積雪的地降到 9 公分。
+L: An effect that "emerges": show the small early gap and the large later gap｜「逐漸浮現」的效果：要同時呈現早期差距小、後期差距大
+
+@@ trd-052 soc D
+P: In many cities, municipal elections are held in odd-numbered years, apart from national contests, and turnout in them is notoriously meager and skewed toward older residents, a pervasive pattern. When the city of Garrowby consolidated its council elections with the national election calendar, advocates predicted that the change would not merely augment participation but would also yield an electorate far more representative of the city's age distribution. Political scientist Desmond Yamashiro scrutinized turnout by age group in the city's last off-cycle election, in 2015, with turnout in its first on-cycle election, in 2019. He concluded that the advocates' first prediction was vindicated but that their second was premature, since a pronounced and seemingly resilient disparity between age groups persisted.
+S: Which choice best describes data from the graph that support Yamashiro's conclusion?
+F: {"type":"bar","title":"Turnout in Garrowby City Council Elections by Age Group, 2015 (Off-Cycle) and 2019 (On-Cycle)","x":["18–29","30–44","45–64","65 and older"],"xlab":"Voter age (years)","ylab":"Turnout (% of registered voters)","ymin":0,"ymax":70,"step":10,"series":[{"name":"2015 (off-cycle)","values":[8,15,26,40]},{"name":"2019 (on-cycle)","values":[30,41,51,60]}]}
+A: Turnout among voters aged 18–29 rose from 8% to 30%, so in 2019 young voters made up a larger share of the electorate than voters aged 65 and older did.
+B: Turnout rose by more among voters aged 18–29 than among any other age group, so the gap between the youngest and oldest voters closed.
+C: Turnout roughly doubled in every age group, so each group's share of the electorate stayed about the same.
+D: Turnout rose in every age group, yet in 2019 voters aged 65 and older still turned out at twice the rate of voters aged 18–29.
+E: Yamashiro's conclusion has two halves: participation rose (true for every bar pair) and a large age disparity remained. D captures both: every group's turnout went up, and in 2019 the oldest group's 60% was still double the youngest group's 30%. B is the most tempting choice because young voters' turnout did rise dramatically in relative terms (almost fourfold), but in percentage points their gain (22) was smaller than that of voters aged 30–44 (26) or 45–64 (25), and the gap between the youngest and oldest group barely moved (32 points in 2015, 30 in 2019). A confuses turnout rates with shares of the electorate and is contradicted by the higher rate among older voters; C is false because the youngest group's turnout nearly quadrupled while the oldest group's rose by half.
+Z: 山城的結論有兩半：投票參與增加了（每一組長條都成立），但年齡之間仍有很大落差。D 同時涵蓋兩者：每個年齡層的投票率都上升，而 2019 年最年長組的 60% 仍是最年輕組 30% 的兩倍。B 最誘人，因為年輕選民的投票率以相對比例來看確實大增（將近四倍），但以百分點計算，他們的增幅（22）小於 30–44 歲組（26）和 45–64 歲組（25），而且最年輕與最年長組之間的差距幾乎沒變（2015 年 32 個百分點，2019 年 30 個百分點）。A 把投票率和占選民總數的比例混為一談，而且與年長者投票率較高的事實矛盾；C 錯在最年輕組的投票率將近變為四倍，最年長組只增加一半。
+T: 許多城市的市級選舉在奇數年舉行，與全國性選舉分開，而這類選舉的投票率出了名地低，而且偏向年長居民，這是普遍的現象。加羅比市把市議會選舉併入全國選舉的時程後，支持者預測，這項改變不只會提高參與率，還會產生一群在年齡分布上遠比過去更能代表全市的選民。政治學家戴斯蒙．山城仔細檢視了該市最後一次非同期選舉（2015 年）與第一次同期選舉（2019 年）各年齡層的投票率。他的結論是：支持者的第一個預測得到證實，但第二個預測言之過早，因為各年齡層之間仍存在明顯而且似乎難以消除的落差。
+TS: 哪個選項最能描述圖中支持山城結論的數據？
+TA: 18–29 歲選民的投票率從 8% 升到 30%，因此在 2019 年，年輕選民在選民總數中所占的比例高於 65 歲以上的選民。
+TB: 18–29 歲選民投票率的增幅大於其他任何年齡層，因此最年輕與最年長選民之間的差距消失了。
+TC: 每個年齡層的投票率都大約加倍，因此各組在選民總數中所占的比例大致不變。
+TD: 每個年齡層的投票率都上升，但在 2019 年，65 歲以上選民的投票率仍是 18–29 歲選民的兩倍。
+L: Relative gains can be large while the absolute gap persists｜相對增幅可能很大，但絕對差距依然存在
+
+@@ trd-053 sci A
+P: In summer, the surface waters of a sheltered bay warm and float atop colder, saltier water, a layering called stratification that impedes the mixing of oxygen downward from the air. Meanwhile, bacteria decomposing organic debris on the seafloor steadily consume the oxygen that remains near the bottom. Oceanographer Ragnhild Adeyinka meticulously measured dissolved oxygen at three depths in Halvard Bay from May through October. Some local officials, alarmed by the dire midsummer readings, feared the bay was undergoing an irreversible decline. Adeyinka contends instead that the depletion is cyclical and that the bay's deep water is replenished once autumn storms disrupt the stratification and mix the water column. She notes that in October, after the first major storms of the season, ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"line","title":"Dissolved Oxygen at Three Depths in Halvard Bay, May–October","x":["May","June","July","August","September","October"],"xlab":"Month","ylab":"Dissolved oxygen (milligrams per liter)","ymin":0,"ymax":10,"step":2,"series":[{"name":"Surface","values":[8.6,8.2,7.8,7.5,7.9,8.5]},{"name":"10 m deep","values":[8.0,7.1,6.0,5.2,5.8,7.9]},{"name":"25 m deep","values":[7.6,5.4,3.1,1.8,2.6,7.2]}]}
+A: oxygen at 25 meters rebounded to 7.2 milligrams per liter, close to its May level of 7.6, after having fallen as low as 1.8 milligrams per liter in August.
+B: oxygen at all three depths was still lower than it had been in May, with the largest shortfall, 0.4 milligram per liter, at 25 meters.
+C: oxygen at the surface (8.5 milligrams per liter) remained higher than oxygen at 25 meters (7.2 milligrams per liter), just as it had been in every month shown in the graph.
+D: oxygen at 25 meters returned to nearly its May level, while oxygen at 10 meters remained below 6 milligrams per liter.
+E: Adeyinka's claim is that the deep water recovers after the storms, so the completion must show the bottom readings falling and then returning. A does exactly that: 7.6 in May, a low of 1.8 in August, and 7.2 in October. D is the most tempting choice because its first half is correct, but oxygen at 10 meters was 7.9 in October, not below 6. B is accurate as stated (8.5 < 8.6, 7.9 < 8.0, 7.2 < 7.6, with the 0.4 shortfall at 25 m the largest), but it stresses a lingering deficit rather than the rebound the claim requires. C is accurate but merely compares depths, which says nothing about recovery.
+Z: 阿德因卡的主張是：深層水在暴風之後會恢復，所以完成句必須呈現底層讀數先下降、後回升。A 正是如此：5 月 7.6，8 月最低 1.8，10 月回到 7.2。D 最誘人，因為前半句正確，但 10 公尺處 10 月的含氧量是 7.9，並不低於 6。B 就字面而言正確（8.5 < 8.6、7.9 < 8.0、7.2 < 7.6，其中 25 公尺處少了 0.4，差距最大），但它強調的是仍未補足的缺口，而不是主張所需要的回升。C 也正確，但只是比較不同深度，與恢復無關。
+T: 夏季時，受遮蔽海灣的表層海水變暖，浮在較冷、較鹹的海水之上，這種分層現象稱為「成層」，會阻礙空氣中的氧氣向下混合。同時，在海床上分解有機碎屑的細菌會不斷消耗底層殘存的氧氣。海洋學家朗希爾德．阿德因卡在 5 月到 10 月間仔細測量哈法德灣三個深度的溶氧量。一些地方官員被盛夏時的嚴峻讀數嚇到，擔心海灣正經歷不可逆的衰退。阿德因卡則主張，這種缺氧是週期性的，一旦秋季暴風打破成層、使整個水柱混合，海灣的深層水就會得到補充。她指出，在 10 月本季第一批大型暴風過後，______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 25 公尺處的含氧量回升到每公升 7.2 毫克，接近 5 月的 7.6，而它在 8 月曾低至每公升 1.8 毫克。
+TB: 三個深度的含氧量仍都低於 5 月的水準，其中 25 公尺處差距最大，為每公升 0.4 毫克。
+TC: 表層的含氧量（每公升 8.5 毫克）仍高於 25 公尺處（每公升 7.2 毫克），就和圖中每個月份的情形一樣。
+TD: 25 公尺處的含氧量回到接近 5 月的水準，而 10 公尺處的含氧量仍低於每公升 6 毫克。
+L: A claim of recovery needs the dip and the return｜「恢復」的主張需要先下降、再回升
+
+@@ trd-054 soc C
+P: Public health officials have long hoped that posting calorie counts on menus would nudge diners toward lighter meals, but skeptics contend that any such effect is ephemeral: customers notice the numbers when they are novel and then revert to their habitual choices. Nutrition researcher Mateo Villaseñor tracked the average calories per lunch purchased at four cafeterias in one hypothetical city before calorie labels were introduced, one month afterward, and twelve months afterward. The overall pattern largely corroborated the skeptics' view, but one cafeteria diverged from it. Villaseñor speculates that the anomaly may reflect that cafeteria's clientele, many of whom are health-care workers, though he acknowledges that his data cannot confirm that explanation.
+S: Which choice best describes the exception to the overall pattern shown in the table?
+F: {"type":"table","title":"Average Calories per Lunch Purchased at Four Cafeterias Before and After Calorie Labeling","cols":["Cafeteria","Before labeling (calories)","1 month after labeling (calories)","12 months after labeling (calories)"],"rows":[["University dining hall","812","735","798"],["Corporate office","776","702","761"],["Hospital staff cafeteria","745","668","671"],["Transit station","830","760","819"]]}
+A: At the transit station cafeteria, average calories per lunch were the highest of the four cafeterias at every point shown, reaching 830 before labeling.
+B: At the hospital staff cafeteria, average calories per lunch before labeling (745) were the lowest of the four cafeterias.
+C: At the hospital staff cafeteria, average calories per lunch 12 months after labeling (671) remained nearly as low as 1 month after labeling (668) instead of climbing back toward the earlier level.
+D: At the corporate office cafeteria, average calories per lunch 12 months after labeling (761) were higher than they had been before labeling (776).
+E: The overall pattern is a drop one month after labeling followed by a rebound most of the way back by twelve months (812→735→798, 776→702→761, 830→760→819). The hospital cafeteria alone did not rebound: 668 after one month and 671 after twelve, far below its 745 starting point, so C names the exception. B is the most tempting choice because it singles out the same cafeteria with an accurate number, but having the lowest starting value is not a departure from the drop-then-rebound pattern. A describes an extreme value that still follows the pattern, and D misreads the table: 761 is lower than 776.
+Z: 整體模式是：標示熱量一個月後下降，十二個月後又回升到接近原本水準（812→735→798、776→702→761、830→760→819）。只有醫院餐廳沒有回升：一個月後 668，十二個月後 671，遠低於起初的 745，所以 C 指出了例外。B 最誘人，因為它挑出的是同一家餐廳，數字也正確，但起始值最低並不違反「先降後回升」的模式。A 描述的是仍符合模式的極端值；D 讀錯了表：761 低於 776。
+T: 公共衛生官員一直希望在菜單上標示熱量，能促使用餐者選擇較清淡的餐點，但懷疑者主張這種效果只是曇花一現：顧客在數字還新奇時會注意，之後就恢復原本的習慣。營養研究者馬特奧．比亞塞紐爾追蹤某個假設城市中四家餐廳在開始標示熱量之前、之後一個月以及之後十二個月，每份午餐的平均熱量。整體模式大致證實了懷疑者的看法，但有一家餐廳偏離了這個模式。比亞塞紐爾推測，這個反常現象可能與該餐廳的顧客群有關——其中許多是醫護人員——不過他承認，他的數據無法證實這個解釋。
+TS: 哪個選項最能描述表中整體模式的例外？
+TA: 在轉運站餐廳，每份午餐的平均熱量在表中每個時間點都是四家中最高的，標示前達到 830 大卡。
+TB: 在醫院員工餐廳，標示前每份午餐的平均熱量（745）是四家中最低的。
+TC: 在醫院員工餐廳，標示十二個月後每份午餐的平均熱量（671）仍幾乎和標示一個月後（668）一樣低，而沒有回升到先前的水準。
+TD: 在企業辦公室餐廳，標示十二個月後每份午餐的平均熱量（761）高於標示前（776）。
+L: The exception breaks the drop-then-rebound shape, not just the numbers｜例外是打破「先降後回升」形狀的那一個，而不只是數字特別
+
+@@ trd-055 sci B
+P: Wildfires can leave hillsides perilously unstable. By incinerating the vegetation whose roots bind the soil and by baking a water-repellent layer into the ground, a fire allows even ordinary rainstorms to trigger slides of mud and debris. Geomorphologist Wanjiru Castellote scrutinized records of the landslides that followed storms of various sizes over three years on burned and unburned slopes of a single mountain range. She hypothesizes that fire does not simply multiply the number of landslides uniformly but fundamentally lowers the threshold of rainfall needed to initiate them, so that the disparity between burned and unburned terrain is most pronounced for storms of moderate intensity, which are relatively innocuous on intact slopes.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"bar","title":"Landslides Recorded After Storms of Different Sizes on Burned and Unburned Slopes","x":["Less than 25","25–50","50–75","75–100","More than 100"],"xlab":"Rainfall in 24 hours (mm)","ylab":"Landslides recorded (number)","ymin":0,"ymax":40,"step":10,"series":[{"name":"Burned slopes","values":[2,9,22,28,33]},{"name":"Unburned slopes","values":[0,1,3,12,27]}]}
+A: Burned slopes had more landslides than unburned slopes in every rainfall category, and the difference between the two grew larger with each successive increase in rainfall.
+B: Landslides on burned slopes climbed steeply at moderate rainfall totals, whereas on unburned slopes they remained rare (3 or fewer) in every category below 75 mm.
+C: On both burned and unburned slopes, the largest increase in landslides occurred between the 75–100 mm and the more-than-100 mm categories.
+D: For storms of more than 100 mm, unburned slopes recorded more landslides than burned slopes did, reversing the pattern seen in every category of smaller storms.
+E: B describes the two shapes in the graph: on burned slopes landslides rise sharply through the moderate categories (2, 9, 22), while on unburned slopes they stay at 0, 1, and 3 until rainfall reaches 75–100 mm. A is the most tempting choice because its first half is true, but the difference does not keep growing: it is 2, 8, 19, 16, and then only 6 for the largest storms. C is true only for unburned slopes (a jump of 15); on burned slopes the largest increase is from 25–50 to 50–75 mm (13). D misreads the bars, since 27 is fewer than 33.
+Z: B 描述了圖中的兩種走勢：在燒過的坡地上，山崩數量在中等雨量區間急遽上升（2、9、22）；在未燒過的坡地上，則一直維持在 0、1、3，直到雨量達 75–100 公釐才增加。A 最誘人，因為前半句正確，但差距並沒有持續擴大：依序是 2、8、19、16，最大暴雨時只剩 6。C 只對未燒過的坡地成立（增加 15）；燒過的坡地增幅最大是在 25–50 到 50–75 公釐之間（13）。D 讀錯長條：27 少於 33。
+T: 野火可能讓山坡變得極不穩定。火燒毀了以根系固定土壤的植被，又在地面烤出一層排水的拒水層，因此即使是普通的暴雨也可能引發泥流和土石崩落。地形學家萬吉魯．卡斯特洛特仔細檢視了同一座山脈中燒過與未燒過的坡地，在三年間不同規模的暴雨後所發生的山崩紀錄。她假設，火災並不只是讓山崩數量一律倍增，而是從根本上降低了引發山崩所需的雨量門檻，所以燒過與未燒過地形之間的落差，在中等強度的暴雨時最為明顯——這類暴雨對完好的坡地而言相對無害。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 在每個雨量類別中，燒過的坡地山崩都比未燒過的多，而且兩者的差距隨著雨量的每一次增加而擴大。
+TB: 燒過的坡地山崩數量在中等雨量時急遽上升；而未燒過的坡地在低於 75 公釐的每個類別中，山崩都很少（3 次以下）。
+TC: 在燒過和未燒過的坡地上，山崩增幅最大的都是在 75–100 公釐與超過 100 公釐兩個類別之間。
+TD: 在雨量超過 100 公釐的暴雨中，未燒過的坡地記錄到的山崩多於燒過的坡地，與每個較小暴雨類別中的模式相反。
+L: A lowered threshold: one series rises early, the other only late｜門檻降低：一條提早上升，另一條很晚才上升
+
+@@ trd-056 hum D
+P: For most of the twentieth century, photography occupied an ambiguous place in art museums, admired as a documentary tool but often deemed a lesser medium than painting. Art historian Elodie Vantongeren examined the acquisition records of the Halbrook Museum of Art to trace when that hierarchy eroded. A popular account holds that the museum's embrace of photography was precipitated abruptly by a single acclaimed exhibition in 1987, which supposedly persuaded its trustees overnight. Vantongeren finds that account implausible. In her view, the museum's priorities shifted incrementally over several decades, and the exhibition merely confirmed a reorientation that was already well under way.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Paintings and Photographs as Shares of Works Acquired by the Halbrook Museum of Art, 1950s–2000s","x":["1950s","1960s","1970s","1980s","1990s","2000s"],"xlab":"Decade","ylab":"Share of works acquired (%)","ymin":0,"ymax":60,"step":10,"series":[{"name":"Paintings","values":[58,50,41,33,27,22]},{"name":"Photographs","values":[4,9,17,26,33,38]}]}
+A: The share of acquisitions that were photographs rose most sharply between the 1950s and the 1960s and then changed relatively little in the decades that followed.
+B: Photographs overtook paintings as a share of acquisitions in the 1980s, when their share reached 26%.
+C: The share of acquisitions that were paintings fell more steeply in the 1990s and 2000s than in any earlier decade.
+D: The share of paintings fell and the share of photographs rose in every decade shown, with photographs first exceeding paintings in the 1990s.
+E: D fits the graph and Vantongeren's point about gradual change: paintings drop in every decade (58, 50, 41, 33, 27, 22) and photographs climb in every decade (4, 9, 17, 26, 33, 38), crossing only in the 1990s (33% vs 27%). B is the most tempting choice because 1987 falls in the 1980s and photographs reached 26% then, but paintings were still higher at 33%, so the crossover had not yet happened. A is wrong because the 1950s–1960s rise (5 points) is tied for the smallest of any decade, and C is wrong because paintings' later drops (6 and 5 points) are smaller than the earlier ones (8, 9, and 8 points).
+Z: D 符合圖表，也符合范通赫倫「漸進變化」的觀點：繪畫的比例每個年代都下降（58、50、41、33、27、22），攝影的比例每個年代都上升（4、9、17、26、33、38），兩者直到 1990 年代才交叉（33% 對 27%）。B 最誘人，因為 1987 年落在 1980 年代，而攝影那時達到 26%，但繪畫仍有 33%，較高，所以那時還沒有交叉。A 錯在 1950 到 1960 年代的增幅（5 個百分點）與最後一段並列最小；C 錯在繪畫後期的降幅（6 和 5 個百分點）小於早期的降幅（8、9、8 個百分點）。
+T: 在二十世紀大部分時間裡，攝影在美術館中的地位曖昧不明：它作為紀錄工具受人讚賞，卻常被認為是比繪畫次等的媒材。藝術史學家艾洛蒂．范通赫倫檢視哈爾布魯克美術館的典藏紀錄，追溯這種高下之分何時開始瓦解。一種流行的說法認為，該館擁抱攝影是由 1987 年一場備受讚譽的展覽突然促成的，據說那場展覽在一夜之間說服了理事們。范通赫倫認為這種說法難以置信。她認為，該館的典藏重點是在數十年間逐步轉變的，那場展覽只是確認了一個早已在進行中的方向調整。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 攝影作品在典藏中所占的比例在 1950 年代到 1960 年代間上升最劇烈，之後的幾個年代變化相對很小。
+TB: 攝影在 1980 年代超越繪畫，成為典藏比例較高的一方，當時其比例達到 26%。
+TC: 繪畫在典藏中所占的比例，在 1990 年代和 2000 年代下降得比之前任何年代都陡。
+TD: 繪畫的比例在圖中每個年代都下降，攝影的比例則每個年代都上升，而攝影首次超過繪畫是在 1990 年代。
+L: Locate the crossover exactly; "gradual" needs every step｜準確找出交叉點；「漸進」需要每一步都符合
+
+@@ trd-057 soc A
+P: Electric-assist bicycles, whose motors amplify each push of the pedals, have become prevalent in many cities over the past decade. Transportation planner Farid Nyberg scrutinized travel surveys from the city of Ostrava Nova in 2012 and 2022, calculating the share of trips in each distance band that residents made by bicycle. Some skeptical commentators have assumed that the new bikes mostly appeal to people who already cycled short distances and so have done little to alter how residents travel. Nyberg deems that assumption tenuous. He argues that the bikes have chiefly extended cycling to trips that were formerly too arduous for most riders, rather than attracting more riders to short trips, which were already a stronghold of conventional bicycles: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"bar","title":"Share of Trips Made by Bicycle in Ostrava Nova, by Trip Distance, 2012 and 2022","x":["Under 2","2–5","5–10","10–15","Over 15"],"xlab":"Trip distance (km)","ylab":"Trips made by bicycle (%)","ymin":0,"ymax":20,"step":5,"series":[{"name":"2012","values":[14,9,3,1,0]},{"name":"2022","values":[15,14,10,6,3]}]}
+A: the share of trips under 2 km made by bicycle barely changed, from 14% to 15%, while the share of 5–10 km trips made by bicycle rose from 3% to 10%.
+B: in both 2012 and 2022, the share of trips made by bicycle was higher for trips under 2 km than for trips in any of the four longer distance bands shown.
+C: the share of trips over 15 km made by bicycle rose from 0% to 3%, the largest increase in any distance band.
+D: the share of trips made by bicycle rose more for trips under 2 km than for trips of 10–15 km.
+E: Nyberg contrasts two kinds of trips: short ones, where cycling did not grow much, and longer ones, where it did. A supplies both sides of that contrast: under 2 km the share moved only from 14% to 15%, whereas for 5–10 km trips it more than tripled, from 3% to 10%. B is the most tempting choice because it is accurate and mentions short trips, but it shows only that short trips remained cycling's stronghold; it says nothing about where the growth came from. C is false because the 3-point gain for trips over 15 km is smaller than the 5-, 7-, and 5-point gains in the 2–5, 5–10, and 10–15 km bands, and D reverses the data (a 1-point gain vs a 5-point gain).
+Z: 尼伯格對比兩類行程：短程行程的自行車使用沒有多大成長，較長的行程則有。A 同時提供對比的兩邊：2 公里以下的比例只從 14% 變成 15%，而 5–10 公里的行程則從 3% 增加到 10%，超過三倍。B 最誘人，因為它正確，而且提到了短程行程，但它只顯示短程仍是自行車的大本營，完全沒有說明成長來自何處。C 錯在超過 15 公里的行程只增加 3 個百分點，小於 2–5、5–10、10–15 公里各組的 5、7、5 個百分點；D 把數據說反了（增加 1 個百分點對增加 5 個百分點）。
+T: 電動輔助自行車的馬達會放大每一次踩踏的力量，過去十年間在許多城市大量普及。交通規劃師法里德．尼伯格仔細檢視了新奧斯特拉瓦市 2012 年與 2022 年的交通調查，計算居民在各個距離區間中騎自行車完成的行程比例。一些抱持懷疑態度的評論者認為，這種新型自行車主要吸引的是本來就騎短程的人，因此對居民的交通方式影響不大。尼伯格認為這個看法站不住腳。他主張，這種自行車主要是把騎車延伸到過去對多數人來說太費力的行程，而不是吸引更多人騎短程——短程行程本來就是傳統自行車的大本營：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 2 公里以下的行程中，騎自行車的比例幾乎沒變，從 14% 變成 15%；而 5–10 公里的行程中，騎自行車的比例則從 3% 升到 10%。
+TB: 在 2012 年和 2022 年，2 公里以下的行程中騎自行車的比例，都高於圖中其他四個較長的距離區間。
+TC: 超過 15 公里的行程中，騎自行車的比例從 0% 升到 3%，是所有距離區間中增幅最大的。
+TD: 2 公里以下的行程中騎自行車比例的增幅，大於 10–15 公里的行程。
+L: A contrast claim needs both sides: little change here, big change there｜對比型主張需要兩邊：這裡變化小，那裡變化大
+
+@@ trd-058 sci C
+P: In mountain regions, the snowpack that accumulates over winter functions as a natural reservoir whose gradual release of meltwater through spring and summer mitigates water scarcity. Hydrologist Kalani Kaczmarek meticulously compiled April 1 measurements of snow water equivalent (the depth of water a snowpack would yield if melted) at stations in three elevation bands of the Sarrowind Range, averaging the readings for each decade since the 1980s. Because winter temperatures at low elevations hover near freezing, even modest warming can convert snowfall there into rain, whereas at high elevations temperatures remain well below freezing for most of the season, so the snowpack there should prove more resilient. Kaczmarek therefore anticipated that the region's warming would not diminish snowpack uniformly, and her data largely corroborate that expectation.
+S: Which choice best describes the pattern shown in the graph?
+F: {"type":"line","title":"Average April 1 Snow Water Equivalent in Three Elevation Bands of the Sarrowind Range, by Decade","x":["1980s","1990s","2000s","2010s","2020s"],"xlab":"Decade","ylab":"Snow water equivalent (cm)","ymin":0,"ymax":100,"step":20,"series":[{"name":"1,200 m","values":[42,35,27,20,14]},{"name":"1,800 m","values":[68,64,58,53,49]},{"name":"2,400 m","values":[95,94,92,93,91]}]}
+A: Snowpack declined in every decade at all three elevations, though the declines were smallest at 2,400 meters.
+B: Snowpack at 1,200 meters fell by about one-third between the 1980s and the 2020s, a smaller proportional decline than at 1,800 meters.
+C: The lower the elevation band, the larger the decline in snowpack between the 1980s and the 2020s.
+D: The difference in snowpack between the 2,400-meter and the 1,200-meter bands remained roughly constant from the 1980s to the 2020s.
+E: From the 1980s to the 2020s the snowpack fell by 28 cm at 1,200 m (42 to 14), by 19 cm at 1,800 m (68 to 49), and by only 4 cm at 2,400 m (95 to 91), so the decline grows as elevation drops, as C states; the same ordering holds in proportional terms. A is the most tempting choice because the 2,400 m line looks like a steady gentle slide, but it rises from 92 in the 2000s to 93 in the 2010s, so it did not decline "in every decade." B is wrong because the 1,200 m snowpack lost two-thirds of its value, a larger proportion than at 1,800 m, and D is wrong because the gap between the highest and lowest bands widened from 53 cm to 77 cm.
+Z: 從 1980 年代到 2020 年代，1,200 公尺的積雪減少 28 公分（42 到 14），1,800 公尺減少 19 公分（68 到 49），2,400 公尺只減少 4 公分（95 到 91），所以海拔越低，減少越多，正如 C 所說；以比例來看順序也一樣。A 最誘人，因為 2,400 公尺那條線看起來像是穩定緩降，但它從 2000 年代的 92 升到 2010 年代的 93，所以並非「每個年代都下降」。B 錯在 1,200 公尺的積雪減少了三分之二，比例比 1,800 公尺更大；D 錯在最高與最低海拔帶之間的差距從 53 公分擴大到 77 公分。
+T: 在山區，冬季累積的積雪就像一座天然水庫，在春夏期間逐漸釋出融雪水，緩解缺水問題。水文學家卡拉妮．卡契馬瑞克仔細彙整了薩羅溫德山脈三個海拔帶測站每年 4 月 1 日的雪水當量（積雪全部融化後可產生的水深）測量值，並計算 1980 年代以來每個年代的平均值。由於低海拔地區的冬季氣溫在冰點附近徘徊，即使輕微暖化也可能把那裡的降雪變成降雨；而在高海拔地區，整個季節大部分時間的氣溫都遠低於冰點，因此那裡的積雪應該較能耐受暖化。因此卡契馬瑞克預期，該地區的暖化不會讓各處積雪均等減少，而她的數據大致證實了這個預期。
+TS: 哪個選項最能描述圖中呈現的模式？
+TA: 三個海拔的積雪在每個年代都減少，只是 2,400 公尺處的減幅最小。
+TB: 1,200 公尺處的積雪從 1980 年代到 2020 年代減少了約三分之一，按比例計算的減幅小於 1,800 公尺處。
+TC: 海拔帶越低，從 1980 年代到 2020 年代積雪減少得越多。
+TD: 2,400 公尺與 1,200 公尺海拔帶之間的積雪差距，從 1980 年代到 2020 年代大致維持不變。
+L: Check "every decade" against every point on the line｜「每個年代」要逐點檢查
+
+@@ trd-059 soc D
+P: In an influential lament, some sociologists have argued that Americans and Europeans alike have retreated from collective life, abandoning the lodges, unions, and clubs that once bound neighbors together. Sociologist Grazyna Mthembu tested this thesis against membership rolls from five kinds of voluntary associations in Brannock County, a hypothetical rural county, over four decades. She concedes that several venerable institutions have withered, but she contends that the overall picture is more nuanced than a story of uniform decline, since residents' civic energies appear to have been redirected toward newer kinds of organizations rather than simply extinguished.
+S: Based on the table, which choice best describes what the data imply about Mthembu's contention?
+F: {"type":"table","title":"Membership in Five Types of Voluntary Associations in Brannock County, 1975–2015","cols":["Type of association","1975 (members per 1,000 residents)","1995 (members per 1,000 residents)","2015 (members per 1,000 residents)"],"rows":[["Labor unions","140","96","61"],["Fraternal lodges","88","51","22"],["Parent-teacher associations","72","58","49"],["Youth sports leagues","31","47","66"],["Environmental groups","9","24","38"]]}
+A: The data undermine her contention, because membership in every type of association was lower in 2015 than in 1975.
+B: The data support her contention, because environmental groups grew so quickly that by 2015 they had more members per 1,000 residents than labor unions did.
+C: The data support her contention, because parent-teacher associations lost members more steeply than any other type of association.
+D: The data support her contention, because membership in youth sports leagues and environmental groups rose in each period shown even as membership in the other three types fell.
+E: Mthembu argues that participation shifted toward newer organizations rather than simply vanishing. D points to exactly that: youth sports leagues (31, 47, 66) and environmental groups (9, 24, 38) grew in both periods while unions, lodges, and parent-teacher associations shrank in both. B is the most tempting choice because environmental groups did grow fastest in relative terms, but at 38 members per 1,000 residents in 2015 they still trailed labor unions (61). A is false because two types grew, and C is false because parent-teacher associations had the smallest decline of the three shrinking types (72 to 49, a drop of 23, compared with 79 for unions and 66 for lodges).
+Z: 姆滕布主張，公民參與是轉向了較新的組織，而不是單純消失。D 正好指出這一點：青少年運動聯盟（31、47、66）和環保團體（9、24、38）在兩個時期都成長，工會、互助會和家長教師會則在兩個時期都縮減。B 最誘人，因為以相對比例而言環保團體確實成長最快，但 2015 年它每千名居民 38 人，仍落後工會的 61 人。A 錯在有兩類組織成長了；C 錯在家長教師會是三類衰退組織中降幅最小的（從 72 降到 49，減少 23，相較之下工會減少 79、互助會減少 66）。
+T: 在一篇影響深遠的哀嘆之作中，一些社會學家主張，美國人和歐洲人都已從集體生活中退縮，拋棄了曾經把鄰居連結在一起的互助會、工會和俱樂部。社會學家格拉日娜．姆滕布以布蘭諾克郡（一個假設的鄉村郡）五類志願團體四十年間的會員名冊，檢驗這個論點。她承認幾個歷史悠久的機構已經凋零，但她主張整體情況比「一致衰退」的說法更細膩，因為居民的公民能量似乎是被轉移到較新類型的組織，而不是就此熄滅。
+TS: 根據表格，哪個選項最能描述這些數據對姆滕布主張的意涵？
+TA: 數據削弱了她的主張，因為 2015 年每一類團體的會員數都低於 1975 年。
+TB: 數據支持她的主張，因為環保團體成長得非常快，到了 2015 年，其每千名居民的會員數已超過工會。
+TC: 數據支持她的主張，因為家長教師會流失會員的速度比其他任何類型的團體都快。
+TD: 數據支持她的主張，因為在表中每個時期，青少年運動聯盟和環保團體的會員數都上升，而其他三類團體的會員數則下降。
+L: "Redirected, not extinguished": some rows fall while others rise｜「轉移而非熄滅」：有些列下降，有些列上升
+
+@@ trd-060 hum B
+P: In the decades after the Second World War, translated fiction constituted a substantial portion of what readers in the hypothetical nation of Ostrevia read, and the languages from which publishers chose to translate were anything but static. Literary historian Ottavio Hallberg scrutinized publishers' records and compiled the number of novels translated into Ostrevian from three source languages in each decade from the 1950s through the 1990s. He argues that the catalog was shaped less by readers' enduring tastes than by shifting political alliances: a period of cordial relations with one neighboring power brought an ephemeral but intense vogue for its literature, which waned once relations soured, while interest in another country's fiction proved remarkably stable throughout.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"bar","title":"Novels Translated into Ostrevian, by Source Language and Decade, 1950s–1990s","x":["1950s","1960s","1970s","1980s","1990s"],"xlab":"Decade","ylab":"Novels translated (number)","ymin":0,"ymax":140,"step":20,"series":[{"name":"English","values":[40,55,70,95,130]},{"name":"French","values":[45,48,44,47,46]},{"name":"Russian","values":[30,60,85,50,20]}]}
+A: Translations from English rose in every decade shown and outnumbered translations from either of the other two languages in every decade.
+B: Translations from Russian rose to a peak in the 1970s and then fell, while translations from French changed little across the decades.
+C: Translations from Russian outnumbered translations from English in every decade before the 1990s.
+D: The total number of novels translated from the three languages combined rose in every decade shown.
+E: B matches the two contrasting patterns Hallberg describes: Russian translations climb from 30 to a peak of 85 in the 1970s and then drop to 50 and 20, whereas French translations stay between 44 and 48. A is the most tempting choice because English translations do rise in every decade and dominate by the 1990s, but its second half is false: English trailed French in the 1950s (40 vs 45) and Russian in the 1960s and 1970s. C is false for the 1950s (30 vs 40) and the 1980s (50 vs 95), and D is false because the combined total fell from 199 in the 1970s to 192 in the 1980s.
+Z: B 符合哈爾伯格描述的兩種對比模式：俄文翻譯從 30 本攀升到 1970 年代的高峰 85 本，之後降到 50 和 20 本；法文翻譯則一直維持在 44 到 48 本之間。A 最誘人，因為英文翻譯確實每個年代都增加，並在 1990 年代居首，但後半句錯誤：1950 年代英文落後法文（40 對 45），1960 和 1970 年代則落後俄文。C 在 1950 年代（30 對 40）和 1980 年代（50 對 95）都不成立；D 錯在三種語言的總數從 1970 年代的 199 本降到 1980 年代的 192 本。
+T: 第二次世界大戰後的數十年間，翻譯小說在假想國家奧斯特雷維亞的讀者閱讀內容中占了相當大的比例，而出版商選擇翻譯的語言絕非一成不變。文學史學家奧塔維奧．哈爾伯格仔細檢視了出版商的紀錄，統計了 1950 年代到 1990 年代，每個年代從三種來源語言翻譯成奧斯特雷維亞語的小說數量。他主張，譯本目錄受到不斷變動的政治結盟影響，更甚於讀者持久的品味：與某個鄰近強國關係友好的時期，帶來了一陣短暫而熱烈的該國文學風潮，等到關係惡化後就退燒；而讀者對另一個國家小說的興趣則始終相當穩定。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 英文翻譯小說在圖中每個年代都增加，而且在每個年代都多於另外兩種語言中的任何一種。
+TB: 俄文翻譯小說在 1970 年代上升到高峰後下降，而法文翻譯小說在各年代間變化不大。
+TC: 在 1990 年代以前的每個年代，俄文翻譯小說都多於英文翻譯小說。
+TD: 三種語言合計的翻譯小說總數在圖中每個年代都增加。
+L: Rise-and-fall vs flat: match each series to its shape｜先升後降與持平：把每條數列對應到它的形狀

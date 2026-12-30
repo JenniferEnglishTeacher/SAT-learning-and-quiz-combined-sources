@@ -1,0 +1,181 @@
+# Graphs & Tables — data that SUPPORT or WEAKEN a claim (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gs-021 sci A
+F: {"type":"table","title":"Bleaching and Survival of Colonies of One Coral Species During a Marine Heat Wave, by Dominant Symbiont","cols":["Dominant symbiont type","Colonies monitored","Colonies that bleached (%)","Colonies alive 1 year later (%)"],"rows":[["Type C1","48","79","52"],["Type C3","52","71","58"],["Type D1","45","22","91"],["Mixed C1 and D1","40","38","80"]]}
+P: When ocean temperatures soar, reef-building corals often expel the symbiotic algae that inhabit their tissues and supply most of their nourishment; this "bleaching" leaves colonies emaciated and susceptible to disease. Because several types of symbionts exist, marine biologist Noelani Rhee conjectured that the type a colony harbors might mitigate its vulnerability. During a protracted heat wave off a remote atoll, she meticulously monitored colonies of a single coral species and ascertained which symbiont dominated each one. Rhee claims that colonies dominated by Type D1, a symbiont reputed to tolerate heat, are more resilient than colonies dominated by any other symbiont type—including colonies that share D1 with another symbiont—both in resisting bleaching and in surviving its aftermath.
+S: Which choice best describes data from the table that support Rhee's claim?
+A: Colonies dominated by Type D1 had the lowest rate of bleaching (22%) and the highest rate of survival (91%) of the four groups.
+B: Colonies dominated by a mix of C1 and D1 bleached at a lower rate (38%) than colonies dominated by Type C3 did (71%).
+C: More colonies dominated by Type C3 were monitored (52) than colonies dominated by any other symbiont type.
+D: Colonies dominated by Type C1 survived at a higher rate than colonies dominated by Type C3 did.
+E: Rhee's claim has two parts—D1-dominated colonies should beat every other group, mixed colonies included, on both bleaching and survival. A confirms both: 22% bleached is the lowest rate in the table and 91% survival is the highest. B is the most tempting distractor because its figures are accurate, but it compares two groups that are not dominated by D1 alone, so it says nothing about whether D1-dominated colonies outperformed everyone else. C reports accurate but irrelevant sample sizes, and D reverses the survival figures (52% for C1 versus 58% for C3).
+Z: 芮的主張有兩部分：以 D1 為主的珊瑚群體，在白化與存活兩方面都應勝過其他所有組別（包括混合組）。A 兩方面都證實了：22% 的白化率是表中最低，91% 的存活率是最高。B 最容易誤選，因為數字正確，但它比較的兩組都不是單獨以 D1 為主，因此無法說明以 D1 為主的群體是否勝過其他所有組別。C 是正確但無關的樣本數；D 把存活率看反了（C1 為 52%，C3 為 58%）。
+T: 當海水溫度飆升時，造礁珊瑚常會排出棲居在其組織中、提供它們大部分養分的共生藻；這種「白化」使珊瑚群體變得消瘦，也容易染病。由於共生藻有好幾種類型，海洋生物學家諾艾拉妮．芮推測，珊瑚群體所攜帶的共生藻類型或許能減輕其脆弱程度。在一座偏遠環礁外海一場持續甚久的熱浪期間，她一絲不苟地監測同一種珊瑚的群體，並確認每個群體以哪種共生藻為主。芮主張，以 D1 型（一種據稱耐熱的共生藻）為主的珊瑚群體，比以其他任何類型為主的群體（包括 D1 與另一種共生藻並存的群體）更具韌性，無論是抵抗白化，還是在白化後存活下來。
+TS: 哪個選項最能描述表格中支持芮的主張的數據？
+TA: 以 D1 型為主的珊瑚群體，白化率（22%）是四組中最低的，存活率（91%）是四組中最高的。
+TB: 以 C1 與 D1 混合為主的珊瑚群體，白化率（38%）低於以 C3 型為主的群體（71%）。
+TC: 以 C3 型為主的珊瑚群體被監測的數量（52）多於以其他任何共生藻類型為主的群體。
+TD: 以 C1 型為主的珊瑚群體，存活率高於以 C3 型為主的群體。
+L: Claim has two parts (bleaching AND survival) — check both for D1｜主張有兩部分（白化與存活），兩者都要檢查 D1
+
+@@ gs-022 sci C
+F: {"type":"bar","title":"Extra Energy Produced by Bifacial Solar Panels Compared with Single-Sided Panels, by Ground Surface","x":["Dark asphalt","Grass","Light sand","Fresh snow"],"series":[{"name":"Panels mounted 0.5 meter above ground","values":[2,4,7,12]},{"name":"Panels mounted 1.5 meters above ground","values":[4,7,13,22]}],"ymin":0,"ymax":25,"step":5,"ylab":"Energy gain over single-sided panels (%)","xlab":"Ground surface beneath panels (least to most reflective)"}
+P: Conventional solar panels capture sunlight only on their upper face, but bifacial panels also harvest light reflected onto their undersides from the ground. Skeptics have deemed this extra harvest negligible except under ideal conditions. Energy engineer Anders Quellmalz hypothesized instead that the efficacy of the design hinges on the ground's albedo, or reflectivity. At a test facility, he installed paired bifacial and single-sided panels at two heights above four surfaces—from least to most reflective, dark asphalt, grass, light sand, and fresh snow—and painstakingly compared their output on clear winter days. Quellmalz argues that the bifacial advantage is no fixed bonus: regardless of how high the panels are mounted, the gain augments steadily as the ground beneath them becomes more reflective.
+S: Which choice best describes data from the graph that support Quellmalz's hypothesis?
+A: Over each of the four surfaces, panels mounted 1.5 meters above the ground gained more energy than panels mounted 0.5 meter above the ground did.
+B: Over fresh snow, panels mounted 0.5 meter above the ground gained more energy than panels mounted 1.5 meters above light sand did.
+C: At both mounting heights, the energy gain rose from dark asphalt to grass to light sand to fresh snow, the most reflective surface.
+D: Over every surface and at both mounting heights, the bifacial panels gained at least 4% more energy than the single-sided panels did.
+E: Quellmalz predicts that the gain rises with reflectivity at either height, so the data must show an increase across the four surfaces for both series. C does: 2%, 4%, 7%, 12% at 0.5 meter and 4%, 7%, 13%, 22% at 1.5 meters. A is the most tempting distractor because it is true over every surface, but it concerns mounting height, not the ground's reflectivity, which is the variable Quellmalz's hypothesis is about. B misreads the bars (12% for snow at 0.5 meter versus 13% for sand at 1.5 meters), and D is false because the gain over asphalt at 0.5 meter was only 2%.
+Z: 奎爾馬茲預測，不論安裝高度如何，增益都會隨反射率上升，所以數據必須顯示兩組數列在四種地面上都遞增。C 正是如此：0.5 公尺為 2%、4%、7%、12%，1.5 公尺為 4%、7%、13%、22%。A 最容易誤選，因為它在每種地面上都成立，但它談的是安裝高度，而不是奎爾馬茲假說所關注的地面反射率。B 看錯長條（0.5 公尺雪地為 12%，1.5 公尺沙地為 13%）；D 錯誤，因為 0.5 公尺高度在柏油上的增益只有 2%。
+T: 傳統太陽能板只在上表面接收陽光，而雙面太陽能板還能收集從地面反射到板子底面的光。懷疑者認為，這份額外的收穫除非在理想條件下，否則微不足道。能源工程師安德斯．奎爾馬茲則提出假說：這種設計的效能取決於地面的反照率，也就是反射率。他在一處測試場，以兩種高度在四種地面上方成對安裝雙面板與單面板——由反射率最低到最高依序為深色柏油、草地、淺色沙地與新雪——並在晴朗的冬日煞費苦心地比較它們的發電量。奎爾馬茲主張，雙面板的優勢並不是固定的額外紅利：無論板子裝得多高，增益都會隨著下方地面反射率提高而穩定增加。
+TS: 哪個選項最能描述圖表中支持奎爾馬茲假說的數據？
+TA: 在四種地面上，安裝在離地 1.5 公尺的面板，增益都比安裝在離地 0.5 公尺的面板多。
+TB: 在新雪上方，安裝在離地 0.5 公尺的面板，增益比安裝在淺色沙地上方 1.5 公尺的面板多。
+TC: 在兩種安裝高度下，能量增益都從深色柏油、草地、淺色沙地一路增加到反射率最高的新雪。
+TD: 在每一種地面、兩種安裝高度下，雙面板的發電量都比單面板多至少 4%。
+L: Hypothesis is about reflectivity, not height — trend across surfaces for both series｜假說關乎反射率而非高度——兩組數列都要隨地面遞增
+
+@@ gs-023 soc B
+F: {"type":"table","title":"Attendance at a City Council's Public Hearings, by Meeting Format","cols":["Meeting format (year)","Average attendees per hearing","First-time attendees (%)","Attendees under age 35 (%)"],"rows":[["In person only (2019)","42","18","11"],["Online only (2021)","97","21","13"],["Hybrid (2023)","88","19","14"]]}
+P: When a city council moved its public hearings online during a public-health emergency, attendance burgeoned. Political scientist Rosalind Akintola contends that the shift did more than augment the size of the audience. By sparing residents an arduous trip downtown after work, she argues, online hearings transformed who participates, drawing a substantially younger cohort of residents—long a conspicuous dearth at such hearings—into civic life. To scrutinize this claim, a student compiled the council's sign-in records for hearings held in person in 2019, online in 2021, and in a hybrid format, which permitted either kind of attendance, in 2023.
+S: Which choice best describes data from the table that weaken Akintola's claim?
+A: Online hearings drew an average of 97 attendees, more than twice the average of 42 attendees at hearings held in person.
+B: The percentage of attendees under age 35 was only slightly higher at online hearings (13%) than at hearings held in person (11%).
+C: Hybrid hearings drew a larger percentage of first-time attendees than online hearings did.
+D: Hybrid hearings drew fewer attendees on average (88) than online hearings did (97).
+E: Akintola claims that online hearings drew a substantially younger group of participants, so data showing that the share of young attendees barely changed would weaken her claim. B shows exactly that: attendees under 35 rose only from 11% to 13%. A is the most tempting distractor because its numbers are accurate, but larger crowds are something Akintola already grants; attendance size does not challenge her claim about who attended. C misreads the table (19% for hybrid versus 21% for online), and D is accurate but irrelevant, since the hybrid–online comparison does not bear on the age of participants.
+Z: 阿金托拉主張線上聽證會吸引了明顯更年輕的參與者，因此顯示年輕出席者比例幾乎沒變的數據會削弱她的主張。B 正是如此：35 歲以下出席者只從 11% 增加到 13%。A 最容易誤選，因為數字正確，但出席人數增加是阿金托拉本來就承認的事，人數多寡無法挑戰她關於「誰來參加」的主張。C 看錯表格（混合式為 19%，線上為 21%）；D 正確但無關，混合式與線上的比較與參與者年齡無關。
+T: 當一個市議會在一次公共衛生緊急事件期間把公聽會改為線上舉行時，出席人數激增。政治學家羅莎琳．阿金托拉主張，這項轉變不只增加了聽眾人數。她認為，由於居民不必在下班後艱辛地跑一趟市中心，線上公聽會改變了參與者的組成，把一群明顯更年輕的居民——長久以來這類聽證會上明顯缺乏的族群——帶進了公民生活。為了檢驗這項主張，一名學生彙整了議會的簽到紀錄，涵蓋 2019 年實體舉行、2021 年線上舉行，以及 2023 年以允許兩種出席方式的混合形式舉行的公聽會。
+TS: 哪個選項最能描述表格中削弱阿金托拉主張的數據？
+TA: 線上公聽會平均吸引 97 名出席者，是實體公聽會平均 42 名出席者的兩倍以上。
+TB: 35 歲以下出席者的百分比，線上公聽會（13%）只比實體公聽會（11%）略高一點。
+TC: 混合式公聽會的首次出席者比例高於線上公聽會。
+TD: 混合式公聽會的平均出席人數（88）少於線上公聽會（97）。
+L: Weaken "substantially younger" → young share barely moved｜削弱「明顯更年輕」→ 年輕人比例幾乎沒變
+
+@@ gs-024 hum D
+F: {"type":"line","title":"Imported Pottery as a Share of All Sherds Excavated at a Coastal Settlement, by Period","x":["600–650 CE","650–700 CE","700–750 CE","750–800 CE","800–850 CE"],"series":[{"name":"Imported storage jars (amphorae)","values":[28,26,9,7,6]},{"name":"Imported tableware","values":[15,14,5,4,4]}],"ymin":0,"ymax":30,"step":5,"ylab":"Share of all sherds (%)","xlab":"Period"}
+P: Historians have long debated the fate of long-distance Mediterranean commerce after the seventh century. The prevailing account holds that trade dwindled gradually over some two hundred years. Archaeologist Teodora Moravec, excavating a coastal settlement, sorted thousands of pottery sherds by date and provenance, reasoning that vessels made elsewhere offer a tangible barometer of trade: storage jars called amphorae carried wine and oil, and fine tableware was a coveted luxury. Moravec concludes that the gradualist account is not tenable for this settlement. Rather than eroding slowly, she argues, imports of both kinds collapsed precipitately within a single half century and never recovered during the period she studied.
+S: Which choice best describes data from the graph that support Moravec's conclusion?
+A: In every period shown, imported amphorae made up a larger share of the excavated sherds than imported tableware did.
+B: The share of imported tableware declined steadily in every period from 600–650 CE to 800–850 CE.
+C: The share of imported amphorae was higher in 750–800 CE than it was in 700–750 CE.
+D: The shares of both imported amphorae and imported tableware fell sharply from 650–700 CE to 700–750 CE and remained low thereafter.
+E: Moravec's conclusion is that imports of both kinds dropped abruptly within one half century and did not rebound. D matches: amphorae fell from 26% to 9% and tableware from 14% to 5% between 650–700 and 700–750 CE, and neither rose afterward (amphorae 7% and 6%; tableware 4% and 4%). A is the most tempting distractor because it is true in every period, but it compares the two kinds of imports rather than describing when or how fast they declined. B contradicts both the graph (tableware held at 4% in the last two periods) and the idea of an abrupt collapse, and C misreads the line (7% in 750–800 CE versus 9% in 700–750 CE).
+Z: 莫拉維茨的結論是：兩種進口品都在半個世紀內驟降，而且沒有回升。D 符合：在 650–700 年與 700–750 年之間，雙耳陶罐從 26% 降到 9%，餐具從 14% 降到 5%，之後都沒有回升（陶罐 7%、6%；餐具 4%、4%）。A 最容易誤選，因為每個時期都成立，但它比較的是兩種進口品的多寡，並未描述衰退發生的時間或速度。B 與圖表不符（最後兩個時期餐具都維持 4%），也與「驟然崩落」的說法矛盾；C 看錯折線（750–800 年為 7%，700–750 年為 9%）。
+T: 歷史學家長久以來爭論七世紀之後地中海長途貿易的命運。主流說法認為，貿易在大約兩百年間逐漸衰減。考古學家特奧多拉．莫拉維茨在發掘一處沿海聚落時，把數千片陶器碎片依年代與來源分類，理由是外地製造的器皿可作為貿易的具體指標：名為雙耳陶罐的儲存罐用來運送葡萄酒和油，而精美餐具則是令人垂涎的奢侈品。莫拉維茨的結論是，漸進衰退的說法對這個聚落而言站不住腳。她認為，兩種進口品並非緩慢流失，而是在短短半個世紀內驟然崩落，並且在她研究的期間內再也沒有恢復。
+TS: 哪個選項最能描述圖表中支持莫拉維茨結論的數據？
+TA: 在圖中每個時期，進口雙耳陶罐在出土碎片中所佔比例都大於進口餐具。
+TB: 從西元 600–650 年到 800–850 年，進口餐具的比例在每個時期都穩定下降。
+TC: 進口雙耳陶罐的比例在西元 750–800 年高於 700–750 年。
+TD: 從西元 650–700 年到 700–750 年，進口雙耳陶罐與進口餐具的比例都急遽下降，之後一直維持在低點。
+L: "Collapsed within one half century, never recovered" → sharp drop, then flat｜「半世紀內崩落、未再恢復」→ 驟降後持平
+
+@@ gs-025 soc C
+F: {"type":"table","title":"Average Spoken Vocabulary of 24-Month-Old Children, by Language Background","cols":["Group","English words","Spanish words","Total concepts (a word and its translation counted once)"],"rows":[["Monolingual English","312","—","312"],["Monolingual Spanish","—","298","298"],["Bilingual (mostly English at home)","241","102","297"],["Bilingual (equal exposure)","168","175","304"]]}
+P: Parents raising children in two languages are frequently warned that bilingualism will impede their children's development, since toddlers exposed to two languages usually know fewer words in each than monolingual peers do. Developmental linguist Mireille Banerjee deems this admonition fallacious. She meticulously recorded the spoken vocabulary of hundreds of 24-month-olds, counting each child's words in each language and also the child's total concepts, a measure in which a word and its translation (such as "dog" and "perro") are tallied only once. Banerjee contends that the apparent deficit is illusory: a bilingual child's vocabulary in a single language may be meager, but the child's conceptual vocabulary is commensurate with that of a monolingual child.
+S: Which choice best describes data from the table that support Banerjee's claim?
+A: Bilingual children with equal exposure to both languages knew more Spanish words (175) than bilingual children who heard mostly English at home (102).
+B: Bilingual children who heard mostly English at home knew more English words (241) than bilingual children with equal exposure to both languages (168).
+C: Bilingual children with equal exposure knew far fewer English words (168) than monolingual English children (312) but knew a similar number of concepts (304 versus 312).
+D: In every group for which both counts are available, children knew more English words than Spanish words.
+E: Banerjee's claim pairs a small single-language vocabulary with a normal conceptual vocabulary, so the supporting data must show both. C does: equal-exposure bilinguals knew only 168 English words compared with 312 for monolingual English children, yet their 304 concepts nearly matched the monolinguals' 312. A is the most tempting distractor because its numbers are correct, but it compares two bilingual groups with each other and never measures them against monolingual children, which is the comparison the claim requires. B makes the same mistake, and D is false because equal-exposure bilinguals knew more Spanish words (175) than English words (168).
+Z: 班納吉的主張把「單一語言詞彙量少」與「概念詞彙量正常」放在一起，所以支持的數據必須兩者兼具。C 正是如此：均衡接觸的雙語幼兒只會 168 個英語詞，單語英語幼兒則會 312 個，但他們的 304 個概念幾乎與單語幼兒的 312 個相當。A 最容易誤選，因為數字正確，但它只是比較兩組雙語幼兒，從未與單語幼兒比較，而主張需要的正是這種比較。B 犯了同樣的錯誤；D 錯誤，因為均衡接觸的雙語幼兒會的西班牙語詞（175）多於英語詞（168）。
+T: 以兩種語言養育孩子的父母常被警告，雙語會妨礙孩子的發展，因為接觸兩種語言的幼兒在每種語言所知道的詞彙，通常都比單語同儕少。發展語言學家米蕾兒．班納吉認為這種告誡是謬誤的。她一絲不苟地記錄了數百名 24 個月大幼兒的口語詞彙，計算每個孩子在每種語言中的詞彙，以及孩子的總概念數——在這項計算中，一個詞和它的翻譯（例如 dog 和 perro）只算一次。班納吉主張，這種表面上的不足只是假象：雙語孩子在單一語言中的詞彙也許貧乏，但其概念詞彙量與單語孩子相當。
+TS: 哪個選項最能描述表格中支持班納吉主張的數據？
+TA: 兩種語言接觸均衡的雙語幼兒，會的西班牙語詞（175）多於家中主要說英語的雙語幼兒（102）。
+TB: 家中主要說英語的雙語幼兒，會的英語詞（241）多於兩種語言接觸均衡的雙語幼兒（168）。
+TC: 接觸均衡的雙語幼兒會的英語詞（168）遠少於單語英語幼兒（312），但會的概念數相近（304 對 312）。
+TD: 在兩種數字都有的每一組中，幼兒會的英語詞都多於西班牙語詞。
+L: Claim = small in one language BUT equal in concepts vs monolinguals｜主張＝單一語言較少，但概念數與單語者相當
+
+@@ gs-026 sci A
+F: {"type":"bar","title":"Average Density of Adult Fish on 40 Reefs, by Distance from the Nearest Mangrove Forest","x":["Less than 1 km","1–5 km","5–10 km","More than 10 km"],"series":[{"name":"Gray snapper","values":[24,17,8,3]},{"name":"Stoplight parrotfish","values":[11,12,10,11]}],"ymin":0,"ymax":30,"step":5,"ylab":"Fish per 100 square meters of reef","xlab":"Distance from reef to nearest mangrove forest"}
+P: Many reef fishes spend their vulnerable juvenile months sheltering among the submerged roots of mangrove trees, where predators are scarce, and move to coral reefs only as adults. As coastal development razes mangrove forests, marine biologist Kaito Ellingsen sought to ascertain how pervasive the forests' influence on reef populations is. He surveyed 40 reefs at varying distances from the nearest mangroves, counting adults of gray snapper, a species whose juveniles depend on mangroves, and of stoplight parrotfish, a species that spends its entire life on reefs. <u>His data suggest that the mangroves' benefit to snapper wanes markedly with distance, whereas the abundance of parrotfish is largely indifferent to how close a reef lies to mangroves.</u>
+S: Which choice most effectively uses data from the graph to support the underlined claim?
+A: Snapper density fell from 24 fish per 100 square meters on the nearest reefs to 3 on the farthest, while parrotfish density stayed between 10 and 12 at every distance.
+B: On reefs less than 1 km from mangroves, snapper were more than twice as dense as parrotfish, with 24 fish per 100 square meters compared with 11.
+C: Parrotfish density was greater on reefs more than 10 km from mangroves than at any other distance, reaching 11 fish per 100 square meters.
+D: Snapper density declined steadily as distance from mangroves increased, and parrotfish density declined steadily as well.
+E: The underlined claim has two halves: snapper decline sharply with distance, and parrotfish do not change much. A supports both, citing the fall from 24 to 3 for snapper and the narrow 10-to-12 range for parrotfish. B is the most tempting distractor because its numbers are accurate, but it describes only the nearest reefs, so it shows neither the decline with distance nor the parrotfish's stability. C misreads the graph, since parrotfish peaked at 12 on reefs 1–5 km away, and D is wrong about parrotfish, whose density did not decline steadily (11, 12, 10, 11).
+Z: 畫線主張有兩半：鯛魚隨距離急遽減少，而鸚嘴魚變化不大。A 兩者都支持：鯛魚從 24 降到 3，鸚嘴魚則一直在 10 到 12 之間。B 最容易誤選，因為數字正確，但它只描述最近的珊瑚礁，既沒有顯示隨距離減少，也沒有顯示鸚嘴魚的穩定。C 看錯圖表，鸚嘴魚密度最高的是 1–5 公里處的 12；D 對鸚嘴魚的描述錯誤，其密度並未穩定下降（11、12、10、11）。
+T: 許多礁魚在脆弱的幼魚期躲藏在紅樹林的水下根系之間，那裡掠食者稀少，成年後才遷移到珊瑚礁。隨著海岸開發把紅樹林夷平，海洋生物學家海斗．艾林森想要確認紅樹林對珊瑚礁魚群的影響有多普遍。他調查了與最近紅樹林距離不一的 40 處珊瑚礁，計算灰笛鯛（其幼魚仰賴紅樹林）以及紅點鸚嘴魚（終生都生活在珊瑚礁上）的成魚數量。<u>他的數據顯示，紅樹林對鯛魚的益處隨距離明顯減弱，而鸚嘴魚的數量則幾乎不受珊瑚礁與紅樹林遠近的影響。</u>
+TS: 哪個選項最有效地運用圖表中的數據來支持畫線的主張？
+TA: 鯛魚密度從最近珊瑚礁的每 100 平方公尺 24 條，降到最遠珊瑚礁的 3 條，而鸚嘴魚密度在每種距離都維持在 10 到 12 條之間。
+TB: 在距離紅樹林不到 1 公里的珊瑚礁上，鯛魚密度是鸚嘴魚的兩倍以上，每 100 平方公尺 24 條對 11 條。
+TC: 鸚嘴魚密度在距離紅樹林超過 10 公里的珊瑚礁上高於其他任何距離，達每 100 平方公尺 11 條。
+TD: 鯛魚密度隨距紅樹林越遠而穩定下降，鸚嘴魚密度也同樣穩定下降。
+L: Two-part claim: snapper drops AND parrotfish flat｜兩部分主張：鯛魚下降且鸚嘴魚持平
+
+@@ gs-027 sci B
+F: {"type":"table","title":"Capacity Remaining in Electric-Bus Batteries After 1,000 Charging Cycles, at Four Depots","cols":["Depot","Average ambient temperature (°C)","Charging method","Capacity remaining (%)"],"rows":[["Depot 1","12","Slow (overnight)","94"],["Depot 2","13","Fast (under 30 minutes)","91"],["Depot 3","31","Slow (overnight)","83"],["Depot 4","32","Fast (under 30 minutes)","79"]]}
+P: Transit agencies electrifying their fleets worry that batteries will degrade quickly, eroding each bus's range. Many operators favor fast chargers, which replenish a battery in minutes, but engineer Esperanza Dahlquist argues that this expedient exacts a steep price. She contends that fast charging is the chief culprit in capacity loss—far more detrimental than any other factor, including the ambient heat to which batteries are exposed—and urges agencies to curtail its use. To scrutinize her claim, an analyst compiled data from four depots of a regional transit agency, two in a temperate highland city and two in a sweltering lowland city, where buses were charged by one of two methods.
+S: Which choice best describes data from the table that weaken Dahlquist's claim?
+A: At both the cooler and the warmer depots, batteries charged by the fast method retained less capacity than batteries charged by the slow method did.
+B: Batteries that were charged slowly at the warm Depot 3 retained less capacity (83%) than batteries that were charged quickly at the cool Depot 2 (91%).
+C: Batteries at Depot 4 retained more of their capacity after 1,000 charging cycles than batteries at Depot 3 did.
+D: Batteries at Depot 1, the coolest of the four depots, retained 94% of their capacity, the most of any depot.
+E: Dahlquist claims that fast charging harms batteries far more than heat does. B undercuts this: slow-charged batteries in the heat (83%) lost more capacity than fast-charged batteries in the cool city (91%), so heat cost about 11 points while fast charging cost only 3–4. A is the most tempting distractor because it is accurate, but it shows that fast charging does some harm, which is consistent with Dahlquist's claim rather than a challenge to it. C reverses the table (79% at Depot 4 versus 83% at Depot 3), and D is accurate but does not compare the effect of heat with the effect of charging method.
+Z: 達爾奎斯特主張快充對電池的傷害遠大於高溫。B 削弱了這個說法：在炎熱地區慢充的電池（83%）比涼爽城市快充的電池（91%）損失更多容量，可見高溫造成約 11 個百分點的損失，快充只造成 3–4 個百分點。A 最容易誤選，因為內容正確，但它顯示快充確實有些傷害，這與達爾奎斯特的主張一致，而不是挑戰。C 把表格看反了（4 號站 79%，3 號站 83%）；D 正確，但沒有比較高溫與充電方式的影響。
+T: 正在把車隊電動化的大眾運輸機構擔心電池會迅速劣化，削減每輛公車的續航力。許多業者偏好快速充電器，它能在幾分鐘內為電池補足電力，但工程師埃斯佩蘭莎．達爾奎斯特認為，這種權宜之計代價高昂。她主張快充是容量流失的罪魁禍首——危害遠大於其他任何因素，包括電池所暴露的環境高溫——並呼籲各機構減少使用。為了檢驗她的主張，一名分析師彙整了某區域運輸機構四個車站的數據：兩個位於氣候溫和的高地城市，兩個位於酷熱的低地城市，公車以兩種方式之一充電。
+TS: 哪個選項最能描述表格中削弱達爾奎斯特主張的數據？
+TA: 無論在較涼或較熱的車站，快充電池保留的容量都比慢充電池少。
+TB: 在炎熱的 3 號站慢充的電池，保留的容量（83%）少於在涼爽的 2 號站快充的電池（91%）。
+TC: 經過 1,000 次充電循環後，4 號站電池保留的容量多於 3 號站。
+TD: 四個車站中最涼爽的 1 號站，電池保留了 94% 的容量，是所有車站中最多的。
+L: Weaken "charging matters more than heat" → heat effect > charging effect｜削弱「充電比高溫重要」→ 高溫影響大於充電方式
+
+@@ gs-028 soc C
+F: {"type":"line","title":"Residents Voting in a City's Participatory Budgeting Process, by Neighborhood Income","x":["Year 1","Year 2","Year 3","Year 4","Year 5"],"series":[{"name":"Lower-income neighborhoods","values":[3,5,8,11,13]},{"name":"Higher-income neighborhoods","values":[9,10,10,11,11]}],"ymin":0,"ymax":15,"step":3,"ylab":"Adult residents who voted (%)","xlab":"Year of the program"}
+P: In participatory budgeting, residents themselves propose and vote on how to spend part of a city's budget. Critics contend that such programs are commandeered by affluent residents, who have more leisure to attend meetings and a greater propensity to vote. Political scientist Joaquín Restrepo, who tracked one city's program from its inception, concedes that the critics' complaint was accurate at first. But he maintains that the disparity was not intractable: as organizers canvassed door to door and translated ballots into residents' languages, participation in lower-income neighborhoods climbed, he argues, until by the program's fifth year it had not merely matched but surpassed participation in higher-income neighborhoods.
+S: Which choice best describes data from the graph that support Restrepo's argument?
+A: In each year of the program, a greater percentage of residents voted in higher-income neighborhoods than in lower-income neighborhoods.
+B: The percentage of residents who voted in higher-income neighborhoods rose from 9% in Year 1 to 11% in Year 5.
+C: The percentage of residents who voted in lower-income neighborhoods rose from 3% in Year 1 to 13% in Year 5, exceeding the 11% in higher-income neighborhoods.
+D: In Year 3, 10% of residents in higher-income neighborhoods voted, compared with 8% of residents in lower-income neighborhoods.
+E: Restrepo argues that participation in lower-income neighborhoods rose until, by Year 5, it surpassed participation in higher-income neighborhoods. C confirms both the climb (3% to 13%) and the reversal (13% versus 11% in Year 5). D is the most tempting distractor because its figures are accurate, but it shows the gap that still existed in Year 3, which is the initial problem Restrepo concedes, not the later reversal he argues for. B is accurate but tracks only the higher-income neighborhoods, and A is false because the lines met in Year 4 (11% each) and the lower-income line was higher in Year 5.
+Z: 雷斯特雷波主張低收入社區的參與率持續上升，到第五年已超越高收入社區。C 同時證實了上升（3% 到 13%）與反超（第五年 13% 對 11%）。D 最容易誤選，因為數字正確，但它顯示的是第三年仍存在的差距——也就是雷斯特雷波承認的初期問題——而不是他所主張的後來反超。B 正確，但只描述高收入社區；A 錯誤，因為兩條線在第四年交會（都是 11%），第五年低收入社區的線更高。
+T: 在參與式預算中，居民親自提案並投票決定如何使用城市部分預算。批評者主張，這類計畫會被富裕居民把持，因為他們有更多閒暇參加會議，也更傾向於投票。政治學家華金．雷斯特雷波從一座城市的計畫開辦之初就持續追蹤，他承認批評者的抱怨在起初是正確的。但他堅稱這種差距並非無法改變：他認為，隨著籌辦者挨家挨戶拜訪，並把選票翻譯成居民的語言，低收入社區的參與率不斷攀升，直到計畫第五年時，不只追平，甚至超越了高收入社區的參與率。
+TS: 哪個選項最能描述圖表中支持雷斯特雷波論點的數據？
+TA: 在計畫的每一年，高收入社區投票居民的百分比都高於低收入社區。
+TB: 高收入社區投票居民的百分比從第一年的 9% 上升到第五年的 11%。
+TC: 低收入社區投票居民的百分比從第一年的 3% 上升到第五年的 13%，超過高收入社區的 11%。
+TD: 第三年，高收入社區有 10% 的居民投票，低收入社區則有 8%。
+L: Argument = climb AND overtake by Year 5｜論點＝上升並在第五年反超
+
+@@ gs-029 hum D
+F: {"type":"table","title":"Visitor Behavior at Paintings in One Gallery, by Type of Wall Label","cols":["Type of label","Visitors who stopped at the painting (%)","Average time spent at the painting (seconds)","Share of that time spent reading the label (%)"],"rows":[["No label","31","9","0"],["Title and date only","34","12","15"],["Descriptive paragraph","38","28","64"],["Question prompting close looking","37","33","22"]]}
+P: Museum curators have long presumed that a lengthy explanatory label enriches a visitor's encounter with a painting. Museum scholar Clementine Rourke is skeptical: she surmises that such labels merely divert the eye from the canvas, so that visitors linger at the wall but spend most of that time reading. Rourke advocates a different kind of label—a single question, such as "Where is the light coming from?"—that prompts visitors to scrutinize the painting itself. Using discreet ceiling cameras, she recorded how visitors in one gallery behaved at paintings displayed with four kinds of labels. She claims that question labels held visitors even longer than descriptive paragraphs did, yet without the drawback she ascribes to paragraphs: far less of that time was consumed by reading.
+S: Which choice best describes data from the table that support Rourke's claim?
+A: Paintings with no label were the least likely of the four types to make visitors stop, with only 31% of visitors stopping.
+B: Visitors stayed an average of 28 seconds at paintings with a descriptive paragraph, more than twice as long as at paintings with only a title and date.
+C: Visitors were more likely to stop at paintings with question labels than at paintings with any other type of label.
+D: Visitors stayed longer at paintings with question labels (33 seconds) than at those with descriptive paragraphs (28 seconds) but spent only 22% of that time reading, versus 64%.
+E: Rourke claims that question labels beat descriptive paragraphs on time spent at the painting while consuming a much smaller share of that time with reading. D confirms both comparisons: 33 seconds versus 28 seconds, and 22% versus 64%. B is the most tempting distractor because its figures are accurate (28 seconds versus 12), but it compares descriptive paragraphs with title-and-date labels and says nothing about question labels. A is accurate but irrelevant to question labels, and C misreads the table, since 38% of visitors stopped at paintings with descriptive paragraphs compared with 37% at those with question labels.
+Z: 魯爾克主張，提問式標籤讓觀眾在畫前停留的時間比說明段落更長，而閱讀所佔的比例卻小得多。D 同時證實了這兩項比較：33 秒對 28 秒，以及 22% 對 64%。B 最容易誤選，因為數字正確（28 秒對 12 秒），但它比較的是說明段落與「僅標題和年代」的標籤，完全沒有談到提問式標籤。A 正確但與提問式標籤無關；C 看錯表格，在附說明段落的畫作前停下的觀眾有 38%，提問式標籤則是 37%。
+T: 博物館策展人長久以來認定，冗長的說明標籤能豐富觀眾與畫作的相遇。博物館學者克萊門汀．魯爾克對此存疑：她推測這類標籤只會把目光從畫布上引開，使觀眾在牆前逗留，卻把大部分時間花在閱讀上。魯爾克提倡另一種標籤——只有一個問題，例如「光是從哪裡來的？」——促使觀眾仔細端詳畫作本身。她利用不顯眼的天花板攝影機，記錄某展廳觀眾在附有四種標籤的畫作前的行為。她主張，提問式標籤讓觀眾停留的時間甚至比說明段落更長，卻沒有她認為說明段落所具有的缺點：這段時間中被閱讀佔去的部分少得多。
+TS: 哪個選項最能描述表格中支持魯爾克主張的數據？
+TA: 沒有標籤的畫作是四種類型中最不容易讓觀眾停下的，只有 31% 的觀眾停下。
+TB: 觀眾在附說明段落的畫作前平均停留 28 秒，是只有標題和年代之畫作的兩倍以上。
+TC: 觀眾在附提問式標籤的畫作前停下的可能性，高於其他任何類型的標籤。
+TD: 觀眾在附提問式標籤的畫作前停留的時間（33 秒）比附說明段落者（28 秒）更長，但只有 22% 的時間在閱讀，後者則為 64%。
+L: Two comparisons with paragraphs: longer stay AND less reading｜與說明段落的兩項比較：停留更久且閱讀更少
+
+@@ gs-030 hum A
+F: {"type":"bar","title":"Borrowings from a Nineteenth-Century Subscription Library, by Members' Occupation","x":["Landed gentry","Professionals","Clerks","Artisans"],"series":[{"name":"Novels","values":[44,39,58,61]},{"name":"Sermons and theology","values":[14,21,9,6]}],"ymin":0,"ymax":70,"step":10,"ylab":"Share of the group's borrowings (%)","xlab":"Occupation of library member"}
+P: Nineteenth-century moralists frequently decried the novel as an idle indulgence of the leisured rich, and some historians have accepted their characterization uncritically. Historian Ilya Quintero doubts that the moralists' portrait was accurate. She has painstakingly transcribed the ledgers of the Haverleigh Subscription Library, a fictional composite based on several provincial libraries of the period, in which each loan was recorded alongside the borrower's occupation. Quintero claims that the ledgers belie the moralists' stereotype: far from being the preserve of the wealthy, novels made up a larger share of the borrowing of clerks and artisans, members of modest means, than of the borrowing of the landed gentry, whose affluence afforded them copious leisure.
+S: Which choice best describes data from the graph that support Quintero's claim?
+A: Novels made up 58% of clerks' borrowings and 61% of artisans' borrowings, compared with 44% of the landed gentry's borrowings.
+B: Sermons and theology made up a larger share of professionals' borrowings (21%) than of the borrowings of any other group.
+C: Novels made up a larger share of the landed gentry's borrowings than of the borrowings of professionals and clerks.
+D: For each of the four occupational groups, novels made up more than half of the group's borrowings from the library.
+E: Quintero claims that novels were a bigger part of clerks' and artisans' borrowing than of the gentry's. A states exactly that comparison: 58% and 61% versus 44%. B is the most tempting distractor because it is accurate, but it concerns sermons and professionals, neither of which figures in Quintero's claim about novels and the gentry. C misreads the graph (44% for the gentry is higher than professionals' 39% but lower than clerks' 58%), and D is false because novels made up less than half of the gentry's (44%) and professionals' (39%) borrowings.
+Z: 金特羅主張，小說在書記員與工匠的借閱中所佔比例，大於在地主士紳借閱中所佔比例。A 正是這項比較：58% 與 61% 對 44%。B 最容易誤選，因為內容正確，但它談的是講道集與專業人士，兩者都不在金特羅關於小說與士紳的主張之中。C 看錯圖表（士紳的 44% 雖高於專業人士的 39%，卻低於書記員的 58%）；D 錯誤，因為小說在士紳（44%）與專業人士（39%）的借閱中都不到一半。
+T: 十九世紀的道德家常譴責小說是有閒富人的無聊放縱，而一些歷史學家也不加批判地接受了這種描述。歷史學家伊莉亞．金特羅懷疑道德家的描繪是否準確。她煞費苦心地抄錄了哈佛利會員制圖書館的借閱帳簿——這是一座根據當時幾間地方圖書館虛構合成的圖書館——帳簿中每筆借閱都記下了借閱者的職業。金特羅主張，這些帳簿揭穿了道德家的刻板印象：小說遠非富人的專屬，在書記員與工匠這些收入微薄的會員的借閱中所佔比例，反而大於在地主士紳借閱中的比例，而後者的富裕讓他們擁有大量閒暇。
+TS: 哪個選項最能描述圖表中支持金特羅主張的數據？
+TA: 小說佔書記員借閱的 58%、工匠借閱的 61%，而只佔地主士紳借閱的 44%。
+TB: 講道集與神學在專業人士借閱中所佔比例（21%）高於其他任何群體。
+TC: 小說在地主士紳借閱中所佔比例，高於在專業人士與書記員借閱中所佔比例。
+TD: 在四個職業群體中，小說都佔該群體圖書館借閱的一半以上。
+L: Claim compares novels: clerks/artisans vs gentry｜主張比較小說：書記員／工匠對士紳

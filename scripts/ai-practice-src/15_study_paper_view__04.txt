@@ -1,0 +1,251 @@
+# Studies & Arguments — two papers: how one views the other's argument, example, method or conclusion (hypothetical practice scenarios; researcher names are fictional)
+
+@@ pv-031 sci A
+P: <b>Text 1</b>
+Plant ecologist Ewelina Kaczmarek grew sea rocket, a beach annual, in pots shared either with siblings from the same mother plant or with strangers from other mothers. Plants sharing pots with siblings produced conspicuously fewer roots, and Kaczmarek infers that the plants discern kin and curtail wasteful competition with them—an aptitude once deemed exclusive to animals.
+
+<b>Text 2</b>
+Botanist Wanjiru Mbugua observes that in Kaczmarek's design, the "stranger" pots mixed seeds of disparate sizes, and plants from larger seeds grow roots more vigorously, which can provoke their neighbors into proliferating roots as well. When Mbugua replicated the experiment with seeds matched for size, the disparity between sibling and stranger pots diminished markedly but did not vanish.
+S: Based on the texts, how would Mbugua (Text 2) most likely view Kaczmarek's conclusion in Text 1?
+A: As possibly correct but resting on an effect that an uncontrolled difference between the pots likely exaggerated
+B: As refuted, because matching the seeds for size eliminated the difference in root growth between the two kinds of pots
+C: As well founded, because the size of a seed has no discernible effect on how vigorously the resulting plant grows roots
+D: As plausible for animals but doubtful for plants, because plants are unable to detect the roots of neighboring plants
+E: Mbugua identifies a confound—stranger pots mixed seed sizes, and big-seeded plants spur root growth in neighbors—so Kaczmarek's effect was probably inflated. Yet with seed size matched, the sibling–stranger difference "diminished markedly but did not vanish," so kin recognition remains possible (A). B is the most tempting distractor, but it overstates her result: the difference shrank; it was not eliminated. C contradicts her point that larger seeds produce more vigorous roots, and D attributes to her a claim she never makes—her own data still show plants responding differently to neighbors.
+Z: 姆布古瓦指出一個干擾因素：「陌生者」盆栽混合了大小不一的種子，而大種子長出的植株根系較旺盛，會刺激鄰株也長更多根——所以卡奇馬雷克觀察到的效果很可能被誇大了。但在種子大小一致的情況下，同胞盆與陌生盆的差異「明顯縮小但沒有消失」，可見辨識親屬仍有可能成立（A）。B 是最誘人的干擾項，但它誇大了她的結果：差異是縮小，不是被消除。C 與她「大種子根系更旺盛」的論點矛盾；D 把她從未說過的主張加在她身上——她自己的數據仍顯示植株對不同鄰居有不同反應。
+T: 文本一
+植物生態學家艾薇琳娜．卡奇馬雷克把海濱一年生植物海芥分別種在兩種盆子裡：一種與同一母株所生的同胞共用，另一種與來自其他母株的陌生植株共用。與同胞共盆的植株，長出的根明顯較少；卡奇馬雷克據此推論，這些植物能辨識親屬，並減少與親屬之間不必要的競爭——這種能力過去被認為只有動物才有。
+
+文本二
+植物學家萬吉茹．姆布古瓦指出，在卡奇馬雷克的設計中，「陌生者」盆栽混合了大小不一的種子，而由較大種子長成的植株根系生長較旺盛，可能刺激鄰株也大量增生根系。姆布古瓦用大小相同的種子重做實驗後，同胞盆與陌生盆之間的差異明顯縮小，但並未消失。
+TS: 根據兩篇文本，姆布古瓦（文本二）最可能如何看待卡奇馬雷克在文本一中的結論？
+TA: 認為它可能正確，但其依據的效果很可能因盆栽之間一項未受控制的差異而被誇大
+TB: 認為它已被推翻，因為讓種子大小一致後，兩種盆栽之間的根系生長差異就消除了
+TC: 認為它根據充分，因為種子大小對植株根系生長的旺盛程度沒有可察覺的影響
+TD: 認為它對動物說得通、對植物則可疑，因為植物無法察覺鄰近植株的根
+L: Confound shrinks the effect but does not erase it｜干擾因素使效果縮小，但未使其消失
+
+@@ pv-032 sci A
+P: <b>Text 1</b>
+A ubiquitous bacterial strategy is to release signaling molecules and switch on certain genes only when those molecules accumulate past a threshold. Microbiologist Lukas Kirchner reports that a soil bacterium manufactures an antifungal compound only under such conditions. He infers that the signal lets cells gauge their population density, sparing them from squandering resources on a compound that a sparse, meager population could never produce in potent amounts.
+
+<b>Text 2</b>
+Studying the same bacterium in soil, microbiologist Rutendo Makoni found that the signal also accumulated when just a few cells were confined in minute, waterlogged pores where fluid was virtually stagnant—and there, production of the antifungal compound commenced as well. Makoni conjectures that the signal reveals whether secreted molecules will linger near the cells rather than how numerous the cells are.
+S: Based on the texts, how would Makoni (Text 2) most likely respond to Kirchner's interpretation of the signal?
+A: By suggesting that what he takes to be a gauge of crowding may instead register how readily secreted substances disperse
+B: By arguing that the bacterium in fact produces the antifungal compound continuously, whatever the amount of signal present
+C: By agreeing that the signal tracks population size while disputing that the compound is effective against fungi in soil
+D: By contending that cells in waterlogged pores accumulate the signal but never respond by making the antifungal compound
+E: Kirchner reads the signal as a measure of population density. Makoni found the signal building up—and the compound being made—even when only a few cells sat in still, confined pores, and she proposes that the signal reports whether secreted molecules will "linger," not how many cells there are (A). C is the most tempting distractor because it sounds like a measured partial agreement, but Makoni does not accept that the signal tracks population size, and she says nothing about the compound's effectiveness. B contradicts the threshold behavior both texts describe, and D contradicts Makoni's report that production "commenced as well."
+Z: 基爾希納把這種訊號解讀為族群密度的指標。馬科尼卻發現，即使只有少數細胞困在水流幾乎靜止的狹小孔隙中，訊號也會累積，抗真菌化合物也照樣開始生產；她提出，訊號反映的是分泌出的分子會不會「滯留」在細胞附近，而不是細胞有多少（A）。C 是最誘人的干擾項，因為它聽起來像有分寸的部分同意，但馬科尼並不接受訊號反映族群大小，也完全沒談化合物的效力。B 與兩篇文本描述的「達到門檻才啟動」矛盾；D 與馬科尼說的「生產也開始了」矛盾。
+T: 文本一
+細菌普遍採用一種策略：釋放訊號分子，並且只在這些分子累積超過某個門檻時，才啟動特定基因。微生物學家盧卡斯．基爾希納報告，有一種土壤細菌只在這種條件下製造一種抗真菌化合物。他推論，這種訊號讓細胞能估量自己的族群密度，免得把資源浪費在一種稀疏、微薄的族群根本無法產生足夠有效分量的化合物上。
+
+文本二
+微生物學家盧滕多．馬科尼在土壤中研究同一種細菌，發現當只有少數細胞被困在液體幾乎停滯不動、充滿水的微小孔隙中時，訊號也會累積——而在那裡，抗真菌化合物的生產也開始了。馬科尼推測，這種訊號顯示的是分泌出的分子會不會滯留在細胞附近，而不是細胞的數量有多少。
+TS: 根據兩篇文本，馬科尼（文本二）最可能如何回應基爾希納對這種訊號的詮釋？
+TA: 指出他當作擁擠程度指標的東西，反映的可能其實是分泌物質擴散得有多容易
+TB: 主張這種細菌其實不論訊號多寡，都持續不斷地生產抗真菌化合物
+TC: 同意訊號反映族群大小，但質疑該化合物在土壤中對真菌是否有效
+TD: 主張充滿水的孔隙中的細胞雖會累積訊號，卻從不以製造抗真菌化合物作為回應
+L: Same cue, different meaning: confinement, not crowding｜同一訊號，不同意義：受困而非擁擠
+
+@@ pv-033 soc D
+P: <b>Text 1</b>
+Political scientist Olena Kovalenko examined four decades of municipal elections and found that in towns whose local newspaper ceased publication, turnout in the next local election fell by an average of seven percentage points. She concludes that local journalism is a bulwark of civic participation and that its demise inflicts a substantial blow on local democracy.
+
+<b>Text 2</b>
+Miriam Mendelsohn notes a confounding factor: papers usually fold in towns whose economies and populations are already dwindling—circumstances that insidiously depress turnout on their own. To obviate this problem, she scrutinized only closures triggered by a distant chain owner's decision to shutter all its titles at once, irrespective of local conditions. In those towns, turnout also declined after the closures, but only by about three points.
+S: Based on the texts, how would Mendelsohn (Text 2) most likely characterize Kovalenko's conclusion?
+A: As unfounded, because turnout did not change in towns that lost their newspaper for reasons unrelated to local conditions
+B: As accurate in every respect, because her own analysis detected the same decline in turnout that Kovalenko reported
+C: As reversing cause and effect, because falling turnout is what drives local newspapers out of business in the first place
+D: As pointing in the right direction but probably exaggerating how much newspaper closures by themselves depress turnout
+E: Mendelsohn's cleaner comparison—closures caused by a chain's blanket decision, not by local decline—still shows turnout falling, so closures do seem to matter; but the drop is about three points, not seven, because Kovalenko's figure also absorbed the effect of shrinking local economies (D). C is the most tempting distractor: Mendelsohn does raise a problem with Kovalenko's evidence, but the problem is a third factor (economic decline) that affects both closure and turnout, not turnout causing closure. A contradicts her finding that turnout "also declined," and B ignores the gap between three and seven points.
+Z: 孟德爾頌採用更乾淨的比較——只看因連鎖業主一次全面關閉所造成、與地方衰退無關的停刊——結果投票率仍然下降，可見停刊確實有影響；但降幅只有約三個百分點而非七個，因為科瓦連科的數字也吸收了地方經濟萎縮的影響（D）。C 是最誘人的干擾項：孟德爾頌確實指出科瓦連科的證據有問題，但問題在於有第三個因素（經濟衰退）同時影響停刊與投票率，而不是投票率下降導致停刊。A 與她「投票率同樣下降」的發現矛盾；B 忽略了三與七之間的差距。
+T: 文本一
+政治學家奧蓮娜．科瓦連科檢視了四十年來的地方選舉，發現在當地報紙停刊的城鎮，下一次地方選舉的投票率平均下降了七個百分點。她的結論是：地方新聞業是公民參與的堡壘，而它的消亡對地方民主造成重大打擊。
+
+文本二
+米莉安．孟德爾頌指出一個干擾因素：報紙通常是在經濟與人口本來就日漸萎縮的城鎮停刊——而這些情況本身就會在不知不覺中壓低投票率。為了避開這個問題，她只仔細檢視一類停刊：由遠方的連鎖業主決定一次關閉旗下所有報紙所造成、與地方情況無關的停刊。在這些城鎮，停刊後投票率也下降了，但只降了大約三個百分點。
+TS: 根據兩篇文本，孟德爾頌（文本二）最可能如何描述科瓦連科的結論？
+TA: 認為它毫無根據，因為在因與地方情況無關的原因而失去報紙的城鎮，投票率並沒有改變
+TB: 認為它在各方面都正確，因為她自己的分析偵測到與科瓦連科所報告的相同的投票率下降
+TC: 認為它倒果為因，因為正是投票率下降才使地方報紙一開始就經營不下去
+TD: 認為它方向正確，但很可能誇大了報紙停刊本身壓低投票率的程度
+L: Confound removed: effect persists but shrinks｜排除干擾後：效果仍在，但變小
+
+@@ pv-034 sci B
+P: <b>Text 1</b>
+Nearly every cultivated variety of Asian rice carries the same variant of a gene that keeps ripe grains from shattering off the stalk, a trait indispensable for harvesting. Geneticist Calvin Leung argues that this ubiquity is the signature of a single domestication: rice, he infers, was tamed once, in one region, and then disseminated across Asia.
+
+<b>Text 2</b>
+Scrutinizing whole genomes, geneticist Nandi Mabuza found that, apart from the stretch of DNA surrounding that gene, the major groups of cultivated rice descend from genetically distinct wild populations in separate regions. A single advantageous variant, she notes, can be transferred between crops through occasional cross-pollination and then favored by farmers everywhere it arrives.
+S: Based on the texts, how would Mabuza (Text 2) most likely view Leung's argument in Text 1?
+A: As correct about the origin of rice but mistaken in claiming that the variant prevents ripe grains from shattering
+B: As drawing a sweeping conclusion from a single gene that the rest of the rice genome does not corroborate
+C: As well supported, since a variant carried by almost all cultivated rice must have originated only one time
+D: As premature, since the distribution of the variant among cultivated varieties has not yet been surveyed
+E: Leung infers a single domestication from one widely shared gene variant. Mabuza's genome-wide analysis shows that everywhere except around that gene, the rice groups trace back to different wild ancestors, and she explains how one useful variant could spread between separately domesticated crops (B). C is the most tempting distractor: Mabuza may well accept that the variant itself arose once, but she rejects the leap from one variant's origin to the crop's origin. A reverses her position (she disputes the origin, not the gene's function), and D contradicts both texts, which agree that nearly every variety carries the variant.
+Z: 梁根據一個廣泛共有的基因變異型，推論稻米只被馴化一次。馬布薩的全基因體分析顯示，除了該基因周邊之外，各稻米群體都源自不同的野生祖先；她也說明了一個有用的變異型如何在分別馴化的作物之間傳播（B）。C 是最誘人的干擾項：馬布薩或許也接受這個變異型本身只出現過一次，但她否定從「一個變異型的起源」跳到「整個作物的起源」。A 把她的立場顛倒了（她質疑的是起源，不是基因的功能）；D 與兩篇文本都矛盾，兩者都同意幾乎每個品種都帶有這個變異型。
+T: 文本一
+幾乎每一個亞洲栽培稻品種都帶有同一個基因變異型，它能讓成熟的穀粒不從稻穗上脫落——這是收割不可或缺的性狀。遺傳學家卡爾文．梁主張，這種普遍性正是單一馴化的特徵：他推論，稻米只被馴化過一次，發生在單一地區，然後才傳播到亞洲各地。
+
+文本二
+遺傳學家南迪．馬布薩仔細檢視了完整的基因體，發現除了該基因周邊的那段 DNA 之外，各主要栽培稻群體分別源自不同地區、遺傳上截然不同的野生族群。她指出，一個有利的變異型可以透過偶爾的異花授粉在作物之間轉移，然後在它所到之處都受到農民青睞。
+TS: 根據兩篇文本，馬布薩（文本二）最可能如何看待梁在文本一中的論點？
+TA: 認為它對稻米起源的看法正確，但錯在聲稱該變異型能防止成熟穀粒脫落
+TB: 認為它從單一基因得出一個籠統的結論，而稻米基因體的其餘部分並不支持這個結論
+TC: 認為它有充分根據，因為幾乎所有栽培稻都帶有的變異型必定只起源過一次
+TD: 認為它言之過早，因為該變異型在各栽培品種中的分布尚未經過調查
+L: One gene's history ≠ the whole crop's history｜單一基因的歷史 ≠ 整個作物的歷史
+
+@@ pv-035 sci D
+P: <b>Text 1</b>
+Plant physiologist Nikos Lazaridis grew pea plants in pairs whose roots shared a pot but whose shoots were separated by an opaque barrier. When he withheld water from one plant's half of the pot until its soil was desiccated, its well-watered partner also closed the pores on its leaves within an hour. Because the shoots could not interact, Lazaridis concludes that drought-stressed plants alert their neighbors through chemical signals exuded by their roots.
+
+<b>Text 2</b>
+Plant biologist Helmi Mattila points out that water in a shared pot is not confined to the half where it is poured: a parched root zone draws moisture from adjacent soil, and leaf pores respond to even slight soil drying within minutes. Unless the two root zones are rigorously isolated, she argues, such trials are equivocal, however painstaking, and cannot corroborate claims of underground communication.
+S: Based on the texts, how would Mattila (Text 2) most likely regard the experiment described in Text 1?
+A: As demonstrating that the warning signals travel through the air between the shoots rather than through the soil
+B: As flawed because pea plants do not close the pores on their leaves when they are deprived of water
+C: As valid for pea plants, although its findings may not hold for species adapted to more arid climates
+D: As failing to rule out that the partner plants were reacting to a loss of their own water
+E: Mattila notes that water moves between the halves of a shared pot and that leaf pores close quickly when soil dries slightly; so the "well-watered" partner may simply have lost water to its parched neighbor's root zone and closed its pores for that reason, not because it received a chemical message (D). C is the most tempting distractor because it sounds like a cautious, partial endorsement, but Mattila does not limit the result to peas—she questions whether the experiment shows signaling at all. A contradicts Text 1's barrier and Mattila's focus on the soil, and B contradicts her own statement that leaf pores respond to soil drying.
+Z: 馬蒂拉指出，共用花盆中的水會在兩半之間流動，而土壤只要稍微變乾，葉片氣孔就會迅速關閉；因此那株「水分充足」的植株，可能只是水分被缺水鄰株的根區吸走，才因此關閉氣孔，而不是收到了化學訊息（D）。C 是最誘人的干擾項，因為它聽起來像謹慎的部分認可，但馬蒂拉並沒有把結果限定在豌豆，她質疑的是這個實驗到底能不能證明訊號傳遞。A 與文本一的隔板設計及馬蒂拉對土壤的關注相矛盾；B 與她自己所說「氣孔會對土壤變乾作出反應」矛盾。
+T: 文本一
+植物生理學家尼可斯．拉薩里迪斯把豌豆兩兩成對種植：同一對的根共用一個花盆，地上部則以不透光的隔板隔開。當他停止給其中一株那半邊的花盆澆水、直到那裡的土壤完全乾透時，水分充足的另一株也在一小時內關閉了葉片上的氣孔。由於地上部無法互動，拉薩里迪斯的結論是：受乾旱逆境的植物會透過根部分泌的化學訊號向鄰株示警。
+
+文本二
+植物生物學家赫爾米．馬蒂拉指出，共用花盆裡的水並不會只留在澆水的那一半：乾涸的根區會從相鄰的土壤吸取水分，而葉片氣孔對即使輕微的土壤變乾也會在幾分鐘內作出反應。她主張，除非兩個根區被嚴格隔絕，否則這類試驗不論做得多麼費心，結果都模稜兩可，無法證實植物在地下彼此溝通的說法。
+TS: 根據兩篇文本，馬蒂拉（文本二）最可能如何看待文本一所描述的實驗？
+TA: 認為它證明了示警訊號是經由地上部之間的空氣傳遞，而非經由土壤
+TB: 認為它有缺陷，因為豌豆在缺水時並不會關閉葉片上的氣孔
+TC: 認為它對豌豆有效，但其發現可能不適用於適應較乾燥氣候的物種
+TD: 認為它沒有排除伴生植株是對自身水分流失作出反應的可能
+L: Alternative explanation not ruled out｜未排除另一種解釋
+
+@@ pv-036 soc B
+P: <b>Text 1</b>
+Sociologist Linet Kipkemboi surveyed 3,000 urban residents and found that those who frequented a public library at least monthly reported conspicuously higher trust in their neighbors than those who seldom visited. Libraries, she contends, are among the few places where strangers of disparate backgrounds share space in congenial proximity, and such encounters cultivate trust.
+
+<b>Text 2</b>
+In one city, the order in which new library branches opened was dictated by contractors' availability, not by neighborhood characteristics. Exploiting this quirk, sociologist Riikka Kallio compared residents who gained a nearby branch with otherwise similar residents who did not. Three years later, the two groups reported indistinguishable levels of trust in neighbors, although residents near new branches attended more community meetings.
+S: Based on the texts, how would Kallio (Text 2) most likely interpret the pattern Kipkemboi reports in Text 1?
+A: As confirmation that libraries foster trust, because residents near the new branches became noticeably more engaged in community affairs
+B: As more likely reflecting which residents choose to frequent libraries than any effect that visiting has on trust
+C: As evidence that libraries have no measurable effect on any aspect of residents' involvement in their communities
+D: As an artifact of Kipkemboi's decision to survey urban residents instead of residents of small towns
+E: Kipkemboi's survey shows only that frequent library users are more trusting. When Kallio compared residents who gained a branch essentially by chance with similar residents who did not, trust did not differ—so the survey pattern probably arises because trusting people are the ones who choose to use libraries (B). A is the most tempting distractor: library access did change behavior (meeting attendance), but not trust, which is the outcome Kipkemboi's claim concerns. C overstates Kallio's result by ignoring the rise in meeting attendance, and D raises a city-versus-town contrast that neither text discusses.
+Z: 基普肯博伊的調查只顯示常上圖書館的人比較信任鄰居。卡里奧把「幾乎是碰巧」多了一座附近分館的居民，與條件相似但沒有分館的居民相比，結果信任程度沒有差別——可見調查中的模式，很可能是因為本來就較信任他人的人才會選擇使用圖書館（B）。A 是最誘人的干擾項：有了圖書館確實改變了行為（出席社區會議），但沒有改變信任，而信任正是基普肯博伊主張所涉及的結果。C 忽略了會議出席率的上升，誇大了卡里奧的結果；D 提出的城市與小鎮對比，兩篇文本都沒有討論。
+T: 文本一
+社會學家莉妮特．基普肯博伊調查了三千名城市居民，發現每月至少去一次公共圖書館的人，對鄰居的信任程度明顯高於很少去的人。她主張，圖書館是少數讓背景迥異的陌生人能融洽地近距離共處的地方，而這樣的相遇能培養信任。
+
+文本二
+在某座城市，新圖書館分館開幕的順序是由承包商的檔期決定的，而不是由社區的特性決定。社會學家莉卡．卡里奧利用這個巧合，把附近多了一座分館的居民，與其他條件相似但沒有新分館的居民相比。三年後，兩組居民對鄰居的信任程度沒有差別，不過住在新分館附近的居民出席社區會議的次數較多。
+TS: 根據兩篇文本，卡里奧（文本二）最可能如何詮釋基普肯博伊在文本一中所報告的模式？
+TA: 認為它證實了圖書館能培養信任，因為住在新分館附近的居民明顯更積極參與社區事務
+TB: 認為它比較可能反映了哪些居民會選擇常上圖書館，而不是上圖書館對信任產生的任何影響
+TC: 認為它證明圖書館對居民參與社區的任何面向都沒有可測量的影響
+TD: 認為它是基普肯博伊選擇調查城市居民、而非小鎮居民所造成的假象
+L: Natural experiment exposes self-selection｜自然實驗揭露自我選擇偏誤
+
+@@ pv-037 sci C
+P: <b>Text 1</b>
+Microbiologist Eitan Mizrahi isolated a bacterium from landfill soil that, in laboratory flasks, degraded nearly a third of a polyethylene film within sixty days. Since polyethylene is the most ubiquitous plastic and notoriously recalcitrant to decay, Mizrahi heralds the microbe as a practical remedy for the plastic that inundates landfills.
+
+<b>Text 2</b>
+Environmental engineer Sofia Lindblad notes that in Mizrahi's flasks the bacterium was kept at a steady 30°C with polyethylene as its only food. Buried waste is cooler and fluctuates in temperature, and it teems with food scraps that microbes find far more palatable than plastic. In her year-long trial in working landfill cells, the bacterium persisted but degraded less than two percent of the film.
+S: Based on the texts, how would Lindblad (Text 2) most likely regard Mizrahi's assessment in Text 1?
+A: As mistaken about whether the bacterium is capable of breaking down polyethylene under any conditions
+B: As justified, because the bacterium she introduced into landfill cells survived for the duration of her trial
+C: As extrapolating too readily from conditions that are unlike those of a real landfill
+D: As doubtful because the bacterium was isolated from a source other than the landfills it is meant to clean up
+E: Lindblad does not dispute the laboratory result; she points out that the flasks offered warmth and no alternative food, unlike real landfills, and in real landfill cells the microbe barely touched the plastic. Mizrahi's claim that it is a "practical remedy" therefore generalizes from unrepresentative conditions (C). B is the most tempting distractor because the bacterium did survive, but survival is not degradation—under 2 percent in a year hardly makes it a remedy. A overstates her view, since her own trial shows some degradation and she never challenges the flask result, and D contradicts Text 1, which says the bacterium came from landfill soil.
+Z: 林德布拉德並不否認實驗室的結果；她指出，燒瓶提供了溫暖環境且沒有其他食物可吃，與真正的掩埋場不同，而在真正的掩埋場中，這種微生物幾乎沒分解塑膠。因此，米茲拉希說它是「實用的解方」，是從不具代表性的條件推得太遠（C）。B 是最誘人的干擾項，因為細菌確實存活了，但存活不等於分解——一年不到百分之二，很難算是解方。A 誇大了她的看法，因為她自己的試驗也顯示有少量分解，而且她從未質疑燒瓶的結果；D 與文本一矛盾，文本一說這種細菌正是從掩埋場土壤分離出來的。
+T: 文本一
+微生物學家埃坦．米茲拉希從垃圾掩埋場的土壤中分離出一種細菌；在實驗室的燒瓶中，它在六十天內分解了將近三分之一的聚乙烯薄膜。由於聚乙烯是最普遍的塑膠，而且出了名地難以分解，米茲拉希稱讚這種微生物是解決充斥掩埋場的塑膠問題的實用方法。
+
+文本二
+環境工程師蘇菲亞．林德布拉德指出，在米茲拉希的燒瓶中，這種細菌被維持在恆定的攝氏 30 度，而且聚乙烯是它唯一的食物。掩埋的廢棄物溫度較低、會起伏變化，而且充滿了微生物覺得比塑膠可口得多的廚餘。在她於實際運作的掩埋場分區中進行的一年期試驗裡，這種細菌雖然存活下來，但分解的薄膜不到百分之二。
+TS: 根據兩篇文本，林德布拉德（文本二）最可能如何看待米茲拉希在文本一中的評估？
+TA: 認為它對於這種細菌在任何條件下能否分解聚乙烯的判斷是錯的
+TB: 認為它有道理，因為她引入掩埋場分區的細菌在整個試驗期間都存活了下來
+TC: 認為它太輕易地從與真實掩埋場不同的條件作出推論
+TD: 認為它可疑，因為這種細菌是從它所要清理的掩埋場以外的來源分離出來的
+L: Lab result ≠ field performance｜實驗室結果 ≠ 實地表現
+
+@@ pv-038 hum D
+P: <b>Text 1</b>
+Historian Greta Kremer argues that the botanical gardens European powers established in their tropical colonies during the eighteenth century were, above all, scientific institutions. As evidence, she cites the voluminous catalogs the gardens published, which meticulously describe thousands of plant species.
+
+<b>Text 2</b>
+Historian Sipho Mathebula has scrutinized the gardens' account books and staff rosters. These ledgers, which are far less effusive than the catalogs, show that most of the funds and labor went to propagating seedlings of commercially lucrative crops—spices, sugarcane, indigo—for distribution to plantations. The catalogs, he observes, were often compiled by a handful of visiting naturalists and were circulated chiefly to impress erudite societies and wealthy patrons in Europe.
+S: Based on the texts, how would Mathebula (Text 2) most likely regard Kremer's use of the catalogs in Text 1?
+A: As unreliable because the catalogs were fabricated and describe species that never grew in the gardens
+B: As sound, because published catalogs are a more dependable guide to an institution's work than its internal records
+C: As showing that the gardens conducted no scientific research of any kind during the eighteenth century
+D: As revealing how the gardens presented themselves to European audiences rather than what chiefly occupied them
+E: Mathebula's internal records show that money and labor went mainly to raising cash crops, while the catalogs were produced by a few visitors to "impress" audiences in Europe. So the catalogs tell us about the gardens' public image, not their main activity (D). C is the most tempting distractor, but it overreaches: Mathebula concedes that naturalists did compile catalogs, so some scientific work occurred; he disputes only that it was the gardens' chief business. A accuses the catalogs of fabrication, which he never claims, and B reverses his judgment about which source is more revealing.
+Z: 馬特布拉查閱的內部紀錄顯示，經費與人力主要投入培育經濟作物，而目錄則是由少數來訪者編寫、用來「打動」歐洲讀者的。所以目錄告訴我們的是植物園的公共形象，而不是它們的主要活動（D）。C 是最誘人的干擾項，但說過頭了：馬特布拉承認博物學家確實編寫了目錄，可見仍有一些科學工作；他質疑的只是科學是否為植物園的主業。A 指控目錄是捏造的，他從未這麼說；B 則顛倒了他對哪一種資料更能說明真相的判斷。
+T: 文本一
+歷史學家葛蕾塔．克雷默主張，十八世紀歐洲列強在其熱帶殖民地設立的植物園，首先是科學機構。她舉出的證據是這些植物園出版的大部頭目錄，其中鉅細靡遺地描述了數千種植物。
+
+文本二
+歷史學家西普．馬特布拉仔細查閱了這些植物園的帳簿與職員名冊。這些帳冊的措辭遠不如目錄那樣熱情洋溢，它們顯示，大部分的經費與人力都用在培育利潤豐厚的經濟作物——香料、甘蔗、靛藍——的幼苗，以便分送到各個種植園。他指出，那些目錄往往是由少數幾位來訪的博物學家編寫，主要是拿去在歐洲傳閱，用來打動博學的學術團體與富有的贊助人。
+TS: 根據兩篇文本，馬特布拉（文本二）最可能如何看待克雷默在文本一中對這些目錄的運用？
+TA: 認為它不可靠，因為目錄是捏造的，描述了從未在植物園中生長過的物種
+TB: 認為它站得住腳，因為已出版的目錄比機構的內部紀錄更能可靠地說明機構的工作
+TC: 認為它顯示這些植物園在十八世紀沒有進行任何種類的科學研究
+TD: 認為目錄顯示的是植物園如何向歐洲讀者展現自己，而不是植物園主要在忙些什麼
+L: Public self-presentation vs. internal records｜對外的自我呈現 vs. 內部紀錄
+
+@@ pv-039 sci B
+P: <b>Text 1</b>
+Geneticist Johanna Lindroos exposed roundworms to a pathogenic bacterium; survivors learned to avoid it, and their progeny—never exposed—shunned it too, for four generations. The aversion was transmitted by small RNA molecules packaged in the eggs. Lindroos concludes that learned aversions are probably inherited in this manner throughout the animal kingdom, mammals included.
+
+<b>Text 2</b>
+Developmental biologist Kwame Mireku notes that mammalian embryos, unlike roundworm embryos, undergo a sweeping molecular "reset" early in development that erases most of the chemical marks, and many of the small RNAs, inherited from the parents. A mechanism like the roundworm's, he contends, would confront formidable obstacles in mammals that it never encounters in worms, so the inference to mammals is, at best, conjecture.
+S: Based on the texts, how would Mireku (Text 2) most likely respond to Lindroos's conclusion?
+A: By disputing her finding that the offspring of exposed worms avoided the bacterium
+B: By accepting her account of the roundworms while doubting that it can be extended to mammals
+C: By arguing that the roundworms' avoidance of the bacterium was innate rather than learned
+D: By suggesting that mammals inherit learned aversions through a mechanism that is even more robust than the worms'
+E: Mireku says nothing against the worm experiment itself; his point is that mammalian embryos erase most inherited small RNAs, so the worms' mechanism would face obstacles in mammals. He thus questions only the generalization to "the animal kingdom, mammals included" (B). C is the most tempting distractor, since one might doubt that the offspring's behavior was really "learned," but Mireku never raises that issue. A contradicts his silence about the worm data, and D reverses his view—he sees obstacles, not a sturdier mechanism, in mammals.
+Z: 米雷庫並沒有反駁線蟲實驗本身；他的重點是：哺乳類胚胎會清除大多數遺傳自親代的小 RNA，所以線蟲的機制在哺乳類身上會遇到障礙。因此他質疑的只是推廣到「整個動物界，包括哺乳類」（B）。C 是最誘人的干擾項，因為人們可能懷疑後代的行為是否真的是「學來的」，但米雷庫從未提出這個問題。A 與他對線蟲數據保持沉默不符；D 則把他的看法顛倒了——他認為哺乳類會遇到障礙，而不是有更強健的機制。
+T: 文本一
+遺傳學家約翰娜．林德魯斯讓線蟲接觸一種致病細菌；存活下來的線蟲學會了避開這種細菌，而牠們從未接觸過該細菌的後代也迴避它，而且持續了四代。這種厭惡是透過包裝在卵中的小 RNA 分子傳遞的。林德魯斯的結論是：後天學到的厭惡，很可能在整個動物界——包括哺乳類——都以這種方式遺傳。
+
+文本二
+發育生物學家夸梅．米雷庫指出，與線蟲胚胎不同，哺乳類胚胎在發育早期會經歷一次全面的分子「重置」，清除大多數從親代遺傳而來的化學標記，以及許多小 RNA。他主張，像線蟲那樣的機制，在哺乳類身上會遇到在線蟲身上從未碰到的巨大障礙，因此推論到哺乳類充其量只是臆測。
+TS: 根據兩篇文本，米雷庫（文本二）最可能如何回應林德魯斯的結論？
+TA: 質疑她「曾接觸細菌的線蟲的後代會避開該細菌」的發現
+TB: 接受她對線蟲的解釋，但懷疑這能否推廣到哺乳類
+TC: 主張線蟲避開細菌的行為是天生的，而非後天學來的
+TD: 暗示哺乳類是透過一種比線蟲還要更強健的機制來遺傳後天學到的厭惡
+L: Accepts the case, rejects the generalization｜接受個案，否定推廣
+
+@@ pv-040 soc C
+P: <b>Text 1</b>
+In a citizens' assembly convened by lottery, eighty randomly chosen residents deliberated for six weekends on energy policy. Political scientist Andrés Lozano documented that members' views, initially polarized and often acrimonious, converged toward compromise positions. He contends that if such assemblies' recommendations were widely publicized, they could temper polarization across the entire electorate.
+
+<b>Text 2</b>
+Political scientist Tendai Mutasa surveyed residents of regions where assembly recommendations had received extensive media coverage. Among nonparticipants who already expressed confidence in the assembly process, opinions shifted toward the recommendations; among the majority, who were skeptical of the process, apathetic, or simply unaware of it, opinions remained unchanged—neither swayed nor more intransigent.
+S: Based on the texts, how would Mutasa (Text 2) most likely respond to Lozano's contention in Text 1?
+A: By questioning whether assembly members' views truly converged during their weeks of deliberation
+B: By agreeing that publicizing assembly recommendations reliably moderates opinion throughout the electorate
+C: By cautioning that the moderating effect seen among members may reach only a limited share of the wider public
+D: By arguing that publicizing the recommendations actually hardens the views of those residents who are skeptical of the process
+E: Lozano extrapolates from members, who deliberated for weeks, to the whole electorate, which would only hear about the results. Mutasa found that publicity moved the opinions of nonparticipants who already trusted the process but left the skeptical or unaware majority unchanged—so the effect does reach the public, but only part of it (C). D is the most tempting distractor because it attaches a dramatic consequence to the skeptics, but Mutasa reports that their views "remained unchanged," not that they hardened. A questions the members' convergence, which Mutasa never examined, and B ignores the majority whose opinions did not move.
+Z: 洛薩諾從經過數週審議的成員，推論到只會聽說結果的全體選民。穆塔薩發現，媒體報導會改變那些原本就信任這個程序的非參與者的看法，但對抱持懷疑或根本不知情的多數人沒有影響——所以效果確實會傳到大眾，但只觸及其中一部分（C）。D 是最誘人的干擾項，因為它替懷疑者加上了戲劇化的後果，但穆塔薩報告的是他們的看法「沒有改變」，而不是變得更加強硬。A 質疑成員看法是否真的趨於一致，這是穆塔薩從未研究的；B 則忽略了看法完全沒有變動的多數人。
+T: 文本一
+在一場以抽籤方式召集的公民大會中，八十名隨機選出的居民花了六個週末審議能源政策。政治學家安德烈斯．洛薩諾記錄到，成員們原本兩極化、常常針鋒相對的看法逐漸趨向折衷立場。他主張，如果這類大會的建議能廣為宣傳，就能緩和整個選民群體的兩極化。
+
+文本二
+政治學家坦代．穆塔薩調查了大會建議曾獲媒體大幅報導的地區居民。在原本就對大會程序表示有信心的非參與者當中，看法朝建議的方向移動；而在對這個程序抱持懷疑、漠不關心或根本不知情的多數人當中，看法則維持不變——既沒有被說動，也沒有變得更加固執。
+TS: 根據兩篇文本，穆塔薩（文本二）最可能如何回應洛薩諾在文本一中的主張？
+TA: 質疑大會成員的看法在幾週的審議中是否真的趨於一致
+TB: 同意宣傳大會的建議能可靠地緩和整個選民群體的意見
+TC: 提醒說，在成員身上看到的緩和效果，可能只會觸及大眾中有限的一部分人
+TD: 主張宣傳這些建議其實會讓那些懷疑大會程序的居民看法變得更加強硬
+L: Effect on participants ≠ effect on the public｜對參與者的效果 ≠ 對大眾的效果

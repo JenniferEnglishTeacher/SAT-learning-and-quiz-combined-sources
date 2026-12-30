@@ -1,0 +1,181 @@
+# Graphs & Tables — TRENDS & IMPLICATIONS in the data, set 5 (hypothetical practice scenarios; researcher names are fictional)
+
+@@ trd-041 sci C
+P: An object falling through air does not accelerate indefinitely: as it speeds up, air resistance intensifies until it balances the object's weight, and the object then falls at a constant terminal speed. Physics teacher Rasmus Holmgaard devised an inexpensive demonstration of this principle using cone-shaped paper filters, which are light enough for air resistance to become evident within a fraction of a second. He dropped a single filter and a stack of four nested filters, which has the same shape but four times the weight, and tracked each with a high-speed camera. Holmgaard wanted students to discern not only that each stack settles at a steady speed but also how weight alters that speed, a relationship that is far from intuitive.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Speed of Falling Paper Filters After Release, by Number of Stacked Filters","x":["0.0","0.2","0.4","0.6","0.8","1.0"],"xlab":"Time after release (seconds)","ylab":"Speed (meters per second)","ymin":0,"ymax":3,"step":0.5,"series":[{"name":"Single filter","values":[0,0.9,1.1,1.1,1.1,1.1]},{"name":"Stack of four filters","values":[0,1.4,1.9,2.1,2.2,2.2]}]}
+A: Each stack kept speeding up throughout the full second, with the four-filter stack gaining speed four times as quickly as the single filter.
+B: Both stacks reached their final, constant speeds at the same moment, 0.4 seconds after release, although the stack of four filters settled at a higher speed.
+C: Each stack sped up and then held a constant speed, with the four-filter stack leveling off later and at twice the speed of the single filter.
+D: The four-filter stack's final speed was four times that of the single filter, in proportion to its fourfold greater weight.
+E: The single filter levels off at 1.1 meters per second by 0.4 seconds, while the four-filter stack keeps speeding up until 0.8 seconds and then holds at 2.2, exactly twice 1.1, as C states. D is the most tempting choice because it matches the intuitive expectation that four times the weight should mean four times the speed, but 2.2 is only double 1.1. B is wrong because the four-filter stack is still speeding up at 0.4 seconds (1.9, then 2.1 and 2.2). A is wrong because both lines flatten out well before 1.0 second.
+Z: 單張濾紙在 0.4 秒時就穩定在每秒 1.1 公尺，而四張疊在一起的濾紙則持續加速到 0.8 秒，之後維持在 2.2，正好是 1.1 的兩倍，正如 C 所說。D 最誘人，因為它符合「重量變四倍、速度就變四倍」的直覺預期，但 2.2 只是 1.1 的兩倍。B 錯在四張濾紙在 0.4 秒時仍在加速（1.9，之後是 2.1 和 2.2）。A 錯在兩條線都在 1.0 秒之前就已經變平。
+T: 物體在空氣中下落並不會無限地加速：隨著速度增加，空氣阻力也會增強，直到與物體的重量平衡，此後物體便以固定的終端速度下落。物理老師拉斯穆斯．霍姆高設計了一個便宜的示範，用圓錐形的紙濾杯來說明這個原理；濾紙夠輕，空氣阻力的作用在不到一秒內就會顯現。他讓單張濾紙和四張疊套在一起的濾紙（形狀相同，但重量是四倍）落下，並用高速攝影機追蹤。霍姆高希望學生不只看出每一疊濾紙最後都會穩定在固定速度，也能辨識出重量如何改變這個速度——這種關係一點也不直覺。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 每一疊濾紙在整整一秒內都持續加速，四張濾紙加速的速度是單張濾紙的四倍。
+TB: 兩疊濾紙在同一時刻、也就是釋放後 0.4 秒達到最終的固定速度，只是四張濾紙穩定時的速度較高。
+TC: 每一疊濾紙都先加速、再維持固定速度；四張濾紙較晚趨於平穩，而且平穩時的速度是單張濾紙的兩倍。
+TD: 四張濾紙的最終速度是單張濾紙的四倍，與其四倍的重量成正比。
+L: Read where each line flattens and the ratio of the plateaus｜看每條線何時變平，以及兩個平台值的比例
+
+@@ trd-042 soc A
+P: When people try to recall a list of words in any order, they typically remember the first few and last few words best, a phenomenon known as the serial position effect. Psychologist Ayumi Hirasawa set out to test a prevalent explanation: the earliest words are diligently rehearsed and thus stored in long-term memory, whereas the final words are merely lingering in fleeting short-term memory when recall begins and are therefore susceptible to disruption. If so, she reasoned, a brief distraction should eradicate the advantage of the final words while leaving the advantage of the first words unharmed. Participants heard 15-word lists and recalled them either immediately or after 30 seconds of tedious mental arithmetic.
+S: Based on the graph, which choice best describes what the data imply about the effect of the 30-second delay?
+F: {"type":"line","title":"Words Recalled from 15-Word Lists, by Position in the List and Timing of Recall","x":["1–3","4–6","7–9","10–12","13–15"],"xlab":"Position of word in list","ylab":"Words recalled (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Immediate recall","values":[72,48,40,52,86]},{"name":"Recall after 30-second delay","values":[70,46,38,40,42]}]}
+A: The delay sharply reduced recall of words at the end of the list but had little effect on recall of words at the beginning of the list.
+B: The delay reduced recall by roughly the same amount at every position in the list, so the overall U shape of the recall curve was preserved.
+C: With or without the delay, participants recalled the words at the beginning of the list better than words at any other position.
+D: The delay reduced recall most for words in the middle of the list, which were already the least well remembered.
+E: The delay barely touched the first words (72% vs. 70%) or the middle words (48% vs. 46%, 40% vs. 38%) but cut recall of the last three words from 86% to 42%, exactly the pattern Hirasawa predicted. C is the most tempting choice because it is true of the delayed condition, where positions 1–3 lead (70%), but in immediate recall the last words (86%) beat the first words (72%). B is wrong because the drop ranges from 2 to 44 points, and D is wrong because the middle positions changed least.
+Z: 延遲幾乎沒有影響最前面的字（72% 對 70%）或中間的字（48% 對 46%、40% 對 38%），卻讓最後三個字的回憶率從 86% 降到 42%，正是平澤預測的模式。C 最誘人，因為它在延遲條件下成立，位置 1–3 領先（70%），但在立即回憶中，最後的字（86%）勝過最前面的字（72%）。B 錯在下降幅度從 2 到 44 個百分點不等；D 錯在中間位置的變化最小。
+T: 當人們試著以任意順序回想一串單字時，通常最記得前幾個和最後幾個字，這種現象稱為序列位置效應。心理學家平澤步美著手檢驗一種普遍的解釋：最前面的字被反覆勤加複誦，因而儲存到長期記憶中；而最後的字在開始回想時只是暫時停留在稍縱即逝的短期記憶裡，因此容易受到干擾。她推論，若果真如此，短暫的干擾應該會消除最後幾個字的優勢，而最前面幾個字的優勢則不受損害。受試者聽了由 15 個字組成的字表，然後立即回想，或在做了 30 秒枯燥的心算之後再回想。
+TS: 根據圖表，關於 30 秒延遲的影響，哪個選項最能描述這些數據的意涵？
+TA: 延遲大幅降低了對字表末端單字的回憶，但對字表開頭單字的回憶幾乎沒有影響。
+TB: 延遲讓字表中每個位置的回憶率都降低大致相同的幅度，因此回憶曲線整體的 U 形得以保留。
+TC: 無論有沒有延遲，受試者對字表開頭單字的回憶都比任何其他位置的單字好。
+TD: 延遲對字表中段單字的回憶影響最大，而這些字原本就最不容易被記住。
+L: Compare the two lines position by position｜逐一位置比較兩條線
+
+@@ trd-043 sci D
+P: For amateur astronomers, the pervasive spread of artificial skyglow is a palpable loss: each year, fewer stars are discernible from places that once offered clear views, and the Milky Way grows ever more elusive. Astronomer Céline Rochefort coordinated volunteers who counted the stars visible within a standard patch of sky from sites at five distances from the center of Tolverne, a city whose suburbs have spread outward over the past two decades. Comparing counts from 2006 and 2021, she sought to ascertain not merely whether the night sky had worsened but where the loss was most severe, information that could help officials allocate funds for shielded streetlights where they would have the greatest efficacy.
+S: Which choice best describes the change shown in the graph?
+F: {"type":"bar","title":"Average Number of Stars Visible to Volunteer Observers at Five Distances from Tolverne, 2006 and 2021","x":["5","15","30","60","120"],"xlab":"Distance from city center (kilometers)","ylab":"Stars visible (average count)","ymin":0,"ymax":600,"step":100,"series":[{"name":"2006","values":[60,150,320,480,520]},{"name":"2021","values":[40,70,160,410,510]}]}
+A: The number of visible stars fell most sharply 5 kilometers from the city center, where the sky had already been the brightest in 2006.
+B: In both years, the number of visible stars rose with distance from the city, by roughly the same amount between each pair of adjacent distances.
+C: Between 2006 and 2021, the number of visible stars fell by roughly half at every distance shown, from the sites nearest the city to the most remote site.
+D: Fewer stars were visible in 2021 than in 2006 at every distance shown, with the largest drop at 30 kilometers and almost no change at 120 kilometers.
+E: The 2021 bars are lower at every distance, and the drops are 20, 80, 160, 70, and 10 stars, so the biggest loss came at 30 kilometers (320 to 160) and the smallest at 120 kilometers (520 to 510), as D states; this fits skyglow spreading outward with the suburbs. C is the most tempting choice because counts did roughly halve at 15 and 30 kilometers (150 to 70, 320 to 160), but the decline was small at 60 and 120 kilometers. A is wrong because the drop at 5 kilometers (60 to 40) was among the smallest, and B is wrong because the increases between adjacent distances are very uneven.
+Z: 2021 年的長條在每個距離都比較低，降幅依序是 20、80、160、70、10 顆星，所以損失最大的是 30 公里處（320 降到 160），最小的是 120 公里處（520 降到 510），正如 D 所說；這符合天空輝光隨郊區向外擴張的情形。C 最誘人，因為在 15 和 30 公里處星星數確實大約減半（150 降到 70、320 降到 160），但在 60 和 120 公里處下降幅度很小。A 錯在 5 公里處的降幅（60 降到 40）屬於最小的之一；B 錯在相鄰距離之間的增加量非常不均。
+T: 對業餘天文愛好者來說，人造天空輝光無所不在的擴散是一種切身可感的損失：每一年，在過去曾能清楚觀星的地方，能辨識出的星星都更少了，銀河也越來越難得一見。天文學家席琳．羅什福爾組織志工，在距離托爾文市中心五種距離的地點，計算一塊標準天區內可見的星星數；這座城市的郊區在過去二十年間不斷向外擴展。比較 2006 年與 2021 年的計數，她想確認的不只是夜空是否變差，還有損失最嚴重的地方在哪裡——這項資訊能幫助官員把遮光路燈的經費分配到最能發揮效果的地方。
+TS: 哪個選項最能描述圖中呈現的變化？
+TA: 可見星星數在距離市中心 5 公里處下降得最劇烈，而那裡的天空在 2006 年就已經是最亮的。
+TB: 在兩個年份中，可見星星數都隨著與城市的距離增加而上升，而且每兩個相鄰距離之間的增加量大致相同。
+TC: 在 2006 年到 2021 年之間，從最靠近城市的地點到最偏遠的地點，圖中每個距離的可見星星數都減少了大約一半。
+TD: 在圖中每個距離，2021 年可見的星星都比 2006 年少；降幅在 30 公里處最大，在 120 公里處幾乎沒有變化。
+L: Compute each drop; the biggest change need not be at the extreme｜逐一計算降幅；最大變化不一定在極端位置
+
+@@ trd-044 hum B
+P: Newspaper headlines are a revealing barometer of journalistic style. Media historian Declan Ashcombe compared front-page headlines in two fictional papers from the port city of Vellmouth: the <i>Courier</i>, a staid broadsheet aimed at affluent readers, and the <i>Evening Star</i>, a tabloid renowned for its blunt, punchy prose. Early in the twentieth century, the <i>Courier</i>'s headlines were elaborate summaries, while the <i>Star</i>'s were terse. Ashcombe argues that over the following decades the broadsheet did not stubbornly preserve its style but gradually emulated its rival, a convergence that critics who disdained tabloid journalism were reluctant to concede.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Average Number of Words per Front-Page Headline in Two Vellmouth Newspapers, 1900–2000","x":["1900","1925","1950","1975","2000"],"xlab":"Year","ylab":"Words per headline (average)","ymin":0,"ymax":16,"step":4,"series":[{"name":"Courier (broadsheet)","values":[14,12,9,8,7]},{"name":"Evening Star (tabloid)","values":[6,5,5,6,7]}]}
+A: Both papers' headlines grew shorter in every period shown, although the <i>Courier</i>'s headlines shortened more quickly than the <i>Evening Star</i>'s did.
+B: The <i>Courier</i>'s headlines grew shorter in every period shown, while the <i>Evening Star</i>'s stayed between 5 and 7 words, so by 2000 the two were equal in length.
+C: The <i>Evening Star</i>'s headlines grew steadily longer over the century, until by 2000 they were longer than the <i>Courier</i>'s.
+D: The <i>Courier</i>'s headlines shortened most between 1950 and 1975, when they fell from 9 words to 8 words.
+E: The <i>Courier</i>'s line falls at every step (14, 12, 9, 8, 7), while the <i>Star</i>'s barely moves (6, 5, 5, 6, 7), and both reach 7 words in 2000, as B states; that is the convergence Ashcombe describes, achieved mainly by the broadsheet's change. A is the most tempting choice because the <i>Courier</i>'s headlines did shorten, but the <i>Star</i>'s grew longer after 1950 (5 to 6 to 7). C is wrong because the <i>Star</i>'s headlines did not grow steadily and never exceeded the <i>Courier</i>'s; the two were tied at 7. D is wrong because the largest drop was from 12 to 9 words, between 1925 and 1950.
+Z: 《信使報》的線每一步都下降（14、12、9、8、7），而《晚星報》幾乎沒有變動（6、5、5、6、7），到 2000 年兩者都是 7 個字，正如 B 所說；這正是艾胥科姆所描述的趨同，而且主要來自大報的改變。A 最誘人，因為《信使報》的標題確實變短了，但《晚星報》的標題在 1950 年後變長（5、6、7）。C 錯在《晚星報》的標題並非穩定變長，也從未超過《信使報》；兩者在 7 個字打平。D 錯在最大的降幅是 1925 到 1950 年間從 12 個字降到 9 個字。
+T: 報紙標題是新聞寫作風格一個很能說明問題的指標。媒體史學家德克蘭．艾胥科姆比較了港市韋爾茅斯兩份虛構報紙的頭版標題：一份是以富裕讀者為對象、風格莊重的大報《信使報》，另一份是以直白有力的文字聞名的小報《晚星報》。二十世紀初，《信使報》的標題是詳盡的摘要，而《晚星報》的標題則十分簡短。艾胥科姆主張，在之後的數十年間，這份大報並沒有固執地保留自己的風格，而是逐漸仿效對手；而那些鄙視小報新聞的評論者並不願承認這種趨同。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 在圖中每個時期，兩份報紙的標題都變短了，只是《信使報》的標題縮短得比《晚星報》快。
+TB: 在圖中每個時期，《信使報》的標題都變短，而《晚星報》的標題維持在 5 到 7 個字之間，因此到了 2000 年兩者長度相同。
+TC: 《晚星報》的標題在這一世紀中穩定變長，到 2000 年時已比《信使報》的標題長。
+TD: 《信使報》的標題在 1950 年到 1975 年間縮短最多，從 9 個字降到 8 個字。
+L: Convergence: check which line moved and where they meet｜趨同：看是哪條線在動、在哪裡交會
+
+@@ trd-045 soc A
+P: Planners frequently assert that compact neighborhoods reduce car dependence, since dense housing places shops, schools, and workplaces within walking distance. Urban researcher Anjali Venkatraman tested this premise in Port Hallam, a fictional coastal city, by comparing the density of five neighborhoods with how many cars their households own. She found that the relationship generally held but was not uniform, and she cautions that density alone may be inadequate to curb driving if residents lack viable alternatives. Venkatraman therefore also recorded each neighborhood's proximity to the nearest rail station, suspecting that transit access might explain any neighborhood that conspicuously deviated from the overall trend.
+S: Which choice best describes an exception to the overall pattern in the table and a feature of the data that may help account for it?
+F: {"type":"table","title":"Housing Density, Car Ownership, and Rail Access in Five Neighborhoods of Port Hallam","cols":["Neighborhood","Housing density (units per hectare)","Car ownership (cars per 100 households)","Distance to nearest rail station (kilometers)"],"rows":[["Ashgrove","10","182","4.5"],["Millbrook","25","151","3.0"],["Fenwick Row","45","165","6.2"],["Harbor Point","70","88","0.6"],["Old Quarter","110","54","0.4"]]}
+A: Fenwick Row had more cars per 100 households (165) than the less dense Millbrook (151), and it was the farthest neighborhood from a rail station (6.2 kilometers).
+B: Ashgrove, the least dense of the five neighborhoods, had the most cars per 100 households (182), even though it was somewhat closer to a rail station than Fenwick Row was.
+C: Old Quarter had the fewest cars per 100 households (54), even though it had the highest housing density of the five neighborhoods.
+D: Harbor Point had fewer cars per 100 households than Millbrook had, despite being farther than Millbrook from a rail station.
+E: Overall, denser neighborhoods own fewer cars. Fenwick Row breaks the pattern: it is denser than Millbrook (45 vs. 25 units per hectare) yet owns more cars (165 vs. 151), and it is also the farthest from rail (6.2 kilometers), the very factor Venkatraman suspected, as A states. B is the most tempting choice because Ashgrove holds the extreme value of 182, but the least dense neighborhood owning the most cars is exactly what the pattern predicts. C likewise describes a pattern-conforming extreme while wrongly framing it with "even though." D misreads the rail column: Harbor Point (0.6 kilometers) is closer to rail than Millbrook (3.0).
+Z: 整體而言，密度越高的社區擁有的汽車越少。芬威克街打破了這個模式：它的密度比米爾布魯克高（每公頃 45 戶對 25 戶），擁有的汽車卻更多（165 對 151），而且它也是離鐵路站最遠的社區（6.2 公里），正是文卡特拉曼所懷疑的因素，正如 A 所說。B 最誘人，因為艾胥格羅夫擁有 182 這個極值，但密度最低的社區汽車最多，正是此模式所預測的。C 同樣描述的是符合模式的極值，卻錯誤地用「儘管」來陳述。D 誤讀了鐵路距離一欄：港灣角（0.6 公里）比米爾布魯克（3.0 公里）更靠近鐵路站。
+T: 規劃者經常斷言，緊湊的社區能減少對汽車的依賴，因為密集的住宅讓商店、學校和工作場所都在步行距離之內。都市研究者安嘉莉．文卡特拉曼在虛構的海濱城市哈勒姆港檢驗這個前提，比較了五個社區的密度與其家戶擁有的汽車數量。她發現這種關係大致成立，但並不一致；她也提醒，如果居民缺乏可行的替代交通方式，光靠密度可能不足以減少開車。因此文卡特拉曼也記錄了每個社區與最近鐵路站的距離，推測大眾運輸的便利程度或許能解釋任何明顯偏離整體趨勢的社區。
+TS: 哪個選項最能描述表中整體模式的一個例外，以及數據中可能有助於解釋它的一項特徵？
+TA: 芬威克街每 100 戶擁有的汽車（165 輛）比密度較低的米爾布魯克（151 輛）多，而且它是離鐵路站最遠的社區（6.2 公里）。
+TB: 五個社區中密度最低的艾胥格羅夫每 100 戶擁有的汽車最多（182 輛），儘管它比芬威克街稍微靠近鐵路站一些。
+TC: 舊城區每 100 戶擁有的汽車最少（54 輛），儘管它是五個社區中住宅密度最高的。
+TD: 港灣角每 100 戶擁有的汽車比米爾布魯克少，儘管它離鐵路站比米爾布魯克遠。
+L: The exception breaks the trend; extremes that follow it do not｜例外會打破趨勢，順著趨勢的極端值則不是
+
+@@ trd-046 sci C
+P: Warm water holds less dissolved oxygen than cold water, a fact with dire implications for aquatic life as lakes and coastal waters grow warmer. Salt also reduces how much oxygen water can hold, so seawater is inherently less oxygen-rich than fresh water at the same temperature. Chemist Oksana Melnychuk measured the maximum amount of oxygen that fresh water and seawater could hold at six temperatures, wondering whether the disparity between them is constant or whether one factor gradually overshadows the other. Her results, she suggests, are pertinent to estuaries, where fresh and salt water converge and where fish are especially vulnerable to the hazardous oxygen shortages that follow summer heat waves.
+S: Which choice best describes the data in the graph?
+F: {"type":"line","title":"Maximum Dissolved Oxygen in Fresh Water and Seawater at Six Temperatures","x":["0","6","12","18","24","30"],"xlab":"Water temperature (°C)","ylab":"Dissolved oxygen (milligrams per liter)","ymin":0,"ymax":16,"step":4,"series":[{"name":"Fresh water","values":[14.6,12.4,10.8,9.5,8.4,7.6]},{"name":"Seawater","values":[11.3,9.8,8.6,7.7,6.9,6.2]}]}
+A: Fresh water held more oxygen than seawater at every temperature shown, and the difference between the two stayed roughly constant as the water grew steadily warmer.
+B: As the temperature rose from 0°C to 30°C, seawater's oxygen content declined more steeply than fresh water's did.
+C: Both kinds of water held less oxygen as temperature rose, and the difference between them narrowed from 3.3 to 1.4 milligrams per liter between 0°C and 30°C.
+D: The oxygen content of both kinds of water fell by the same amount with each 6-degree increase in temperature.
+E: Both lines fall at every step, and the gap between them shrinks steadily: 3.3 milligrams per liter at 0°C (14.6 − 11.3) down to 1.4 at 30°C (7.6 − 6.2), as C states, so temperature increasingly overshadows salinity. A is the most tempting choice because its first half is true (fresh water is always higher), but the gap does not stay the same; it falls by more than half. B is wrong because fresh water actually fell more (from 14.6 to 7.6, a drop of 7.0) than seawater did (from 11.3 to 6.2, a drop of 5.1). D is wrong because each line's drops get smaller as the temperature rises (fresh water: 2.2, then 1.6, 1.3, 1.1, 0.8).
+Z: 兩條線每一步都下降，而且兩者之間的差距穩定縮小：0°C 時是每公升 3.3 毫克（14.6 − 11.3），到 30°C 時降為 1.4（7.6 − 6.2），正如 C 所說，所以溫度的影響逐漸蓋過鹽度。A 最誘人，因為前半句正確（淡水總是比較高），但差距並非維持不變，而是縮小了一半以上。B 錯在淡水其實下降得更多（從 14.6 降到 7.6，降了 7.0），海水則較少（從 11.3 降到 6.2，降了 5.1）。D 錯在隨著溫度上升，每條線的降幅越來越小（淡水：2.2，然後 1.6、1.3、1.1、0.8）。
+T: 溫水所能溶解的氧比冷水少；隨著湖泊和沿海水域變暖，這個事實對水生生物有嚴重的影響。鹽分也會降低水能容納的氧量，所以在相同溫度下，海水本來就比淡水含氧少。化學家奧克薩娜．梅爾尼丘克測量了淡水與海水在六個溫度下能容納的最大氧量，想知道兩者之間的差距是固定的，還是其中一個因素會逐漸蓋過另一個。她指出，這些結果與河口息息相關——河口是淡水與海水交會之處，而夏季熱浪之後常出現危險的缺氧狀況，魚類在那裡特別容易受害。
+TS: 哪個選項最能描述圖中的數據？
+TA: 在圖中每個溫度下，淡水含的氧都比海水多，而且隨著水溫逐步升高，兩者之間的差距大致維持不變。
+TB: 當溫度從 0°C 升到 30°C，海水的含氧量下降得比淡水更陡。
+TC: 隨著溫度上升，兩種水含的氧都變少，而且在 0°C 到 30°C 之間，兩者的差距從每公升 3.3 毫克縮小到 1.4 毫克。
+TD: 溫度每上升 6 度，兩種水的含氧量都下降相同的幅度。
+L: A narrowing gap: subtract at both ends｜差距縮小：在兩端各做一次減法
+
+@@ trd-047 soc D
+P: Online courses are lauded for their flexibility, but they are notoriously plagued by attrition: many students who enroll with enthusiasm quietly stop participating within weeks. Education researcher Aurelio Castagna examined whether assigning students to small study groups that met weekly by video could bolster persistence in a ten-week course. Skeptics argued that any benefit would be fleeting, a novelty that might delay but not prevent students' disengagement, so that the two groups' trajectories would converge as the course went on. Castagna's data contradict that conjecture. He notes that the study groups' advantage was not confined to the course's opening weeks; rather, it grew as the course went on: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"bar","title":"Students Still Active in a 10-Week Online Course, by Week and Course Format","x":["Week 1","Week 3","Week 5","Week 7","Week 9"],"xlab":"Week of course","ylab":"Students still active (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Working alone","values":[100,71,48,33,26]},{"name":"Assigned study groups","values":[100,84,74,68,65]}]}
+A: by week 9, only 26% of the students working alone were still active in the course, roughly a quarter of those who had begun it.
+B: both groups lost more students between week 1 and week 3 than in any later two-week span shown in the graph.
+C: students in study groups were more likely than students working alone to remain active in every week shown in the graph.
+D: the gap in the share of students still active widened from 13 percentage points in week 3 to 39 percentage points in week 9.
+E: The claim is that the groups' advantage grew over time, so the key must compare the two groups at an early and a late point. D does: 84% − 71% = 13 points in week 3, and 65% − 26% = 39 points in week 9. C is the most tempting choice because study groups lead from week 3 on, but in week 1 both formats are at 100%, and in any case C says nothing about the advantage growing. A describes only one group. B is accurate (the alone group lost 29 points and the study groups 16 points in weeks 1–3, more than in any later span), but it describes when both groups lost students, not a widening gap.
+Z: 主張是「學習小組的優勢隨時間擴大」，所以正解必須在早期和晚期兩個時間點比較兩組。D 做到了：第 3 週 84% − 71% = 13 個百分點，第 9 週 65% − 26% = 39 個百分點。C 最誘人，因為從第 3 週起學習小組都領先，但第 1 週兩種形式都是 100%，而且 C 完全沒有提到優勢擴大。A 只描述一組。B 的內容正確（第 1 到 3 週，獨自學習組流失 29 個百分點、學習小組流失 16 個百分點，比之後任何一段都多），但它描述的是兩組何時流失學生，而不是差距擴大。
+T: 線上課程因彈性而受到讚揚，卻也出了名地飽受流失問題困擾：許多滿懷熱情報名的學生在幾週內就悄悄停止參與。教育研究者奧雷利歐．卡斯塔尼亞研究，在一門為期十週的課程中，把學生分配到每週透過視訊聚會的小型學習小組，能否增強學生的持續力。懷疑者認為，任何好處都只是短暫的——一種新鮮感，可能延後但無法阻止學生的投入感消退——因此兩組的軌跡會隨著課程進行而趨於一致。卡斯塔尼亞的數據與這個推測相矛盾。他指出，學習小組的優勢並不限於課程的頭幾週；相反地，這種優勢隨著課程進行而擴大：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 到了第 9 週，獨自學習的學生只有 26% 仍在參與課程，大約是開課時人數的四分之一。
+TB: 兩組在第 1 週到第 3 週之間流失的學生，都比圖中之後任何一段兩週期間還多。
+TC: 在圖中每一週，學習小組的學生都比獨自學習的學生更可能持續參與。
+TD: 仍在參與課程的學生比例差距，從第 3 週的 13 個百分點擴大到第 9 週的 39 個百分點。
+L: "Grew over time" needs the gap at two points｜「隨時間擴大」需要兩個時間點的差距
+
+@@ trd-048 sci A
+P: Rammed earth, soil compacted into dense walls, is an age-old building technique enjoying a renaissance among architects seeking robust, low-carbon materials. Builders often add a little cement to bolster the walls' strength, but cement is costly and carbon-intensive, so they would be prudent to use no more than necessary to make a wall structurally viable. Engineer Kwabena Agyemang compacted test blocks from two soils, one clay-rich and one sandy, with cement contents ranging from 0% to 12% by weight, and then crushed each block to measure its compressive strength. He suspected that the ideal amount of cement is contingent on the soil, since cement binds sand grains far more effectively than it binds fine clay particles.
+S: Based on the graph, which choice best describes what the data imply about adding cement to the two soils?
+F: {"type":"bar","title":"Compressive Strength of Rammed-Earth Blocks Made from Two Soils, by Cement Content","x":["0","3","6","9","12"],"xlab":"Cement content (% by weight)","ylab":"Compressive strength (megapascals)","ymin":0,"ymax":10,"step":2,"series":[{"name":"Clay-rich soil","values":[1.2,2.6,3.4,3.8,4.0]},{"name":"Sandy soil","values":[0.8,3.1,5.4,7.2,8.6]}]}
+A: Beyond 6% cement, adding more cement strengthened blocks made from the sandy soil considerably more than it strengthened blocks made from the clay-rich soil.
+B: Cement was more effective in the clay-rich soil, whose blocks were stronger than the sandy soil's blocks at every cement content shown.
+C: In both soils, each additional 3% of cement produced a larger gain in strength than the previous 3% had produced.
+D: Without any cement, blocks made from the sandy soil were stronger than blocks made from the clay-rich soil, and this gap widened steadily as more cement was added.
+E: From 6% to 12% cement, sandy-soil blocks rose from 5.4 to 8.6 megapascals, while clay-rich blocks crept from 3.4 to 4.0, so extra cement keeps paying off in sand but yields diminishing returns in clay, as A states. D is the most tempting choice because its second half describes the widening gap correctly, but its first half is backward: without cement the clay-rich blocks were stronger (1.2 vs. 0.8). B is wrong because the sandy blocks are stronger at 3% cement and above, and C is wrong because the clay-rich gains shrink (1.4, 0.8, 0.4, 0.2).
+Z: 水泥含量從 6% 增加到 12% 時，砂質土壤磚塊的強度從 5.4 升到 8.6 百萬帕，富含黏土的磚塊只從 3.4 緩升到 4.0，所以在砂土中多加水泥持續有效，在黏土中則報酬遞減，正如 A 所說。D 最誘人，因為後半句正確描述了差距擴大，但前半句說反了：沒有水泥時，富含黏土的磚塊較強（1.2 對 0.8）。B 錯在水泥含量 3% 以上時砂質磚塊都較強；C 錯在富含黏土磚塊的增幅越來越小（1.4、0.8、0.4、0.2）。
+T: 夯土——把土壤壓實成密實的牆——是一種歷史悠久的建築技術，如今在追求堅固、低碳材料的建築師之間重新興起。建造者常會加一點水泥來強化牆體強度，但水泥昂貴又高碳排，所以審慎的做法是只用足以讓牆體在結構上可行的分量。工程師夸貝納．阿傑芒用兩種土壤（一種富含黏土、一種多砂）壓製測試磚塊，水泥含量從重量的 0% 到 12% 不等，然後把每塊磚壓碎以測量其抗壓強度。他推測，理想的水泥用量取決於土壤，因為水泥黏結砂粒的效果遠比黏結細小黏土顆粒好。
+TS: 根據圖表，關於在兩種土壤中添加水泥，哪個選項最能描述這些數據的意涵？
+TA: 水泥含量超過 6% 之後，再加水泥讓砂質土壤磚塊增加的強度，遠比富含黏土的磚塊多。
+TB: 水泥在富含黏土的土壤中更有效，在圖中每一種水泥含量下，其磚塊都比砂質土壤的磚塊強。
+TC: 在兩種土壤中，每多加 3% 的水泥所帶來的強度增幅，都比前一個 3% 更大。
+TD: 完全沒有水泥時，砂質土壤的磚塊比富含黏土的磚塊強，而且隨著水泥增加，這個差距穩定擴大。
+L: Diminishing returns in one series, sustained gains in the other｜一組報酬遞減，另一組持續增加
+
+@@ trd-049 hum B
+P: Architectural historian Livia Strandberg has studied schoolhouses built in Merrin County, a fictional rural district, between the 1890s and the 1930s. Before electric lighting, she notes, classrooms depended entirely on daylight, so architects were compelled to devise ever larger windows and lofty ceilings that let light penetrate deep into the room. Strandberg argues that these features were pragmatic responses to a technological constraint rather than purely aesthetic choices, and that once the constraint was alleviated, designers promptly abandoned them in favor of more economical buildings. She compiled measurements from surviving buildings and from archival plans to substantiate this account.
+S: Which choice best describes the pattern in the table?
+F: {"type":"table","title":"Features of Schoolhouses Built in Merrin County, by Decade","cols":["Decade built","Window area (% of classroom wall)","Ceiling height (meters)","Classrooms with electric lighting (%)"],"rows":[["1890s","18","4.2","0"],["1900s","24","4.3","0"],["1910s","31","4.3","12"],["1920s","27","3.6","64"],["1930s","22","3.2","95"]]}
+A: Window area and ceiling height both increased in every decade from the 1890s through the 1930s.
+B: Window area grew through the 1910s and then shrank in the two following decades, as the share of classrooms with electric lighting climbed from 12% to 95%.
+C: Ceiling height began to decline before window area did, falling in the 1910s while window area was still increasing.
+D: Electric lighting first appeared in classrooms in the 1920s, after which window area fell back to its 1890s level.
+E: Window area rises from 18% to 24% to 31%, then falls to 27% and 22%, and the decline coincides with electric lighting spreading from 12% of classrooms in the 1910s to 64% and then 95%, as B states. C is the most tempting choice because ceiling height does decline, but it held at 4.3 meters in the 1910s and fell only in the 1920s, the same decade as window area. A misses both declines. D is wrong on both counts: electric lighting first appears in the 1910s (12%), and window area in the 1930s (22%) remained above its 1890s level (18%).
+Z: 窗戶面積從 18% 升到 24% 再到 31%，之後降到 27% 和 22%；而這段下降正好與電燈普及同時發生——有電燈的教室從 1910 年代的 12% 增加到 64%，再到 95%，正如 B 所說。C 最誘人，因為天花板高度確實下降了，但它在 1910 年代維持在 4.3 公尺，直到 1920 年代才下降，與窗戶面積在同一個年代。A 忽略了兩者的下降。D 兩點都錯：電燈在 1910 年代就首次出現（12%），而 1930 年代的窗戶面積（22%）仍高於 1890 年代的水準（18%）。
+T: 建築史學家莉薇雅．史特蘭伯格研究了 1890 年代到 1930 年代之間在虛構的鄉村地區梅林郡興建的校舍。她指出，在電燈出現之前，教室完全仰賴日光，因此建築師不得不設計越來越大的窗戶和高聳的天花板，讓光線能深入室內。史特蘭伯格主張，這些特徵是因應技術限制的務實做法，而非純粹出於美學的選擇；一旦限制解除，設計者便迅速捨棄它們，改採更經濟的建築。她彙整了現存建築的測量資料和檔案中的設計圖，以證實這種說法。
+TS: 哪個選項最能描述表中的模式？
+TA: 從 1890 年代到 1930 年代，窗戶面積和天花板高度在每個年代都增加。
+TB: 窗戶面積一直增加到 1910 年代，之後的兩個年代則縮小，而有電燈的教室比例從 12% 攀升到 95%。
+TC: 天花板高度比窗戶面積更早開始下降，在 1910 年代窗戶面積仍在增加時就已下降。
+TD: 電燈在 1920 年代首次出現在教室中，之後窗戶面積回落到 1890 年代的水準。
+L: Match the turning point in one column to the change in another｜把一欄的轉折點和另一欄的變化對照
+
+@@ trd-050 soc C
+P: Young children learning English often say "went" correctly at first, then begin producing errors such as "goed," and only later return to "went." Developmental linguist Meera Iyer contends that this U-shaped trajectory, which can worry parents, is actually evidence of nuanced learning. In her view, toddlers initially memorize irregular forms as isolated words, a rudimentary strategy; as they extract the general rule of adding "-ed," they apply it even to verbs that are exceptions, an overreach that is evident in errors like "goed"; finally, they reconcile the rule with its exceptions. Iyer diligently analyzed thousands of recorded sentences from children aged 2 to 5, and she argues that the transient dip signals progress rather than regression: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"line","title":"Children's Use of Past-Tense Forms, by Age","x":["2","2.5","3","3.5","4","5"],"xlab":"Age (years)","ylab":"Past-tense forms (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Irregular verbs used in correct past form","values":[94,88,76,79,86,95]},{"name":"Regular verbs marked with -ed","values":[30,48,82,90,94,97]}]}
+A: children's use of "-ed" on regular verbs rose at every age shown, from 30% at age 2 to 97% at age 5.
+B: by age 5, children's accuracy with irregular verbs (95%) had nearly caught up with their use of "-ed" on regular verbs (97%).
+C: children's accuracy with irregular verbs reached its lowest point, 76%, at age 3, just as their use of "-ed" on regular verbs made its sharpest gain, and it then rose to 95% by age 5.
+D: children's accuracy with irregular verbs was higher at age 2 than at any later age shown, which suggests that early memorization is never fully recovered.
+E: Iyer's argument links the dip in irregular verbs to the learning of the "-ed" rule, so the key must connect the two lines. C does: irregular accuracy bottoms out at 76% at age 3, right as "-ed" use jumps most sharply (from 48% to 82%, a gain of 34 points between ages 2.5 and 3), and then recovers to 95%. A is the most tempting choice because it is accurate and concerns the rule, but it never mentions the dip in irregular verbs that Iyer is explaining. B is accurate but speaks only to the endpoint. D is wrong because accuracy at age 5 (95%) exceeds accuracy at age 2 (94%).
+Z: 艾耶的論點把不規則動詞的下滑和「-ed」規則的學習連結起來，所以正解必須把兩條線連在一起。C 做到了：不規則動詞的正確率在 3 歲時降到最低的 76%，正好是「-ed」使用率躍升最劇烈的時候（2.5 歲到 3 歲之間從 48% 升到 82%，增加 34 個百分點），之後又回升到 95%。A 最誘人，因為它正確而且與規則有關，但完全沒有提到艾耶要解釋的不規則動詞下滑。B 正確，但只談到終點。D 錯在 5 歲時的正確率（95%）高於 2 歲時（94%）。
+T: 學英語的幼兒常常一開始能正確說出「went」，接著卻開始出現「goed」之類的錯誤，之後才又回到「went」。發展語言學家米拉．艾耶主張，這種可能令父母擔心的 U 形軌跡，其實是細膩學習的證據。在她看來，幼兒最初把不規則形式當作孤立的單字記住，這是一種初階的策略；當他們歸納出加「-ed」的一般規則後，會把它套用到連屬於例外的動詞上，這種過度延伸從「goed」之類的錯誤就看得出來；最後，他們才把規則與例外調和起來。艾耶仔細分析了 2 到 5 歲兒童數千句錄音語句，並主張這種短暫的下滑代表的是進步，而不是退步：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 在圖中每個年齡，兒童在規則動詞上使用「-ed」的比例都在上升，從 2 歲的 30% 升到 5 歲的 97%。
+TB: 到 5 歲時，兒童使用不規則動詞的正確率（95%）已幾乎趕上他們在規則動詞上使用「-ed」的比例（97%）。
+TC: 兒童使用不規則動詞的正確率在 3 歲時降到最低的 76%，正好是他們在規則動詞上使用「-ed」增幅最大的時候，之後又在 5 歲前回升到 95%。
+TD: 兒童使用不規則動詞的正確率在 2 歲時高於之後任何年齡，這意味著早期的記憶從未完全恢復。
+L: The key must link the two series the claim connects｜正解必須連結主張所連結的兩組數據

@@ -1,0 +1,181 @@
+# Graphs & Tables — TRENDS & IMPLICATIONS in the data (hypothetical practice scenarios; researcher names are fictional)
+
+@@ trd-001 sci A
+P: Soil salinization, the gradual accumulation of dissolved salts in farmland, is a pervasive threat in arid regions, where scant rainfall cannot flush salts below the root zone. Agronomist Leilani Ferreira compared how three wheat varieties germinated in soils of increasing salinity, measured in decisiemens per meter (dS/m). Because all three varieties fared similarly in mildly saline soil, growers had long deemed them interchangeable. Ferreira contends that this assumption is untenable, since the varieties' tolerance diverged conspicuously only once salinity rose past a moderate level: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"line","title":"Germination Rate of Three Wheat Varieties at Increasing Soil Salinity","x":["0","4","8","12","16"],"xlab":"Soil salinity (dS/m)","ylab":"Seeds germinating (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Kharchia","values":[94,90,86,81,77]},{"name":"Sonora","values":[96,88,61,34,15]},{"name":"Halo-7","values":[91,89,87,70,42]}]}
+A: at 4 dS/m the three varieties germinated at rates between 88% and 90%, whereas at 16 dS/m their rates ranged from 15% to 77%.
+B: Sonora's germination rate fell from 96% at 0 dS/m to 15% at 16 dS/m, a steeper decline than that of either other variety.
+C: at 0 dS/m Halo-7 germinated at a lower rate (91%) than either other variety did, but at 16 dS/m Kharchia germinated at the highest rate (77%).
+D: Kharchia's germination rate declined at every increase in salinity shown, falling from 94% at 0 dS/m to 77% at 16 dS/m.
+E: Ferreira's claim has two halves: the varieties behave alike in mild salinity, and they diverge only at higher salinity. A supplies both halves: at 4 dS/m the rates are bunched together (88%–90%), while at 16 dS/m they are spread from 15% to 77%. B is the most tempting choice because every number in it is accurate and it does show one variety collapsing, but it describes a single variety and never shows that the three were similar at low salinity, so it cannot illustrate a divergence that appears "only" past a moderate level. C and D are also accurate, but they compare isolated values or trace one line rather than the convergence-then-divergence pattern.
+Z: 費雷拉的主張有兩半：鹽度低時三個品種表現相近，鹽度升高後才明顯分歧。A 同時提供這兩半：在 4 dS/m 時發芽率集中在 88%–90%，到了 16 dS/m 則分散在 15% 到 77% 之間。B 最誘人，因為其中的數字都正確，也確實呈現某個品種急遽下降，但它只描述單一品種，並未顯示三個品種在低鹽度時相近，所以無法說明「只有」超過中等鹽度後才出現的分歧。C 和 D 的數據也正確，但只是比較零散的數值或追蹤一條線，沒有呈現「先相近、後分歧」的模式。
+T: 土壤鹽化（農地中溶解鹽類逐漸累積）在乾旱地區是普遍的威脅，因為那裡稀少的降雨無法把鹽分沖刷到根系以下。農學家蕾拉妮．費雷拉比較了三個小麥品種在鹽度遞增（以每公尺分西門子 dS/m 為單位）的土壤中的發芽情形。由於三個品種在輕度鹽化的土壤中表現相近，種植者長久以來認為它們可以互相替代。費雷拉主張這個假設站不住腳，因為各品種的耐鹽能力要到鹽度超過中等程度之後才明顯分歧：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 在 4 dS/m 時，三個品種的發芽率介於 88% 到 90% 之間；而在 16 dS/m 時，它們的發芽率則從 15% 到 77% 不等。
+TB: Sonora 的發芽率從 0 dS/m 時的 96% 降到 16 dS/m 時的 15%，下降幅度比另外兩個品種都大。
+TC: 在 0 dS/m 時，Halo-7 的發芽率（91%）低於另外兩個品種；但在 16 dS/m 時，Kharchia 的發芽率最高（77%）。
+TD: Kharchia 的發芽率在圖中每一次鹽度增加時都下降，從 0 dS/m 時的 94% 降到 16 dS/m 時的 77%。
+L: Converge, then diverge: the key must show both halves of the claim｜先相近後分歧：正解必須同時呈現主張的兩半
+
+@@ trd-002 soc C
+P: When the branches of the Harlow County library system closed their doors for most of 2020, patrons who had never borrowed an e-book were abruptly compelled to try one. Library researcher Tomasz Iwu wanted to know whether this sudden migration proved durable or ephemeral once the buildings reopened. Skeptics had predicted that readers' entrenched attachment to printed volumes would reassert itself and that digital borrowing would dwindle back to its modest earlier level. Iwu tallied the system's annual loans of print books and e-books from 2018 through 2023, and his data offer a more nuanced picture than either enthusiasts or skeptics anticipated.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Annual Loans of Print Books and E-Books, Harlow County Library System, 2018–2023","x":["2018","2019","2020","2021","2022","2023"],"xlab":"Year","ylab":"Loans (thousands)","ymin":0,"ymax":450,"step":50,"series":[{"name":"Print books","values":[410,395,240,300,330,335]},{"name":"E-books","values":[60,85,210,190,175,172]}]}
+A: E-book loans rose in every year shown, while print loans fell in every year shown, so that by 2023 the two formats were borrowed in roughly equal numbers.
+B: Both kinds of loans changed most sharply between 2019 and 2020, after which each moved back toward, and by 2023 had reached, its 2018 level.
+C: After 2020, e-book loans declined only slightly while print loans recovered without returning to their 2018 level, so much of the shift toward e-books persisted.
+D: E-book loans peaked in 2020 and then fell steadily, so that by 2023 they had dropped below their 2019 level, as the skeptics had predicted.
+E: C tracks both lines after the closure accurately: e-book loans slipped only from 210 to 172 thousand, still about double their 2019 level, and print loans climbed back to 335 thousand but stayed well short of 410 thousand, so the shift was partly sustained. B is the most tempting choice because its first half is right (the sharpest changes occur between 2019 and 2020), but neither line returns to its 2018 level by 2023. A misstates both lines, since e-book loans fell after 2020 and print loans rose after 2020. D is also wrong: e-book loans did fall after 2020, but 172 thousand is still far above the 85 thousand recorded in 2019.
+Z: C 正確描述了閉館之後兩條線的走勢：電子書借閱只從 21 萬次小幅降到 17.2 萬次，仍約為 2019 年的兩倍；紙本借閱回升到 33.5 萬次，但仍遠低於 41 萬次，所以轉向電子書的趨勢有一部分延續下來。B 最誘人，因為前半句正確（變化最劇烈的是 2019 到 2020 年），但到 2023 年兩條線都沒有回到 2018 年的水準。A 把兩條線都說錯了：2020 年後電子書借閱下降、紙本借閱上升。D 也錯：電子書借閱在 2020 年後確實下降，但 17.2 萬次仍遠高於 2019 年的 8.5 萬次。
+T: 2020 年大部分時間，哈洛郡圖書館系統的各分館都關閉了，從沒借過電子書的讀者突然不得不嘗試。圖書館研究者托馬什．伊伍想知道，在館舍重新開放之後，這場突如其來的轉移究竟是持久的還是短暫的。懷疑者曾預測，讀者對紙本書根深蒂固的依戀會重新占上風，數位借閱會萎縮回先前不高的水準。伊伍統計了該系統 2018 年到 2023 年每年的紙本書與電子書借閱量；他的數據呈現出比熱衷者或懷疑者所預期的更細膩的面貌。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 電子書借閱量在圖中每一年都上升，紙本借閱量則每一年都下降，因此到了 2023 年，兩種形式的借閱數量大致相等。
+TB: 兩種借閱量都在 2019 到 2020 年間變化最劇烈，之後各自往 2018 年的水準回升或回落，並在 2023 年前回到該水準。
+TC: 2020 年之後，電子書借閱量只小幅下降，紙本借閱量則回升但沒有回到 2018 年的水準，因此轉向電子書的趨勢有很大一部分延續下來。
+TD: 電子書借閱量在 2020 年達到高峰後持續下降，到了 2023 年已跌破 2019 年的水準，正如懷疑者所預測。
+L: Read the whole line after the turning point, not just the turning point｜看轉折點之後的整段走勢，而不只看轉折點
+
+@@ trd-003 sci B
+P: Invasive zebra mussels are prodigious filter feeders: a single mussel can strain a liter of lake water a day, removing phytoplankton, the microscopic algae that cloud the water. Limnologist Freya Castellanos meticulously surveyed five otherwise comparable lakes that harbor different densities of mussels, measuring water clarity as the depth at which a white disk lowered into the lake vanishes from sight, and measuring phytoplankton abundance as the concentration of the pigment chlorophyll. She suspected that the mussels' influence would be pronounced at first but would eventually saturate, because in densely colonized lakes the dwindling phytoplankton leaves additional mussels scant food to remove.
+S: Which choice best describes the pattern in the table?
+F: {"type":"table","title":"Mussel Density, Water Clarity, and Chlorophyll Concentration in Five Lakes","cols":["Lake","Mussel density (mussels per square meter)","Water clarity (meters)","Chlorophyll (micrograms per liter)"],"rows":[["Lake Orrin","0","2.1","18.5"],["Lake Tessaly","120","2.9","14.2"],["Lake Marrow","450","4.4","9.1"],["Lake Quill","900","5.8","5.6"],["Lake Hadley","1,600","6.3","4.9"]]}
+A: Water clarity rose as mussel density increased, but chlorophyll concentration showed no consistent relationship with mussel density.
+B: Clarity rose and chlorophyll fell with each increase in mussel density, but both changes were smallest between the two lakes with the highest densities.
+C: The largest changes in both clarity and chlorophyll occurred between the lake with no mussels and the lake with 120 mussels per square meter.
+D: Clarity and chlorophyll both increased steadily with mussel density, by roughly equal amounts from one lake to the next.
+E: Reading the lakes in order of density, clarity climbs (2.1, 2.9, 4.4, 5.8, 6.3 m) and chlorophyll falls (18.5, 14.2, 9.1, 5.6, 4.9), and the smallest step in each column is the last one, from Lake Quill to Lake Hadley (+0.5 m; −0.7), exactly the leveling-off Castellanos expected. C is the most tempting choice because the first step, from no mussels to 120, looks like the natural place for a big effect, but the largest changes actually come in the middle (Orrin to Tessaly is only +0.8 m and −4.3, smaller than Tessaly to Marrow's +1.5 m and −5.1). A is wrong because chlorophyll does fall consistently, and D is wrong because chlorophyll decreases and the steps are unequal.
+Z: 依密度順序看各湖，透明度逐步上升（2.1、2.9、4.4、5.8、6.3 公尺），葉綠素逐步下降（18.5、14.2、9.1、5.6、4.9），而且兩欄中最小的變化都是最後一步，也就是從奎爾湖到哈德利湖（+0.5 公尺；−0.7），正是卡斯特亞諾斯預期的「趨於飽和」。C 最誘人，因為從沒有貽貝到每平方公尺 120 隻，看起來應該是效果最大的地方，但最大的變化其實出現在中段（奧林湖到泰薩利湖只有 +0.8 公尺、−4.3，小於泰薩利湖到馬羅湖的 +1.5 公尺、−5.1）。A 錯在葉綠素確實持續下降；D 錯在葉綠素是減少，而且每一步的變化量並不相等。
+T: 入侵的斑馬貽貝是驚人的濾食者：一隻貽貝一天可以過濾一公升湖水，除去使水混濁的微小藻類——浮游植物。湖沼學家芙蕾雅．卡斯特亞諾斯調查了五座其他條件相當、但貽貝密度不同的湖泊；她以白色圓盤沉入湖中直到看不見的深度來測量水的透明度，並以葉綠素這種色素的濃度來衡量浮游植物的數量。她推測，貽貝的影響一開始會很明顯，但最終會趨於飽和，因為在貽貝密集的湖中，剩下的浮游植物太少，再多的貽貝也沒什麼食物可以濾除。
+TS: 哪個選項最能描述表中的模式？
+TA: 水的透明度隨貽貝密度增加而上升，但葉綠素濃度與貽貝密度之間沒有一致的關係。
+TB: 每當貽貝密度增加，透明度就上升、葉綠素就下降，但在密度最高的兩座湖之間，這兩項變化都是最小的。
+TC: 透明度與葉綠素的最大變化，都出現在沒有貽貝的湖與每平方公尺有 120 隻貽貝的湖之間。
+TD: 透明度和葉綠素都隨貽貝密度穩定增加，而且從一座湖到下一座湖的增加量大致相等。
+L: Compare the size of each step, not just the direction｜比較每一步變化的大小，而不只是方向
+
+@@ trd-004 hum D
+P: In the early nineteenth century, an orchestral concert was largely a showcase for new music, and audiences expected to hear works by composers who were still alive and often present. Musicologist Anouk Delacroix examined surviving programs from a sample of European and American orchestras to trace how that expectation gradually dwindled. She argues that over roughly a century the concert hall was gradually transformed into something closer to a museum, a prestigious institution devoted to curating and venerating a canon of venerable works rather than to commissioning unconventional new ones. Delacroix notes that this transformation was incremental rather than abrupt: over the decades shown in her data, ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"bar","title":"Share of Works on Orchestral Programs by Status of Composer, 1870s–1950s","x":["1870s","1890s","1910s","1930s","1950s"],"xlab":"Decade","ylab":"Share of works performed (%)","ymin":0,"ymax":60,"step":10,"series":[{"name":"Composer living at time of performance","values":[54,47,38,27,19]},{"name":"Composer dead for more than 100 years","values":[6,9,14,22,31]}]}
+A: works by composers who had been dead for more than a century came to make up most of the works on orchestral programs, reaching 31% by the 1950s.
+B: the share of works by living composers fell most sharply between the 1870s and the 1890s and changed relatively little thereafter.
+C: the share of works by living composers fell from 54% to 19%, while the share by composers dead for more than a century never rose above 14%.
+D: the share of works by living composers fell in every decade shown, from 54% to 19%, while the share by composers dead for more than a century rose in every decade, from 6% to 31%.
+E: Delacroix's point is that the change was gradual, a decade-by-decade drift. D shows exactly that: each bar for living composers is lower than the one before (54, 47, 38, 27, 19) and each bar for long-dead composers is higher (6, 9, 14, 22, 31). A is the most tempting choice because it describes the "museum" outcome, but 31% is not "most" of the works, and in the 1950s living composers still accounted for 19%, so the claim of a majority is false. B is wrong because the drop from the 1870s to the 1890s (7 points) is actually smaller than later drops, and C is wrong because the long-dead composers' share reaches 22% and 31%.
+Z: 德拉克洛瓦的重點是：這個轉變是漸進的，一個年代接著一個年代地慢慢推移。D 正好呈現這一點：在世作曲家的長條一個比一個低（54、47、38、27、19），去世超過百年作曲家的長條一個比一個高（6、9、14、22、31）。A 最誘人，因為它描述了「博物館化」的結果，但 31% 並不是曲目的「大多數」，所以「過半」的說法錯誤。B 錯在 1870 年代到 1890 年代的降幅（7 個百分點）其實比後來的降幅小；C 錯在去世超過百年作曲家的比例後來達到 22% 和 31%。
+T: 在十九世紀初，管弦樂音樂會主要是新音樂的展示場，聽眾期待聽到仍在世、而且往往親臨現場的作曲家的作品。音樂學家阿努克．德拉克洛瓦檢視了一批歐美樂團留存下來的節目單，追溯這種期待如何逐漸消退。她主張，在大約一個世紀之間，音樂廳逐漸變成比較像博物館的機構——致力於策展並崇敬一套古老的經典作品，而不是委託創作新作品。德拉克洛瓦指出，這個轉變是漸進的而非突然的：在她的數據所涵蓋的各個年代中，______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 去世超過百年的作曲家的作品後來占了管弦樂節目曲目的大多數，到 1950 年代達到 31%。
+TB: 在世作曲家作品的比例在 1870 年代到 1890 年代間下降最劇烈，此後變化相對很小。
+TC: 在世作曲家作品的比例從 54% 降到 19%，而去世超過百年作曲家作品的比例從未超過 14%。
+TD: 在世作曲家作品的比例在圖中每個年代都下降，從 54% 降到 19%；而去世超過百年作曲家作品的比例則每個年代都上升，從 6% 升到 31%。
+L: "Gradual" needs every step, not just the endpoints｜「漸進」需要每一步都符合，而不只是起點和終點
+
+@@ trd-005 sci A
+P: Soil is a notoriously sluggish conductor of heat, so the scorching midday sun that bakes the surface of an arid field penetrates the ground only slowly and feebly. Soil physicist Dmitri Achebe-Lund meticulously buried temperature probes at three depths in a bare field and recorded readings every three hours on a cloudless summer day. Such measurements matter to ecologists because myriad burrowing animals, from beetles to small rodents, adjust the depth at which they shelter to evade the lethal extremes near the surface, which can fluctuate by tens of degrees. Achebe-Lund's data reveal two distinct ways in which the daily cycle of heating and cooling is transformed as it travels downward through the soil.
+S: Which choice best describes a pattern shown in the graph?
+F: {"type":"line","title":"Soil Temperature at Three Depths over One Summer Day","x":["06:00","09:00","12:00","15:00","18:00","21:00"],"xlab":"Time of day","ylab":"Soil temperature (°C)","ymin":10,"ymax":35,"step":5,"series":[{"name":"5 cm deep","values":[12,18,27,31,25,17]},{"name":"20 cm deep","values":[16,16,19,23,24,21]},{"name":"50 cm deep","values":[18,18,18,18,18,19]}]}
+A: The deeper the probe, the smaller the range of temperatures it recorded over the day and the later in the day it recorded its highest temperature.
+B: At every time of day shown, the soil was coolest at 50 cm and warmest at 5 cm, with the 20 cm layer always in between.
+C: All three depths reached their highest temperatures at 15:00, when the sun had been heating the surface for the longest time.
+D: The 20 cm layer was warmer than the 5 cm layer only in the early morning, before the sun had begun to heat the surface.
+E: A captures both transformations: the swing shrinks with depth (12–31 °C at 5 cm, 16–24 °C at 20 cm, 18–19 °C at 50 cm), and the peak arrives later (15:00 at 5 cm, 18:00 at 20 cm, 21:00 at 50 cm). D is the most tempting choice because the 20 cm layer is indeed warmer than the 5 cm layer at 06:00, but it is also warmer at 21:00 (21 vs 17 °C), so "only in the early morning" is false. B ignores the morning and evening, when the order is reversed (at 06:00 the 50 cm layer is warmest), and C is false because only the 5 cm layer peaks at 15:00.
+Z: A 同時涵蓋了兩種轉變：溫度起伏隨深度變小（5 公分處 12–31 °C，20 公分處 16–24 °C，50 公分處 18–19 °C），而且最高溫出現得越來越晚（5 公分在 15:00，20 公分在 18:00，50 公分在 21:00）。D 最誘人，因為 06:00 時 20 公分層確實比 5 公分層暖，但 21:00 時它也比較暖（21 對 17 °C），所以「只有清晨」是錯的。B 忽略了早晚時段，那時順序相反（06:00 時 50 公分層最暖）；C 錯在只有 5 公分層在 15:00 達到最高溫。
+T: 土壤是出了名遲緩的熱導體，所以烘烤田地表面的正午烈日，只能緩慢而微弱地滲入地下。土壤物理學家德米特里．阿契貝－倫德在一塊裸露的田地中，把溫度探針埋在三個深度，並在一個萬里無雲的夏日每三小時記錄一次讀數。這類測量對生態學家很重要，因為許多穴居動物——從甲蟲到小型囓齒類——會調整藏身的深度，以避開地表附近可能致命、起伏可達數十度的極端溫度。阿契貝－倫德的數據揭示，每日升溫與降溫的循環在向下穿過土壤時，以兩種不同的方式發生轉變。
+TS: 哪個選項最能描述圖中呈現的一種模式？
+TA: 探針埋得越深，它一天中記錄到的溫度範圍就越小，記錄到最高溫的時間也越晚。
+TB: 在圖中每個時間點，50 公分處的土壤都最涼、5 公分處都最暖，20 公分層則總是介於兩者之間。
+TC: 三個深度都在 15:00 達到最高溫，因為那時太陽加熱地表的時間最長。
+TD: 只有在清晨太陽開始加熱地表之前，20 公分層才比 5 公分層暖。
+L: Two patterns at once: smaller swing and delayed peak｜同時兩種模式：起伏變小、高峰延後
+
+@@ trd-006 soc B
+P: Drip irrigation, which delivers water directly to plant roots through perforated tubing, can curtail a farm's water use, yet its upfront cost has long been a formidable impediment to adoption. In 2015 the government of an arid province began offering subsidies to offset that cost for farms of every size. Economist Hyun-woo Abernathy-Osei compared the share of farms using drip irrigation in 2015 and 2022 across four size categories. Skeptical critics of the program had predicted that the subsidies would chiefly benefit the province's largest and most affluent operations, which already possessed the capital and expertise to install the systems, and would do little to ameliorate the disparity between large and small farms.
+S: Which choice best describes the change shown in the table?
+F: {"type":"table","title":"Farms Using Drip Irrigation by Farm Size, 2015 and 2022","cols":["Farm size (hectares)","Farms using drip irrigation, 2015 (%)","Farms using drip irrigation, 2022 (%)"],"rows":[["Less than 2","8","11"],["2–10","14","29"],["10–50","22","47"],["More than 50","41","52"]]}
+A: Adoption rose in every size category, and the increase was greatest among farms of more than 50 hectares, as the critics had predicted.
+B: Adoption rose in every size category, but the increase was greatest among farms of 10–50 hectares, whose rate climbed from 22% to 47%.
+C: Adoption rose in every size category, and the difference between the smallest and largest farms narrowed between 2015 and 2022.
+D: Adoption rose in every size category, and by 2022 farms of 10–50 hectares used drip irrigation at a higher rate than farms of more than 50 hectares did.
+E: All four choices open with an accurate statement, so the decision rests on the second half. B is right: the 10–50 hectare group gained 25 points (22% to 47%), more than any other group (3, 15, and 11 points). C is the most tempting choice because a subsidy for "farms of every size" sounds as if it should close the gap, but the gap between the smallest and largest farms actually widened, from 33 points (8% vs 41%) to 41 points (11% vs 52%). A is wrong because the largest farms gained only 11 points, and D is wrong because 47% is still below 52%.
+Z: 四個選項的前半句都正確，所以關鍵在後半句。B 正確：10–50 公頃組增加了 25 個百分點（22% 到 47%），比其他各組（3、15、11 個百分點）都多。C 最誘人，因為「補助各種規模的農場」聽起來應該會縮小差距，但最小與最大農場之間的差距其實擴大了：從 33 個百分點（8% 對 41%）變成 41 個百分點（11% 對 52%）。A 錯在最大型農場只增加 11 個百分點；D 錯在 47% 仍低於 52%。
+T: 滴灌經由有孔的管線把水直接送到植物根部，可以大幅減少農場的用水量，但其前期成本長久以來一直是推廣的一大障礙。2015 年，一個容易乾旱的省分的政府開始為各種規模的農場提供補助，以抵銷這筆成本。經濟學家亞伯納西－歐塞玄宇比較了四個規模類別的農場在 2015 年與 2022 年使用滴灌的比例。該計畫的批評者曾預測，補助主要會讓省內最大、最富裕的農場受惠——它們本來就擁有安裝系統所需的資金和專業——而對改善大小農場之間的落差幫助不大。
+TS: 哪個選項最能描述表中呈現的變化？
+TA: 每個規模類別的採用率都上升了，而且增幅最大的是超過 50 公頃的農場，正如批評者所預測。
+TB: 每個規模類別的採用率都上升了，但增幅最大的是 10–50 公頃的農場，其採用率從 22% 升到 47%。
+TC: 每個規模類別的採用率都上升了，而且最小與最大農場之間的差距在 2015 年到 2022 年間縮小了。
+TD: 每個規模類別的採用率都上升了，而且到了 2022 年，10–50 公頃農場使用滴灌的比例已高於超過 50 公頃的農場。
+L: Same true opening, different second halves: compute each change｜前半句都對，比較後半句：算出每組的變化
+
+@@ trd-007 sci C
+P: Students preparing for an examination often cram, concentrating all their study into a single marathon session, a practice psychologists call massed practice. The alternative, spaced practice, has the same total study time dispersed across several shorter sessions. Psychologist Inés Okonkwo-Barrett meticulously had two groups of volunteers learn the same list of obscure vocabulary words, one group by each method, and then tested different subsets of each group immediately or after delays of up to four weeks. Okonkwo-Barrett cautions that the advantage of spacing is elusive and easy to overlook, because it is not manifest at first and emerges only with the passage of time: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"line","title":"Words Recalled after Massed or Spaced Practice","x":["0","1","7","14","28"],"xlab":"Days between study and test","ylab":"Words recalled (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Massed practice","values":[82,64,41,30,24]},{"name":"Spaced practice","values":[74,68,59,54,51]}]}
+A: volunteers who used spaced practice recalled more words than those who used massed practice at every delay shown, with the largest advantage at 28 days.
+B: the two groups' recall declined by similar amounts between the immediate test and the test given 28 days after study.
+C: volunteers who used massed practice recalled more words on the immediate test (82% vs 74%), but at every delay of one day or more, those who used spaced practice recalled more.
+D: recall in the spaced-practice group declined by less between day 7 and day 28 than it did between the immediate test and day 7.
+E: The claim says spacing's advantage "is not manifest at first and emerges only with the passage of time," so the right choice must show massed practice ahead at first and spaced practice ahead later. C does both: 82% vs 74% on the immediate test, then 68% vs 64% at day 1 and a growing spaced-practice lead after that. A is the most tempting choice because spaced practice does win at every delay after day 0, but A says "at every delay shown," which includes the immediate test, where spaced practice was behind; it also contradicts the claim that the advantage is hidden at first. B is false (a 58-point drop vs a 23-point drop), and D is accurate but describes only one group, so it says nothing about an advantage.
+Z: 主張說間隔學習的優勢「一開始看不出來，只會隨著時間浮現」，所以正解必須顯示一開始集中學習領先、後來間隔學習領先。C 兩者兼具：立即測驗時 82% 對 74%，接著第 1 天 68% 對 64%，之後間隔學習的領先越來越大。A 最誘人，因為第 0 天之後間隔學習確實每次都勝出，但 A 說「圖中每個延遲時間」，包含了立即測驗，而那時間隔學習是落後的；它也與「優勢一開始被隱藏」的主張矛盾。B 錯誤（下降 58 個百分點對 23 個百分點）；D 數據正確，但只描述一組，完全沒有談到優勢。
+T: 準備考試的學生常常臨時抱佛腳，把所有讀書時間集中在一次馬拉松式的長時段裡，心理學家稱之為「集中練習」。另一種做法「間隔練習」則把同樣的總學習時間分散到幾次較短的時段。心理學家英妮絲．奧孔克沃－巴雷特讓兩組志願者學習同一份冷僻字彙清單，每組各用一種方法，然後讓各組中不同的子群在學習後立即、或延遲最多四週後接受測驗。奧孔克沃－巴雷特提醒，間隔練習的優勢很容易被忽略，因為它一開始並不明顯，只會隨著時間推移才浮現：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 使用間隔練習的志願者在圖中每個延遲時間記得的字都比使用集中練習的多，而且在 28 天時優勢最大。
+TB: 兩組的記憶量從立即測驗到學習 28 天後的測驗，下降的幅度相近。
+TC: 使用集中練習的志願者在立即測驗中記得較多字（82% 對 74%），但在延遲一天以上的每次測驗中，使用間隔練習的志願者都記得較多。
+TD: 間隔練習組的記憶量在第 7 天到第 28 天之間的降幅，小於立即測驗到第 7 天之間的降幅。
+L: Crossover: the key must show who leads first AND who leads later｜交叉：正解要同時呈現誰先領先、誰後領先
+
+@@ trd-008 hum B
+P: Sociolinguists seldom have the luxury of observing a language change over many decades, so they often rely instead on a tentative "apparent-time" inference: if a new pronunciation is far more prevalent among a community's younger speakers than among its older ones, the new form is probably spreading, whereas if usage is homogeneous across ages, the community's speech is likely stable. Linguist Saoirse Mbatha-Llewellyn meticulously recorded conversations in two neighboring towns, Ardley and Belcourt, and tallied how often speakers of different ages used an innovative vowel that had first been documented in the region's largest city. She wanted to discern whether the innovation was diffusing outward from the city into both towns.
+S: Based on the graph and the apparent-time reasoning described in the text, which choice best describes what the data imply?
+F: {"type":"bar","title":"Use of an Innovative Vowel by Speakers of Different Ages in Two Towns","x":["15–24","25–39","40–59","60 and older"],"xlab":"Speaker age (years)","ylab":"Use of innovative vowel (% of tokens)","ymin":0,"ymax":80,"step":20,"series":[{"name":"Ardley","values":[71,58,33,12]},{"name":"Belcourt","values":[38,36,31,29]}]}
+A: The vowel is spreading faster in Belcourt than in Ardley, since speakers aged 60 and older use it more in Belcourt (29%) than in Ardley (12%).
+B: The vowel appears to be spreading in Ardley, where use falls steeply with age, but not clearly in Belcourt, where use is similar across age groups.
+C: The vowel appears to be spreading in both towns, since speakers aged 15–24 use it more often than speakers aged 60 and older in each town.
+D: The vowel is used more often in Ardley than in Belcourt by speakers in every age group, so it must have reached Ardley first.
+E: Under apparent-time reasoning, a steep age gradient signals change in progress and a flat profile signals stability. Ardley's gradient is steep (71% for the youngest down to 12% for the oldest), whereas Belcourt's is nearly flat (38% to 29%), so B is right. C is the most tempting choice because younger speakers do use the vowel more in both towns, but Belcourt's 9-point difference is small compared with Ardley's, and the text says that usage that is roughly uniform across ages points to stability, so the data do not clearly show spreading there. A misreads high use by older speakers as rapid spread (it suggests the opposite: long-standing, stable use), and D is false because Belcourt's oldest speakers use the vowel more than Ardley's.
+Z: 依照「表觀時間」推理，年齡差異陡峭代表語言正在變化，年齡分布平坦則代表穩定。阿德利的差異很陡（最年輕組 71%，最年長組 12%），貝爾考特則幾乎平坦（38% 到 29%），所以 B 正確。C 最誘人，因為兩鎮的年輕人確實都比較常用這個母音，但貝爾考特只差 9 個百分點，與阿德利相比很小，而文中說各年齡層大致一致代表穩定，所以數據並未清楚顯示它在那裡擴散。A 把年長者使用率高誤讀為擴散快（其實暗示的是長期而穩定的使用）；D 錯在貝爾考特最年長組的使用率高於阿德利。
+T: 社會語言學家很少有機會觀察一個語言歷經數十年的變化，所以他們常改用一種暫定的「表觀時間」推論：如果一個社群中的年輕說話者使用某種新發音的頻率遠高於年長者，這種新形式可能正在擴散；如果各年齡層的使用情形一致，該社群的語音很可能是穩定的。語言學家索爾莎．姆巴塔－盧埃林在兩個相鄰的城鎮——阿德利和貝爾考特——錄下對話，統計不同年齡的說話者使用某個創新母音的頻率；這個母音最早是在該地區最大的城市被記錄到的。她想評估這項創新是否正從城市向外擴散到這兩個城鎮。
+TS: 根據圖表以及文中描述的表觀時間推理，哪個選項最能描述這些數據所暗示的意涵？
+TA: 這個母音在貝爾考特擴散得比在阿德利快，因為貝爾考特 60 歲以上說話者的使用率（29%）高於阿德利（12%）。
+TB: 這個母音似乎正在阿德利擴散（那裡的使用率隨年齡急遽下降），但在貝爾考特則不明顯（那裡各年齡層的使用率相近）。
+TC: 這個母音似乎在兩個城鎮都在擴散，因為在每個城鎮，15–24 歲說話者的使用率都高於 60 歲以上的說話者。
+TD: 每個年齡層的阿德利說話者使用這個母音的頻率都高於貝爾考特，所以它一定是先傳到阿德利。
+L: Apply the passage's rule: steep age gradient = change; flat = stable｜套用文中規則：年齡落差陡＝變化中；平坦＝穩定
+
+@@ trd-009 sci D
+P: At high elevations each breath delivers fewer oxygen molecules, and animals that reside there often compensate by producing more hemoglobin, the protein that ferries oxygen through the blood. Physiologist Kofi Bergström-Adeyemi meticulously sampled the blood of rufous-collared sparrows from five populations along a single mountain slope, from lowland pastures to the windswept puna grasslands near the summit, where the scarcity of oxygen is most acute. Although the overall pattern accorded with his expectations, one population deviated from it. Bergström-Adeyemi suspects that this anomalous population may be relatively recent arrivals that have not yet fully acclimatized, a conjecture he plans to test by examining the birds' genetic lineage.
+S: Which choice best describes the exception to the overall pattern shown in the table?
+F: {"type":"table","title":"Mean Hemoglobin Concentration in Five Sparrow Populations at Different Elevations","cols":["Population","Elevation (meters above sea level)","Mean hemoglobin concentration (grams per deciliter of blood)"],"rows":[["Río Claro","200","14.1"],["Las Palmas","900","15.0"],["Quebrada Honda","1,800","16.2"],["Alto Verde","2,700","15.3"],["Cumbre Fría","3,600","18.4"]]}
+A: The Cumbre Fría population, at 3,600 meters, had the highest mean hemoglobin concentration of the five populations.
+B: The Río Claro population, at 200 meters, had a lower mean hemoglobin concentration than the Las Palmas population, at 900 meters.
+C: The Las Palmas population, at 900 meters, had a higher mean hemoglobin concentration than the Alto Verde population, at 2,700 meters.
+D: The Alto Verde population, at 2,700 meters, had a lower mean hemoglobin concentration than the Quebrada Honda population, at 1,800 meters.
+E: The general pattern is that hemoglobin rises with elevation. The one break comes at Alto Verde: at 2,700 meters its birds average 15.3 g/dL, less than the 16.2 g/dL at Quebrada Honda, which lies 900 meters lower, so D identifies the exception. A is the most tempting choice because Cumbre Fría's value stands out as the largest, but a maximum at the highest elevation is exactly what the pattern predicts, so it is not an exception. B also conforms to the pattern, and C misreads the table: Las Palmas (15.0) is actually lower than Alto Verde (15.3).
+Z: 整體模式是血紅素隨海拔升高而增加。唯一的例外在阿爾托維德：海拔 2,700 公尺的鳥平均 15.3 g/dL，低於海拔低 900 公尺的克夫拉達翁達的 16.2 g/dL，所以 D 指出了例外。A 最誘人，因為昆布雷弗里亞的數值最大、最顯眼，但最高海拔有最高值正是模式所預測的，並不是例外。B 也符合模式；C 讀錯了表：拉斯帕爾馬斯（15.0）其實低於阿爾托維德（15.3）。
+T: 在高海拔地區，每一口呼吸帶進的氧分子較少，居住在那裡的動物常以製造更多血紅素（在血液中運送氧氣的蛋白質）來補償。生理學家柯菲．貝里斯特倫－阿德耶米從同一座山坡上的五個紅領帶鵐族群採血，範圍從低地牧場一直到山頂附近狂風吹拂、氧氣最為稀薄的普納草原。雖然整體模式符合他的預期，但有一個族群偏離了這個模式。貝里斯特倫－阿德耶米懷疑，這個反常的族群可能是較晚遷入、尚未完全適應的鳥群；他打算透過檢查這些鳥的遺傳譜系來驗證這個推測。
+TS: 哪個選項最能描述表中整體模式的例外？
+TA: 海拔 3,600 公尺的昆布雷弗里亞族群，平均血紅素濃度是五個族群中最高的。
+TB: 海拔 200 公尺的里奧克拉羅族群，平均血紅素濃度低於海拔 900 公尺的拉斯帕爾馬斯族群。
+TC: 海拔 900 公尺的拉斯帕爾馬斯族群，平均血紅素濃度高於海拔 2,700 公尺的阿爾托維德族群。
+TD: 海拔 2,700 公尺的阿爾托維德族群，平均血紅素濃度低於海拔 1,800 公尺的克夫拉達翁達族群。
+L: An exception breaks the trend; an extreme value that fits it is not one｜例外是打破趨勢的值；符合趨勢的極端值不算
+
+@@ trd-010 soc A
+P: In 1857 the statistician Ernst Engel discerned that poorer households devote a larger fraction of their budgets to food than wealthier ones do, a regularity now known as Engel's law. Economist Priyanka Halvorsen-Diallo scrutinized household surveys from one country conducted in 1995 and 2020, dividing households into five equal groups, or quintiles, by income. She wanted to know not only whether Engel's law remained tenable but also whether burgeoning affluence over the intervening quarter century had altered the share of spending devoted to food. Her findings suggest that the law is remarkably resilient, even amid sweeping economic change.
+S: Which choice best describes the data in the graph?
+F: {"type":"bar","title":"Share of Household Spending Devoted to Food by Income Quintile, 1995 and 2020","x":["Lowest","Second","Third","Fourth","Highest"],"xlab":"Household income quintile","ylab":"Share of spending on food (%)","ymin":0,"ymax":40,"step":10,"series":[{"name":"1995","values":[34,27,21,16,11]},{"name":"2020","values":[29,22,16,12,8]}]}
+A: In both years the share of spending devoted to food fell as income rose, and in every quintile the share was lower in 2020 than in 1995.
+B: In both years the share of spending devoted to food fell as income rose, and the difference between the lowest and highest quintiles widened from 1995 to 2020.
+C: The share of spending devoted to food fell in every quintile from 1995 to 2020, and the decline was largest in the highest quintile.
+D: The share of spending devoted to food fell in every quintile from 1995 to 2020, so that in 2020 the lowest quintile spent a smaller share on food than the second quintile had spent in 1995.
+E: A combines the two patterns in the graph: within each year the bars step down from the lowest to the highest quintile (Engel's law holds), and every 2020 bar is shorter than its 1995 counterpart. B is the most tempting choice because its first half is correct, but the gap between the lowest and highest quintiles actually narrowed, from 23 points (34% vs 11%) to 21 points (29% vs 8%). C is wrong because the highest quintile fell by only 3 points, the smallest decline, and D is wrong because 29% (lowest quintile, 2020) is higher than 27% (second quintile, 1995).
+Z: A 結合了圖中的兩種模式：每一年內，長條從最低到最高所得組逐級下降（恩格爾法則成立），而且 2020 年的每一個長條都比 1995 年對應的長條短。B 最誘人，因為前半句正確，但最低與最高所得組之間的差距其實縮小了：從 23 個百分點（34% 對 11%）變成 21 個百分點（29% 對 8%）。C 錯在最高所得組只下降 3 個百分點，是降幅最小的；D 錯在 29%（2020 年最低組）高於 27%（1995 年第二組）。
+T: 1857 年，統計學家恩斯特．恩格爾觀察到，較貧窮的家庭把預算中較大的比例花在食物上，比較富裕的家庭則較小；這個規律如今稱為恩格爾法則。經濟學家普莉揚卡．哈佛森－迪亞洛檢視了某國在 1995 年與 2020 年進行的家庭調查，依所得把家庭分成五個人數相等的組別（五分位數）。她不只想知道恩格爾法則是否仍然成立，也想知道其間二十五年的日益繁榮是否改變了花在食物上的支出比例。她的發現顯示，即使周遭的經濟已經轉型，這條法則依然極為穩固。
+TS: 哪個選項最能描述圖中的數據？
+TA: 兩個年份中，花在食物上的支出比例都隨所得上升而下降；而且每一個五分位組在 2020 年的比例都低於 1995 年。
+TB: 兩個年份中，花在食物上的支出比例都隨所得上升而下降；而且最低與最高所得組之間的差距從 1995 年到 2020 年擴大了。
+TC: 從 1995 年到 2020 年，每個五分位組花在食物上的支出比例都下降，而且最高所得組的降幅最大。
+TD: 從 1995 年到 2020 年，每個五分位組花在食物上的支出比例都下降，以致 2020 年最低所得組花在食物上的比例低於 1995 年第二組的比例。
+L: Two dimensions: across quintiles (within a year) and across years (within a quintile)｜兩個面向：同一年跨組比較、同一組跨年比較

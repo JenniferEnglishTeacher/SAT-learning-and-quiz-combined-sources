@@ -1,0 +1,181 @@
+# Graphs & Tables — TRENDS & IMPLICATIONS in the data, set 7 (hypothetical practice scenarios; researcher names are fictional)
+
+@@ trd-061 sci C
+P: Along many coastlines, waves strike the shore at an angle and thereby propel sand steadily in one direction, a pervasive process called longshore drift. In late 2017, the town of Pellmouth built an offshore breakwater to mitigate erosion along its main beach. Coastal engineer Yusuf Halvorsrud meticulously surveyed beach width each year at three transects: one just north of the breakwater, one just south of it, and a distant control site unaffected by the structure. Local officials deemed the project an unequivocal success, but Halvorsrud is skeptical. He contends that the breakwater did not augment the total supply of sand but merely redistributed it, enriching one stretch of shore at the expense of its neighbor: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"line","title":"Beach Width at Three Transects near Pellmouth, 2016–2021 (Breakwater Completed Late 2017)","x":["2016","2017","2018","2019","2020","2021"],"xlab":"Year","ylab":"Beach width (meters)","ymin":0,"ymax":70,"step":10,"series":[{"name":"North of breakwater","values":[40,41,48,55,60,63]},{"name":"South of breakwater","values":[42,41,34,28,24,21]},{"name":"Distant control site","values":[38,39,37,38,39,38]}]}
+A: after 2017 the beach north of the breakwater widened in every year shown, reaching 63 meters in 2021.
+B: throughout the period shown, both before and after the breakwater was built, the beach at the distant control site remained between 37 and 39 meters wide.
+C: after 2017 the beach north of the breakwater widened from 41 to 63 meters, while the beach south of it narrowed from 41 to 21 meters.
+D: after 2017 the beach south of the breakwater narrowed by more meters than the beach north of it widened.
+E: A claim of redistribution needs both the gain and the matching loss. C gives both: from 2017 to 2021 the northern beach grew by 22 meters (41 to 63) while the southern beach shrank by 20 meters (41 to 21). A is the most tempting choice because it is accurate and describes the beach officials celebrated, but by showing only the gain it fits a story of net improvement just as well as one of redistribution. B is accurate but describes the control site, which shows only that conditions elsewhere were stable, and D is false, since the southern loss (20 meters) was slightly smaller than the northern gain (22 meters).
+Z: 「重新分配」的主張需要同時呈現增加和相對應的減少。C 兩者兼具：2017 到 2021 年，北側海灘增寬 22 公尺（41 到 63），南側海灘則縮減 20 公尺（41 到 21）。A 最誘人，因為它正確，也描述了官員所讚揚的海灘，但它只呈現增加的一方，同樣符合「整體改善」的說法，而不足以證明是重新分配。B 正確，但描述的是對照點，只能說明其他地方情況穩定；D 錯誤，因為南側減少的寬度（20 公尺）略小於北側增加的寬度（22 公尺）。
+T: 在許多海岸，海浪以斜角拍打岸邊，因而持續把沙往同一個方向推送，這個過程稱為沿岸漂沙。2017 年底，佩爾茅斯鎮建造了一座離岸防波堤，以保護正在遭受侵蝕的主要海灘。海岸工程師尤素夫．哈爾沃斯魯德每年仔細測量三個斷面的海灘寬度：一個在防波堤北側附近，一個在南側附近，另一個則是不受該結構影響的遠處對照點。地方官員宣傳這項工程是毫無疑問的成功，但哈爾沃斯魯德抱持懷疑。他主張，防波堤並沒有增加沙的總供應量，只是把沙重新分配，讓一段海岸受益，卻犧牲了相鄰的一段：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 2017 年之後，防波堤北側的海灘在圖中每一年都變寬，並在 2021 年達到 63 公尺。
+TB: 在圖中整段期間，無論防波堤興建之前或之後，遠處對照點的海灘寬度一直維持在 37 到 39 公尺之間。
+TC: 2017 年之後，防波堤北側的海灘從 41 公尺增寬到 63 公尺，而南側的海灘則從 41 公尺縮減到 21 公尺。
+TD: 2017 年之後，防波堤南側海灘縮減的公尺數，多於北側海灘增加的公尺數。
+L: Redistribution = a gain here plus a loss there｜重新分配＝這裡增加，加上那裡減少
+
+@@ trd-062 soc A
+P: In 2008 two of the four provinces of the hypothetical nation of Calvenia adopted a rule requiring political parties to alternate men and women on their lists of candidates for municipal councils; the other two provinces declined to do so. Opponents of the rule insisted it was superfluous, arguing that women's representation was already rising everywhere and that the mandate would merely hasten an inevitable trend. Political scientist Beatriz Lundqvist scrutinized the share of council seats held by women in all four provinces in 2000 and 2020. She acknowledges that broad cultural change was under way, but she maintains that the data are difficult to reconcile with the opponents' dismissive appraisal of the rule.
+S: Based on the graph, which choice best describes what the data imply about the opponents' appraisal of the rule?
+F: {"type":"bar","title":"Share of Municipal Council Seats Held by Women in Four Calvenian Provinces, 2000 and 2020","x":["Arden (adopted rule)","Belmar (adopted rule)","Corvay (no rule)","Dunmore (no rule)"],"xlab":"Province","ylab":"Council seats held by women (%)","ymin":0,"ymax":50,"step":10,"series":[{"name":"2000","values":[18,22,19,24]},{"name":"2020","values":[44,46,26,29]}]}
+A: The opponents were right that the share rose everywhere, but it rose by more than 20 percentage points only in the two provinces with the rule.
+B: The opponents were wrong, because the provinces that adopted the rule already had higher shares of women on councils in 2000 than the other provinces did.
+C: The opponents were right, because Dunmore, which had the highest share of women on councils in 2000, also had the highest share in 2020.
+D: The opponents were right, because women's share of seats rose by similar amounts in all four provinces between 2000 and 2020.
+E: A accepts the true part of the opponents' view (all four shares rose) while showing why the rule was not superfluous: Arden gained 26 points (18% to 44%) and Belmar 24 (22% to 46%), whereas Corvay gained 7 (19% to 26%) and Dunmore 5 (24% to 29%). D is the most tempting choice because every bar did rise, but the gains were far from similar. B misreads 2000, when Arden (18%) was below both provinces without the rule, and C is false because Dunmore's 29% in 2020 trailed Arden's 44% and Belmar's 46%.
+Z: A 接受了反對者觀點中正確的部分（四個省的比例都上升了），同時說明為什麼這項規定並非多餘：阿登增加 26 個百分點（18% 到 44%），貝爾馬增加 24 個百分點（22% 到 46%），而科維只增加 7 個百分點（19% 到 26%），鄧莫爾只增加 5 個百分點（24% 到 29%）。D 最誘人，因為每個長條確實都上升了，但增幅一點也不相近。B 讀錯了 2000 年的數據：當時阿登（18%）低於兩個沒有採行規定的省；C 錯在鄧莫爾 2020 年的 29% 落後阿登的 44% 和貝爾馬的 46%。
+T: 2008 年，假想國家卡爾維尼亞的四個省中，有兩個省採行了一項規定，要求政黨在市議會候選人名單上男女交替排列；另外兩個省則拒絕這麼做。這項規定的反對者堅稱它是多餘的，認為女性的代表比例本來就在各地上升，這項強制規定只會加速一個必然的趨勢。政治學家貝亞特麗絲．倫德奎斯特仔細檢視了四個省在 2000 年與 2020 年女性占市議會席次的比例。她承認當時確實有廣泛的文化變遷，但她堅持，這些數據很難與反對者對該規定不屑一顧的評價相調和。
+TS: 根據圖表，哪個選項最能描述這些數據對反對者評價的意涵？
+TA: 反對者說比例各地都上升，這一點是對的；但只有在採行規定的兩個省，比例才上升超過 20 個百分點。
+TB: 反對者錯了，因為採行規定的省分在 2000 年時，女性議員比例就已經高於其他省分。
+TC: 反對者是對的，因為 2000 年女性議員比例最高的鄧莫爾，在 2020 年也是最高的。
+TD: 反對者是對的，因為 2000 年到 2020 年間，四個省的女性席次比例都上升了相近的幅度。
+L: "Rising everywhere" is not "rising equally": compare the gains｜「各地都上升」不等於「上升幅度相同」：比較增幅
+
+@@ trd-063 hum D
+P: Preparatory drawings offer art historians a rare glimpse of an artist's working method, revealing how much deliberation preceded each finished canvas. Art historian Harriet Mbaye meticulously catalogued the surviving drawings and paintings of the landscape painter Ilse Vorderwald, who was active from the 1880s to the 1920s. Mbaye observes that over most of her career Vorderwald relied less and less on preliminary studies, a trend Mbaye attributes to the painter's burgeoning confidence. In one period, however, the trend was conspicuously reversed. Mbaye conjectures that this anomaly coincided with Vorderwald's abrupt and initially tentative adoption of a radically new, more abstract style, which may have compelled her to plan her compositions with renewed care.
+S: Which choice best describes the exception to the overall pattern shown in the table?
+F: {"type":"table","title":"Surviving Works by Ilse Vorderwald, by Period","cols":["Period","Finished paintings (number)","Preparatory drawings (number)","Drawings per finished painting"],"rows":[["1880–1889","24","312","13.0"],["1890–1899","31","279","9.0"],["1900–1909","28","168","6.0"],["1910–1919","35","140","4.0"],["1920–1929","19","171","9.0"]]}
+A: In 1910–1919, Vorderwald completed 35 finished paintings, more than in any other period.
+B: In 1880–1889, Vorderwald made 312 preparatory drawings, more than in any other period.
+C: In 1900–1909, Vorderwald completed 28 finished paintings, fewer than the 31 she completed in 1890–1899.
+D: In 1920–1929, Vorderwald made 9.0 preparatory drawings per finished painting, more than in either of the two preceding periods.
+E: The trend Mbaye describes is reliance on preliminary studies, measured by drawings per finished painting, which falls from 13.0 to 9.0 to 6.0 to 4.0 and then jumps back to 9.0 in 1920–1929, so D identifies the exception. C is the most tempting choice because it does point to a dip in the number of finished paintings, but that column is not the trend the text describes, and it has no consistent direction to break anyway (it rises, falls, rises, and falls). A identifies a maximum in that same column, and B describes the earliest, highest point of the declining trend, which fits the pattern rather than breaking it.
+Z: 姆巴耶描述的趨勢是對初步習作的依賴程度，以「每幅完成畫作所對應的素描數」衡量：從 13.0 降到 9.0、6.0、4.0，然後在 1920–1929 年跳回 9.0，所以 D 指出了例外。C 最誘人，因為它確實指出完成畫作數量的一次下滑，但那一欄並不是文中描述的趨勢，而且它本來就沒有一致的方向可以打破（升、降、升、降）。A 指出的是同一欄的最大值；B 描述的是下降趨勢中最早、最高的一點，符合模式而非打破模式。
+T: 準備性素描讓藝術史學家難得一窺藝術家的工作方法，揭示每幅完成的畫作之前經過多少斟酌。藝術史學家哈莉特．姆巴耶仔細編目了風景畫家伊爾瑟．福德瓦爾德現存的素描與畫作；福德瓦爾德活躍於 1880 年代到 1920 年代。姆巴耶觀察到，在她大部分的創作生涯中，福德瓦爾德越來越少依賴初步習作，姆巴耶將這個趨勢歸因於畫家日益增長的自信。然而，在某一個時期，這個趨勢明顯逆轉。姆巴耶推測，這個反常現象恰好與福德瓦爾德突然、起初又帶點試探性地採用一種激進而較抽象的新風格同時發生，而這可能迫使她重新仔細規劃構圖。
+TS: 哪個選項最能描述表中整體模式的例外？
+TA: 在 1910–1919 年，福德瓦爾德完成了 35 幅畫作，比其他任何時期都多。
+TB: 在 1880–1889 年，福德瓦爾德畫了 312 幅準備性素描，比其他任何時期都多。
+TC: 在 1900–1909 年，福德瓦爾德完成了 28 幅畫作，少於 1890–1899 年的 31 幅。
+TD: 在 1920–1929 年，福德瓦爾德每幅完成畫作對應 9.0 幅準備性素描，比前兩個時期都多。
+L: Find the exception in the column the text's trend is about｜在文中趨勢所指的那一欄找例外
+
+@@ trd-064 sci B
+P: Reducing dietary sodium is a widely recommended way to lower blood pressure, but its benefits may not accrue in simple proportion to the amount cut. In a hypothetical eight-week feeding study, nutrition scientist Sunil Quintanar assigned adults with and without hypertension to diets that reduced their daily sodium intake by 500, 1,000, 1,500, or 2,000 milligrams and then meticulously measured the resulting drop in systolic blood pressure. Quintanar suspected that among hypertensive participants each successive reduction would yield a progressively smaller benefit, a pattern of diminishing returns that, if substantiated, could inform pragmatic guidance for patients who find drastic dietary restrictions arduous to sustain.
+S: Which choice best describes a pattern shown in the graph?
+F: {"type":"bar","title":"Average Drop in Systolic Blood Pressure After Eight Weeks, by Reduction in Daily Sodium Intake","x":["500","1,000","1,500","2,000"],"xlab":"Reduction in daily sodium intake (mg)","ylab":"Average drop in systolic blood pressure (mm Hg)","ymin":0,"ymax":12,"step":2,"series":[{"name":"Adults with hypertension","values":[4,7,9,10]},{"name":"Adults without hypertension","values":[1,2,3,3]}]}
+A: In both groups, each additional 500 mg reduction in sodium produced roughly the same additional drop in blood pressure as the reduction before it.
+B: Among adults with hypertension, each additional 500 mg cut in sodium brought a smaller additional drop in blood pressure than the previous cut.
+C: Among adults without hypertension, the drop in blood pressure was the same at every level of sodium reduction shown.
+D: The largest drop in blood pressure among adults without hypertension was greater than the smallest drop among adults with hypertension.
+E: For adults with hypertension the drops are 4, 7, 9, and 10 mm Hg, so the successive gains are 4, 3, 2, and 1: each extra 500 mg brings less benefit than the last, exactly as B states. A is the most tempting choice because it would hold roughly for adults without hypertension (gains of 1, 1, 1, and 0), but it does not hold for the hypertensive group, whose gains shrink steadily. C is false because that group's drop rises from 1 to 3 mm Hg, and D is false because 3 mm Hg is less than 4 mm Hg.
+Z: 對高血壓成人而言，血壓降幅依序是 4、7、9、10 mm Hg，所以每一步增加的降幅是 4、3、2、1：每多減 500 毫克，帶來的好處都比前一次少，正如 B 所說。A 最誘人，因為它大致符合無高血壓的成人（增加 1、1、1、0），但不符合高血壓組，該組的增幅持續縮小。C 錯在該組的降幅從 1 升到 3 mm Hg；D 錯在 3 mm Hg 小於 4 mm Hg。
+T: 減少飲食中的鈉是廣受推薦的降血壓方法，但其效益未必與減少的量成簡單的正比。在一項假設的八週飲食研究中，營養科學家蘇尼爾．金塔納爾讓有高血壓和沒有高血壓的成人分別採用每日鈉攝取量減少 500、1,000、1,500 或 2,000 毫克的飲食，再測量收縮壓因此下降的幅度。金塔納爾推測，在高血壓受試者中，每一次進一步的減量所帶來的效益會越來越小；這種報酬遞減的模式若獲得證實，就能為那些覺得嚴格限制飲食難以持之以恆的患者提供務實的建議。
+TS: 哪個選項最能描述圖中呈現的一種模式？
+TA: 在兩組中，每多減少 500 毫克鈉，所帶來的額外血壓降幅都與前一次大致相同。
+TB: 在高血壓成人中，每多減少 500 毫克鈉，帶來的額外血壓降幅都比前一次減量小。
+TC: 在無高血壓的成人中，各種減鈉程度下的血壓降幅都相同。
+TD: 無高血壓成人的最大血壓降幅，大於高血壓成人的最小血壓降幅。
+L: Diminishing returns: compare the size of each successive step｜報酬遞減：比較每一步增加的量
+
+@@ trd-065 soc A
+P: In January 2016 the city of Larsholm abolished fares on its tram network, a bold experiment that its proponents hoped would lure drivers out of their cars and alleviate the chronic congestion plaguing the city center. Transportation researcher Lucia Drozdowska scrutinized annual figures for tram trips and for car trips into the downtown core from 2014 through 2019. Her analysis tempers the enthusiasm of the policy's champions. She does not dispute that the policy was popular; rather, she questions whether it achieved the specific goal its proponents emphasized, noting that many new tram passengers may simply have been pedestrians and cyclists who switched modes because the tram had become free.
+S: Based on the graph, which choice best describes what the data imply about the fare-free policy?
+F: {"type":"line","title":"Annual Tram Trips and Car Trips into Downtown Larsholm, 2014–2019 (Fares Abolished January 2016)","x":["2014","2015","2016","2017","2018","2019"],"xlab":"Year","ylab":"Trips (millions)","ymin":0,"ymax":35,"step":5,"series":[{"name":"Tram trips","values":[8,8,13,14,15,15]},{"name":"Car trips into downtown","values":[30,31,30,30,29,30]}]}
+A: Tram trips rose sharply after the policy began, but car trips into downtown did not decline, suggesting the policy did little to reduce driving.
+B: The policy caused tram trips to nearly double while reducing the number of car trips into downtown by a roughly similar number of trips each year.
+C: Tram trips rose most in the first year of the policy and then kept rising by similar amounts every year through 2019.
+D: Car trips into downtown fell in every year after the policy began, while tram trips rose sharply in 2016 but leveled off after 2017.
+E: Tram trips jumped from 8 million in 2015 to 13 million in 2016 and reached 15 million, yet car trips into downtown stayed between 29 and 31 million throughout, ending at 30 million, the same as in 2014. A draws the appropriate implication: ridership surged, but driving did not fall. B is the most tempting choice because its first half is roughly right (8 to 15 million), but car trips did not fall by anything close to 7 million. C is wrong because after the 5-million jump in 2016 the gains were only 1, 1, and 0 million, and D's first half is false, since car trips rose from 29 to 30 million in 2019.
+Z: 電車搭乘次數從 2015 年的 800 萬次跳升到 2016 年的 1,300 萬次，並達到 1,500 萬次；但進入市中心的汽車行程一直維持在 2,900 萬到 3,100 萬次之間，最後是 3,000 萬次，與 2014 年相同。A 得出了恰當的推論：搭乘量大增，但開車並沒有減少。B 最誘人，因為前半句大致正確（800 萬到 1,500 萬），但汽車行程根本沒有減少將近 700 萬次。C 錯在 2016 年跳升 500 萬次之後，各年的增幅只有 100 萬、100 萬和 0；D 的前半句錯誤，因為汽車行程在 2019 年從 2,900 萬增加到 3,000 萬次。
+T: 2016 年 1 月，拉斯霍姆市取消了電車網路的票價，這是一項大膽的實驗，支持者希望它能吸引駕駛人放棄開車，緩解長期困擾市中心的交通壅塞。交通研究者露西亞．德羅茲多夫斯卡仔細檢視了 2014 年到 2019 年每年的電車搭乘次數，以及進入市中心核心區的汽車行程次數。她的分析為政策擁護者的熱情降了溫。她並不否認這項政策廣受歡迎；她質疑的是，這項政策是否達成了支持者所強調的具體目標，並指出許多新的電車乘客可能只是因為電車免費而改搭電車的行人和自行車騎士。
+TS: 根據圖表，哪個選項最能描述這些數據對免費電車政策的意涵？
+TA: 政策實施後，電車搭乘次數急遽增加，但進入市中心的汽車行程並沒有減少，顯示這項政策對減少開車幫助不大。
+TB: 這項政策使電車搭乘次數將近加倍，同時使進入市中心的汽車行程每年減少了大致相近的次數。
+TC: 電車搭乘次數在政策實施第一年增加最多，之後到 2019 年每年都以相近的幅度持續增加。
+TD: 政策開始後，進入市中心的汽車行程每年都減少，而電車搭乘次數在 2016 年急遽增加，但在 2017 年後趨於平穩。
+L: Success on one line is not success on the goal line｜一條線上的成功，不等於目標那條線上的成功
+
+@@ trd-066 hum C
+P: Throughout much of the nineteenth century, many novels in the hypothetical nation of Wrexland appeared anonymously or under pseudonyms, a convention that applied to writers of both sexes. Literary historian Margit Esterhuizen tallied, for each of five decades, the share of novels by men and by women published without the author's real name. She contends that the general practice of anonymity waned steadily over the century, but that the particular stigma attached to women's authorship proved far more tenacious, so that women remained much more likely than men to conceal their names until late in the century, when the disparity abruptly diminished: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"bar","title":"Novels Published Anonymously or Under a Pseudonym in Wrexland, by Author's Sex, 1800s–1880s","x":["1800s","1820s","1840s","1860s","1880s"],"xlab":"Decade","ylab":"Novels published without author's real name (%)","ymin":0,"ymax":80,"step":20,"series":[{"name":"Women","values":[68,61,52,38,21]},{"name":"Men","values":[34,27,20,14,9]}]}
+A: the share of novels published without the author's real name declined in every decade shown for both women and men.
+B: the share of women's novels published without the author's real name fell from 68% to 21%, a larger decline than the fall in men's share from 34% to 9%.
+C: women's share exceeded men's by at least 32 percentage points in each decade through the 1840s, but by only 12 points in the 1880s.
+D: men's share of novels published without the author's real name fell by more than half between the 1800s and the 1840s.
+E: The completion must show a large, persistent gap that shrinks only late. C does: the gap is 34 points in the 1800s (68 vs 34), 34 in the 1820s (61 vs 27), 32 in the 1840s (52 vs 20), and then just 12 in the 1880s (21 vs 9). B is the most tempting choice because it is accurate and shows women's share falling further overall, but comparing only the endpoints cannot show that the gap held steady for decades and then narrowed late. A is accurate but describes only the general decline, the first part of the claim, and D is false because a drop from 34% to 20% is less than half.
+Z: 完成句必須呈現一個長期存在、到後期才縮小的大差距。C 正是如此：1800 年代差距 34 個百分點（68 對 34），1820 年代 34（61 對 27），1840 年代 32（52 對 20），到了 1880 年代只剩 12（21 對 9）。B 最誘人，因為它正確，也顯示女性的比例整體降幅較大，但只比較起點和終點，無法顯示差距維持了數十年、直到後期才縮小。A 正確，但只描述了主張第一部分的整體下降；D 錯在從 34% 降到 20% 不到一半。
+T: 在十九世紀的大部分時間裡，假想國家雷克斯蘭的許多小說都以匿名或筆名出版，這個慣例適用於男女兩性的作家。文學史學家瑪吉特．埃斯特赫伊森統計了五個年代中，男性與女性作家不以真名出版的小說比例。她主張，匿名的普遍做法在這個世紀中穩定式微，但女性寫作所背負的特殊污名卻頑強得多，因此女性隱藏姓名的可能性一直遠高於男性，直到該世紀後期，這個落差才突然縮小：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 在圖中每個年代，女性和男性作家不以真名出版小說的比例都下降。
+TB: 女性作家不以真名出版小說的比例從 68% 降到 21%，降幅大於男性從 34% 降到 9%。
+TC: 直到 1840 年代的每個年代，女性的比例都比男性高出至少 32 個百分點，但到了 1880 年代只高出 12 個百分點。
+TD: 從 1800 年代到 1840 年代，男性作家不以真名出版小說的比例下降了一半以上。
+L: "Persisted, then closed late": track the gap decade by decade｜「持續存在、後期才縮小」：逐個年代追蹤差距
+
+@@ trd-067 sci D
+P: When groundwater is pumped faster than rain can replenish it, the water table drops and the ground above can gradually sink, a pervasive phenomenon known as land subsidence. Sand and gravel are relatively rigid, but layers of clay compact irreversibly once the water that props apart their minute particles is withdrawn. Hydrogeologist Tomasi Kvaran meticulously compiled twenty years of measurements from five farming districts that draw on the same aquifer. Many local officials have presumed that subsidence depends almost exclusively on how much the water table has fallen. Kvaran is skeptical; he hypothesizes instead that the thickness of the clay beneath a district profoundly modulates how much the land sinks for a given drop in the water table.
+S: Based on the table, which choice best describes what the data imply about Kvaran's hypothesis?
+F: {"type":"table","title":"Water-Table Decline, Clay Thickness, and Land Subsidence in Five Districts, 2000–2020","cols":["District","Water-table decline (m)","Thickness of clay layers (m)","Land subsidence (cm)"],"rows":[["Ashby","4","12","9"],["Brenton","9","5","7"],["Calder","9","30","41"],["Dunford","15","6","13"],["Elmore","16","28","74"]]}
+A: The data undermine the hypothesis, because subsidence increased steadily with water-table decline across all five districts.
+B: The data undermine the hypothesis, because Elmore, the district with the greatest water-table decline, also had the greatest subsidence.
+C: The data support the hypothesis, because Ashby had the smallest water-table decline but not the smallest subsidence.
+D: The data support the hypothesis, because Brenton and Calder had the same water-table decline (9 meters), yet Calder, with much thicker clay, subsided 41 centimeters while Brenton subsided only 7.
+E: To isolate the effect of clay, compare districts with the same water-table decline. Brenton and Calder both fell 9 meters, but Calder (30 m of clay) sank 41 cm and Brenton (5 m of clay) only 7 cm, so D is right. The same contrast appears between Dunford (15 m decline, 6 m clay, 13 cm) and Elmore (16 m, 28 m, 74 cm). B is the most tempting choice because Elmore's numbers are accurate, but Elmore also has thick clay, so its large subsidence is consistent with the hypothesis rather than evidence against it. A is false (Calder sank far more than Dunford despite a smaller decline), and C, though accurate (9 cm vs Brenton's 7 cm), says nothing about clay.
+Z: 要單獨看出黏土的影響，就要比較地下水位下降幅度相同的地區。布倫頓和考爾德都下降 9 公尺，但考爾德（黏土 30 公尺）沉陷 41 公分，布倫頓（黏土 5 公尺）只沉陷 7 公分，所以 D 正確。鄧福德（下降 15 公尺、黏土 6 公尺、沉陷 13 公分）與艾爾莫（16 公尺、28 公尺、74 公分）之間也呈現同樣的對比。B 最誘人，因為艾爾莫的數字正確，但艾爾莫的黏土層也很厚，所以它的大幅沉陷與假說一致，而不是反駁假說的證據。A 錯誤（考爾德水位下降較少，沉陷卻遠多於鄧福德）；C 雖然正確（9 公分對布倫頓的 7 公分），卻與黏土無關。
+T: 當地下水被抽取的速度快於雨水補充的速度時，地下水位就會下降，上方的地面可能逐漸下沉，這種現象稱為地層下陷。沙和礫石相對堅硬，但黏土層一旦失去撐開其微小顆粒的水分，就會不可逆地壓密。水文地質學家托馬西．克瓦朗彙整了五個從同一含水層取水的農業區二十年來的測量數據。許多地方官員認為，地層下陷幾乎完全取決於地下水位下降了多少。克瓦朗則假設，在地下水位下降幅度相同的情況下，一個地區地下黏土層的厚度會深刻影響地面下沉的程度。
+TS: 根據表格，哪個選項最能描述這些數據對克瓦朗假說的意涵？
+TA: 數據削弱了這個假說，因為在全部五個地區中，地層下陷都隨地下水位下降而穩定增加。
+TB: 數據削弱了這個假說，因為地下水位下降最多的艾爾莫，地層下陷也最多。
+TC: 數據支持這個假說，因為阿什比的地下水位下降最少，但地層下陷並不是最少的。
+TD: 數據支持這個假說，因為布倫頓和考爾德的地下水位下降幅度相同（9 公尺），但黏土層厚得多的考爾德沉陷了 41 公分，布倫頓只沉陷 7 公分。
+L: Hold one variable fixed to see the other's effect｜固定一個變數，才看得出另一個變數的影響
+
+@@ trd-068 soc A
+P: Time-use diaries, in which respondents meticulously record how they spend each quarter hour of a day, allow sociologists to discern shifts in domestic life with far greater precision than retrospective surveys permit. Sociologist Adaeze Ferrabosco scrutinized diaries collected every ten years from 1970 to 2020 in the hypothetical nation of Velland to examine how the burden of housework has been divided between women and men. She argues that the much-heralded convergence in their domestic roles was real but uneven: it advanced briskly for several decades and then appears to have stalled, leaving a modest yet stubborn disparity that further exhortations to share chores equitably have done little to mitigate.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Average Weekly Hours of Housework by Women and Men in Velland, 1970–2020","x":["1970","1980","1990","2000","2010","2020"],"xlab":"Year","ylab":"Housework (hours per week)","ymin":0,"ymax":35,"step":5,"series":[{"name":"Women","values":[30,26,21,19,18,17]},{"name":"Men","values":[5,7,9,10,10,11]}]}
+A: The gap between women's and men's weekly housework narrowed substantially from 1970 to 2000 but changed relatively little from 2000 to 2020.
+B: Men's weekly housework more than doubled from 1970 to 2020, and by 2020 women and men were doing roughly equal amounts of housework each week.
+C: Women's weekly housework fell by about the same number of hours in each decade from 1970 to 2020.
+D: The gap between women's and men's weekly housework narrowed more between 2010 and 2020 than in any earlier decade.
+E: The gap is 25 hours in 1970 (30 vs 5), 19 in 1980, 12 in 1990, and 9 in 2000, a 16-hour narrowing in three decades, but then only 8 in 2010 and 6 in 2020, a 3-hour narrowing in two decades. A captures this brisk-then-stalled pattern. B is the most tempting choice because its first half is true (5 to 11 hours), but in 2020 women still did 17 hours to men's 11. C is wrong because women's declines shrink from 4 and 5 hours to just 1 hour per decade, and D is wrong because the 2010–2020 narrowing (2 hours) was smaller than those of 1970–1980 (6) and 1980–1990 (7).
+Z: 差距在 1970 年是 25 小時（30 對 5），1980 年 19，1990 年 12，2000 年 9，三十年間縮小了 16 小時；但之後 2010 年是 8、2020 年是 6，二十年間只縮小 3 小時。A 正確描述了這種「先快速縮小、後停滯」的模式。B 最誘人，因為前半句正確（5 小時增加到 11 小時），但 2020 年女性仍做 17 小時，男性只做 11 小時。C 錯在女性每十年的減少量從 4、5 小時縮小到只有 1 小時；D 錯在 2010–2020 年差距縮小的幅度（2 小時）小於 1970–1980 年（6 小時）和 1980–1990 年（7 小時）。
+T: 時間運用日記要求受訪者仔細記錄一天中每一刻鐘如何度過，讓社會學家能以遠比回溯式調查更高的精確度，追蹤家庭生活的變化。社會學家阿達埃澤．費拉博斯科分析了假想國家韋蘭從 1970 年到 2020 年每十年蒐集一次的日記，探討家務負擔在女性與男性之間如何分配。她主張，備受稱頌的兩性家庭角色趨同確實存在，但並不平均：它在幾十年間快速推進，之後似乎陷入停滯，留下一個不大卻頑固的落差，而一再呼籲公平分擔家務也幾乎無法消除這個落差。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 女性與男性每週家務時數的差距在 1970 年到 2000 年間大幅縮小，但在 2000 年到 2020 年間變化相對很小。
+TB: 男性每週家務時數從 1970 年到 2020 年增加了一倍以上，而且到了 2020 年，女性和男性每週做的家務大致相等。
+TC: 從 1970 年到 2020 年，女性每週家務時數每十年都減少大約相同的時數。
+TD: 女性與男性每週家務時數的差距，在 2010 年到 2020 年間縮小得比之前任何十年都多。
+L: Compute the gap at each point to see where convergence stalled｜計算每個時間點的差距，看出趨同在哪裡停滯
+
+@@ trd-069 sci C
+P: In an estuary, fresh water flowing down a river meets salt water pushed inland by the tides, and the balance between the two determines how far upstream salt penetrates. During droughts, diminished river flow allows seawater to intrude farther inland, which can jeopardize both freshwater ecosystems and municipal water intakes. Oceanographer Rafferty Seoane meticulously measured average summer salinity at five stations along the Marrin Estuary in a wet year and in a severe drought year. He anticipated that the drought's influence would be negligible at the estuary's mouth, which is perpetually inundated by seawater, where the water is already nearly as salty as the open sea, and would be most pronounced in the estuary's middle reaches, where the shifting boundary between fresh and salt water normally lies.
+S: Which choice best describes the pattern shown in the graph?
+F: {"type":"line","title":"Average Summer Salinity Along the Marrin Estuary in a Wet Year and a Drought Year","x":["0","10","20","30","40"],"xlab":"Distance upstream from the estuary mouth (km)","ylab":"Salinity (practical salinity units)","ymin":0,"ymax":35,"step":5,"series":[{"name":"Wet year","values":[33,22,9,2,0]},{"name":"Drought year","values":[34,29,21,12,4]}]}
+A: In both years salinity decreased with distance upstream, and the difference between the two years grew steadily larger with each station's distance from the mouth.
+B: In the drought year, salinity 40 km upstream was higher than salinity at the estuary mouth in the wet year.
+C: Salinity differed little between the two years at the estuary mouth but was markedly higher in the drought year at the stations 20 km and 30 km upstream.
+D: The largest difference in salinity between the two years occurred at the station farthest upstream, 40 km from the mouth.
+E: The differences between the drought and wet years are 1 unit at the mouth (34 vs 33), 7 at 10 km, 12 at 20 km, 10 at 30 km, and 4 at 40 km, so the effect is negligible at the mouth and largest in the middle reaches, as C states. A is the most tempting choice because salinity does fall with distance in both years and the difference does grow at first, but it shrinks again beyond 20 km. B misreads the scale (4 is far below 33), and D is wrong because the 4-unit difference at 40 km is one of the smallest.
+Z: 乾旱年與多雨年的鹽度差異依序是：河口 1（34 對 33），10 公里處 7，20 公里處 12，30 公里處 10，40 公里處 4，所以乾旱的影響在河口微不足道，在中段最大，正如 C 所說。A 最誘人，因為兩年的鹽度確實都隨距離減少，差異起初也確實擴大，但超過 20 公里後又縮小。B 讀錯了刻度（4 遠低於 33）；D 錯在 40 公里處 4 單位的差異是最小的之一。
+T: 在河口，順著河流而下的淡水與被潮汐推向內陸的海水相遇，兩者之間的平衡決定了鹽分能深入上游多遠。乾旱期間，河川流量減少，讓海水更深入內陸，可能危及淡水生態系和市政取水口。海洋學家拉弗蒂．塞奧阿內在一個多雨年與一個嚴重乾旱年，測量了馬林河口沿線五個測站的夏季平均鹽度。他預期，乾旱在河口處的影響微不足道，因為那裡的水本來就幾乎和外海一樣鹹；而在河口中段影響最明顯，因為淡水與鹹水之間不斷移動的交界通常就在那裡。
+TS: 哪個選項最能描述圖中呈現的模式？
+TA: 兩個年份的鹽度都隨著往上游的距離增加而降低，而且兩年之間的差異隨著各測站與河口的距離增加而穩定擴大。
+TB: 在乾旱年，上游 40 公里處的鹽度高於多雨年河口處的鹽度。
+TC: 兩年在河口處的鹽度相差不大，但在上游 20 公里和 30 公里處的測站，乾旱年的鹽度明顯較高。
+TD: 兩年之間鹽度差異最大的地方，是在離河口最遠、上游 40 公里處的測站。
+L: Compute the gap at each station: it peaks in the middle｜計算每個測站的差距：最大值在中段
+
+@@ trd-070 soc B
+P: Taxes on sugar-sweetened beverages are often criticized as regressive, since they consume a larger share of the budgets of low-income households. Proponents counter that the same households tend to purchase the most sugary drinks and therefore stand to reap the greatest health benefits if they curtail their consumption. In a hypothetical study, public health researcher Halla Sigurdardottir scrutinized grocery records from households in four income quartiles in the year before a regional beverage tax took effect and in the year after. Her data substantiate one element of the proponents' rebuttal: the households that had bought the most sugary drinks before the tax also reduced their purchases the most: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"bar","title":"Average Weekly Purchases of Sugar-Sweetened Beverages per Household, by Income Quartile, Before and After a Beverage Tax","x":["Lowest","Second","Third","Highest"],"xlab":"Household income quartile","ylab":"Purchases (liters per week)","ymin":0,"ymax":6,"step":1,"series":[{"name":"Year before tax","values":[5.4,4.6,3.8,3.0]},{"name":"Year after tax","values":[3.6,3.5,3.2,2.7]}]}
+A: purchases fell in every income quartile, yet after the tax households in the lowest quartile still bought more sugary drinks (3.6 liters per week) than households in any other quartile.
+B: households in the lowest quartile, which bought 5.4 liters per week before the tax, cut their purchases by 1.8 liters, whereas households in the highest quartile, which bought 3.0 liters, cut theirs by only 0.3 liter.
+C: after the tax, weekly purchases in all four quartiles fell within a narrow range, from 2.7 to 3.6 liters per household.
+D: households in the second quartile cut their weekly purchases roughly in half, from 4.6 liters to 3.5 liters.
+E: The claim links two things: the highest buyers before the tax and the largest reductions. B ties them together: the lowest quartile started highest (5.4 liters) and cut the most (1.8 liters, to 3.6), while the highest quartile started lowest (3.0) and cut the least (0.3, to 2.7); the middle quartiles fall in between (cuts of 1.1 and 0.6). A is the most tempting choice because it is accurate and concerns the lowest quartile, but it describes purchases after the tax rather than the size of each reduction. C is accurate but likewise says nothing about which households cut the most, and D is false because a drop from 4.6 to 3.5 liters is less than a quarter, not half.
+Z: 這個主張連結兩件事：課稅前購買最多的家庭，以及減少最多的家庭。B 把兩者連在一起：最低所得組起初買得最多（5.4 公升），減少也最多（1.8 公升，降到 3.6）；最高所得組起初買得最少（3.0），減少也最少（0.3，降到 2.7）；中間兩組介於其間（減少 1.1 和 0.6）。A 最誘人，因為它正確，也談到最低所得組，但它描述的是課稅後的購買量，而不是各組減少的幅度。C 也正確，但同樣沒有說明哪些家庭減少最多；D 錯在從 4.6 公升降到 3.5 公升還不到四分之一，並非一半。
+T: 含糖飲料稅常被批評為累退稅，因為它占低所得家庭預算的比例較大。支持者反駁說，這些家庭往往購買最多含糖飲料，因此如果減少飲用，也最能獲得健康上的好處。在一項假設的研究中，公共衛生研究者哈拉．西格達朵蒂爾仔細檢視了四個所得四分位組家庭在某項地區飲料稅生效前一年與生效後一年的食品雜貨購買紀錄。她的數據證實了支持者反駁論點中的一個要素：課稅前購買最多含糖飲料的家庭，減少的購買量也最多：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 每個所得四分位組的購買量都下降，但課稅後，最低所得組家庭購買的含糖飲料（每週 3.6 公升）仍多於其他任何一組。
+TB: 最低所得組家庭課稅前每週購買 5.4 公升，之後減少了 1.8 公升；而最高所得組家庭課稅前購買 3.0 公升，只減少了 0.3 公升。
+TC: 課稅後，四個所得組每戶每週的購買量都落在 2.7 到 3.6 公升的狹窄範圍內。
+TD: 第二所得組的家庭把每週購買量減少了大約一半，從 4.6 公升降到 3.5 公升。
+L: Link starting level to size of change for each group｜把每組的起始量和變化量連結起來

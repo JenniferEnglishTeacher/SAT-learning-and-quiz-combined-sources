@@ -1,0 +1,181 @@
+# Graphs & Tables — TRENDS & IMPLICATIONS in the data, set 4 (hypothetical practice scenarios; researcher names are fictional)
+
+@@ trd-031 sci B
+P: Below a certain critical temperature, some materials become superconductors, conducting electric current with no resistance at all. For ceramic superconductors, that threshold is often so low that the costly refrigeration required makes many applications scarcely viable. Physicist Mirela Dragomir hypothesized that substituting a small amount of strontium into one ceramic compound would elevate its critical temperature. She fabricated two otherwise identical samples, Sample P without strontium and Sample R with it, and then cooled each in small steps while meticulously monitoring its electrical resistance. Dragomir cautions that her results, though encouraging, are tentative, since corroborating them will require samples synthesized under a wider array of conditions.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Electrical Resistance of Two Ceramic Samples as They Were Cooled","x":["110","105","100","95","90","85"],"xlab":"Temperature (kelvins)","ylab":"Resistance (milliohms)","ymin":0,"ymax":50,"step":10,"series":[{"name":"Sample P (no strontium)","values":[40,38,36,34,0,0]},{"name":"Sample R (with strontium)","values":[46,44,0,0,0,0]}]}
+A: Each sample's resistance declined by roughly the same amount at each lower temperature shown, so that both samples reached zero resistance at 85 kelvins.
+B: Each sample's resistance declined only slightly as it cooled until it fell abruptly to zero, which happened at a higher temperature for Sample R than for Sample P.
+C: Sample R's resistance was greater than Sample P's at every temperature shown, so adding strontium made the ceramic a poorer conductor throughout the entire cooling process.
+D: Sample P's resistance fell to zero between 105 and 100 kelvins, about 10 kelvins earlier in the cooling than Sample R's resistance did.
+E: B captures both features of the graph. Above the transition, resistance falls only slightly (Sample P from 40 to 34 milliohms, Sample R from 46 to 44), and then each line plunges to zero: Sample R between 105 and 100 kelvins, Sample P between 95 and 90 kelvins, so Sample R becomes superconducting at the higher temperature. C is the most tempting choice because Sample R's resistance is indeed higher at 110 and 105 kelvins, but at 100 and 95 kelvins Sample R is already at 0 while Sample P is still at 36 and 34 milliohms. A ignores the abrupt drop, and both samples reach zero by 90 kelvins, not 85. D swaps the two samples.
+Z: B 同時掌握圖中的兩個特徵。在轉變發生之前，電阻只小幅下降（樣品 P 從 40 降到 34 毫歐姆，樣品 R 從 46 降到 44），接著每條線都驟降到零：樣品 R 在 105 到 100 克耳文之間，樣品 P 在 95 到 90 克耳文之間，所以樣品 R 在較高的溫度就變成超導體。C 最誘人，因為在 110 和 105 克耳文時樣品 R 的電阻確實較高，但在 100 和 95 克耳文時樣品 R 已經是 0，樣品 P 仍是 36 和 34 毫歐姆。A 忽略了驟降，而且兩個樣品在 90 克耳文時就已歸零，不是 85。D 把兩個樣品弄反了。
+T: 在某個臨界溫度以下，有些材料會變成超導體，能在完全沒有電阻的情況下傳導電流。對陶瓷超導體來說，這個門檻往往低到所需的昂貴冷卻設備讓許多應用幾乎不可行。物理學家米蕾拉．德拉戈米爾推測，在某種陶瓷化合物中以少量鍶取代部分成分，可以提高它的臨界溫度。她製作了兩個其他條件完全相同的樣品——不含鍶的樣品 P 和含鍶的樣品 R——然後逐步降溫，同時一絲不苟地監測每個樣品的電阻。德拉戈米爾提醒，她的結果雖然令人振奮，但仍屬試探性質，因為要證實這些結果，還需要在更多樣的條件下合成樣品。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 在圖中每降低一個溫度點，每個樣品的電阻都下降大致相同的幅度，因此兩個樣品都在 85 克耳文時達到零電阻。
+TB: 每個樣品的電阻在降溫時只小幅下降，直到突然降為零；而樣品 R 發生這種情況的溫度比樣品 P 高。
+TC: 在圖中每個溫度下，樣品 R 的電阻都比樣品 P 高，因此在整個降溫過程中，加入鍶都讓這種陶瓷成為較差的導體。
+TD: 樣品 P 的電阻在 105 到 100 克耳文之間降為零，在降溫過程中比樣品 R 早了大約 10 克耳文。
+L: Gradual slope, then a cliff: compare where each cliff occurs｜先緩降、後斷崖：比較各自斷崖出現的位置
+
+@@ trd-032 soc D
+P: Many elementary schools reserve time each day for independent reading, but administrators disagree about how much time is warranted. Some are skeptical of the practice altogether, fearing that it benefits proficient readers disproportionately and thereby exacerbates gaps that already exist. Education researcher Adaeze Ezeudu tracked roughly 600 second graders for one school year, recording how many minutes they read independently each day and how much their reading fluency, measured in words read correctly per minute, improved. Ezeudu found no robust evidence for the dire prediction. Instead, she concluded, the cumulative effect of sustained daily reading appears capable of narrowing the gap between struggling and proficient readers: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"bar","title":"Average Gain in Reading Fluency over One School Year, by Daily Minutes of Independent Reading","x":["0–5","6–10","11–15","16–20","21–25"],"xlab":"Daily independent reading (minutes)","ylab":"Fluency gain (words correct per minute)","ymin":0,"ymax":50,"step":10,"series":[{"name":"Began below grade level","values":[12,22,31,38,41]},{"name":"Began at or above grade level","values":[18,24,28,30,31]}]}
+A: students who began at or above grade level improved more with each additional block of daily reading time, with gains rising from 18 to 31 words correct per minute.
+B: in both groups, the move from 0–5 to 6–10 minutes of daily reading was associated with a larger gain than any later increase in reading time was.
+C: students who began below grade level gained more than their peers did at every amount of daily reading shown, by as much as 10 words correct per minute.
+D: students who began below grade level gained 12 words correct per minute when they read 0–5 minutes a day, less than their peers' 18, but 41 when they read 21–25 minutes, more than their peers' 31.
+E: To show that reading time can narrow the gap, the data must show struggling readers gaining more than proficient readers when they read more. D does this: with little reading, struggling readers gained less (12 vs. 18), but with 21–25 minutes they gained more (41 vs. 31), so they were catching up. C is the most tempting choice because struggling readers do gain more at 11–15 minutes and above (by up to 10 at 21–25 minutes), but they gain less at 0–5 and 6–10 minutes (12 vs. 18 and 22 vs. 24), so "every amount" is false. A and B are accurate but say nothing about the gap between the two groups.
+Z: 要證明閱讀時間可以縮小差距，數據必須顯示：閱讀較多時，程度落後的讀者進步得比程度好的讀者多。D 正好做到：閱讀時間很少時，落後的讀者進步較少（12 對 18），但每天讀 21–25 分鐘時進步較多（41 對 31），也就是正在迎頭趕上。C 最誘人，因為在 11–15 分鐘以上，落後的讀者確實進步較多（21–25 分鐘時多出 10），但在 0–5 和 6–10 分鐘時他們進步較少（12 對 18、22 對 24），所以「每一種閱讀量」並不成立。A 和 B 的內容正確，但完全沒有談到兩組之間的差距。
+T: 許多小學每天都保留一段獨立閱讀時間，但行政人員對於該安排多少時間才合理意見分歧。有些人對這種做法整體抱持懷疑，擔心它對閱讀能力好的學生助益不成比例，反而加劇原本就存在的差距。教育研究者阿達埃澤．埃祖杜追蹤了大約 600 名二年級學生一整個學年，記錄他們每天獨立閱讀幾分鐘，以及他們的閱讀流暢度（以每分鐘正確讀出的字數衡量）進步了多少。埃祖杜找不到支持這種悲觀預測的有力證據。她的結論反而是，持續每日閱讀所累積的效果，似乎能縮小程度落後與程度良好的讀者之間的差距：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 學年初程度達到或超過年級水準的學生，每多一段每日閱讀時間就進步更多，進步幅度從每分鐘 18 個正確字增加到 31 個。
+TB: 在兩組中，從每天閱讀 0–5 分鐘增加到 6–10 分鐘所伴隨的進步，都大於之後任何一次增加閱讀時間所伴隨的進步。
+TC: 在圖中每一種每日閱讀量下，學年初程度落後的學生都比同儕進步更多，最多多出每分鐘 10 個正確字。
+TD: 學年初程度落後的學生每天閱讀 0–5 分鐘時進步了每分鐘 12 個正確字，少於同儕的 18 個；但每天閱讀 21–25 分鐘時進步了 41 個，多於同儕的 31 個。
+L: Closing a gap needs a reversal across conditions, not one group's line｜縮小差距要看兩組關係反轉，而非單看一組的線
+
+@@ trd-033 sci A
+P: Introductory chemistry students are often taught that warming water allows more of a solid to dissolve in it, a rule of thumb that seems self-evident to anyone who has stirred sugar into hot tea. Chemist Paola Zanardi contends that this maxim, though convenient, is deceptive, because it obscures how disparate the behavior of dissolved salts actually is. To illustrate her point, she measured the maximum mass of three salts that would dissolve in 100 grams of water at five temperatures, meticulously maintaining each solution at a constant temperature until it was saturated and no more salt would dissolve. The resulting data, she argues, give instructors compelling grounds to qualify the familiar rule.
+S: Based on the table, which choice best describes what the data imply about the rule that warming water always allows more of a salt to dissolve?
+F: {"type":"table","title":"Solubility of Three Salts in Water at Five Temperatures","cols":["Temperature (°C)","Potassium nitrate (grams per 100 g of water)","Sodium chloride (grams per 100 g of water)","Cerium sulfate (grams per 100 g of water)"],"rows":[["0","13","36","21"],["20","32","36","10"],["40","64","37","6"],["60","110","37","4"],["80","169","38","2"]]}
+A: The rule does not hold for every salt, since cerium sulfate became less soluble as the water warmed, falling from 21 grams at 0°C to 2 grams at 80°C.
+B: The rule holds for all three salts, although the increase was far larger for potassium nitrate (13 to 169 grams) than for sodium chloride (36 to 38 grams).
+C: The rule is contradicted chiefly by sodium chloride, whose solubility stayed exactly the same at every temperature from 0°C to 80°C.
+D: The rule holds for potassium nitrate only above 20°C, since at 0°C and 20°C it was less soluble than sodium chloride was.
+E: A identifies a genuine counterexample: as the temperature rose, cerium sulfate's solubility fell at every step (21, 10, 6, 4, 2 grams), so warming does not always let more salt dissolve. B is the most tempting choice because its numbers for potassium nitrate and sodium chloride are accurate, but it overlooks cerium sulfate entirely. C misreads sodium chloride, which stayed at 36 grams between 0°C and 20°C but then rose slightly to 38 grams, so it never contradicts the rule. D confuses a comparison between two salts with the change within one salt; potassium nitrate's solubility rose at every step, including from 13 to 32 grams.
+Z: A 指出了真正的反例：溫度上升時，硫酸鈰的溶解度每一步都下降（21、10、6、4、2 公克），所以加熱並不一定能讓更多鹽溶解。B 最誘人，因為其中硝酸鉀與氯化鈉的數字都正確，但它完全忽略了硫酸鈰。C 誤讀了氯化鈉：它在 0°C 到 20°C 之間維持 36 公克，之後略升到 38 公克，從未違反這條規則。D 把「兩種鹽之間的比較」和「單一種鹽本身的變化」混為一談；硝酸鉀的溶解度每一步都上升，包括從 13 公克升到 32 公克。
+T: 化學入門課的學生常被教導：把水加熱就能讓更多固體溶解在水中；對任何在熱茶裡攪過糖的人來說，這條經驗法則似乎不證自明。化學家寶拉．札納迪主張，這條格言雖然方便，卻具有誤導性，因為它掩蓋了溶解的鹽類實際上行為差異有多大。為了說明她的觀點，她測量了三種鹽在五個溫度下能溶解於 100 公克水中的最大質量，並一絲不苟地讓每份溶液維持在固定溫度，直到溶液飽和、鹽再也溶不進去為止。她主張，這些數據給了教師充分的理由，為這條熟悉的規則加上限定條件。
+TS: 根據表格，關於「加熱水一定能讓更多鹽溶解」這條規則，哪個選項最能描述這些數據的意涵？
+TA: 這條規則並不適用於每一種鹽，因為硫酸鈰在水變熱時反而較難溶解，從 0°C 時的 21 公克降到 80°C 時的 2 公克。
+TB: 這條規則適用於全部三種鹽，只是硝酸鉀的增幅（13 公克到 169 公克）遠大於氯化鈉（36 公克到 38 公克）。
+TC: 與這條規則矛盾的主要是氯化鈉，它的溶解度在 0°C 到 80°C 的每個溫度下都完全相同。
+TD: 這條規則對硝酸鉀而言只在 20°C 以上成立，因為在 0°C 和 20°C 時，它的溶解度比氯化鈉低。
+L: One counterexample is enough to qualify an "always" rule｜一個反例就足以限定「總是」的規則
+
+@@ trd-034 soc C
+P: Urban designers have long debated why some public plazas teem with pedestrians while others, though handsomely built, sit conspicuously empty. Planner Hamid Farrokhzad suspected that a seemingly trivial detail, whether seating is fixed in place or movable, is of paramount importance, since movable chairs let visitors relocate to seek sun, shade, or company, making a plaza more conducive to lingering. When the city replaced most of the bolted benches in Corvane Plaza with lightweight movable chairs, Farrokhzad counted the people seated there at six times of day for a month before and a month after the change. He anticipated that the chairs' appeal would be most pronounced when demand for seating was greatest.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Average Number of People Seated in Corvane Plaza, Before and After Movable Chairs Were Added","x":["8:00","10:00","12:00","14:00","16:00","18:00"],"xlab":"Time of day","ylab":"People seated (average count)","ymin":0,"ymax":120,"step":20,"series":[{"name":"Before (fixed benches)","values":[6,14,40,22,18,10]},{"name":"After (movable chairs)","values":[8,20,104,48,30,14]}]}
+A: After the chairs were added, the number of people seated rose steadily over the course of the day, from 8 at 8:00 to its highest level at 18:00.
+B: Before the chairs were added, the number of people seated peaked at 12:00, but after they were added, it peaked later, at 14:00.
+C: More people were seated after the change than before at every time shown, with the largest difference at 12:00 and the two smallest differences at 8:00 and 18:00.
+D: The difference between the before and after counts grew larger at each successive time shown in the afternoon, so that it was greater at 18:00 than at 12:00.
+E: The before-and-after differences are 2, 6, 64, 26, 12, and 4 people, so the "after" line is higher at every time, the gap is by far the largest at the busy noon hour, and the two smallest gaps fall at 8:00 and 18:00, as C states. D is the most tempting choice because the afternoon is where the lines look most different, but the gap actually shrinks after 12:00 (64, then 26, 12, 4). A is wrong because seating after the change peaks at 12:00 (104) and is only 14 at 18:00, and B is wrong because both lines peak at 12:00.
+Z: 前後差距依序是 2、6、64、26、12、4 人，所以「之後」的線在每個時間都比較高，差距在人潮最多的中午遠遠最大，而最小的兩個差距落在 8:00 和 18:00，正如 C 所說。D 最誘人，因為下午看起來是兩條線差異最大的時段，但差距在 12:00 之後其實是縮小的（64，然後 26、12、4）。A 錯在改裝後的就座人數在 12:00 達到高峰（104 人），到 18:00 只有 14 人；B 錯在兩條線都在 12:00 達到高峰。
+T: 都市設計者長久以來爭論：為什麼有些公共廣場行人熙攘，有些雖然建得很美觀，卻明顯冷冷清清。規劃師哈米德．法羅克札德推測，一個看似微不足道的細節——座椅是固定的還是可移動的——其實至關重要，因為可移動的椅子能讓訪客換個位置去找陽光、陰影或同伴，使廣場更適合人們逗留。當市政府把科爾凡廣場大部分以螺栓固定的長椅換成輕巧的可移動椅子時，法羅克札德在改變前後各一個月裡，於一天中的六個時間點計算坐在那裡的人數。他預期，椅子的吸引力在座位需求最高的時候會最明顯。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 加了椅子之後，就座人數在一天中穩定上升，從 8:00 的 8 人增加到 18:00 的最高點。
+TB: 加椅子之前，就座人數在 12:00 達到高峰；但加了之後，高峰延後到 14:00。
+TC: 在圖中每個時間點，改變後就座的人都比改變前多；差距在 12:00 最大，最小的兩個差距則出現在 8:00 和 18:00。
+TD: 下午時段，改變前後人數的差距在每個較晚的時間點都更大，因此 18:00 的差距比 12:00 還大。
+L: Compute the gap at each point to see where it peaks｜逐點計算差距，找出差距的高峰
+
+@@ trd-035 hum B
+P: Media historian Benedikt Osterhagen has scrutinized a century of front pages from the <i>Daily Meridian</i>, a fictional composite modeled on several regional newspapers, to trace how photographs became integral to the page. He argues that images were not simply added on top of the existing contents; rather, editors confronted an inherent trade-off, so that every photograph displaced text. On this view, as the number of stories steadily diminished, photographs should have multiplied in tandem. Osterhagen concedes, however, that his own tallies, averaged over sampled issues from each decade, contain at least one anomaly that the trade-off alone cannot readily explain.
+S: Which choice best describes the exception to the overall pattern shown in the graph?
+F: {"type":"bar","title":"Average Number of Stories and Photographs on the Front Page of the Daily Meridian, 1900s–1980s","x":["1900s","1920s","1940s","1960s","1980s"],"xlab":"Decade","ylab":"Items per front page (average number)","ymin":0,"ymax":18,"step":3,"series":[{"name":"Stories","values":[16,13,11,8,6]},{"name":"Photographs","values":[1,3,2,5,7]}]}
+A: In the 1980s, photographs outnumbered stories on the front page for the first time in any decade shown, by an average of 7 photographs to 6 stories.
+B: In the 1940s, the front page carried fewer photographs than it had in the 1920s, even though the number of stories continued to fall.
+C: In the 1960s, the number of stories fell more sharply than in any other period shown, dropping from 11 to 8.
+D: In the 1920s, the number of stories on the front page rose while the number of photographs fell.
+E: The overall pattern is that stories decline while photographs increase. The 1940s break it: stories kept falling (13 to 11), yet photographs dropped from 3 to 2 rather than rising, as B says. A is the most tempting choice because it describes a striking moment, but photographs overtaking stories in the 1980s is exactly what the trade-off predicts, so it is not an exception. C is wrong because the drop from 11 to 8 (3 stories) equals the drop from 16 to 13 between the 1900s and 1920s. D misreads both series: in the 1920s stories fell and photographs rose.
+Z: 整體模式是報導數減少、照片數增加。1940 年代打破了這個模式：報導數持續下降（13 降到 11），照片卻從 3 張減為 2 張，而不是增加，正如 B 所說。A 最誘人，因為它描述了一個引人注目的時刻，但 1980 年代照片超過報導，正是此消彼長所預測的結果，所以不是例外。C 錯在從 11 降到 8（3 則）與 1900 年代到 1920 年代從 16 降到 13 的降幅相同。D 把兩組數據都讀錯了：1920 年代報導數下降、照片數上升。
+T: 媒體史學家班乃迪克．奧斯特哈根仔細檢視了《每日子午線報》一個世紀的頭版——這是一份以幾家地方報紙為藍本的虛構綜合報紙——以追溯照片如何成為頭版不可或缺的一部分。他主張，圖片並不是單純加在原有內容之上；相反地，編輯面對的是無可避免的取捨，每一張照片都會擠掉文字。依此觀點，隨著報導數量逐步減少，照片應該同步增加。不過奧斯特哈根也承認，他自己的統計（以每個年代抽樣報紙的平均值計算）至少包含一個光靠此消彼長無法輕易解釋的異常。
+TS: 哪個選項最能描述圖中整體模式的例外？
+TA: 在 1980 年代，頭版上的照片數量在圖中各年代裡首次超過報導數，平均為 7 張照片對 6 則報導。
+TB: 在 1940 年代，頭版上的照片比 1920 年代少，儘管報導數仍持續下降。
+TC: 在 1960 年代，報導數的下降幅度比圖中任何其他時期都大，從 11 則降到 8 則。
+TD: 在 1920 年代，頭版上的報導數上升，照片數則下降。
+L: A dramatic value that fits the pattern is not an exception｜符合模式的驚人數值不是例外
+
+@@ trd-036 sci D
+P: In the 1920s, astronomers discovered that distant galaxies are receding from us, and that, broadly speaking, the farther away a galaxy is, the faster it recedes, a relationship regarded as compelling evidence that the universe is expanding. The relationship is not flawless, however: galaxies in close proximity to one another within dense clusters are tugged by their neighbors' gravity, acquiring local motions that can either augment or counteract the overall expansion. Astronomer Yusuf Demirci compiled distances and recession velocities for five galaxies to ascertain how faithfully a small sample adheres to the expected proportionality and to flag any discrepancy that might merit closer investigation.
+S: Which choice identifies the galaxy whose data depart from the overall pattern in the table?
+F: {"type":"table","title":"Distance and Recession Velocity of Five Galaxies","cols":["Galaxy","Distance (millions of light-years)","Recession velocity (kilometers per second)"],"rows":[["KV-112","40","920"],["KV-087","85","1,950"],["KV-140","130","2,980"],["KV-033","180","1,100"],["KV-205","230","5,280"]]}
+A: KV-205, which has both the greatest distance and the greatest recession velocity of the five galaxies listed in the table
+B: KV-112, which is receding at 920 kilometers per second, more slowly than any other galaxy in the table
+C: KV-087, which is roughly twice as far away as KV-112 and is receding at roughly twice KV-112's velocity
+D: KV-033, which is farther away than KV-140 but is receding more slowly than KV-087, a galaxy less than half as distant
+E: For four of the galaxies, velocity rises in step with distance (roughly 23 kilometers per second for every million light-years). KV-033 breaks the pattern: at 180 million light-years it is farther than KV-140 (130), yet its velocity of 1,100 is lower even than that of KV-087 (1,950), which at 85 million light-years is less than half as far away, as D states. A is the most tempting choice because KV-205 holds both extreme values, but being farthest and fastest is exactly what the pattern predicts. B is likewise consistent, since KV-112 is also the nearest galaxy, and C describes a proportional, pattern-conforming pair.
+Z: 在其中四個星系，速度隨距離同步增加（大約每百萬光年每秒 23 公里）。KV-033 打破了這個模式：它距離 1.8 億光年，比 KV-140（1.3 億）還遠，但它每秒 1,100 公里的速度甚至低於 KV-087（1,950）——而 KV-087 只在 8,500 萬光年外，距離不到 KV-033 的一半，正如 D 所說。A 最誘人，因為 KV-205 同時擁有兩項極值，但最遠又最快正是此模式所預測的。B 同樣符合模式，因為 KV-112 也是最近的星系；C 描述的是成比例、符合模式的一對星系。
+T: 1920 年代，天文學家發現遙遠的星系正遠離我們，而且大致上，星系越遠，退行得越快；這種關係被視為宇宙正在膨脹的有力證據。然而這種關係並非毫無瑕疵：在密集星系團中彼此靠近的星系會受到鄰近星系重力的牽引，因而產生局部運動，可能增強也可能抵銷整體的膨脹。天文學家尤蘇夫．德米爾吉彙整了五個星系的距離與退行速度，以確認一個小樣本有多忠實地遵循預期的正比關係，並標出任何可能值得進一步研究的不一致之處。
+TS: 哪個選項指出了數據偏離表中整體模式的星系？
+TA: KV-205，它在表中所列的五個星系裡距離最遠，退行速度也最快
+TB: KV-112，它的退行速度為每秒 920 公里，比表中任何其他星系都慢
+TC: KV-087，它的距離約是 KV-112 的兩倍，退行速度也約是 KV-112 的兩倍
+TD: KV-033，它比 KV-140 更遠，退行速度卻比距離不到它一半的 KV-087 還慢
+L: Extremes that follow the trend are not exceptions｜順著趨勢的極端值不是例外
+
+@@ trd-037 soc A
+P: In laboratory studies of the so-called bystander effect, people are less likely to aid someone in minor distress when others are present, presumably because responsibility seems diffused among everyone who could intervene. Psychologist Marisol Iturbide wondered whether this reluctance is ubiquitous or whether people are less susceptible to it in some company than in others. In her study, a confederate posing as a fellow participant "accidentally" dropped a stack of papers in a waiting room, while the actual participant sat alone or alongside one, three, or five others. In some sessions those others were strangers; in others they were the participant's friends, recruited together. Iturbide hypothesized that familiarity among onlookers might counteract the diffusion of responsibility.
+S: Which choice best describes the data in the graph?
+F: {"type":"bar","title":"Participants Who Helped Pick Up Dropped Papers, by Number and Type of Other People Present","x":["0","1","3","5"],"xlab":"Other people present (number)","ylab":"Participants who helped (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Others present were strangers","values":[84,66,42,31]},{"name":"Others present were friends","values":[80,81,79,82]}]}
+A: Helping became less common as more strangers were present but stayed nearly constant regardless of how many friends were present.
+B: When no one else was present, participants in the friends sessions helped far less often than participants in the strangers sessions did.
+C: Helping became less common in both kinds of sessions as more people were present, though the decline was steeper among strangers.
+D: The difference in helping between the two kinds of sessions was greatest when exactly one other person was present.
+E: In the strangers sessions helping falls at every step (84%, 66%, 42%, 31%), while in the friends sessions it hovers between 79% and 82% with no downward trend, as A states. C is the most tempting choice because its second half is true, but helping did not decline in the friends sessions: it was actually higher with five friends present (82%) than with none (80%). B exaggerates a 4-point difference (84% vs. 80%) and treats a baseline with no onlookers as if friendship mattered there. D is wrong because the gap keeps widening and is largest with five others present (82% vs. 31%).
+Z: 在陌生人組中，幫忙的比例每一步都下降（84%、66%、42%、31%）；在朋友組中，比例則在 79% 到 82% 之間徘徊，沒有下降趨勢，正如 A 所說。C 最誘人，因為後半句正確，但朋友組的幫忙比例並沒有下降：有五位朋友在場時（82%）反而比沒有人在場時（80%）還高。B 誇大了 4 個百分點的差距（84% 對 80%），而且把沒有旁觀者的基準狀況當成和友誼有關。D 錯在差距持續擴大，在有五人在場時最大（82% 對 31%）。
+T: 在針對所謂「旁觀者效應」的實驗室研究中，當有其他人在場時，人們比較不會去幫助遇到小麻煩的人，推測是因為責任似乎被分散到所有可能出手的人身上。心理學家瑪麗索．伊圖爾比德想知道，這種遲疑是否無所不在，或者人們在某些同伴面前比較不容易受它影響。在她的研究中，一名假扮成其他受試者的研究助理在候診室裡「不小心」弄掉一疊文件，而真正的受試者則是獨自坐著，或與一、三或五個人坐在一起。有些場次中，這些人是陌生人；另一些場次中，他們是受試者的朋友，是一起招募來的。伊圖爾比德推測，旁觀者彼此熟識也許能抵銷責任分散的效果。
+TS: 哪個選項最能描述圖中的數據？
+TA: 在場的陌生人越多，幫忙的情況就越少；但無論在場的朋友有多少，幫忙的比例幾乎維持不變。
+TB: 在沒有其他人在場時，朋友場次的受試者幫忙的頻率遠低於陌生人場次的受試者。
+TC: 在兩種場次中，在場人數越多，幫忙的情況都越少，只是陌生人場次下降得較陡。
+TD: 兩種場次在幫忙比例上的差距，在恰好有一人在場時最大。
+L: Check that "both declined" is true for both lines｜檢查「兩者都下降」是否兩條線都成立
+
+@@ trd-038 sci B
+P: Recycled plastics typically degrade each time they are melted and remolded, losing some of their ductility, their capacity to stretch before snapping, because heat severs the long polymer chains that make the material pliable. Materials scientist Jae-won Ryu tested whether a commercial stabilizing additive could mitigate this cumulative damage. She recycled two batches of the same polypropylene, one with the additive and one without, up to five times, measuring after each cycle how far a standard test strip could be elongated before it broke. Ryu reports that the additive's benefit, while real, was transient, so manufacturers would be prudent not to assume that it guarantees robust performance across many recycling cycles.
+S: Which choice best describes how the two batches compare across the recycling cycles shown?
+F: {"type":"line","title":"Elongation at Break of Polypropylene After Repeated Recycling, With and Without a Stabilizer","x":["0","1","2","3","4","5"],"xlab":"Number of times recycled","ylab":"Elongation before breaking (%)","ymin":0,"ymax":600,"step":100,"series":[{"name":"Without stabilizer","values":[520,490,460,430,400,370]},{"name":"With stabilizer","values":[530,525,520,450,330,200]}]}
+A: The batch without the stabilizer lost about the same amount of elongation with each recycling, falling from 520% to 370%, so the stabilizer provided no measurable advantage.
+B: The stabilized batch could stretch further than the unstabilized batch through the third recycling but fell below it by the fourth.
+C: Both batches lost the most elongation between the third and fourth recyclings, after which their declines leveled off.
+D: The stabilized batch's elongation remained nearly unchanged through all five recyclings, while the unstabilized batch's declined steadily.
+E: The stabilized batch is ahead at 0 through 3 recyclings (530 vs. 520, 525 vs. 490, 520 vs. 460, 450 vs. 430) and behind from the fourth on (330 vs. 400, 200 vs. 370), as B states; this is the "transient" benefit Ryu describes. A is the most tempting choice because its first half is accurate (a steady loss of 30 points per cycle), but the stabilizer clearly helped during the first three cycles. C is wrong because the unstabilized batch lost the same 30 points every cycle, and the stabilized batch's steepest loss came last (330 to 200). D holds only for the first two recyclings.
+Z: 含穩定劑的批次在回收 0 到 3 次時領先（530 對 520、525 對 490、520 對 460、450 對 430），從第四次開始落後（330 對 400、200 對 370），正如 B 所說；這就是柳在媛所描述的「短暫」效益。A 最誘人，因為前半句正確（每次回收穩定損失 30 個百分點），但穩定劑在前三次回收中顯然有幫助。C 錯在未加穩定劑的批次每次都損失同樣的 30 點，而含穩定劑批次最大的下降出現在最後（330 降到 200）。D 只在前兩次回收時成立。
+T: 回收塑膠每經過一次熔化與重新成型，通常就會劣化，失去一些延展性（也就是斷裂前能被拉長的能力），因為高溫會切斷讓材料柔韌的長聚合物鏈。材料科學家柳在媛測試一種市售穩定添加劑能否減緩這種累積性的損傷。她把同一種聚丙烯分成兩批，一批加入添加劑、一批不加，各回收最多五次，並在每次回收後測量標準測試條在斷裂前能被拉長多少。柳在媛報告說，添加劑的效益雖然確實存在，卻只是短暫的；因此製造商若能審慎地不假定它能保證材料在多次回收後依然表現穩健，才是明智之舉。
+TS: 在圖中所示的回收次數中，哪個選項最能描述兩批材料的比較？
+TA: 未加穩定劑的批次每回收一次，延展率就損失大致相同的幅度，從 520% 降到 370%，因此穩定劑沒有帶來可測量的優勢。
+TB: 在第三次回收之前，含穩定劑的批次都比未加穩定劑的批次拉得更長，但到第四次回收時就落到它之下。
+TC: 兩批材料都在第三次與第四次回收之間損失最多延展率，之後下降趨於平緩。
+TD: 含穩定劑批次的延展率在五次回收中幾乎維持不變，未加穩定劑的批次則穩定下降。
+L: Find the crossover point, not just the end values｜找出交叉點，而不只看終點數值
+
+@@ trd-039 hum C
+P: In many European languages, speakers once addressed their parents with a formal pronoun, a deferential usage that now seems archaic in most families. Linguist Eleni Kostaki examined this shift in the fictional language Vessarian, using family letters preserved in regional archives because such correspondence reflects habitual, vernacular usage more faithfully than official documents do. A long-standing point of contention among social historians is whether such changes usually originate among the elite and then diffuse to other classes or arise among ordinary people and spread upward. Kostaki concluded that, in Vessarian at least, the change appears to have been led by writers from landowning families: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"line","title":"Vessarian Family Letters Using the Formal Pronoun to Address a Parent, by Decade and Writer's Background","x":["1850s","1870s","1890s","1910s","1930s"],"xlab":"Decade letter was written","ylab":"Letters using the formal pronoun (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Writers from landowning families","values":[92,88,74,45,18]},{"name":"Writers from laboring families","values":[55,52,50,41,20]}]}
+A: writers from laboring families used the formal pronoun less often than writers from landowning families did in every decade shown.
+B: by the 1930s, the two groups used the formal pronoun at nearly the same rate, 18% for landowning families and 20% for laboring families.
+C: between the 1870s and the 1890s, their use of the formal pronoun fell from 88% to 74%, while use by writers from laboring families barely changed, slipping from 52% to 50%.
+D: between the 1910s and the 1930s, their use of the formal pronoun fell from 45% to 18%, a steeper drop than in any earlier period shown.
+E: To show that one group led the change, the data must show that group abandoning the formal pronoun first, while the other group lagged. C does this: in the 1870s–1890s, landowning writers dropped 14 points while laboring writers dropped only 2. B is the most tempting choice because its numbers are accurate, but it shows only where the two groups ended up, not who moved first. A is wrong because in the 1930s laboring writers used the formal pronoun slightly more (20% vs. 18%). D is wrong because the drop from 74% to 45% between the 1890s and 1910s (29 points) was steeper than the 27-point drop from 45% to 18%.
+Z: 要證明某一群體帶動改變，數據必須顯示該群體先放棄敬稱，而另一群體落後。C 正好做到：在 1870 到 1890 年代，地主家庭的寫信者下降了 14 個百分點，勞動家庭的寫信者只下降 2 個百分點。B 最誘人，因為數字正確，但它只顯示兩組最後的位置，沒有說明誰先改變。A 錯在 1930 年代勞動家庭使用敬稱的比例略高（20% 對 18%）。D 錯在 1890 到 1910 年代從 74% 降到 45%（29 個百分點）比從 45% 降到 18% 的 27 個百分點還陡。
+T: 在許多歐洲語言中，說話者過去曾以敬稱代名詞稱呼父母；這種表示尊敬的用法如今在大多數家庭裡顯得過時。語言學家艾蕾妮．柯斯塔基以虛構的瓦薩里安語研究這項轉變，她使用保存在地方檔案館中的家書，因為這類書信比官方文件更忠實地反映習慣性的日常口語用法。社會史學家長久以來爭論的一點是：這類變化通常是起源於上層階級、再擴散到其他階級，還是起於一般平民、再向上傳播。柯斯塔基的結論是，至少在瓦薩里安語中，這項變化似乎是由地主家庭的寫信者帶動的：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 在圖中每個年代，勞動家庭的寫信者使用敬稱的頻率都低於地主家庭的寫信者。
+TB: 到了 1930 年代，兩組使用敬稱的比例已幾乎相同，地主家庭為 18%，勞動家庭為 20%。
+TC: 在 1870 年代到 1890 年代之間，他們使用敬稱的比例從 88% 降到 74%，而勞動家庭寫信者的使用比例幾乎沒有變化，只從 52% 略降到 50%。
+TD: 在 1910 年代到 1930 年代之間，他們使用敬稱的比例從 45% 降到 18%，降幅比圖中任何更早的時期都陡。
+L: "Led the change" = who moved first while the other lagged｜「帶動改變」＝誰先變、誰落後
+
+@@ trd-040 soc D
+P: Whether homework improves achievement is a perennially contentious question among educators, and studies have yielded seemingly contradictory answers. Education researcher Thandiwe Mabaso suspected that some of this discrepancy arises because researchers often aggregate students of disparate ages. Drawing on a survey of 4,000 students in one district, she compared average math test scores among fourth and tenth graders who reported different amounts of nightly homework. Mabaso remains cautious, noting that her data are correlational: students who spend more time on homework may differ in motivation or support at home. Even so, she argues, the pattern is pertinent to anyone designing homework policies.
+S: Based on the table, which choice best describes what the data imply about the relationship between homework time and math scores?
+F: {"type":"table","title":"Average Math Test Score by Nightly Homework Time, Grades 4 and 10","cols":["Homework per night (minutes)","Grade 4 average score (out of 100)","Grade 10 average score (out of 100)"],"rows":[["0–15","71","58"],["16–30","73","66"],["31–60","72","74"],["61–90","70","79"],["More than 90","71","80"]]}
+A: In both grades, more homework time was associated with higher scores, and the highest average score in each grade belonged to students doing more than 90 minutes per night.
+B: Fourth graders had higher average scores than tenth graders at every amount of homework time shown in the table.
+C: Among tenth graders, each additional block of homework time was associated with roughly the same increase in average score.
+D: Among tenth graders, scores rose with homework time, though by less beyond 60 minutes, whereas fourth graders' scores varied little with homework time.
+E: Tenth graders' scores climb from 58 to 66 to 74, and then by smaller steps to 79 and 80; fourth graders' scores stay between 70 and 73 with no consistent direction. D captures both patterns, which is why lumping the grades together would yield muddled results. A is the most tempting choice because it fits the tenth graders, but fourth graders' highest score (73) belongs to the 16–30 minute group, and those doing more than 90 minutes scored 71. B is true only for the two lowest homework levels (71 vs. 58, 73 vs. 66). C ignores the shrinking gains (8, 8, 5, then 1 point).
+Z: 十年級的分數從 58 升到 66、再到 74，之後以較小的幅度升到 79 和 80；四年級的分數則維持在 70 到 73 之間，沒有一致的方向。D 同時掌握兩種模式，這也說明為什麼把兩個年級混在一起分析會得到模糊的結果。A 最誘人，因為它符合十年級的情況，但四年級的最高分（73）屬於 16–30 分鐘組，做超過 90 分鐘的學生只得 71 分。B 只在作業時間最少的兩組成立（71 對 58、73 對 66）。C 忽略了逐漸縮小的進步幅度（8、8、5，然後 1 分）。
+T: 家庭作業能否提升學業成就，在教育工作者之間是個長年爭議不休的問題，而各項研究得出的答案似乎相互矛盾。教育研究者坦迪薇．馬巴索推測，這種不一致有一部分是因為研究者常把年齡差距很大的學生合併分析。她根據某學區 4,000 名學生的調查，比較了自述每晚作業時間不同的四年級與十年級學生的數學測驗平均分數。馬巴索仍保持謹慎，指出她的數據屬於相關性資料：花較多時間寫作業的學生，可能在學習動機或家庭支持上有所不同。即便如此，她主張，這個模式與任何制定作業政策的人都息息相關。
+TS: 根據表格，關於作業時間與數學分數之間的關係，哪個選項最能描述這些數據的意涵？
+TA: 在兩個年級中，作業時間越多都與分數越高相關，而且每個年級的最高平均分數都屬於每晚寫作業超過 90 分鐘的學生。
+TB: 在表中每一種作業時間下，四年級學生的平均分數都高於十年級學生。
+TC: 在十年級學生中，每多一段作業時間，平均分數都提高大致相同的幅度。
+TD: 在十年級學生中，分數隨作業時間增加而上升，但超過 60 分鐘後增幅變小；而四年級學生的分數幾乎不隨作業時間變化。
+L: Check each subgroup separately before generalizing｜先分別檢查各子群，再下概括結論

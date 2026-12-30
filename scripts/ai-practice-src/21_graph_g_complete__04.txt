@@ -1,0 +1,181 @@
+# Graphs & Tables — use data from the table / graph to COMPLETE a statement or example (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gc-031 sci D
+F: {"type":"table","title":"Rust Coverage on Coated Steel Panels in a Salt-Spray Chamber","cols":["Coating","Surface rusted after 500 hours (%)","Surface rusted after 2,000 hours (%)"],"rows":[["None (uncoated steel)","38","97"],["Zinc-rich primer only","2","11"],["Epoxy topcoat only","1","34"],["Zinc-rich primer + epoxy topcoat","0","3"]]}
+P: Steel bridges and piers near the sea are notoriously susceptible to corrosion, since salt accelerates the oxidation of iron. Materials chemist Ines Szabolcs hypothesized that pairing two coatings—a zinc-rich primer, which corrodes sacrificially in place of the steel, and an epoxy topcoat, which forms an inert barrier—would afford more robust protection than either coating alone. She meticulously exposed coated steel panels to a continuous salt spray and ascertained what percentage of each surface had rusted. Early in the trial, the differences among the coated panels were negligible, but over a longer interval Szabolcs's conjecture was corroborated: _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: after 500 hours, the panels with both coatings showed no rust at all, whereas 38% of the surface of the uncoated panels had rusted.
+B: after 2,000 hours, the panels with the zinc-rich primer only had more of their surface rusted than did the panels with the epoxy topcoat only.
+C: after 2,000 hours, each of the three types of coated panels had less than 15% of its surface rusted.
+D: after 2,000 hours, the panels with both coatings had only 3% of their surface rusted, compared with 11% and 34% for the panels with a single coating.
+E: Szabolcs's conjecture is that the two coatings together protect better than either one alone, and the blank must show this "over a longer interval." D does so: after 2,000 hours, the combined coating allowed 3% rust, less than the zinc primer alone (11%) or the epoxy alone (34%). A is the most tempting distractor because its numbers are accurate, but it describes the early (500-hour) results and compares the combined coating only with bare steel, not with either single coating, so it cannot confirm the hypothesis. B reverses the table (11% versus 34%), and C is false because the epoxy-only panels reached 34%.
+Z: 紹波奇的推測是：兩種塗層合用的保護效果優於任何一種單獨使用，而空格必須在「較長時間後」證實這點。D 正是如此：2,000 小時後，雙重塗層只有 3% 生鏽，少於單用鋅底漆（11%）或單用環氧樹脂（34%）。A 最容易誤選，因為數字正確，但它描述的是初期（500 小時）的結果，而且只拿雙重塗層和裸鋼比較，沒有和單一塗層比較，無法證實假說。B 把表格看反了（11% 對 34%）；C 錯誤，因為只塗環氧樹脂的鋼板生鏽達 34%。
+T: 靠近海邊的鋼橋與碼頭出了名地容易腐蝕，因為鹽分會加速鐵的氧化。材料化學家伊內絲．紹波奇假設，把兩種塗層合併使用——一種是富鋅底漆，它會代替鋼材犧牲性地被腐蝕；另一種是環氧樹脂面漆，它會形成惰性屏障——會比任何一種塗層單獨使用提供更強固的保護。她一絲不苟地把塗過塗層的鋼板持續暴露在鹽霧中，並確定每塊表面生鏽的百分比。試驗初期，各種有塗層的鋼板之間差異微不足道，但經過較長時間後，紹波奇的推測得到了證實：_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 500 小時後，有雙重塗層的鋼板完全沒有生鏽，而未塗層鋼板的表面有 38% 生鏽。
+TB: 2,000 小時後，只塗鋅底漆的鋼板生鏽面積比只塗環氧樹脂面漆的鋼板還多。
+TC: 2,000 小時後，三種有塗層的鋼板各自生鏽面積都不到 15%。
+TD: 2,000 小時後，有雙重塗層的鋼板只有 3% 的表面生鏽，而單一塗層的鋼板分別為 11% 與 34%。
+L: The hypothesis compares combined vs. single coatings over the long run｜假說比較的是長期下「雙重」與「單一」塗層
+
+@@ gc-032 soc B
+F: {"type":"bar","title":"Average Test Scores on a Science Passage, by Study Strategy and Timing of Test","x":["Rereading","Concept mapping","Retrieval practice"],"series":[{"name":"Tested after 5 minutes","values":[81,74,70]},{"name":"Tested after 1 week","values":[42,48,63]}],"ymin":0,"ymax":100,"step":20,"ylab":"Average score (% correct)","xlab":"Study strategy"}
+P: Many students habitually reread their notes before an exam, a strategy that feels productive because the material quickly grows familiar. Education researcher Mireille Tano suspected that this sense of fluency is deceptive, and she hypothesized that retrieval practice—recalling material without looking at it—would yield more enduring learning. She randomly assigned students to study a science passage using one of three strategies, then tested half of each group five minutes later and the other half a week later. On the immediate test, rereading appeared to be the most viable strategy, a result that would seemingly vindicate students' predilection for it. Yet that advantage proved ephemeral: _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: after five minutes, students who had reread the passage averaged 81%, compared with 70% for students who had practiced retrieval.
+B: after one week, students who had practiced retrieval averaged 63%, whereas students who had reread the passage averaged only 42%.
+C: after one week, students who had made concept maps averaged a higher score than did students who had practiced retrieval.
+D: after one week, students in every group scored less than half of what students using the same strategy had scored after five minutes.
+E: "That advantage proved ephemeral" means rereading's lead must disappear on the delayed test, so the blank needs one-week results showing rereading behind. B supplies them: after a week, retrieval practice averaged 63% while rereading fell to 42%. A is the most tempting distractor because its figures are accurate, but they describe the five-minute test—the very advantage the sentence says did not last. C misreads the graph (concept mapping's 48% is lower than retrieval practice's 63%), and D is false because no group fell below half (for example, rereading went from 81% to 42%, which is more than half).
+Z: 「那個優勢轉瞬即逝」表示重讀的領先在延後測驗中必須消失，所以空格需要一週後重讀落後的結果。B 正好提供：一週後，提取練習平均 63%，重讀降到 42%。A 最容易誤選，因為數字正確，但描述的是五分鐘後的測驗——正是句子說「沒有持續」的那個優勢。C 看錯圖（概念圖的 48% 低於提取練習的 63%）；D 錯誤，因為沒有一組降到一半以下（例如重讀從 81% 降到 42%，仍超過一半）。
+T: 許多學生習慣在考前重讀筆記，這種策略讓人覺得有成效，因為內容很快就變得熟悉。教育研究者米蕾耶．塔諾懷疑這種流暢感具有欺騙性，並假設提取練習——不看資料而回想內容——會帶來更持久的學習。她把學生隨機分配，以三種策略之一研讀一篇科學文章，然後讓每組一半的人在五分鐘後受測，另一半在一週後受測。在立即測驗中，重讀似乎是最可行的策略，這個結果似乎證明學生偏好它是有道理的。然而，那個優勢轉瞬即逝：_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 五分鐘後，重讀文章的學生平均 81%，而練習提取的學生平均 70%。
+TB: 一週後，練習提取的學生平均 63%，而重讀文章的學生平均只有 42%。
+TC: 一週後，畫概念圖的學生平均分數高於練習提取的學生。
+TD: 一週後，每一組學生的分數都不到同策略學生五分鐘後分數的一半。
+L: "Ephemeral" advantage → look at the delayed (1-week) test｜「轉瞬即逝」的優勢 → 看延後（一週）測驗
+
+@@ gc-033 hum A
+F: {"type":"line","title":"Average Share of Seats Filled at the Larkspur Repertory Theatre, 2012–2017","x":["2012","2013","2014","2015","2016","2017"],"series":[{"name":"Weekday matinees","values":[41,43,62,68,71,73]},{"name":"Evening performances","values":[84,83,82,84,85,83]}],"ymin":0,"ymax":100,"step":20,"ylab":"Seats filled (%)","xlab":"Year"}
+P: Theater managers have long lamented the meager crowds at weekday matinees. In 2014 the Larkspur Repertory Theatre, a venerable company in the fictional city of Bramholt, made its matinees pay-what-you-can, inviting patrons to choose their own ticket price. Skeptics conjectured that the policy would merely siphon audiences away from the full-price evening shows, curtailing the company's main source of revenue. Arts administrator Odile Vasseur scrutinized six years of attendance records and found the skeptics' apprehension largely misplaced: matinee audiences grew conspicuously after the change, while _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: evening performances remained between 82% and 85% full in every year from 2012 to 2017.
+B: matinees went from being 43% full in 2013 to being 62% full in 2014.
+C: evening attendance fell sharply after 2014, dropping below matinee attendance by 2017.
+D: matinees were fuller than evening performances in each year after the policy began.
+E: The skeptics feared that cheap matinees would draw audiences away from evening shows, so to show that fear was "misplaced," the blank must show that evening attendance held steady. A does: evening performances stayed between 82% and 85% full throughout, with no drop after 2014. B is the most tempting distractor because its numbers are accurate, but it describes matinee growth, which the sentence has already stated; it says nothing about the evening shows the skeptics worried about. C and D both misread the graph: evening attendance (83% in 2017) never fell below matinee attendance (73% in 2017).
+Z: 懷疑者擔心便宜的日場會把觀眾從晚場吸走，所以要證明這種擔憂「多慮了」，空格必須顯示晚場上座率維持穩定。A 正是如此：晚場一直維持在 82% 到 85% 之間，2014 年後並未下降。B 最容易誤選，因為數字正確，但它描述的是日場的成長，而這點句子已經說過；它完全沒有談到懷疑者擔心的晚場。C 與 D 都看錯圖：晚場上座率（2017 年 83%）從未低於日場（2017 年 73%）。
+T: 劇院經理長久以來一直感嘆平日日場的觀眾稀少。2014 年，拉克斯珀保留劇目劇院——虛構城市布拉姆霍特中一家歷史悠久的劇團——把日場改為「隨意付費」，讓觀眾自行決定票價。懷疑者推測，這項政策只會把觀眾從全價的晚場吸走，削減劇團的主要收入來源。藝術行政人員奧迪兒．瓦瑟仔細檢視了六年的出席紀錄，發現懷疑者的憂慮大多是多餘的：改變之後日場觀眾明顯增加，而 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 從 2012 到 2017 年，晚場演出每年的上座率都維持在 82% 到 85% 之間。
+TB: 日場的上座率從 2013 年的 43% 上升到 2014 年的 62%。
+TC: 2014 年後晚場出席率急遽下降，到 2017 年已低於日場。
+TD: 政策開始後的每一年，日場都比晚場坐得更滿。
+L: The fear was about evening shows → show evenings held steady｜擔憂的是晚場 → 要顯示晚場維持穩定
+
+@@ gc-034 soc C
+F: {"type":"table","title":"Students Choosing Fruit at Lunch in Four Middle Schools Before and After Cafeteria Changes","cols":["School (change made)","Students choosing fruit before change (%)","Students choosing fruit after change (%)"],"rows":[["Ashby (fruit moved to start of line)","24","41"],["Brennan (fruit served sliced)","22","35"],["Corwin (nutrition posters hung)","25","26"],["Dalton (no change)","23","24"]]}
+P: Posters exhorting students to eat more produce are a ubiquitous fixture of school cafeterias. Public health researcher Nadia Feldmann doubted that such admonitions do much, and she hypothesized that subtly altering how fruit is presented would augment students' choices far more. In a hypothetical trial, she arranged a different change at each of three middle schools and left a fourth school unchanged for comparison, then meticulously tallied lunch trays. Moving the fruit or slicing it produced conspicuous gains, but the posters' effect, by contrast, was negligible: _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: at Ashby, the share of students choosing fruit rose from 24% to 41% after the fruit was moved to the start of the line.
+B: at Corwin, a larger share of students chose fruit after the posters were hung than at Brennan after the fruit was sliced.
+C: at Corwin, the share of students choosing fruit rose by just 1 percentage point, the same increase seen at Dalton, where nothing was changed.
+D: at every school, fewer than 30% of students chose fruit after the changes were made.
+E: The blank must illustrate that the posters had a "negligible" effect. C does so convincingly: at Corwin, where posters were hung, fruit choices rose only from 25% to 26%, the same 1-point increase that occurred at Dalton, the comparison school with no change at all. A is the most tempting distractor because its figures are accurate, but it shows a large gain from moving the fruit—evidence for the "conspicuous gains" already mentioned, not for the posters' weak effect. B misreads the table (26% at Corwin versus 35% at Brennan), and D is false because Ashby (41%) and Brennan (35%) exceeded 30%.
+Z: 空格必須說明海報的效果「微不足道」。C 最有說服力：在張貼海報的科溫中學，選水果的比例只從 25% 升到 26%，和完全沒有改變的對照學校道爾頓一樣只增加 1 個百分點。A 最容易誤選，因為數字正確，但它顯示的是移動水果帶來的大幅增加——支持的是前面已提到的「明顯成效」，而不是海報效果薄弱。B 看錯表格（科溫 26%，布倫南 35%）；D 錯誤，因為阿什比（41%）和布倫南（35%）都超過 30%。
+T: 勸學生多吃蔬果的海報是學校餐廳裡隨處可見的擺設。公共衛生研究者娜迪亞．費爾德曼懷疑這類勸誡沒什麼作用，並假設巧妙改變水果的呈現方式，會更能增加學生的選擇。在一項假設性的試驗中，她在三所中學各做了一種不同的改變，並讓第四所學校維持原狀作為對照，然後一絲不苟地統計午餐餐盤。移動水果的位置或把水果切片都帶來明顯的增加，但相較之下，海報的效果微不足道：_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 在阿什比，水果移到取餐動線起點後，選擇水果的學生比例從 24% 上升到 41%。
+TB: 在科溫，張貼海報後選擇水果的學生比例，比布倫南把水果切片後還高。
+TC: 在科溫，選擇水果的學生比例只上升 1 個百分點，與完全沒有改變的道爾頓增幅相同。
+TD: 改變之後，每所學校選擇水果的學生都不到 30%。
+L: "Negligible" is best shown against the no-change control｜「微不足道」最好用無改變的對照組來證明
+
+@@ gc-035 hum B
+F: {"type":"table","title":"Midafternoon Indoor Temperatures in Four Traditional Houses in Qarsun, July","cols":["House (cooling features)","Outdoor temperature (°C)","Indoor temperature (°C)"],"rows":[["House 1 (wind tower and courtyard pool)","44","29"],["House 2 (wind tower only)","44","33"],["House 3 (courtyard pool only)","44","36"],["House 4 (neither feature)","44","41"]]}
+P: Some scholars have regarded the ornate wind towers that crown old houses in Qarsun, a fictional desert town, as largely emblematic—ornamental displays of a family's wealth. Architectural historian Leyla Darvishi contends that the towers were also eminently pragmatic, channeling breezes downward to mitigate the arid region's punishing heat. To substantiate her view, she measured midafternoon temperatures inside four surviving houses on the same July day. Her data suggest that the towers worked best in tandem with the shallow courtyard pools that often accompany them: a house with only a tower was markedly cooler than a house with neither feature, but _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: the house with neither feature was 41°C indoors, only 3 degrees cooler than the outdoor air.
+B: the house with both a tower and a pool was cooler still, at 29°C compared with 33°C for the house with a tower only.
+C: a tower alone lowered the indoor temperature more than a tower and a pool together did.
+D: the house with a pool only was 36°C indoors, 5 degrees cooler than the house with neither feature.
+E: The claim is that towers work best "in tandem with" pools, and "but" signals that the tower-only house, though cooler, was not the best. B completes this: the house with both features (29°C) was cooler than the tower-only house (33°C). A is the most tempting distractor because its numbers are accurate, but it concerns only the house without either feature and does not address the tower-and-pool combination. D is also accurate but likewise irrelevant, since it involves no tower at all, and C reverses the table (33°C is warmer than 29°C).
+Z: 論點是風塔「與水池搭配」時效果最好，而 but 表示只有風塔的房子雖然較涼，卻不是最涼的。B 正好完成這點：兩種設施兼具的房子（29°C）比只有風塔的房子（33°C）更涼。A 最容易誤選，因為數字正確，但它只談兩種設施都沒有的房子，與風塔加水池的組合無關。D 也正確但同樣無關，因為完全沒涉及風塔；C 把表格看反了（33°C 比 29°C 熱）。
+T: 有些學者認為，虛構沙漠小鎮卡爾松的老房子頂上那些華麗的風塔主要是象徵性的——是炫耀家族財富的裝飾。建築史學家蕾拉．達維希則主張，這些風塔也極為務實，能把微風向下導引，以減緩這個乾燥地區難耐的酷熱。為了證實她的觀點，她在七月的同一天測量了四棟現存房屋內午後的溫度。她的數據顯示，風塔與常伴隨它們的淺庭院水池搭配時效果最好：只有風塔的房子明顯比兩者皆無的房子涼爽，但 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 兩種設施都沒有的房子室內為 41°C，只比室外空氣低 3 度。
+TB: 同時有風塔與水池的房子更涼，為 29°C，而只有風塔的房子為 33°C。
+TC: 只有風塔時，室內溫度降得比風塔與水池並用時更多。
+TD: 只有水池的房子室內為 36°C，比兩者皆無的房子低 5 度。
+L: "In tandem" → compare tower+pool with tower only｜「搭配」→ 比較風塔加水池與只有風塔
+
+@@ gc-036 sci A
+F: {"type":"bar","title":"Mass Lost by Two Bioplastic Films After 180 Days in Three Environments","x":["Industrial compost","Garden soil","Seawater"],"series":[{"name":"PLA film","values":[90,8,2]},{"name":"PHA film","values":[94,61,38]}],"ymin":0,"ymax":100,"step":20,"ylab":"Mass lost (%)","xlab":"Environment"}
+P: Packaging labeled "biodegradable" is increasingly ubiquitous, but materials scientist Annika Strand cautions that the label can be deceptive, because whether a polymer actually breaks down is contingent on its surroundings. To ascertain how much the environment matters, she buried identical films of two plant-derived plastics, PLA and PHA, in three settings and meticulously weighed what remained after six months. Under the elevated heat and copious microbes of an industrial composting facility, both films nearly vanished, a result that would seem to vindicate the label. In cooler and less hospitable settings, however, the two polymers diverged conspicuously: _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: in seawater, the PHA film lost 38% of its mass, whereas the PLA film lost only 2%.
+B: in industrial compost, the PHA film lost 94% of its mass, and the PLA film lost 90%.
+C: in garden soil, the PLA film lost more of its mass than the PHA film did.
+D: in both garden soil and seawater, each film lost less than half of its mass.
+E: The blank must show the two polymers behaving very differently in the "cooler and less hospitable settings," that is, soil or seawater. A does: in seawater the PHA film lost 38% of its mass but the PLA film only 2%. B is the most tempting distractor because its numbers are accurate, but they describe industrial compost, where the films behaved similarly—the opposite of diverging. C reverses the soil results (8% for PLA versus 61% for PHA), and D is false because the PHA film lost 61% in garden soil.
+Z: 空格必須顯示兩種聚合物在「較涼、較不友善的環境」（土壤或海水）中表現截然不同。A 正是如此：在海水中，PHA 薄膜失去 38% 的質量，PLA 只失去 2%。B 最容易誤選，因為數字正確，但描述的是工業堆肥，兩者表現相近——與「分歧」正好相反。C 把土壤結果看反了（PLA 8%，PHA 61%）；D 錯誤，因為 PHA 在花園土壤中失去了 61%。
+T: 標示為「可生物分解」的包裝越來越普遍，但材料科學家安妮卡．斯特蘭德提醒，這個標示可能具有誤導性，因為聚合物是否真的會分解，取決於它所處的環境。為了確定環境的影響有多大，她把兩種植物來源塑膠 PLA 與 PHA 的相同薄膜埋在三種環境中，並在六個月後一絲不苟地秤量剩餘的部分。在工業堆肥場的高溫與大量微生物之下，兩種薄膜幾乎完全消失，這個結果似乎證明標示屬實。然而在較涼爽、較不友善的環境中，兩種聚合物的表現明顯分歧：_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 在海水中，PHA 薄膜失去 38% 的質量，而 PLA 薄膜只失去 2%。
+TB: 在工業堆肥中，PHA 薄膜失去 94% 的質量，PLA 薄膜失去 90%。
+TC: 在花園土壤中，PLA 薄膜失去的質量比 PHA 薄膜多。
+TD: 在花園土壤和海水中，兩種薄膜失去的質量都不到一半。
+L: "Diverged" in harsher settings → soil or seawater, not compost｜在較嚴苛環境「分歧」→ 看土壤或海水，不是堆肥
+
+@@ gc-037 soc D
+F: {"type":"table","title":"Average Number of Neighbors Residents Knew by Name Before and After a Shared Garden Opened","cols":["Group of residents","Before garden opened","Two years after garden opened"],"rows":[["Garden members","4.1","9.6"],["Nonmembers living beside the garden","3.9","5.2"],["Residents of a similar neighborhood with no garden","4.0","4.3"]],"note":"Values are average numbers of neighbors known by name."}
+P: Urban sociologists have long conjectured that shared spaces cultivate neighborly ties, but such claims are notoriously difficult to substantiate. Sociologist Tobias Gakuru seized an opportunity when a vacant lot in a fictional city was converted into a community garden. He surveyed garden members, nonmembers living on the blocks beside the garden, and residents of a demographically similar neighborhood that had no garden, asking each how many neighbors they knew by name. Gregarious garden members, unsurprisingly, came to know many more neighbors over two years. More intriguingly, Gakuru found that the garden's benefits were not confined to its participants, even if they were attenuated for peripheral residents: _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: garden members knew an average of 9.6 neighbors by name after two years, more than twice as many as before.
+B: nonmembers living beside the garden knew more neighbors by name after two years than garden members did.
+C: residents of the neighborhood with no garden knew fewer neighbors by name after two years than before.
+D: nonmembers beside the garden came to know about 1.3 more neighbors by name, whereas residents of the neighborhood with no garden came to know only 0.3 more.
+E: The blank must show that the garden benefited people who did not participate, though less than members. D does: nonmembers beside the garden gained 1.3 neighbors (3.9 to 5.2), a smaller gain than members' but larger than the 0.3 gain (4.0 to 4.3) in the comparison neighborhood, which rules out a general trend. A is the most tempting distractor because it is accurate (9.6 is more than twice 4.1), but it describes garden members, whose gains the passage has already called unsurprising. B misreads the table (5.2 versus 9.6), and C is false because the comparison group rose from 4.0 to 4.3.
+Z: 空格必須顯示花園也讓沒有參與的人受益，只是程度較小。D 正是如此：花園旁的非會員多認識了 1.3 位鄰居（3.9 到 5.2），雖少於會員，卻多於對照社區的 0.3 位（4.0 到 4.3），排除了整體趨勢的解釋。A 最容易誤選，因為它是正確的（9.6 超過 4.1 的兩倍），但描述的是會員，而文章已說他們的增加「不令人意外」。B 看錯表格（5.2 對 9.6）；C 錯誤，因為對照組從 4.0 升到 4.3。
+T: 都市社會學家長久以來推測，共享空間能培養鄰里關係，但這類主張出了名地難以證實。社會學家托比亞斯．加庫魯抓住了一個機會：某座虛構城市中的一塊空地被改建成社區花園。他調查了花園會員、住在花園旁街區的非會員，以及一個人口結構相似但沒有花園的社區居民，詢問每個人能叫出幾位鄰居的名字。熱愛交際的花園會員兩年下來認識了多得多的鄰居，這並不令人意外。更耐人尋味的是，加庫魯發現花園的益處並不限於參與者，儘管對周邊居民的效果較弱：_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 兩年後，花園會員平均能叫出 9.6 位鄰居的名字，是先前的兩倍多。
+TB: 兩年後，住在花園旁的非會員認識的鄰居比花園會員還多。
+TC: 沒有花園的社區居民兩年後認識的鄰居比先前少。
+TD: 花園旁的非會員多認識了約 1.3 位鄰居，而沒有花園的社區居民只多認識 0.3 位。
+L: Benefit beyond members → nonmembers' gain vs. the no-garden control｜益處超出會員 → 非會員的增加對照無花園社區
+
+@@ gc-038 sci A
+F: {"type":"line","title":"Average Daily Sodium Intake from Two Food Sources in Velmora, 2010–2014","x":["2010","2011","2012","2013","2014"],"series":[{"name":"Sodium from bread","values":[720,650,570,510,480]},{"name":"Sodium from packaged soups","values":[410,405,415,400,410]}],"ymin":0,"ymax":1000,"step":200,"ylab":"Sodium intake per person (mg per day)","xlab":"Year"}
+P: Bread is a surprisingly prevalent source of dietary sodium. Beginning in 2010, bakers in Velmora, a hypothetical country, agreed to trim the salt in their loaves by small annual increments, each cut intended to be imperceptible to consumers' palates. Skeptics conjectured that the program would prove futile: people deprived of salty bread, they argued, would simply compensate by gravitating toward other salty foods, such as packaged soups. Nutrition epidemiologist Carmen Iturbe scrutinized national dietary surveys to ascertain whether this happened. Sodium intake from bread declined steadily, and Iturbe found little sign of the compensation the skeptics had predicted: _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: sodium intake from packaged soups stayed between 400 and 415 mg per day throughout the period.
+B: sodium intake from bread fell from 720 mg per day in 2010 to 480 mg per day in 2014.
+C: sodium intake from packaged soups rose each year as sodium intake from bread fell.
+D: by 2014, people consumed more sodium from packaged soups than from bread.
+E: The skeptics predicted that people would compensate by eating more of other salty foods, such as packaged soups, so the blank must show that soup sodium did not rise. A does: sodium from soups stayed between 400 and 415 mg per day from 2010 to 2014. B is the most tempting distractor because its numbers are accurate, but it describes the decline in bread sodium that the sentence has already stated; it does not address compensation. C is false because soup sodium fluctuated rather than rising each year (for example, 415 to 400 from 2012 to 2013), and D is false because in 2014 bread (480 mg) still exceeded soups (410 mg).
+Z: 懷疑者預測人們會改吃其他鹹的食物（例如包裝湯品）來彌補，所以空格必須顯示湯品的鈉沒有增加。A 正是如此：2010 到 2014 年間，來自湯品的鈉一直維持在每日 400 到 415 毫克之間。B 最容易誤選，因為數字正確，但它描述的是麵包鈉攝取量的下降，而這點句子已經說過；它沒有談到「補償」。C 錯誤，因為湯品的鈉是上下波動而非逐年上升（例如 2012 到 2013 年從 415 降到 400）；D 錯誤，因為 2014 年麵包（480 毫克）仍高於湯品（410 毫克）。
+T: 麵包是飲食中鈉的一個出奇普遍的來源。從 2010 年起，假設國家維爾莫拉的麵包師傅同意每年小幅減少麵包中的鹽，每次減量都設計成消費者的味覺察覺不到。懷疑者推測這個計畫將徒勞無功：他們認為，吃不到鹹麵包的人只會轉而吃其他鹹的食物，例如包裝湯品，來加以彌補。營養流行病學家卡門．伊圖爾貝仔細檢視全國飲食調查，以確定是否真的如此。來自麵包的鈉攝取量穩定下降，而伊圖爾貝幾乎沒有發現懷疑者所預測的補償現象：_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 整段期間，來自包裝湯品的鈉攝取量一直維持在每日 400 到 415 毫克之間。
+TB: 來自麵包的鈉攝取量從 2010 年的每日 720 毫克降到 2014 年的每日 480 毫克。
+TC: 隨著來自麵包的鈉下降，來自包裝湯品的鈉逐年上升。
+TD: 到 2014 年，人們從包裝湯品攝取的鈉已多於從麵包攝取的鈉。
+L: No compensation → the other food's line stays flat｜沒有補償 → 另一種食物的線維持平穩
+
+@@ gc-039 hum C
+F: {"type":"table","title":"Average Delivery Time for Letters Sent from the Port of Halvern","cols":["Destination (route)","Distance from Halvern (km)","Before 1770 (days)","After 1790 (days)"],"rows":[["Ostry (road)","60","2","1"],["Belcourt (road)","140","5","2"],["Marrin (road)","230","9","3"],["Tolland (river)","200","6","6"]],"note":"The main road from Halvern was rebuilt between 1770 and 1790; Tolland was reached by river boat in both periods."}
+P: Between 1770 and 1790, the rudimentary, rutted main road leading inland from Halvern, a fictional port, was rebuilt with a durable gravel surface. Historian Edmund Prowse has meticulously compiled delivery times from the postmarks on extant letters, and he attributes the conspicuous acceleration of the mail to the new road itself rather than to a general improvement in the postal service, such as more diligent couriers or more frequent departures. To buttress his argument, Prowse points to a salient contrast: deliveries to towns along the rebuilt road became markedly faster, yet _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: delivery to Marrin, the most distant town, fell from 9 days before 1770 to 3 days after 1790.
+B: delivery to Tolland, which was reached by river, took longer after 1790 than before 1770.
+C: delivery to Tolland, which was reached by river rather than by road, took 6 days both before 1770 and after 1790.
+D: deliveries to every destination took at most half as long after 1790 as before 1770.
+E: Prowse attributes the faster mail to the road, not to the postal service in general; the "yet" contrast should therefore show that mail not using the road did not speed up. C does: delivery to Tolland, reached by river, took 6 days in both periods, so a service-wide improvement cannot explain the faster road deliveries. A is the most tempting distractor because it is accurate, but Marrin is on the road, so it only repeats the speedup the sentence has already described. B misreads the table (6 days in both periods), and D is false because Tolland's time did not change.
+Z: 普勞斯把郵件變快歸因於道路，而非整體郵政服務的改善；因此 yet 之後的對比應顯示不走這條路的郵件並沒有變快。C 正是如此：靠河運抵達的托蘭在兩個時期都需要 6 天，所以整體服務改善無法解釋陸路郵件的加速。A 最容易誤選，因為它是正確的，但馬林位在這條路上，只是重複句子已描述的加速。B 看錯表格（兩個時期都是 6 天）；D 錯誤，因為托蘭的時間沒有改變。
+T: 1770 到 1790 年間，從虛構港口哈爾文通往內陸、簡陋且滿是車轍的主要道路，被重建為耐用的碎石路面。歷史學家愛德蒙．普勞斯一絲不苟地從現存信件的郵戳整理出遞送時間，他把郵件明顯加速歸因於這條新路本身，而不是郵政服務的普遍改善，例如更勤快的信差或更頻繁的發班。為了支持他的論點，普勞斯指出一個顯著的對比：沿著重建道路的城鎮，郵件明顯變快了，然而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 寄往最遠城鎮馬林的郵件，從 1770 年前的 9 天縮短為 1790 年後的 3 天。
+TB: 寄往靠河運抵達之托蘭的郵件，1790 年後比 1770 年前花的時間更長。
+TC: 寄往靠河運而非陸路抵達之托蘭的郵件，在 1770 年前與 1790 年後都需要 6 天。
+TD: 1790 年後，寄往每個目的地的郵件所需時間都最多只有 1770 年前的一半。
+L: Rule out a general cause → the route the road didn't touch stayed the same｜排除普遍原因 → 道路沒影響到的路線維持不變
+
+@@ gc-040 hum B
+F: {"type":"bar","title":"Share of Performances Devoted to Works Created Within the Previous Ten Years at Three Ballet Companies","x":["Merrow Ballet","Castellan Ballet","Ridley Dance Theatre"],"series":[{"name":"2000 season","values":[12,30,25]},{"name":"2020 season","values":[47,34,22]}],"ymin":0,"ymax":60,"step":10,"ylab":"Performances featuring new works (%)","xlab":"Company"}
+P: For decades, critics derided the Merrow Ballet, a venerable company in a fictional capital, as hidebound, its repertoire dominated by nineteenth-century classics performed with little deviation from tradition. Dance historian Sofia Albescu contends that this reputation, however apt it once was, has become outmoded. Albescu compared the Merrow's programming with that of two peer companies long celebrated for their audacious commissions. She concedes that the critics' charge was warranted in 2000, when the Merrow devoted a smaller share of its performances to recent works than either of its peers did. By 2020, however, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: the Ridley Dance Theatre devoted 22% of its performances to recent works, down from 25% in 2000.
+B: the Merrow devoted 47% of its performances to recent works, a greater share than either the Castellan (34%) or the Ridley (22%) did.
+C: the Castellan Ballet devoted a greater share of its performances to recent works than the Merrow did.
+D: each of the three companies devoted a greater share of its performances to recent works than it had in 2000.
+E: "However" signals a reversal of the 2000 situation, in which the Merrow trailed both peers, so the blank must show the Merrow leading by 2020. B does: the Merrow's 47% exceeded both the Castellan's 34% and the Ridley's 22%. A is the most tempting distractor because its numbers are accurate, but it describes only the Ridley's slight decline and says nothing about the Merrow, whose reputation is the subject of Albescu's argument. C misreads the graph (34% versus 47%), and D is false because the Ridley's share fell from 25% to 22%.
+Z: However 表示與 2000 年的情況相反——當時梅羅落後兩個同業——因此空格必須顯示梅羅到 2020 年已經領先。B 正是如此：梅羅的 47% 高於卡斯特蘭的 34% 與里德利的 22%。A 最容易誤選，因為數字正確，但它只描述里德利的小幅下降，完全沒提到梅羅，而梅羅的名聲才是阿爾貝斯庫論證的主題。C 看錯圖（34% 對 47%）；D 錯誤，因為里德利的比例從 25% 降到 22%。
+T: 數十年來，評論家嘲笑梅羅芭蕾舞團——某虛構首都中一家歷史悠久的舞團——墨守成規，其劇目以十九世紀經典為主，演出時幾乎不偏離傳統。舞蹈史學家蘇菲亞．阿爾貝斯庫主張，這個名聲不論過去多麼貼切，如今都已過時。阿爾貝斯庫比較了梅羅與兩家長久以來以大膽委託新作著稱的同業的節目安排。她承認評論家的指責在 2000 年是有道理的，當時梅羅用於近期作品的演出比例低於兩家同業。然而，到了 2020 年，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 里德利舞蹈劇場把 22% 的演出用於近期作品，低於 2000 年的 25%。
+TB: 梅羅把 47% 的演出用於近期作品，比例高於卡斯特蘭（34%）與里德利（22%）。
+TC: 卡斯特蘭芭蕾舞團用於近期作品的演出比例高於梅羅。
+TD: 三家舞團用於近期作品的演出比例都比 2000 年更高。
+L: "However" reverses 2000 → Merrow must lead in 2020｜However 翻轉 2000 年情況 → 2020 年梅羅必須領先

@@ -1,6 +1,6 @@
 # AI hard-practice question sources
 
-Plain-text sources for the 🤖 AI Hard Practice questions shown on `official-categories.html` (source switch: Official / AI Hard Practice / All).
+Plain-text sources for the 🤖 AI Hard Practice questions shown on `official-categories.html` (listed with the official questions in each type; source switch: All / Official / AI). Vocabulary and Grammar AI questions come from `scripts/build_ai_vocab_grammar.py`.
 
 - One file per batch: `<order>_<cat>_<sub>__<part>.txt` — `cat` is `rc`, `study`, `graph` or `notes`; `sub` is the question-type id used in `assets/official-categories.js` (`CATS`). A new question type needs one new entry in `CATS` there.
 - Block format, fields and figure JSON: see the docstring of `scripts/build_ai_practice.py`. Read `01_rc_main_idea__01.txt` as the model for quality, length, explanations and translations.

@@ -1,8 +1,9 @@
-/* Official Digital SAT questions (Practice Tests 1–10) regrouped by category — official-categories.html */
+/* Official Digital SAT questions (Practice Tests 1–10) + AI practice questions, grouped by category — official-categories.html */
 (() => {
   const DATA_URL = 'data/official-by-category.json?v=20261204b';
-  const AI_URL = 'data/ai-practice-by-category.json?v=20261205s';
-  const SRCS = { off: ['📘 Official', '官方試題'], ai: ['🤖 AI Hard Practice', 'AI 高難度練習'], all: ['All', '全部'] };
+  const AI_URL = 'data/ai-practice-by-category.json?v=20261231a';
+  const AI_VG_URL = 'data/ai-vocab-grammar-by-category.json?v=20261231a';
+  const SRCS = { all: ['全部 All', '官方題＋AI 模擬題'], off: ['📘 官方題 Official', '官方試題'], ai: ['🤖 AI 模擬題', 'AI 模擬試題'] };
   const KEY = 'sat-official-categories-v1';
   const QUIZ_BASE = 'https://jenniferenglishteacher.github.io/digital-sat-mock-quizzes/';
 
@@ -34,10 +35,14 @@
       ['weaken', 'Finding that WEAKENS / UNDERMINES a claim', '哪個發現「削弱」主張'],
       ['quote_lit', 'Quotation from a literary work illustrates a claim', '文學引文佐證主張'],
       ['quote_source', 'Quotation / survey response from a scholar or study', '學者、研究或調查引文佐證'],
-      ['method', 'Scientific methodology: logic & loopholes', '研究方法：邏輯與漏洞（支持／削弱）'] ] },
+      ['method', 'Scientific methodology: logic & loopholes', '研究方法：邏輯與漏洞（支持／削弱）'],
+      ['paper_view', 'Two papers: how one views the other', '兩篇論文：一方如何看待另一方'],
+      ['study_infer', 'What can be inferred from the study', '從研究可推論出什麼'] ] },
     { id: 'graph', n: '⑤', en: 'Graphs & Tables', zh: '圖表理解與分析', subs: [
       ['g_complete', 'Use data to complete a statement / example', '用圖表數據完成敘述'],
-      ['g_support', 'Data that support or weaken a claim', '圖表數據支持或削弱主張'] ] },
+      ['g_support', 'Data that support or weaken a claim', '圖表數據支持或削弱主張'],
+      ['g_trend', 'Trends & implications in the data', '圖表趨勢與意涵'],
+      ['g_limit', 'What the data can and cannot show', '數據的限制與所需證據'] ] },
     { id: 'notes', n: '⑥', en: 'Student’s Notes', zh: '學生筆記（修辭綜合）', subs: [
       ['n_compare', 'Compare / contrast (similarity, difference)', '比較或對比'],
       ['n_introduce', 'Introduce / describe to an audience', '向（不）熟悉的讀者介紹'],
@@ -53,11 +58,16 @@
   const $ = s => document.querySelector(s);
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const blanks = h => h.replace(/_{3,}/g, '<span class="gb-blank">______</span>');
-  const AI_SHORT = { main_idea: 'Main idea', purpose: 'Main purpose', function: 'Function', detail: 'Detail', inference: 'Inference', cross_text: 'Cross-text', method: 'Methodology', support: 'Support a claim', weaken: 'Weaken a claim', quote_lit: 'Literary quotation', quote_source: 'Quotation / survey' };
-  const src = q => q.ai ? `AI Practice · ${AI_SHORT[q.sub] || q.sub} #${q.n}` : `Test ${q.test} · M${q.mod} · Q${q.n}`;
+  const AI_SHORT = { main_idea: 'Main idea', purpose: 'Main purpose', function: 'Function', detail: 'Detail', inference: 'Inference', cross_text: 'Cross-text', method: 'Methodology', support: 'Support a claim', weaken: 'Weaken a claim', quote_lit: 'Literary quotation', quote_source: 'Quotation / survey', paper_view: 'Two papers', study_infer: 'Study inference', g_complete: 'Complete with data', g_support: 'Data & claims', g_trend: 'Trends', g_limit: 'Data limits' };
+  const src = q => q.from ? `AI · ${q.from}` : q.ai ? `AI Practice · ${AI_SHORT[q.sub] || q.sub} #${q.n}` : `Test ${q.test} · M${q.mod} · Q${q.n}`;
   const srcOK = (q, s) => s === 'all' || (s === 'ai' ? !!q.ai : !q.ai);
-  const href = o => '#' + new URLSearchParams(Object.fromEntries(Object.entries(o).filter(([k, v]) => v && !(k === 'src' && v === 'off'))));
+  const href = o => '#' + new URLSearchParams(Object.fromEntries(Object.entries(o).filter(([k, v]) => v && !(k === 'src' && v === 'all'))));
   const quizUrl = q => QUIZ_BASE + (q.test === 10 ? `Practice_Test_10_Module_${q.mod}_mock_quiz.html` : `practice_test_${q.test}_module_${q.mod}_mock_quiz.html`);
+
+  const AI_NOTE = {
+    vocab: '🤖 AI 模擬題：原創 Mock 1–25，每題約 50 字短文，至少含 8 個 SAT 詞彙，難度 CEFR B2–C1。',
+    grammar: '🤖 AI 模擬題：依官方文法考點編寫；來源標示「改寫自官方」者，是由官方題縮短改寫。',
+  };
 
   let ALL = [], BYID = {}, order = null;
   let state = { answers: {}, wrong: {} };
@@ -67,7 +77,7 @@
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
     const cat = CAT[p.get('cat')] ? p.get('cat') : 'vocab';
-    const s = SRCS[p.get('src')] ? p.get('src') : 'off';
+    const s = SRCS[p.get('src')] ? p.get('src') : 'all';
     return { cat, sub: p.get('sub') || '', g: p.get('g') || '', src: s };
   }
   function setHash(v) {
@@ -94,6 +104,11 @@
     }).join('');
   }
 
+  function split(list) {
+    const a = list.filter(q => q.ai).length, o = list.length - a;
+    return `<small class="oc-split">${[o && `📘 官方 ${o}`, a && `🤖 AI ${a}`].filter(Boolean).join(' · ')}</small>`;
+  }
+
   function renderSide(view) {
     const c = CAT[view.cat]; const base = filtered(view, true);
     const items = [['', 'All question types', '全部題型']].concat(c.subs);
@@ -101,7 +116,7 @@
       const list = id ? base.filter(q => q.sub === id) : base;
       if (id && !ALL.some(q => q.cat === c.id && q.sub === id && srcOK(q, view.src))) return '';
       const done = list.filter(q => state.answers[q.id]).length; const pct = list.length ? Math.round(done / list.length * 100) : 0;
-      return `<a class="gb-cnav ${view.sub === id ? 'active' : ''}" href="${href({ cat: view.cat, sub: id, g: view.g, src: view.src })}"><span class="gb-cnav-t"><b>${esc(en)}</b><small>${esc(zh)}</small></span><span class="gb-cnav-n">${done}/${list.length}</span><span class="gb-bar"><i style="width:${pct}%"></i></span></a>`;
+      return `<a class="gb-cnav ${view.sub === id ? 'active' : ''}" href="${href({ cat: view.cat, sub: id, g: view.g, src: view.src })}"><span class="gb-cnav-t"><b>${esc(en)}</b><small>${esc(zh)}</small>${split(list)}</span><span class="gb-cnav-n">${done}/${list.length}</span><span class="gb-bar"><i style="width:${pct}%"></i></span></a>`;
     }).join('');
     let extra = '';
     if (view.cat === 'grammar') extra = `<div class="oc-side-links"><p class="eyebrow">更多文法練習</p><a class="gb-btn gb-btn-sm" href="grammar-bank.html?set=official">① Official Grammar Bank（規則說明）</a><a class="gb-btn gb-btn-sm" href="grammar-bank.html?set=ai">② AI-generated Grammar Qs</a></div>`;
@@ -164,7 +179,7 @@
     const dup = q.dup.length ? `<span class="oc-dup" title="This question also appears in another test">also ${q.dup.map(d => { const x = BYID[d]; return x ? esc(src(x)) : d; }).join(', ')}</span>` : '';
     art.innerHTML = `
       <div class="gb-q-head">
-        ${q.ai ? `<span class="gb-badge ai">🤖 AI 高難度</span><span class="gb-origin">${esc(src(q))}</span>` : `<span class="gb-badge official">官方 Official</span>
+        ${q.ai ? `<span class="gb-badge ai">🤖 AI 模擬題</span><span class="gb-origin">${esc(src(q))}</span>` : `<span class="gb-badge official">官方 Official</span>
         <a class="gb-origin oc-src" href="${quizUrl(q)}" target="_blank" rel="noopener" title="Open the full module quiz">${esc(src(q))} ↗</a>`}
         <span class="gb-tag gb-tag-sub">${esc(sn.zh)}</span>
         ${q.genre ? `<span class="gb-tag oc-genre oc-g-${q.genre}">${esc(GENRES[q.genre][0])}</span>` : ''}
@@ -236,12 +251,17 @@
         <p class="gb-dim">${list.length} 題 · 已作答 ${done.length} · 答對 ${right.length}${view.g ? ' · ' + esc(GENRES[view.g][1]) : ''}</p></div>
       </div>
       ${schips}${gchips}
-      ${view.src !== 'off' && hasAI ? '<p class="oc-ai-note">🤖 AI 高難度練習：文學與演說選文取自公版作品（部分改寫、刪節）；科學與社會科學短文為依真實研究領域撰寫的練習情境，研究者姓名為虛構。每篇至少含 6 個 SAT 單字（🔑 黃底字，滑過看中英解釋）。</p>' : ''}
+      ${view.src !== 'off' && AI_NOTE[view.cat] ? `<p class="oc-ai-note">${AI_NOTE[view.cat]}</p>` : ''}
+      ${view.src !== 'off' && hasAI && ['rc', 'study', 'graph'].includes(view.cat) ? '<p class="oc-ai-note">🤖 AI 高難度模擬題：文學與演說選文取自公版作品（部分改寫、刪節）；科學與社會科學短文為依真實研究領域撰寫的練習情境，研究者姓名為虛構。每篇至少含 6 個 SAT 單字（🔑 黃底字，滑過看中英解釋）。</p>' : ''}
       <div class="gb-list"></div>`;
     const box = main.querySelector('.gb-list');
     if (!list.length) { box.innerHTML = '<div class="gb-empty">沒有符合的題目。試試清除搜尋或切換篩選。</div>'; return; }
+    const nAI = list.filter(q => q.ai).length, mixed = !order && nAI && nAI < list.length;
     let i = 0; const step = 25;
-    const more = () => { list.slice(i, i + step).forEach(q => box.append(card(q))); i += step;
+    const more = () => { list.slice(i, i + step).forEach((q, k) => {
+      const prev = list[i + k - 1];
+      if (mixed && (!prev || !!prev.ai !== !!q.ai)) { const h = document.createElement('h3'); h.className = 'oc-group'; h.textContent = q.ai ? `🤖 AI 模擬題（${nAI} 題）` : `📘 官方題（${list.length - nAI} 題）`; box.append(h); }
+      box.append(card(q)); }); i += step;
       const old = box.querySelector('.oc-more'); if (old) old.remove();
       if (i < list.length) { const b = document.createElement('button'); b.className = 'gb-btn oc-more'; b.textContent = `顯示更多（還有 ${list.length - i} 題）`; b.onclick = more; box.append(b); } };
     more();
@@ -278,12 +298,13 @@
     $('#oc-wrong-csv').addEventListener('click', csv);
     $('#oc-wrong-clear').addEventListener('click', () => { if (confirm('清除全部錯題？')) { state.wrong = {}; save(); renderWrong(); updateCounts(); } });
     window.addEventListener('hashchange', () => { order = null; render(); window.scrollTo({ top: document.querySelector('.gb-toolbar').offsetTop - 10 }); });
-    Promise.all([fetch(DATA_URL).then(r => r.json()), fetch(AI_URL).then(r => r.ok ? r.json() : []).catch(() => [])]).then(([off, ai]) => {
+    Promise.all([fetch(DATA_URL).then(r => r.json()), ...[AI_URL, AI_VG_URL].map(u => fetch(u).then(r => r.ok ? r.json() : []).catch(() => []))]).then(([off, ai1, ai2]) => {
+      const ai = ai1.concat(ai2);
       const d = off.concat(ai);
       ALL = d; BYID = Object.fromEntries(d.map(q => [q.id, q]));
       if (window.ocAddGloss) d.forEach(q => q.gl && Object.entries(q.gl).forEach(([w, g]) => window.ocAddGloss(w, g[0], g[1], g[2])));
       const uniq = new Set(off.map(q => [q.id].concat(q.dup).sort()[0])).size;
-      $('#oc-sub').textContent = `${off.length} official Reading & Writing questions (${uniq} unique) from Practice Tests 1–10, Module 1 & 2 — regrouped into 6 categories and ${CATS.reduce((n, c) => n + c.subs.length, 0)} question types${ai.length ? ` · plus ${ai.length} 🤖 AI hard-practice questions (Reading Comprehension & Studies)` : ''}. 點選項立即顯示對錯與中英解析；黃底字＝SAT 單字（滑過發音＋中英解釋＋字卡連結，可加入複習清單之後測驗）；每題可展開中文翻譯。`;
+      $('#oc-sub').textContent = `${off.length} official Reading & Writing questions (${uniq} unique) from Practice Tests 1–10, Module 1 & 2 — regrouped into 6 categories and ${CATS.reduce((n, c) => n + c.subs.length, 0)} question types${ai.length ? ` · plus ${ai.length} 🤖 AI practice questions listed under the same question types` : ''}. 點選項立即顯示對錯與中英解析；黃底字＝SAT 單字（滑過發音＋中英解釋＋字卡連結，可加入複習清單之後測驗）；官方題與閱讀、研究、圖表題可展開中文翻譯。`;
       $('#oc-wrong-n').textContent = Object.keys(state.wrong).filter(id => BYID[id]).length;
       render();
     }).catch(() => { $('#oc-main').innerHTML = '<div class="gb-empty">題目載入失敗，請重新整理頁面。</div>'; });

@@ -1,0 +1,181 @@
+# Graphs & Tables — WHAT THE DATA CAN AND CANNOT SHOW (hypothetical practice scenarios; researcher names are fictional)
+
+@@ lim-001 sci A
+P: Fireflies court by exchanging precisely timed flashes, and ecologists have grown wary that the ubiquitous glare of streetlights may drown out these signals. Firefly larvae, moreover, spend up to two years in soil and leaf litter before they emerge as adults, so they are susceptible to any disturbance of the ground. Ecologist Mahina Kealoha meticulously surveyed five meadow sites along a gradient from a remote preserve to the fringe of a suburb, recording each site's light level at night, the share of its ground mowed at least weekly, and the frequency of courtship flashes on calm summer evenings. Noting that flashes were sparse wherever artificial light was intense, Kealoha asserts that the light itself suppresses courtship, a conclusion that some colleagues deem premature.
+S: Which choice best explains why the data in the table cannot by themselves establish Kealoha's conclusion?
+F: {"type":"table","title":"Night Light, Mowing, and Firefly Courtship Flashes at Five Meadow Sites","cols":["Site","Light level at night (lux)","Ground mowed at least weekly (%)","Courtship flashes per minute"],"rows":[["Site 1 (preserve)","0.1","5","42"],["Site 2","0.8","18","35"],["Site 3","2.5","40","21"],["Site 4","6.0","65","12"],["Site 5 (suburb edge)","11.0","80","7"]]}
+A: The sites with the most light at night were also the sites with the most frequently mowed ground, so mowing could account for the scarcity of flashes there.
+B: The site with the most light at night (11.0 lux) had fewer courtship flashes per minute than any other site did.
+C: The site with the most frequently mowed ground (80%) had the fewest flashes (7 per minute), which shows that mowing, not light, suppresses courtship.
+D: Light was measured in lux, whereas flashing was measured per minute, so the two quantities cannot be compared with each other.
+E: To show that light itself suppresses courtship, light would have to be the only relevant difference among the sites. It is not: as light rises from 0.1 to 11.0 lux, the share of ground mowed weekly rises in lockstep from 5% to 80%, and the text notes that firefly larvae live in the soil and leaf litter that mowing disturbs. A therefore names a confounding factor that could explain the pattern on its own. C is the most tempting choice because it points to the same overlap, but it over-claims in the other direction: the data can no more prove that mowing is the cause than that light is. B is accurate but simply restates the pattern Kealoha relies on, and D is wrong because quantities measured in different units can still be compared to see whether they vary together.
+Z: 要證明是光線本身抑制了求偶，光線必須是各樣點之間唯一相關的差異。但事實並非如此：光照從 0.1 升到 11.0 勒克斯時，每週割草地面的比例也同步從 5% 升到 80%，而文中指出螢火蟲幼蟲生活在割草會擾動的土壤和落葉層中。因此 A 指出了一個本身就足以解釋此模式的干擾因素。C 最誘人，因為它也注意到兩者重疊，卻往反方向過度推論：數據既無法證明光線是原因，也同樣無法證明割草是原因。B 正確，但只是重述凱阿洛哈所依據的模式；D 錯在單位不同的數量仍可比較，看它們是否一起變化。
+T: 螢火蟲以精準計時的閃光互相求偶，生態學家越來越擔心無所不在的路燈強光可能淹沒這些訊號。此外，螢火蟲幼蟲在羽化為成蟲之前，會在土壤和落葉層中度過長達兩年，因此地面的任何擾動都可能危及牠們。生態學家瑪希娜．凱阿洛哈一絲不苟地沿著從偏遠保護區到郊區邊緣的梯度調查了五處草地樣點，記錄每個樣點夜間的光照程度、每週至少割草一次的地面比例，以及在無風夏夜求偶閃光的頻率。她注意到凡是人造光強烈的地方閃光就很稀少，因此主張是光線本身抑制了求偶；一些同事則認為這個結論言之過早。
+TS: 哪個選項最能解釋為何表中的數據本身無法證實凱阿洛哈的結論？
+TA: 夜間光照最多的樣點，同時也是割草最頻繁的樣點，所以那裡閃光稀少可能是割草造成的。
+TB: 夜間光照最多的樣點（11.0 勒克斯），每分鐘求偶閃光次數比其他任何樣點都少。
+TC: 割草最頻繁的樣點（80%）閃光最少（每分鐘 7 次），這顯示抑制求偶的是割草而不是光線。
+TD: 光照以勒克斯為單位測量，閃光則以每分鐘次數測量，所以這兩個數量無法互相比較。
+L: A second variable rises in lockstep: confound, not proof｜另一個變數同步上升：干擾因素，而非證據
+
+@@ lim-002 soc B
+P: As online shopping surged, the warehousing sector in the Brevard Valley region expanded at an unprecedented pace, hiring tens of thousands of workers to pick, pack, and ship parcels. Labor economist Rafael Mbadiwe painstakingly compiled the number of workplace injuries reported each year in warehousing and in construction, a sector long infamous for its perilous working conditions. Construction injuries fluctuated only marginally from 2019 to 2023, while warehousing injuries climbed steadily. On the basis of these figures, Mbadiwe concludes that the risk an individual warehouse worker faces has escalated so dramatically that warehousing is now a more hazardous occupation than construction, and he urges regulators to scrutinize the industry's stringent productivity quotas.
+S: Which additional information would be most useful in evaluating Mbadiwe's conclusion?
+F: {"type":"bar","title":"Reported Workplace Injuries in Two Sectors, Brevard Valley Region, 2019–2023","x":["2019","2020","2021","2022","2023"],"xlab":"Year","ylab":"Reported injuries (thousands)","ymin":0,"ymax":10,"step":2,"series":[{"name":"Warehousing","values":[4.2,5.0,6.1,7.4,8.3]},{"name":"Construction","values":[7.8,7.6,7.9,7.7,7.5]}]}
+A: The number of injuries reported in each sector in the years before 2019
+B: The number of people employed in each sector in each year from 2019 to 2023
+C: The kinds of injuries most often reported by construction workers in 2023
+D: The total number of workplace injuries reported in all sectors of the region's economy in 2023
+E: Mbadiwe's conclusion is about the risk faced by an individual worker, which depends on injuries per worker, not on the total count. Because the text says the warehousing workforce grew by tens of thousands, the rise from 4.2 to 8.3 thousand injuries might reflect more workers rather than more dangerous work; employment figures for each sector (B) would let one compute injury rates and test the claim. A is the most tempting choice because a longer history seems informative, but earlier raw counts would suffer from the same flaw. C concerns only one sector and the kinds rather than the frequency of injuries, and D gives a regional total that says nothing about either sector's risk per worker.
+Z: 姆巴迪威的結論談的是「個別工人」面臨的風險，這取決於每位工人的受傷率，而不是受傷總數。由於文中說倉儲業增加了數以萬計的工人，受傷人數從 4.2 千升到 8.3 千，可能只是反映工人變多，而不是工作更危險；各產業的就業人數（B）能讓人算出受傷率並檢驗這個主張。A 最誘人，因為較長的歷史資料似乎有幫助，但早年的原始人數同樣有這個缺陷。C 只涉及一個產業，而且談的是傷害種類而非頻率；D 是全區總數，無法說明任一產業每位工人的風險。
+T: 隨著網路購物激增，布雷瓦德河谷地區的倉儲業以前所未有的速度擴張，僱用了數以萬計的工人揀貨、包裝和寄送包裹。勞動經濟學家拉斐爾．姆巴迪威煞費苦心地彙整了倉儲業與營造業每年通報的職業傷害人數；營造業長久以來以工作環境危險而惡名昭彰。2019 到 2023 年間，營造業的受傷人數只有些微波動，倉儲業的受傷人數則持續攀升。根據這些數字，姆巴迪威斷定個別倉儲工人面臨的風險已大幅升高，以致倉儲業如今已是比營造業更危險的行業，並敦促主管機關嚴格審視該產業嚴苛的生產力配額。
+TS: 哪項額外資訊對評估姆巴迪威的結論最有用？
+TA: 2019 年以前各產業每年通報的受傷人數
+TB: 2019 到 2023 年間各產業每年的就業人數
+TC: 2023 年營造業工人最常通報的傷害種類
+TD: 2023 年該地區所有產業通報的職業傷害總數
+L: Counts vs rates: risk per worker needs the number of workers｜人數 vs 比率：每位工人的風險需要知道工人總數
+
+@@ lim-003 sci C
+P: Vertical farms grow leafy greens in stacked, windowless rooms lit entirely by LED lamps, so electricity is often an operator's most onerous expense. Plant biologist Ingrid Tveitnes grew two lettuce varieties, butterhead and red leaf, under five light intensities, measured in micromoles of photons per square meter per second (µmol/m²/s), and painstakingly weighed the heads at harvest. Her goal was pragmatic: to help growers discern how much light is worth paying for. Several operators, speculating that more light will always yield bigger heads, are contemplating costly new lamps that can reach 800 µmol/m²/s, and they hope her data will reveal how lettuce would respond. Tveitnes cautions, though, that some inferences drawn from her graph would not be warranted.
+S: Which conclusion about lettuce growth is NOT supported by the data in the graph?
+F: {"type":"line","title":"Average Head Mass of Two Lettuce Varieties Grown Under Five LED Light Intensities","x":["100","200","300","400","500"],"xlab":"Light intensity (µmol/m²/s)","ylab":"Average head mass at harvest (grams)","ymin":0,"ymax":250,"step":50,"series":[{"name":"Butterhead","values":[90,150,195,225,240]},{"name":"Red leaf","values":[80,140,185,215,230]}]}
+A: For both varieties, each increase in light intensity shown produced a smaller gain in head mass than the increase before it did.
+B: At every light intensity shown, butterhead heads were heavier on average than red leaf heads were.
+C: Raising light intensity beyond 500 µmol/m²/s would continue to increase the mass of both varieties' heads, though by progressively smaller amounts.
+D: Raising light intensity from 100 to 200 µmol/m²/s increased the average mass of red leaf heads by more than raising it from 400 to 500 µmol/m²/s did.
+E: The graph stops at 500 µmol/m²/s, so it says nothing about what happens at higher intensities; C extrapolates beyond the range of the data. The curves could keep rising slowly, level off completely, or even fall if intense light damages the leaves, and nothing in the graph distinguishes among these possibilities. C is tempting precisely because it extends the diminishing-returns pattern the graph really does show. A is supported (gains of 60, 45, 30, and 15 grams for each variety), B is supported (butterhead is 10 grams heavier at every intensity), and D is supported (red leaf gained 60 grams from 100 to 200 but only 15 grams from 400 to 500).
+Z: 圖表只到 500 µmol/m²/s，所以無法說明更高光強時的情形；C 是超出數據範圍的外推。曲線可能繼續緩慢上升、完全持平，甚至在強光傷害葉片時下降，而圖中沒有任何資訊能區分這些可能。C 之所以誘人，正是因為它延伸了圖中確實呈現的「報酬遞減」模式。A 有數據支持（兩個品種每次增加的質量都是 60、45、30、15 克）；B 有支持（每個光強下奶油萵苣都重 10 克）；D 也有支持（紅葉萵苣從 100 到 200 增加 60 克，從 400 到 500 只增加 15 克）。
+T: 垂直農場在層層堆疊、沒有窗戶、完全由 LED 燈照明的房間裡種植葉菜，因此電費往往是經營者最沉重的開支。植物生物學家英格麗．特維特內斯在五種光強（以每平方公尺每秒的光子微莫耳數 µmol/m²/s 計）下種植奶油萵苣與紅葉萵苣兩個品種，並在收成時仔細秤量菜球的重量。她的目標很務實：幫助種植者判斷多少光照值得花錢。幾家業者推測光線越多、菜球就一定越大，正在考慮購買可達 800 µmol/m²/s 的昂貴新燈具，並希望她的數據能顯示萵苣會如何反應。不過，特維特內斯提醒，從她的圖表得出的某些推論是沒有根據的。
+TS: 關於萵苣生長，哪個結論沒有得到圖中數據的支持？
+TA: 對兩個品種而言，圖中每一次提高光強所帶來的菜球質量增幅，都比前一次小。
+TB: 在圖中每一個光強下，奶油萵苣的菜球平均都比紅葉萵苣重。
+TC: 將光強提高到 500 µmol/m²/s 以上，會讓兩個品種的菜球質量繼續增加，只是增幅越來越小。
+TD: 將光強從 100 提高到 200 µmol/m²/s 時，紅葉萵苣菜球平均質量的增幅，大於從 400 提高到 500 µmol/m²/s 時的增幅。
+L: Extrapolation: a pattern inside the range says nothing beyond it｜外推：範圍內的模式無法說明範圍外的情形
+
+@@ lim-004 hum D
+P: Historians reconstructing the musical life of Verenburg between 1780 and 1830 depend heavily on printed concert programs, nearly all of which are extant only in the archive of the city's prestigious court theater, where public subscription concerts were held. Programs from private salons, intimate gatherings in aristocratic and merchant homes, were ephemeral documents, seldom printed and almost never preserved, even though contemporaneous letters attest that salons were where women composers' works were most often heard. Musicologist Clémence Aubertin meticulously tallied how many surviving programs from each decade included at least one work by a woman. Because that share never rose above a meager 5%, she infers that women composers were a negligible presence in the city's musical life throughout the period.
+S: Which choice best identifies a limitation of the data for evaluating Aubertin's inference?
+F: {"type":"bar","title":"Surviving Verenburg Concert Programs Including at Least One Work by a Woman Composer, by Decade","x":["1780s","1790s","1800s","1810s","1820s"],"xlab":"Decade","ylab":"Programs including a work by a woman (%)","ymin":0,"ymax":10,"step":2,"series":[{"name":"Surviving programs","values":[3,4,2,5,4]}]}
+A: The share of programs that included a work by a woman never exceeded 5% in any decade shown.
+B: The share fell from 5% in the 1810s to 4% in the 1820s, so the data show no consistent trend over time.
+C: The data span five decades, a period far too long for programs from different decades to be meaningfully compared with one another.
+D: Nearly all surviving programs are from public concerts at the court theater, so they may not reflect salon performances.
+E: Aubertin draws a conclusion about the city's musical life as a whole, but the programs that survived are not a representative record of it: the text says they come almost entirely from the court theater, while salon programs, from the very setting where women's works were most often heard, were rarely printed or kept. D identifies this survival bias. A is the most tempting choice because it is accurate and sounds cautious, but it merely restates the low figures Aubertin relies on rather than questioning them. B is true but irrelevant, since her inference does not depend on a trend, and C is unfounded, because nothing prevents comparing decades.
+Z: 歐貝坦對整座城市的音樂生活下結論，但留存下來的節目單並不能代表全貌：文中說它們幾乎全部來自宮廷劇院，而沙龍的節目單——正是女性作品最常演出的場合——很少印製或保存。D 指出了這種「留存偏差」。A 最誘人，因為它正確而且聽起來很謹慎，但它只是重述歐貝坦所依據的低比例，並沒有質疑這些數據。B 雖然屬實但不相關，因為她的推論並不依賴趨勢；C 毫無根據，沒有任何理由不能比較不同年代。
+T: 重建韋倫堡 1780 到 1830 年間音樂生活的歷史學家，大量依賴印製的音樂會節目單，而這些節目單幾乎只留存在該市享有盛名的宮廷劇院的檔案中——公開的預約制音樂會就在那裡舉行。私人沙龍（在貴族和商人家中舉行的小型聚會）的節目單是轉瞬即逝的文件，很少印製，也幾乎從未被保存下來，儘管同時代的書信證實，女性作曲家的作品最常是在沙龍裡演出。音樂學家克蕾蒙絲．歐貝坦一絲不苟地統計了每個年代留存下來的節目單中，有多少至少包含一首女性的作品。由於這個比例從未超過微不足道的 5%，她推論女性作曲家在整個時期於這座城市的音樂生活中微不足道。
+TS: 哪個選項最能指出這些數據在評估歐貝坦的推論時的一項局限？
+TA: 在圖中任何一個年代，包含女性作品的節目單比例都沒有超過 5%。
+TB: 這個比例從 1810 年代的 5% 降到 1820 年代的 4%，所以數據沒有呈現一致的長期趨勢。
+TC: 數據橫跨五個年代，時間實在太長，不同年代的節目單無法有意義地互相比較。
+TD: 留存下來的節目單幾乎都來自宮廷劇院的公開音樂會，所以可能無法反映沙龍中的演出。
+L: Survival bias: what was kept is not what was played｜留存偏差：被保存的不等於被演出的
+
+@@ lim-005 soc A
+P: Stable isotopes preserved in bone collagen allow archaeologists to ascertain what ancient people ate, since marine foods leave a distinctive chemical signature. Archaeologist Tariq Benhaddou analyzed skeletons from four tombs in the hilltop necropolis of Tell Qasrin, a Bronze Age town on a fertile coastal plain. The tombs were lavish, replete with gold ornaments and imported pottery befitting an affluent elite, whereas most of the town's residents are thought to have been interred in simple pit graves on the plain below, a cemetery that has not yet been excavated. Finding substantial marine signatures in every tomb, Benhaddou concludes that the town's population as a whole relied heavily on the abundant fish and shellfish of the coast rather than on the grain cultivated on the surrounding plain.
+S: Which choice best identifies a limitation of the data for evaluating Benhaddou's conclusion?
+F: {"type":"table","title":"Estimated Share of Diet from Marine Foods in Four Hilltop Tombs at Tell Qasrin","cols":["Tomb","Individuals analyzed","Estimated share of diet from marine foods (%)"],"rows":[["Tomb 1","12","38"],["Tomb 2","9","41"],["Tomb 3","15","35"],["Tomb 4","7","44"]]}
+A: All the individuals analyzed were buried in richly furnished tombs, and such people may have eaten differently from the town's ordinary residents.
+B: The estimated share of marine foods differed so widely from one tomb to another that the four tombs cannot be considered together.
+C: In every tomb the estimated share of marine foods was below half, so marine foods could not have been an important part of anyone's diet.
+D: The tomb with the most individuals analyzed (Tomb 3) had the lowest estimate (35%), which shows that the estimates for the other tombs are unreliable.
+E: Benhaddou generalizes to "the town's population as a whole," but every skeleton in the table comes from lavish hilltop tombs, while ordinary residents were buried in an unexcavated cemetery on the plain. An elite sample may not represent the population, since wealthy people often had access to different foods; A states this limitation. D is the most tempting choice because unequal group sizes can matter, but one tomb's lower estimate does not show that the others are unreliable, and the four estimates are in fact close together (35% to 44%). That closeness also makes B false (the largest difference between tombs is only 9 percentage points), and C over-reads the data, since a share of 35% to 44% is hardly unimportant.
+Z: 本哈杜把結論推廣到「全鎮居民」，但表中每一具骨骸都來自山頂的豪華墓葬，而一般居民則葬在平原上尚未發掘的墓地。菁英樣本未必能代表全體人口，因為富人往往能取得不同的食物；A 指出了這個局限。D 最誘人，因為各組人數不等有時確實重要，但某一座墓的估計值較低，並不能證明其他墓的估計不可靠，而且四個估計值其實相當接近（35% 到 44%）。這也使 B 錯誤（各墓之間最大差距只有 9 個百分點）；C 則過度解讀數據，35% 到 44% 的比例絕不算不重要。
+T: 骨骼膠原蛋白中保存的穩定同位素，讓考古學家能確定古人吃了什麼，因為海產會留下獨特的化學特徵。考古學家塔里克．本哈杜分析了卡斯林丘山頂墓地四座墓中的骨骸；卡斯林丘是一座位於肥沃沿海平原上的青銅時代城鎮。這些墓葬十分奢華，滿是與富裕菁英身分相稱的黃金飾品和進口陶器，而鎮上大多數居民據信是葬在山下平原的簡單土坑墓中——那片墓地至今尚未發掘。由於在每一座墓中都發現了顯著的海產特徵，本哈杜斷定全鎮居民主要依賴沿海豐富的魚類和貝類，而非周圍平原上種植的穀物。
+TS: 哪個選項最能指出這些數據在評估本哈杜的結論時的一項局限？
+TA: 所有被分析的個體都葬在陪葬品豐富的墓中，而這些人的飲食可能與鎮上的一般居民不同。
+TB: 各墓之間海產比例的估計值差異極大，所以這四座墓不能放在一起考量。
+TC: 每座墓中海產比例的估計值都不到一半，所以海產不可能是任何人飲食中的重要部分。
+TD: 被分析人數最多的墓（3 號墓）估計值最低（35%），這顯示其他墓的估計值並不可靠。
+L: An elite sample cannot speak for the whole town｜菁英樣本無法代表全鎮
+
+@@ lim-006 sci B
+P: Bacterial cold-water disease, caused by the microbe Flavobacterium psychrophilum, flourishes in chilly water and can devastate hatcheries raising young rainbow trout; outbreaks typically subside as streams and tanks warm in late spring. Hoping to find a viable alternative to antibiotics, microbiologist Yuki Matsudaira introduced a probiotic strain of harmless bacteria into the tanks at one hatchery in early March and vigilantly monitored the fry every two weeks for the lesions characteristic of the disease. By early May, as the water warmed, the share of afflicted fry had dwindled substantially. Matsudaira contends that the probiotic curtailed the disease and that other hatcheries should adopt it.
+S: Which additional information would be most useful in evaluating Matsudaira's contention?
+F: {"type":"line","title":"Trout Fry Showing Cold-Water Disease Lesions After a Probiotic Was Added to Hatchery Tanks","x":["0","2","4","6","8"],"xlab":"Weeks after probiotic was added","ylab":"Fry with disease lesions (%)","ymin":0,"ymax":40,"step":10,"series":[{"name":"Tanks with probiotic","values":[32,27,20,14,9]}]}
+A: The share of treated fry showing lesions in the weeks after the final check shown in the graph
+B: The share of fry showing lesions over the same weeks in comparable tanks that did not receive the probiotic
+C: The number of probiotic bacteria present in each tank at the end of the trial
+D: The species of fish raised at other hatcheries in the region
+E: The infected share fell from 32% to 9%, but the text says outbreaks of this disease normally subside as the water warms in spring, which is exactly when the trial ran. Without a comparison group, the decline could be entirely seasonal. Data from comparable untreated tanks over the same weeks (B) would reveal whether the probiotic tanks improved more than they would have anyway. A is the most tempting choice because it extends the record, but more weeks from the treated tanks alone still could not separate the probiotic's effect from the warming water. C shows only that the probiotic persisted, not that it worked, and D is irrelevant to whether the treatment was effective.
+Z: 患病比例從 32% 降到 9%，但文中說這種疾病通常會在春季水溫上升時自然消退，而實驗正好在這個時期進行。沒有對照組，這樣的下降可能完全是季節造成的。同一時期未處理的可比較水槽的數據（B）能顯示加了益生菌的水槽是否比「本來就會有的改善」更好。A 最誘人，因為它延長了紀錄，但只增加處理組的週數，仍無法把益生菌的效果與水溫上升區分開來。C 只能說明益生菌仍然存在，不能說明它有效；D 與療法是否有效無關。
+T: 由嗜冷黃桿菌引起的細菌性冷水病在冰冷的水中蔓延，可能重創飼養虹鱒幼魚的孵化場；疫情通常會在晚春溪流和水槽變暖時消退。為了尋找可行的抗生素替代方案，微生物學家松平由紀在三月初把一種無害細菌的益生菌菌株加入一座孵化場的水槽，並每兩週仔細檢查一次幼魚身上是否出現這種疾病特有的病灶。到了五月初，隨著水溫上升，患病幼魚的比例已大幅下降。松平由紀主張益生菌抑制了這種疾病，其他孵化場也應該採用。
+TS: 哪項額外資訊對評估松平由紀的主張最有用？
+TA: 在圖中最後一次檢查之後的幾週內，處理組幼魚出現病灶的比例
+TB: 在同樣幾週內，沒有加入益生菌的可比較水槽中幼魚出現病灶的比例
+TC: 實驗結束時每個水槽中的益生菌數量
+TD: 該地區其他孵化場所飼養的魚種
+L: No control group: a seasonal decline could mimic a cure｜沒有對照組：季節性的下降可能看起來像療效
+
+@@ lim-007 soc C
+P: When the insurance firm Halden Mutual adopted flexible work arrangements, it assigned its claims processors, whose work is notoriously tedious, arbitrarily by lottery to one of four schedules, from fully in the office to fully remote, a design meant to preclude the possibility that more motivated employees would simply choose to work from home. After six months, labor economist Adaeze Nnadozie asked each employee to estimate, in an anonymous questionnaire designed to elicit candid answers, the number of hours per day he or she had spent on productive work. Employees in the fully remote group gave the most sanguine estimates, and Nnadozie concludes that remote work makes claims processors more productive, an assertion that, if substantiated, could prompt the firm to overhaul its policies.
+S: Which choice best explains why the data in the graph cannot by themselves establish Nnadozie's conclusion?
+F: {"type":"bar","title":"Self-Reported Productive Hours of Claims Processors at Halden Mutual, by Work Schedule","x":["Fully in office","1 remote day per week","3 remote days per week","Fully remote"],"xlab":"Work schedule","ylab":"Estimated productive hours per day (self-reported)","ymin":0,"ymax":8,"step":2,"series":[{"name":"Average estimate","values":[5.1,5.4,5.9,6.4]}]}
+A: Fully remote employees reported only slightly more productive hours per day (6.4) than employees with three remote days per week (5.9) did.
+B: Because employees were assigned to schedules by lottery, the groups may have differed in ways that explain their estimates.
+C: The figures are employees' own estimates of their productive hours, which may not match the amount of work they actually completed.
+D: Employees who worked fully in the office reported the fewest productive hours (5.1), which suggests that the office environment was distracting.
+E: Nnadozie's conclusion concerns how productive the employees actually were, but the graph shows only how productive they said they were. Self-reports can be distorted, for instance if remote workers count time near their desks as working time or wish to justify an arrangement they enjoy, so C identifies the gap. B is the most tempting choice because it mentions the study design, but it gets the logic backward: random assignment by lottery is what makes the groups comparable, so it strengthens rather than weakens the comparison. A is accurate but merely describes a small difference, and D goes beyond the data by inventing a cause.
+Z: 納多齊的結論談的是員工「實際上」有多少生產力，但圖中只顯示他們「自己說」有多少生產力。自我陳述可能失真，例如遠距員工可能把待在書桌附近的時間都算成工作時間，或想為自己喜歡的安排辯護，所以 C 指出了這個落差。B 最誘人，因為它提到研究設計，但邏輯顛倒了：用抽籤隨機分組正是讓各組可以比較的原因，所以它強化而非削弱了比較。A 正確，但只描述了一個小差距；D 則超出數據，自行編造了原因。
+T: 保險公司哈爾登互助社採用彈性工作制時，以抽籤方式隨機把工作出了名枯燥的理賠處理人員分配到從完全進辦公室到完全遠距的四種工作安排之一，這樣的設計是為了排除「較積極的員工會自己選擇在家工作」的可能。六個月後，勞動經濟學家阿黛澤．納多齊以旨在引出坦率回答的匿名問卷，請每位員工估計自己每天花多少小時在有生產力的工作上。完全遠距組的員工給出的估計最樂觀，納多齊因此斷定遠距工作讓理賠處理人員更有生產力；這個說法若獲得證實，可能促使公司全面改革其制度。
+TS: 哪個選項最能解釋為何圖中的數據本身無法證實納多齊的結論？
+TA: 完全遠距員工每天自報的生產時數（6.4），只比每週三天遠距的員工（5.9）略多。
+TB: 由於員工是以抽籤分配工作安排，各組之間可能存在某些差異，足以解釋他們的估計。
+TC: 這些數字是員工自己估計的生產時數，可能與他們實際完成的工作量不符。
+TD: 完全進辦公室的員工自報的生產時數最少（5.1），這顯示辦公室環境容易讓人分心。
+L: Self-report measures what people say, not what they do｜自我陳述量到的是人們說了什麼，而非做了什麼
+
+@@ lim-008 sci D
+P: Deer browsing can wreak havoc on young apple orchards, and fencing large plots is exorbitantly expensive. Animal behaviorist Daniyar Seitkali tested a more frugal deterrent: weatherproof speakers that broadcast recorded deer alarm calls and predator growls whenever motion sensors detected an approaching animal. He installed the devices in six orchards, left six similar orchards without them, and used trail cameras to count deer visits. Visits to the protected orchards dropped abruptly after the devices were installed. Seitkali concludes that the devices offer orchard owners a lasting remedy, though skeptics note that wild animals often habituate to repeated stimuli that turn out to be innocuous.
+S: Which choice best identifies a limitation of the data for evaluating Seitkali's conclusion?
+F: {"type":"line","title":"Average Nightly Deer Visits to Orchards With and Without Sound-Deterrent Devices","x":["Week before installation","Week 1","Week 2","Week 3"],"xlab":"Time relative to installation","ylab":"Average deer visits per night","ymin":0,"ymax":16,"step":4,"series":[{"name":"Orchards with devices","values":[14,3,4,5]},{"name":"Orchards without devices","values":[13,12,14,13]}]}
+A: Orchards without devices did not receive more deer visits after the devices were installed elsewhere, so the deer were not simply redirected to them.
+B: Deer visits to orchards without devices ranged from 12 to 14 per night, so the local deer population was too unstable to study.
+C: Before installation, the orchards that later received devices had slightly more deer visits per night (14) than the other orchards had (13).
+D: The data cover only three weeks after installation, too short a period to show whether deer would grow accustomed to the recordings.
+E: A "lasting" remedy is a claim about the long term, yet the graph ends three weeks after installation. The skeptics' point about habituation makes this gap decisive, and the data even hint at it: visits to protected orchards crept up from 3 to 4 to 5 per night. D names the limitation. A is the most tempting choice because it is an accurate and thoughtful reading of the comparison orchards, but it rules out one alternative explanation rather than identifying a weakness in the evidence for lasting effectiveness. B misreads ordinary week-to-week variation as instability, and C is accurate but trivial, since a one-visit difference cannot explain the sharp drop.
+Z: 「持久」的解決辦法是關於長期的主張，但圖表在安裝後三週就結束了。懷疑者提出的「習慣化」使這個缺口變得關鍵，而數據甚至已有跡象：有裝置的果園每晚造訪次數從 3 次慢慢升到 4 次、5 次。D 指出了這個局限。A 最誘人，因為它對對照果園的解讀正確而周到，但它只是排除了一種替代解釋，並沒有指出「長期有效」的證據有何缺陷。B 把正常的逐週波動誤讀為不穩定；C 正確但無關緊要，因為一次的差距無法解釋那麼大的下降。
+T: 鹿啃食嫩枝可能對年輕的蘋果園造成浩劫，而為大面積土地架設圍籬又貴得離譜。動物行為學家達尼亞爾．賽特卡利測試了一種較便宜的驅趕方法：防水喇叭在動作感測器偵測到動物接近時，就播放錄下的鹿警戒叫聲和掠食者低吼聲。他在六座果園安裝了這種裝置，另外六座條件相似的果園則不安裝，並用野外相機計算鹿的造訪次數。裝置安裝後，受保護果園的造訪次數驟然下降。賽特卡利斷定這種裝置為果園主人提供了持久的解決辦法，但懷疑者指出，野生動物常會對反覆出現、結果證明無害的刺激逐漸習慣。
+TS: 哪個選項最能指出這些數據在評估賽特卡利的結論時的一項局限？
+TA: 在其他果園安裝裝置之後，沒有裝置的果園並沒有更多鹿造訪，所以鹿並不是單純轉移到那裡。
+TB: 沒有裝置的果園每晚鹿造訪次數介於 12 到 14 次之間，所以當地鹿群太不穩定，無法研究。
+TC: 安裝之前，後來裝了裝置的果園每晚的鹿造訪次數（14）略多於其他果園（13）。
+TD: 數據只涵蓋安裝後三週，時間太短，無法顯示鹿是否會對錄音逐漸習慣。
+L: "Lasting" needs a long timeframe; three weeks cannot show it｜「持久」需要長時間的數據，三週無法證明
+
+@@ lim-009 soc A
+P: Tallies of online job postings are a tantalizing gauge of labor demand because they are published almost instantly, whereas official hiring statistics appear only after a sluggish delay. Yet postings are a tenuous indicator: a single vacancy may be advertised on several websites at once, and some firms leave "evergreen" postings open indefinitely to garner applications even when they have no imminent intention of hiring. Economist Camila Etcheverry compiled the 2024 postings for software developers in four cities. Because Torvik had by far the most postings and the steepest increase from 2023, she concludes that employers in Torvik hired more new software developers in 2024 than employers in any of the other cities did.
+S: Which additional information would be most useful in evaluating Etcheverry's conclusion?
+F: {"type":"table","title":"Online Job Postings for Software Developers in Four Cities, 2024","cols":["City","Postings in 2024 (thousands)","Change in postings from 2023 (%)"],"rows":[["Torvik","18.4","+22"],["Mirrin","11.2","+5"],["Ostley","9.7","−3"],["Varrow","6.1","+14"]]}
+A: The number of software developers actually hired by employers in each city in 2024
+B: The number of postings for software developers in each city in 2023
+C: The average salary offered in the software developer postings in each city
+D: The number of job postings for occupations other than software development in each city in 2024
+E: Etcheverry's conclusion is about hiring, but her data measure postings, a proxy that the text itself calls imperfect because of duplicate and "evergreen" listings. The most direct way to evaluate the conclusion is to check it against the quantity it is actually about: the number of developers each city's employers hired (A). B is the most tempting choice, but the 2023 figures can already be worked out from the table's percentage-change column, and they are still postings rather than hires. C and D describe other features of the job market and would not reveal whether Torvik's postings translated into more actual hires.
+Z: 埃切韋里的結論是關於「錄用」，但她的數據衡量的是職缺「刊登」數——文中本身就說這是不完美的替代指標，因為有重複刊登和「長青」職缺。評估這個結論最直接的方法，是用它真正談論的數量來檢驗：各城市雇主實際錄用的開發人員人數（A）。B 最誘人，但 2023 年的數字已可從表中的變化百分比欄推算出來，而且它們仍是刊登數而非錄用數。C 和 D 描述的是就業市場的其他特徵，無法顯示托維克的職缺是否真的轉化為更多實際錄用。
+T: 線上職缺刊登數是衡量勞動需求的一個誘人指標，因為它幾乎即時公布，而官方的僱用統計要經過遲緩的延宕才會出現。然而，職缺刊登是薄弱的指標：同一個職缺可能同時刊登在好幾個網站上，有些公司即使近期並無僱人打算，也會無限期保留「長青」職缺以蒐集應徵資料。經濟學家卡蜜拉．埃切韋里彙整了四個城市 2024 年的軟體開發人員職缺。由於托維克的職缺數遙遙領先，而且比 2023 年增加得最多，她斷定 2024 年托維克的雇主錄用的新軟體開發人員比其他任何城市都多。
+TS: 哪項額外資訊對評估埃切韋里的結論最有用？
+TA: 2024 年各城市雇主實際錄用的軟體開發人員人數
+TB: 2023 年各城市的軟體開發人員職缺刊登數
+TC: 各城市軟體開發人員職缺所提供的平均薪資
+TD: 2024 年各城市軟體開發以外職業的職缺刊登數
+L: A proxy (postings) is not the thing itself (hires)｜替代指標（刊登數）不等於本身（錄用數）
+
+@@ lim-010 hum B
+P: Each August the Wyncombe Fringe Festival presents hundreds of eclectic performances in makeshift venues, from church halls to converted shipping containers. Arts researcher Hemi Tawhiri distributed brief questionnaires after a sample of shows, asking audience members to rate the performance on a scale from 1 to 10. Puppetry was conspicuously underrepresented at that year's festival, and only a handful of the spectators at its few performances returned the questionnaire. Festival organizers, eager to allocate next year's scarce venue space judiciously, have perused Tawhiri's figures, but she is careful to distinguish the conclusions that are warranted by her data from those that would be premature.
+S: Which conclusion is NOT supported by the data in the table?
+F: {"type":"table","title":"Audience Ratings of Four Types of Performance at the Wyncombe Fringe Festival","cols":["Type of performance","Performances surveyed","Audience members responding","Average rating (1–10 scale)"],"rows":[["Stand-up comedy","42","1,260","7.1"],["Physical theater","18","540","7.4"],["Puppetry","3","25","8.6"],["Spoken-word poetry","11","330","6.9"]]}
+A: Respondents who attended physical theater gave it a higher average rating than respondents who attended stand-up comedy gave that type of performance.
+B: Puppetry is reliably the type of performance that festival audiences enjoy most, since its average rating (8.6) was the highest of the four.
+C: More audience members responded at stand-up comedy performances than at the other three types of performance combined.
+D: Of the four types of performance surveyed, spoken-word poetry received the lowest average rating.
+E: Puppetry's 8.6 rests on only 25 responses from 3 performances, compared with hundreds of responses for every other type, so a few enthusiastic spectators or one unusually good show could account for the high average. Calling puppetry "reliably" the audience favorite (B) generalizes far beyond so small a group. B is tempting because 8.6 really is the highest figure in the table. The other choices are all supported: A compares 7.4 with 7.1, C is true because 1,260 exceeds the 895 responses from the other three types combined (540 + 25 + 330), and D is true because 6.9 is the lowest rating.
+Z: 偶戲的 8.6 分只來自 3 場演出的 25 份回覆，而其他每一類都有數百份回覆，所以少數熱情觀眾或一場特別精彩的演出，就可能造成這麼高的平均分數。說偶戲「確定」是觀眾最喜愛的類型（B），是從這麼小的群體做了遠遠超出範圍的推論。B 之所以誘人，是因為 8.6 確實是表中最高的數字。其他選項都有數據支持：A 比較的是 7.4 和 7.1；C 正確，因為 1,260 超過其他三類合計的 895 份回覆（540 + 25 + 330）；D 正確，因為 6.9 是最低分。
+T: 每年八月，溫康姆邊緣藝術節都在各式臨時場地——從教堂大廳到改裝的貨櫃——推出數百場風格多元的演出。藝術研究者赫米．塔菲里在部分演出結束後發放簡短問卷，請觀眾以 1 到 10 分為演出評分。偶戲在當年的藝術節中明顯偏少，觀看那幾場演出的觀眾也只有少數人交回問卷。藝術節主辦單位急於明智地分配明年稀缺的場地空間，仔細研讀了塔菲里的數據，但她謹慎地區分哪些結論有數據根據、哪些結論言之過早。
+TS: 哪個結論沒有得到表中數據的支持？
+TA: 看形體劇場的回覆者給它的平均評分，高於看單口喜劇的回覆者給單口喜劇的平均評分。
+TB: 偶戲確定是藝術節觀眾最喜愛的演出類型，因為它的平均評分（8.6）是四類中最高的。
+TC: 單口喜劇演出的回覆觀眾人數，多於其他三類演出合計的人數。
+TD: 在接受調查的四類演出中，口語詩獲得的平均評分最低。
+L: Highest average, tiniest sample: not a reliable winner｜平均最高、樣本最小：不是可靠的贏家

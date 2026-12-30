@@ -1,0 +1,181 @@
+# Graphs & Tables — use data from the table / graph to COMPLETE a statement or example (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gc-041 sci A
+F: {"type":"table","title":"Methanol Yield from Carbon Dioxide and Hydrogen Using Four Catalysts","cols":["Catalyst","Yield on first day of operation (%)","Yield after 30 days of operation (%)"],"rows":[["Copper–zinc oxide (standard)","18","11"],["Indium oxide","14","13"],["Nickel–gallium","21","9"],["Palladium–indium","16","15"]]}
+P: Converting carbon dioxide into methanol, a versatile fuel, could transform a pervasive pollutant into a valuable commodity, but the process depends on catalysts that tend to degrade. Chemist Yuki Hanamura cautions that ranking catalysts by their initial yield, as many laboratories do, can be deceptive, since a catalyst that excels at first may deteriorate rapidly and thus prove less viable for industrial use than a more modest but robust one. Her trials of four candidate catalysts exemplify the problem: the nickel–gallium catalyst initially surpassed all the others, yet _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: after 30 days, its yield had fallen to 9%, the lowest of the four catalysts at that point.
+B: on the first day, the copper–zinc oxide catalyst produced an 18% yield, higher than that of indium oxide.
+C: after 30 days, its yield remained higher than that of the standard copper–zinc oxide catalyst.
+D: every catalyst's yield declined by more than 5 percentage points over the 30 days.
+E: The blank must show that the nickel–gallium catalyst, despite leading at first, deteriorated so much that it lost its advantage. A does: its yield dropped from 21% to 9%, the lowest of the four after 30 days (compared with 11%, 13%, and 15%). B is the most tempting distractor because its figures are accurate, but it compares two other catalysts on the first day and says nothing about nickel–gallium's decline. C misreads the table (9% is lower than 11%), and D is false because indium oxide and palladium–indium each fell only 1 point.
+Z: 空格必須顯示鎳鎵觸媒雖然起初領先，卻退化到失去優勢。A 正是如此：它的產率從 21% 降到 9%，30 天後是四種中最低的（其他為 11%、13%、15%）。B 最容易誤選，因為數字正確，但它比較的是另外兩種觸媒第一天的表現，完全沒提到鎳鎵的衰退。C 看錯表格（9% 低於 11%）；D 錯誤，因為氧化銦和鈀銦都只下降 1 個百分點。
+T: 把二氧化碳轉換成甲醇（一種用途廣泛的燃料），可以把一種無所不在的汙染物變成有價值的商品，但這個過程仰賴容易退化的觸媒。化學家花村由紀提醒，像許多實驗室那樣依初始產率替觸媒排名可能具有誤導性，因為一開始表現出色的觸媒可能迅速劣化，因而在工業用途上，反而不如表現平平但穩健的觸媒可行。她對四種候選觸媒的試驗正好例證了這個問題：鎳鎵觸媒起初勝過其他所有觸媒，然而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 30 天後，它的產率降到 9%，是當時四種觸媒中最低的。
+TB: 第一天，氧化銅鋅觸媒的產率為 18%，高於氧化銦。
+TC: 30 天後，它的產率仍高於標準的氧化銅鋅觸媒。
+TD: 30 天內，每種觸媒的產率都下降超過 5 個百分點。
+L: "Initially surpassed… yet" → it ends up worst｜「起初勝過……然而」→ 最後變成最差
+
+@@ gc-042 soc C
+F: {"type":"line","title":"Average Daily Foot Traffic on Two Shopping Streets in Darnley, 2014–2019","x":["2014","2015","2016","2017","2018","2019"],"series":[{"name":"Calloway Street (closed to cars in 2016)","values":[6.0,6.2,5.1,8.4,9.6,10.1]},{"name":"Fenwick Street (unchanged)","values":[5.8,6.0,6.1,6.0,5.9,6.2]}],"ymin":0,"ymax":12,"step":2,"ylab":"Pedestrians per day (thousands)","xlab":"Year"}
+P: When the city of Darnley, a fictional municipality, closed Calloway Street to cars in 2016 and rebuilt it as a pedestrian plaza, many merchants were apprehensive, predicting that shoppers who could no longer park out front would forsake the street entirely. Urban planner Julian Ezenwa tracked foot traffic on Calloway and on nearby Fenwick Street, a comparable shopping street that was left unaltered. Calloway's foot traffic did dip during the 2016 construction, but this transient setback was followed by a vigorous rise. Skeptics might attribute that surge to a citywide revival of shopping, yet such a conjecture is untenable, since _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: foot traffic on Calloway Street fell from 6.2 thousand pedestrians per day in 2015 to 5.1 thousand in 2016.
+B: foot traffic on Fenwick Street rose more steeply after 2016 than did foot traffic on Calloway Street.
+C: foot traffic on Fenwick Street, which was left unchanged, stayed between 5.8 and 6.2 thousand pedestrians per day from 2014 to 2019.
+D: Fenwick Street had more foot traffic than Calloway Street did in every year after 2016.
+E: To refute the idea of a "citywide revival," the blank must show that a comparable street without the redesign did not experience a similar rise. C does: Fenwick Street stayed between 5.8 and 6.2 thousand pedestrians per day throughout, so Calloway's climb to 10.1 thousand cannot be explained by a general trend. A is the most tempting distractor because its numbers are accurate, but it describes the construction-year dip, which the passage has already mentioned and which has nothing to do with a citywide revival. B and D misread the graph: Fenwick stayed nearly flat and was well below Calloway after 2016.
+Z: 要反駁「全市購物復甦」的說法，空格必須顯示一條沒有改造、條件相當的街道並沒有類似的增加。C 正是如此：芬威克街始終維持在每日 5,800 到 6,200 人之間，因此卡洛威街攀升到 10,100 人無法用整體趨勢解釋。A 最容易誤選，因為數字正確，但它描述的是施工那年的下滑，文章已提過，而且與全市復甦無關。B 與 D 都看錯圖：2016 年後芬威克街幾乎持平，且遠低於卡洛威街。
+T: 當虛構城市達恩利在 2016 年禁止汽車進入卡洛威街，並將其改建為行人廣場時，許多商家感到憂心，預測無法再把車停在店門口的顧客會完全捨棄這條街。都市規劃師朱利安．埃岑瓦追蹤了卡洛威街以及附近芬威克街的行人流量；芬威克街是一條條件相當、維持原貌的購物街。卡洛威街的行人流量在 2016 年施工期間確實下滑，但這個短暫的挫折之後是強勁的上升。懷疑者也許會把這波激增歸因於全市購物的復甦，然而這種推測站不住腳，因為 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 卡洛威街的行人流量從 2015 年的每日 6,200 人降到 2016 年的 5,100 人。
+TB: 2016 年後，芬威克街行人流量的上升比卡洛威街更陡。
+TC: 維持原貌的芬威克街，從 2014 到 2019 年行人流量一直維持在每日 5,800 到 6,200 人之間。
+TD: 2016 年後的每一年，芬威克街的行人流量都多於卡洛威街。
+L: Rule out a citywide trend → the unchanged street stayed flat｜排除全市趨勢 → 未改造的街道維持平穩
+
+@@ gc-043 soc D
+F: {"type":"table","title":"Student Participation in Seminar Discussions Under Three Seating Arrangements","cols":["Seating arrangement","Students who spoke at least once (%)","Average comments per student","Share of all comments made by the 3 most talkative students (%)"],"rows":[["Rows facing the front","38","1.2","61"],["Single large circle","64","2.1","44"],["Small clusters of 4–5","71","2.6","30"]]}
+P: Many instructors arrange seminar tables in a single large circle on the premise that the configuration democratizes discussion, curbing the dominance of a few loquacious students who might otherwise marginalize their quieter peers. Education researcher Helena Pruitt meticulously observed the same university seminars under three seating arrangements over a semester. The circle did draw more reticent students into the conversation than conventional rows did. Pruitt contends, however, that small clusters were even more effective at distributing the conversation evenly, so that no handful of voices monopolized it—a claim her data substantiate: _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: in the circle, 64% of students spoke at least once, compared with only 38% when students sat in rows.
+B: in rows, the 3 most talkative students made a smaller share of all comments than they did in small clusters.
+C: in small clusters, students made an average of 2.6 comments each, more than twice as many as in rows.
+D: in small clusters, the 3 most talkative students made 30% of all comments, compared with 44% in the circle.
+E: Pruitt's claim concerns how evenly the conversation was distributed, specifically that no few voices dominated, and it compares clusters with the circle. D addresses exactly that: the three most talkative students made only 30% of comments in clusters versus 44% in the circle. C is the most tempting distractor because it is accurate (2.6 is more than twice 1.2), but it measures how much students talked overall, not how evenly comments were shared, and it compares clusters with rows rather than with the circle. A is accurate but repeats the circle-versus-rows point the passage has already made, and B reverses the table (61% in rows versus 30% in clusters).
+Z: 普魯伊特的主張關乎對話分配得多平均——特別是沒有少數人主導——而且是拿小組和圓圈比較。D 正好處理這點：在小組中，最健談的三位學生只占 30% 的發言，圓圈則為 44%。C 最容易誤選，因為它是正確的（2.6 超過 1.2 的兩倍），但它衡量的是學生整體說了多少話，而非發言分配是否平均，而且比較對象是排排坐而不是圓圈。A 正確，但重複了文章已提過的圓圈與排排坐的比較；B 把表格看反了（排排坐 61%，小組 30%）。
+T: 許多教師把研討課的桌子排成一個大圓圈，前提是這種配置能讓討論更民主，抑制少數多話學生的主導地位，以免他們把較安靜的同學邊緣化。教育研究者海倫娜．普魯伊特在一學期中一絲不苟地觀察同一批大學研討課在三種座位安排下的情形。比起傳統的排排坐，圓圈確實讓較多沉默寡言的學生加入了對話。然而普魯伊特主張，小組在讓對話平均分配、不讓少數聲音壟斷方面效果更好——她的數據證實了這個主張：_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 在圓圈中，64% 的學生至少發言一次，而排排坐時只有 38%。
+TB: 排排坐時，最健談的三位學生所占的發言比例比在小組時小。
+TC: 在小組中，學生平均每人發言 2.6 次，是排排坐時的兩倍多。
+TD: 在小組中，最健談的三位學生占所有發言的 30%，而在圓圈中占 44%。
+L: "Evenly distributed" ≠ "more talk" — use the top-3 share｜「平均分配」≠「說得更多」——要看前三名所占比例
+
+@@ gc-044 hum B
+F: {"type":"bar","title":"Audience Responses to Three Versions of the Same Seventeenth-Century Verse Play","x":["Original text, no supertitles","Original text with supertitles","Modernized text"],"series":[{"name":"Correctly summarized the plot","values":[58,81,84]},{"name":"Rated the language \"moving\"","values":[72,70,41]}],"ymin":0,"ymax":100,"step":20,"ylab":"Audience members (%)","xlab":"Version of the play"}
+P: Directors staging seventeenth-century verse plays face a perennial dilemma: the archaic diction that makes the poetry so eloquent can also render the plot opaque to modern audiences. Some companies resolve the problem by rewriting the dialogue in contemporary prose, but dramaturg Ronan Keighley argues that this remedy sacrifices the very language that makes the plays poignant. He advocates projecting brief supertitles above the stage instead, which, he maintains, ameliorate confusion without diluting the verse. Audience surveys from three productions of the same play bear him out: supertitles raised comprehension of the plot nearly to the level achieved by modernized text, and _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: 84% of audience members who saw the modernized text correctly summarized the plot, compared with 58% of those who saw the original text without supertitles.
+B: 70% of audience members who saw the original text with supertitles rated the language moving, compared with only 41% of those who saw the modernized text.
+C: audience members who saw the modernized text were more likely to rate the language moving than were those who saw the original text with supertitles.
+D: in each of the three versions, a majority of audience members rated the language moving.
+E: Keighley claims supertitles help comprehension "without diluting the verse," and the sentence has already covered comprehension, so the blank must show that the supertitled version kept its emotional force where modernization did not. B does: 70% of the supertitle audience found the language moving versus 41% for the modernized text. A is the most tempting distractor because its numbers are accurate, but it concerns plot comprehension, which the sentence has already addressed, and it does not involve the supertitles at all. C reverses the graph (41% versus 70%), and D is false because only 41% of the modernized-text audience rated the language moving.
+Z: 基利主張字幕有助理解「又不會稀釋詩句」，而句子已經談過理解程度，所以空格必須顯示有字幕的版本保留了情感力量，而現代化版本沒有。B 正是如此：有字幕版的觀眾有 70% 認為語言動人，現代化版本只有 41%。A 最容易誤選，因為數字正確，但它談的是劇情理解，句子已經提過，而且完全沒涉及字幕。C 把圖看反了（41% 對 70%）；D 錯誤，因為現代化版本只有 41% 的觀眾認為語言動人。
+T: 導演搬演十七世紀詩劇時，總是面臨一個長久存在的兩難：讓詩句如此雄辯動人的古老措辭，也可能讓現代觀眾看不懂劇情。有些劇團把對白改寫成當代散文來解決這個問題，但戲劇顧問羅南．基利認為，這種補救方法犧牲的正是讓這些劇作感人的語言。他主張改在舞台上方投影簡短字幕，他堅稱這能減少困惑又不會稀釋詩句。同一齣劇三個製作版本的觀眾調查證實了他的看法：字幕讓劇情理解程度提高到幾乎與現代化文本相同的水準，而且 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 觀看現代化文本的觀眾有 84% 正確概述劇情，而觀看無字幕原文的觀眾只有 58%。
+TB: 觀看有字幕原文的觀眾有 70% 認為語言動人，而觀看現代化文本的觀眾只有 41%。
+TC: 觀看現代化文本的觀眾比觀看有字幕原文的觀眾更可能認為語言動人。
+TD: 三個版本中，每個版本都有過半數觀眾認為語言動人。
+L: Comprehension is already covered → the blank needs "moving" ratings｜理解程度已談過 → 空格需要「動人」的評分
+
+@@ gc-045 sci C
+F: {"type":"line","title":"Compressive Strength of Two Concrete Mixes at Different Curing Ages","x":["7","28","90","180"],"series":[{"name":"Standard concrete","values":[30,40,44,45]},{"name":"Concrete with 30% fly ash","values":[21,35,47,52]}],"ymin":0,"ymax":60,"step":10,"ylab":"Compressive strength (megapascals)","xlab":"Curing age (days)"}
+P: Producing cement emits copious carbon dioxide, so engineers have sought to replace part of it with fly ash, an abundant byproduct of coal combustion. Builders often dismiss fly-ash concrete, however, because standard tests, which are conducted after 7 or 28 days, deem it weaker than conventional concrete. Civil engineer Linh Dao suspected that such tests are myopic: fly ash reacts slowly with the other ingredients, so its contribution to strength may be latent at first. She cast both mixes and scrutinized their strength over six months. Her results suggest that the builders' verdict is precipitate, since _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: at 7 days, the fly-ash concrete had a strength of 21 megapascals, compared with 30 megapascals for the standard concrete.
+B: the standard concrete gained more strength between 28 and 180 days than the fly-ash concrete did.
+C: by 90 days, the fly-ash concrete had reached 47 megapascals, surpassing the standard concrete's 44 megapascals.
+D: the fly-ash concrete was stronger than the standard concrete at every curing age tested.
+E: To show that dismissing fly-ash concrete is "precipitate" (hasty), the blank must show that the mix eventually overtakes standard concrete after the usual testing window. C does: at 90 days the fly-ash concrete (47 megapascals) surpassed the standard concrete (44 megapascals). A is the most tempting distractor because its numbers are accurate, but it describes the early weakness that builders already cite, so it supports their verdict rather than undermining it. B reverses the graph (standard concrete gained 5 megapascals from 28 to 180 days, fly-ash concrete 17), and D is false because the fly-ash concrete was weaker at 7 and 28 days.
+Z: 要證明否定飛灰混凝土是「草率的」，空格必須顯示它在一般測試期之後終究超越標準混凝土。C 正是如此：90 天時飛灰混凝土（47 百萬帕）超越標準混凝土（44 百萬帕）。A 最容易誤選，因為數字正確，但它描述的是營建業者已引用的早期弱點，反而支持他們的判斷而不是推翻它。B 把圖看反了（28 到 180 天標準混凝土增加 5 百萬帕，飛灰混凝土增加 17）；D 錯誤，因為飛灰混凝土在 7 天與 28 天時較弱。
+T: 生產水泥會排放大量二氧化碳，因此工程師一直設法用飛灰——燃煤產生的大量副產品——取代部分水泥。然而營建業者常常否定飛灰混凝土，因為在第 7 天或第 28 天進行的標準測試認定它比傳統混凝土弱。土木工程師陶玲懷疑這類測試目光短淺：飛灰與其他成分的反應緩慢，因此它對強度的貢獻起初可能是潛伏的。她澆置了兩種混合料，並在六個月內仔細檢測它們的強度。她的結果顯示，營建業者的判斷過於草率，因為 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 第 7 天時，飛灰混凝土的強度為 21 百萬帕，標準混凝土為 30 百萬帕。
+TB: 從第 28 天到第 180 天，標準混凝土增加的強度比飛灰混凝土多。
+TC: 到第 90 天，飛灰混凝土已達 47 百萬帕，超越標準混凝土的 44 百萬帕。
+TD: 在每個測試的養護齡期，飛灰混凝土都比標準混凝土強。
+L: "Precipitate" verdict → show the late crossover｜判斷「草率」→ 呈現後期的超越
+
+@@ gc-046 hum D
+F: {"type":"table","title":"Households Owning at Least One Clock, According to Probate Inventories from the Market Town of Esterby","cols":["Occupation of household head","1680–1699 (%)","1700–1719 (%)","1720–1739 (%)"],"rows":[["Gentry","42","58","66"],["Merchants","30","47","59"],["Artisans","6","19","41"],["Laborers","1","3","7"]]}
+P: Probate inventories—itemized lists of a deceased person's possessions—allow historians to trace how objects once deemed luxuries diffused through society. In the late seventeenth century, clocks were conspicuous status symbols, and historians have tended to assume that they remained largely the prerogative of the gentry for decades. Historian Margaret Hollis, however, scrutinized more than two thousand extant inventories from Esterby, a fictional English market town, and found that the most dramatic expansion of clock ownership occurred among artisans, whose workshops increasingly ran on regimented hours. Over the six decades she examined, _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: the share of gentry households owning a clock reached 66% in 1720–1739, the highest of any group.
+B: the share of laborers' households owning a clock rose more than the share of artisans' households did.
+C: a majority of households in every occupational group came to own at least one clock.
+D: the share of artisans' households owning a clock rose by 35 percentage points, more than the increase for any other group.
+E: Hollis's finding is that the "most dramatic expansion" occurred among artisans, so the blank must show artisans' ownership growing more than any other group's. D does: artisans rose from 6% to 41%, a 35-point increase, compared with 24 points for gentry, 29 for merchants, and 6 for laborers. A is the most tempting distractor because it is accurate, but it shows that the gentry still had the highest rate of ownership, which does not address where ownership expanded most. B is false (laborers rose only 6 points), and C is false because artisans (41%) and laborers (7%) remained below a majority.
+Z: 霍利斯的發現是「最劇烈的擴張」發生在工匠之間，因此空格必須顯示工匠的擁有率增幅超過其他所有群體。D 正是如此：工匠從 6% 升到 41%，增加 35 個百分點，而仕紳增加 24、商人 29、勞工 6。A 最容易誤選，因為它是正確的，但它顯示的是仕紳的擁有率仍最高，並未回答擁有率在哪個群體擴張最多。B 錯誤（勞工只增加 6 個百分點）；C 錯誤，因為工匠（41%）和勞工（7%）都未過半。
+T: 遺產清冊——逐項列出死者財物的清單——讓歷史學家能追溯曾被視為奢侈品的物品如何在社會中擴散。在十七世紀晚期，時鐘是顯眼的身分象徵，歷史學家往往認定數十年間時鐘大體上仍是仕紳的特權。然而歷史學家瑪格麗特．霍利斯仔細檢視了虛構的英格蘭市集小鎮埃斯特比兩千多份現存的清冊，發現時鐘擁有率最劇烈的擴張發生在工匠之間，因為他們的作坊越來越依照規律的工時運作。在她所檢視的六十年間，_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 1720–1739 年，擁有時鐘的仕紳家庭比例達到 66%，是所有群體中最高的。
+TB: 勞工家庭擁有時鐘的比例增幅大於工匠家庭。
+TC: 每個職業群體都有過半數家庭擁有至少一座時鐘。
+TD: 擁有時鐘的工匠家庭比例上升了 35 個百分點，增幅大於其他任何群體。
+L: "Most dramatic expansion" = biggest increase, not highest level｜「最劇烈擴張」＝增幅最大，不是比例最高
+
+@@ gc-047 soc B
+F: {"type":"table","title":"Living Arrangements of Adults Aged 25–34 in Sorvania, 1990–2020","cols":["Year","Living with a partner (%)","Living with parents (%)","Living with roommates (%)","Living alone (%)"],"rows":[["1990","61","14","13","12"],["2000","56","16","13","15"],["2010","50","21","15","14"],["2020","45","25","17","13"]]}
+P: Between 1990 and 2020, the share of young adults in Sorvania, a hypothetical country, who lived with a partner declined markedly. Commentators often attribute this trend to a newfound predilection for solitude among young people. Sociologist Aiyana Correa finds that conjecture tenuous. In her view, the decline reflects mounting economic precarity—soaring rents and erratic employment—that has compelled many young adults to forgo independent households altogether and return to their childhood homes. National census data seem to corroborate her account: the share of young adults living alone barely changed over the period, whereas _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: the share of young adults living with a partner fell from 61% in 1990 to 45% in 2020.
+B: the share of young adults living with their parents rose by 11 percentage points, more than the share in any other arrangement increased.
+C: the share of young adults living alone rose in each decade from 1990 to 2020.
+D: the share of young adults living with roommates rose more than the share living with their parents did.
+E: Correa argues that young adults have increasingly returned to their parents' homes, so after noting that living alone barely changed, the blank must show that living with parents grew the most. B does: that share rose from 14% to 25%, an 11-point increase, compared with 4 points for roommates and 1 point for living alone. A is the most tempting distractor because it is accurate, but it restates the decline in partnered living that both explanations take for granted; it does not show where those young adults went. C is false (living alone fell from 15% in 2000 to 13% in 2020), and D reverses the comparison (4 points versus 11).
+Z: 柯雷亞認為越來越多年輕人搬回父母家，因此在指出獨居比例幾乎沒變之後，空格必須顯示與父母同住的比例成長最多。B 正是如此：該比例從 14% 升到 25%，增加 11 個百分點，而與室友同住增加 4 個百分點、獨居只增加 1 個百分點。A 最容易誤選，因為它是正確的，但它只是重述兩種解釋都承認的同居比例下降，沒有顯示這些年輕人去了哪裡。C 錯誤（獨居從 2000 年的 15% 降到 2020 年的 13%）；D 把比較弄反了（4 個百分點對 11 個百分點）。
+T: 1990 到 2020 年間，假設國家索瓦尼亞與伴侶同住的年輕成人比例明顯下降。評論者常把這個趨勢歸因於年輕人新產生的獨處偏好。社會學家艾雅娜．柯雷亞認為這個推測站不住腳。她認為這種下降反映出日益加劇的經濟不穩定——飆漲的房租與不穩定的就業——迫使許多年輕成人完全放棄自組家戶，搬回兒時的家。全國人口普查數據似乎證實了她的說法：獨居年輕成人的比例在這段期間幾乎沒變，而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 與伴侶同住的年輕成人比例從 1990 年的 61% 降到 2020 年的 45%。
+TB: 與父母同住的年輕成人比例上升了 11 個百分點，增幅大於其他任何居住方式。
+TC: 從 1990 到 2020 年，獨居的年輕成人比例每十年都上升。
+TD: 與室友同住的年輕成人比例增幅大於與父母同住的比例。
+L: Where did they go? → the arrangement that grew most｜他們去了哪裡？→ 增幅最大的居住方式
+
+@@ gc-048 sci A
+F: {"type":"bar","title":"Vitamin C Retained in Broccoli After Four Cooking Methods","x":["Steamed","Microwaved","Stir-fried","Boiled"],"series":[{"name":"Cooked 5 minutes","values":[89,91,78,62]},{"name":"Cooked 10 minutes","values":[80,84,66,41]}],"ymin":0,"ymax":100,"step":20,"ylab":"Vitamin C retained (% of raw amount)","xlab":"Cooking method"}
+P: Vitamin C is both heat-sensitive and water-soluble, so cooking inevitably diminishes the amount in vegetables. But which property is paramount? Food scientist Farid Naseri hypothesized that immersion in water, which leaches the vitamin out of plant tissue, is far more deleterious than prolonged exposure to heat. He cooked broccoli by four common culinary methods for either five or ten minutes and meticulously ascertained how much vitamin C remained. His results substantiate the hypothesis: although longer cooking reduced retention for every method, brief immersion was more detrimental than extended steaming, since _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: broccoli boiled for only 5 minutes retained 62% of its vitamin C, less than the 80% retained by broccoli steamed for twice as long.
+B: broccoli microwaved for 5 minutes retained 91% of its vitamin C, more than broccoli cooked for 5 minutes by any other method.
+C: broccoli stir-fried for 10 minutes retained less vitamin C than broccoli boiled for 10 minutes.
+D: broccoli cooked by each of the four methods retained at least half of its vitamin C after 10 minutes.
+E: The blank must show that "brief immersion" (short boiling) was worse than "extended steaming" (long steaming). A makes exactly that comparison: 5 minutes of boiling left 62% of the vitamin C, whereas 10 minutes of steaming left 80%. B is the most tempting distractor because it is accurate (91% exceeds 89%, 78%, and 62%), but it does not compare immersion with steaming over different durations. C reverses the graph (66% for stir-fried versus 41% for boiled), and D is false because boiled broccoli retained only 41% after 10 minutes.
+Z: 空格必須顯示「短暫浸泡」（短時間水煮）比「長時間蒸」更糟。A 正好做了這個比較：水煮 5 分鐘只剩 62% 的維生素 C，而蒸 10 分鐘還保留 80%。B 最容易誤選，因為它是正確的（91% 高於 89%、78%、62%），但它沒有比較不同時間長度下的浸泡與蒸。C 把圖看反了（快炒 66%，水煮 41%）；D 錯誤，因為水煮 10 分鐘的花椰菜只保留 41%。
+T: 維生素 C 既怕熱又溶於水，所以烹煮必然會減少蔬菜中的含量。但哪一種特性才是關鍵？食品科學家法里德．納塞里假設，浸在水中——這會把維生素從植物組織中濾出——遠比長時間受熱更有害。他用四種常見的烹調方法把花椰菜煮五分鐘或十分鐘，並一絲不苟地測定剩下多少維生素 C。他的結果證實了這個假設：雖然每種方法烹煮較久都會降低保留量，但短暫浸泡比長時間蒸更有害，因為 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 只水煮 5 分鐘的花椰菜保留 62% 的維生素 C，少於蒸了兩倍時間的花椰菜所保留的 80%。
+TB: 微波 5 分鐘的花椰菜保留 91% 的維生素 C，多於以其他任何方法烹煮 5 分鐘的花椰菜。
+TC: 快炒 10 分鐘的花椰菜保留的維生素 C 少於水煮 10 分鐘的花椰菜。
+TD: 四種方法烹煮 10 分鐘後，花椰菜都保留至少一半的維生素 C。
+L: Match the exact comparison: short boiling vs. long steaming｜對準題目要的比較：短時間水煮 vs. 長時間蒸
+
+@@ gc-049 soc D
+F: {"type":"line","title":"Annual Book Checkouts and Event Attendance at Public Libraries in Wexford City, 2015–2020","x":["2015","2016","2017","2018","2019","2020"],"series":[{"name":"Book checkouts","values":[410,395,380,362,350,338]},{"name":"Attendance at library events","values":[42,55,71,90,104,121]}],"ymin":0,"ymax":450,"step":50,"ylab":"Annual total (thousands)","xlab":"Year"}
+P: Commentators have repeatedly lamented that public libraries are becoming obsolete, pointing to dwindling book checkouts as evidence that the institution has outlived its purpose. Sociologist Greta Sundholm considers that diagnosis myopic. In her view, libraries are not withering but evolving into civic hubs that host language classes, job workshops, and children's programs, cultivating forms of community that a mere tally of borrowed books cannot capture. Her analysis of records from the libraries of Wexford City, a fictional municipality, lends credence to this view: although book checkouts declined modestly over the period, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: book checkouts fell from 410 thousand in 2015 to 338 thousand in 2020.
+B: attendance at library events surpassed book checkouts by 2020.
+C: attendance at library events rose more from 2015 to 2016 than in any later one-year period.
+D: attendance at library events nearly tripled, rising from 42 thousand in 2015 to 121 thousand in 2020.
+E: "Although book checkouts declined" calls for a contrasting trend showing libraries evolving rather than withering, so the blank needs the growth in event attendance. D supplies it: attendance rose from 42 thousand to 121 thousand, nearly three times as many. A is the most tempting distractor because its numbers are accurate, but it simply restates the decline in checkouts that the "although" clause has already conceded. B is false (121 thousand is far below 338 thousand), and C is false because the 2015–2016 rise of 13 thousand was the smallest annual increase, not the largest.
+Z: 「雖然借書量下降」需要一個對比的趨勢，顯示圖書館正在轉型而不是衰敗，所以空格需要活動參與人數的成長。D 正好提供：參與人數從 4.2 萬升到 12.1 萬，幾乎成長為三倍。A 最容易誤選，因為數字正確，但它只是重述 although 子句已經承認的借書量下降。B 錯誤（12.1 萬遠低於 33.8 萬）；C 錯誤，因為 2015 到 2016 年增加的 1.3 萬是最小的年增幅，而不是最大的。
+T: 評論者一再感嘆公共圖書館正在變得過時，並以日漸減少的借書量作為證據，說明這個機構已失去存在的意義。社會學家葛蕾塔．松德霍姆認為這種診斷目光短淺。她認為圖書館並非正在凋零，而是正在轉型為公民中心，舉辦語言課程、求職工作坊與兒童活動，培養出單純統計借書數量無法呈現的社群形式。她對虛構城市韋克斯福德市圖書館紀錄的分析支持了這個觀點：雖然這段期間借書量略有下降，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 借書量從 2015 年的 41 萬降到 2020 年的 33.8 萬。
+TB: 到 2020 年，圖書館活動參與人數已超過借書量。
+TC: 圖書館活動參與人數在 2015 到 2016 年的增幅大於之後任何一年。
+TD: 圖書館活動參與人數幾乎成長為三倍，從 2015 年的 4.2 萬升到 2020 年的 12.1 萬。
+L: "Although X declined" → the blank shows the rising counter-trend｜「雖然 X 下降」→ 空格呈現上升的反向趨勢
+
+@@ gc-050 hum C
+F: {"type":"table","title":"Noon Daylight Conditions in Four Reading Rooms of the Aldmoor University Library","cols":["Reading room (year built)","Window area (% of wall surface)","Desks with adequate daylight (%)","Desks affected by glare (%)"],"rows":[["Old Hall (1895)","22","64","5"],["East Wing (1934)","35","78","12"],["Glass Pavilion (1968)","80","97","58"],["North Annex (1999)","30","92","6"]],"note":"The North Annex admits light through high clerestory windows near the ceiling."}
+P: The Glass Pavilion, a 1968 reading room at the fictional Aldmoor University, exemplified the modernist conviction that more glass invariably meant better light, and its conspicuous walls of glass were extolled by critics at the time. Architectural historian Ottilie Gernhardt contends that the conviction was misguided, since floor-to-ceiling glass can flood desks with glare as readily as it illuminates them. She points to the library's 1999 North Annex, whose architects judiciously relied on modest clerestory windows set high in the walls, as salient evidence that a far more restrained design could achieve comparable daylight without the Pavilion's pervasive drawbacks: _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: the Glass Pavilion's windows covered 80% of its wall surface, more than twice the share in any other reading room.
+B: the East Wing provided adequate daylight to a greater share of its desks than the North Annex did.
+C: the North Annex provided adequate daylight to 92% of its desks, close to the Glass Pavilion's 97%, but glare affected only 6% of its desks, compared with 58%.
+D: the reading rooms with larger window areas consistently had smaller shares of desks affected by glare.
+E: The blank must show that the North Annex achieved "comparable daylight" without the Pavilion's drawbacks, so it needs both a daylight comparison and a glare comparison between those two rooms. C supplies both: 92% versus 97% of desks with adequate daylight, but only 6% versus 58% with glare. A is the most tempting distractor because it is accurate (80% is more than twice 35%), but it merely describes the Pavilion's glass walls and says nothing about the Annex's performance. B misreads the table (78% versus 92%), and D reverses the pattern, since the room with the most glass (Glass Pavilion) had by far the most glare.
+Z: 空格必須顯示北側增建以「相當的日照」達成目標，卻沒有玻璃館的缺點，因此需要這兩個閱覽室在日照與眩光上的比較。C 兩者都有：日照充足的座位 92% 對 97%，眩光卻只有 6% 對 58%。A 最容易誤選，因為它是正確的（80% 超過 35% 的兩倍），但它只描述玻璃館的玻璃牆，完全沒提到增建館的表現。B 看錯表格（78% 對 92%）；D 把模式弄反了，因為玻璃最多的玻璃館眩光遠比其他閱覽室嚴重。
+T: 虛構的奧德摩爾大學在 1968 年建造的閱覽室「玻璃館」，體現了現代主義「玻璃越多光線必然越好」的信念，它引人注目的玻璃牆在當時備受評論家讚揚。建築史學家奧緹莉．格恩哈特主張，這個信念是錯誤的，因為落地玻璃照亮書桌的同時，也同樣容易讓書桌充滿眩光。她以該圖書館 1999 年的北側增建為例：那裡的建築師審慎地採用設在牆面高處、面積不大的高側窗，這是一個顯著的證據，顯示遠為克制的設計也能達到相當的日照，卻沒有玻璃館那種無所不在的缺點：_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 玻璃館的窗戶占牆面的 80%，是其他任何閱覽室的兩倍多。
+TB: 東翼日照充足的座位比例高於北側增建。
+TC: 北側增建有 92% 的座位日照充足，接近玻璃館的 97%，但只有 6% 的座位受眩光影響，玻璃館則為 58%。
+TD: 窗戶面積越大的閱覽室，受眩光影響的座位比例一貫越小。
+L: "Comparable daylight without drawbacks" → need both columns for Annex vs. Pavilion｜「日照相當又沒缺點」→ 增建館與玻璃館的兩欄都要比

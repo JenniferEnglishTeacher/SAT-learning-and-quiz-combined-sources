@@ -1,0 +1,181 @@
+# Graphs & Tables — use data from the table / graph to COMPLETE a statement or example (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gc-011 sci B
+F: {"type":"table","title":"Average Surface Loss from Gravestones in Two Cemeteries, by Rock Type","cols":["Rock type","Surface loss in humid coastal cemetery (mm per century)","Surface loss in arid inland cemetery (mm per century)"],"rows":[["Marble","2.4","0.3"],["Limestone","2.1","0.4"],["Sandstone","0.8","1.5"],["Granite","0.2","0.1"]]}
+P: Because the date carved on a gravestone records exactly when the stone was first exposed to the elements, old cemeteries offer geologists a fortuitous laboratory for gauging how quickly rock decays. Geologist Rosalind Vaszary meticulously measured the erosion of inscriptions in a humid coastal cemetery and an arid inland one. She contends that the dominant weathering process differs by rock type: carbonate rocks such as marble are dissolved chiefly by acidic rainwater, so they deteriorate fastest where moisture is abundant, whereas sandstone, whose grains are bound by a fragile natural cement, is scoured mainly by windblown grit, which is ubiquitous in dry regions. Her painstaking data corroborate this view: marble lost far more surface in the humid cemetery than in the arid one, while _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: limestone lost more surface in the humid cemetery (2.1 mm per century) than in the arid one (0.4 mm per century).
+B: sandstone lost more surface in the arid cemetery (1.5 mm per century) than in the humid one (0.8 mm per century).
+C: granite lost more surface in the arid cemetery (0.2 mm per century) than in the humid one (0.1 mm per century).
+D: sandstone in the arid cemetery lost less surface (1.5 mm per century) than marble in the humid cemetery (2.4 mm per century).
+E: Vaszary's view predicts opposite patterns: carbonate rocks should weather faster where it is wet, sandstone faster where it is dry. The sentence already gives the marble half, and "while" calls for the contrasting sandstone half. B supplies it: sandstone lost 1.5 mm per century in the arid cemetery versus 0.8 mm in the humid one. A is the most tempting distractor because its figures are accurate and fit her account, but limestone is another carbonate rock, so it merely repeats the marble pattern instead of providing the contrast. C reverses the granite figures (0.2 mm humid, 0.1 mm arid), and D, though accurate, compares different rocks in different cemeteries and so says nothing about how either rock responds to climate.
+Z: 瓦薩里的觀點預測兩種相反的模式：碳酸鹽岩在潮濕處風化較快，砂岩則在乾燥處風化較快。句子已經給出大理石這一半，而 while 要求接上形成對比的砂岩那一半。B 正好提供：砂岩在乾燥墓園每世紀流失 1.5 公釐，在潮濕墓園只有 0.8 公釐。A 最容易誤選，因為數字正確，也符合她的說法，但石灰岩同樣是碳酸鹽岩，只是重複大理石的模式，並沒有提供對比。C 把花崗岩的數字看反了（潮濕 0.2 公釐、乾燥 0.1 公釐）；D 雖然數字正確，卻是拿不同岩石在不同墓園的數據相比，無法說明任何一種岩石如何受氣候影響。
+T: 由於墓碑上刻的日期準確記錄了石頭何時開始暴露於自然環境中，古老的墓園為地質學家提供了一個意外的實驗室，用來衡量岩石衰變的速度。地質學家羅莎琳．瓦薩里一絲不苟地測量了一座潮濕的沿海墓園與一座乾燥的內陸墓園中碑文的侵蝕情形。她主張主要的風化作用因岩石種類而異：大理石等碳酸鹽岩主要被酸性雨水溶解，因此在水分充沛的地方劣化最快；而砂岩的顆粒由脆弱的天然膠結物黏合，主要是被風吹起的砂礫刮蝕，而這種砂礫在乾燥地區無所不在。她費盡心力取得的數據證實了這個觀點：大理石在潮濕墓園流失的表面遠多於在乾燥墓園，而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 石灰岩在潮濕墓園流失的表面（每世紀 2.1 公釐）多於在乾燥墓園（每世紀 0.4 公釐）。
+TB: 砂岩在乾燥墓園流失的表面（每世紀 1.5 公釐）多於在潮濕墓園（每世紀 0.8 公釐）。
+TC: 花崗岩在乾燥墓園流失的表面（每世紀 0.2 公釐）多於在潮濕墓園（每世紀 0.1 公釐）。
+TD: 乾燥墓園中的砂岩流失的表面（每世紀 1.5 公釐）少於潮濕墓園中的大理石（每世紀 2.4 公釐）。
+L: "While" → the rock that behaves opposite to marble｜while → 與大理石表現相反的岩石
+
+@@ gc-012 soc D
+F: {"type":"bar","title":"Use of the Local Vowel Variant by Children Who Moved to the Varnholm Region","x":["Age 0–4","Age 5–8","Age 9–12","Age 13–16"],"series":[{"name":"Mostly local-born friends","values":[94,87,61,28]},{"name":"Mostly fellow-migrant friends","values":[71,58,33,12]}],"ymin":0,"ymax":100,"step":20,"ylab":"Use of local vowel variant (% of eligible words)","xlab":"Age at arrival in the region"}
+P: When families relocate, children often acquire the vernacular of their new home so thoroughly that they become indistinguishable from local-born peers, whereas their parents retain a conspicuous accent. Some sociolinguists attribute this facility chiefly to friendship networks, arguing that children assimilate the speech of whomever they spend time with. Linguist Ingrid Valtonen, who painstakingly recorded the speech of 240 children who had moved to the Varnholm region, posits that age of arrival is the more potent factor. Her data buttress this view: children who arrived before age 5 but socialized mostly with other migrants used the local vowel variant 71% of the time, far more often than _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: children who arrived before age 5 and socialized mostly with local-born friends, who used it 94% of the time.
+B: children who arrived at ages 13–16 and socialized mostly with other migrants, who used it 12% of the time.
+C: children who arrived at ages 5–8 and socialized mostly with local-born friends, who used it 58% of the time.
+D: children who arrived at ages 13–16 and socialized mostly with local-born friends, who used it only 28% of the time.
+E: To show that age outweighs friendship, the comparison must pit an advantage in age against an advantage in network: young arrivals with migrant friends versus older arrivals with local-born friends. D does this: the early arrivals with migrant friends (71%) far outstripped the 13–16 arrivals with local-born friends (28%), even though the latter had the supposedly decisive network. B is the most tempting distractor because its figure is accurate and 71% is indeed far more than 12%, but those children were disadvantaged by both age and network, so the comparison cannot show which factor matters more. A is false (94% exceeds 71%), and C misreads the graph: 58% is the figure for 5–8 arrivals with migrant friends; those with local-born friends used the variant 87% of the time.
+Z: 要證明年齡比交友圈更重要，比較時必須讓「年齡有利」對上「交友圈有利」：年幼抵達但朋友多為移民的孩子，對比較晚抵達但朋友多為本地人的孩子。D 正是如此：早抵達、朋友多為移民者（71%）遠高於 13–16 歲抵達、朋友多為本地人者（28%），儘管後者擁有據說具決定性的交友圈。B 最容易誤選，因為數字正確，71% 也確實遠高於 12%，但那些孩子在年齡與交友圈兩方面都不利，這樣的比較無法顯示哪個因素較重要。A 錯誤（94% 高於 71%）；C 看錯圖表：58% 是 5–8 歲抵達、朋友多為移民者的數字，朋友多為本地人者使用率是 87%。
+T: 當家庭遷居時，孩子往往能把新家園的方言學得十分徹底，以至於與本地出生的同儕無從分辨，而他們的父母則保有明顯的口音。有些社會語言學家把這種能力主要歸因於交友圈，認為孩子會吸收與他們相處者的說話方式。語言學家英格麗．瓦爾托寧費心記錄了 240 名遷居到瓦恩霍姆地區的孩子的語音，她主張抵達時的年齡才是更有力的因素。她的數據支持這個觀點：五歲前抵達、但主要和其他移民來往的孩子，有 71% 的時候使用當地的母音變體，遠高於 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 五歲前抵達、主要和本地出生的朋友來往的孩子，他們的使用率為 94%。
+TB: 13–16 歲抵達、主要和其他移民來往的孩子，他們的使用率為 12%。
+TC: 5–8 歲抵達、主要和本地出生的朋友來往的孩子，他們的使用率為 58%。
+TD: 13–16 歲抵達、主要和本地出生的朋友來往的孩子，他們的使用率只有 28%。
+L: Isolate the factor: good age + weak network vs. late age + strong network｜分離變因：年齡有利＋交友圈不利 對 年齡不利＋交友圈有利
+
+@@ gc-013 sci A
+F: {"type":"table","title":"Conditions at Four Reef Sites During One Marine Heatwave","cols":["Reef site","Peak water temperature (°C)","Days with cool-water upwelling","Coral colonies bleached (%)"],"rows":[["Kestle Point","31.2","2","68"],["Mirren Shoal","30.9","3","61"],["Tessaly Bank","29.1","14","19"],["Orla Reef","31.0","1","72"]]}
+P: When ocean temperatures climb even a degree or two above their usual summer maximum, reef-building corals expel the symbiotic algae that nourish them, a phenomenon called bleaching that can prove lethal if the heat persists. Oceanographer Kofi Brannagan has postulated that upwelling—the sporadic surge of cool, nutrient-rich water from the depths—can mitigate this danger by tempering surface temperatures during a heatwave. To scrutinize the idea, he surveyed four reefs along a single coastline during an unusually protracted episode of warming. The results were salient: at Tessaly Bank, the site that experienced by far the most days of upwelling, _______
+S: Which choice most effectively uses data from the table to complete the example?
+A: peak water temperature reached only 29.1°C, and just 19% of coral colonies bleached.
+B: upwelling occurred on 14 days, compared with only 1 day at Orla Reef.
+C: peak water temperature was higher than at Mirren Shoal, yet fewer coral colonies bleached.
+D: fewer coral colonies bleached than at any other site, even though peak water temperature was the highest.
+E: Brannagan claims upwelling protects corals by keeping water cooler, so the example must show that the upwelling-rich site was both cooler and less bleached. A does: Tessaly Bank peaked at 29.1°C, roughly 2 degrees below the other sites, and only 19% of its colonies bleached, versus 61–72% elsewhere. B is the most tempting distractor because it is accurate, but it merely restates that Tessaly Bank had the most upwelling—the premise already given in the sentence—without showing any effect on temperature or bleaching. C and D both misread the temperatures: Tessaly Bank's 29.1°C was the lowest peak, not higher than Mirren Shoal's 30.9°C or the highest overall.
+Z: 布蘭納根主張湧升流能讓海水保持較涼而保護珊瑚，所以例子必須顯示湧升流最多的地點既較涼、白化也較少。A 正是如此：泰薩利灘最高水溫 29.1°C，比其他地點低約 2 度，只有 19% 的群體白化，其他地點則為 61–72%。B 最容易誤選，因為內容正確，但它只是重述泰薩利灘湧升流最多——這是句子已經給出的前提——並沒有顯示對水溫或白化有任何影響。C 與 D 都看錯水溫：泰薩利灘的 29.1°C 是最低的高峰值，既不比米倫淺灘的 30.9°C 高，更不是最高。
+T: 當海水溫度比平常的夏季最高溫再高出一兩度時，造礁珊瑚就會排出滋養它們的共生藻，這種現象稱為白化，若高溫持續可能致命。海洋學家柯菲．布蘭納根推論，湧升流——深層冷涼且富含養分的海水不定期地向上湧出——可以在熱浪期間緩和表層水溫，從而減輕這種危險。為了檢驗這個想法，他在一段異常漫長的增溫期間，調查了同一條海岸線上的四處珊瑚礁。結果十分顯著：在湧升流天數遠多於其他地點的泰薩利灘，_______
+TS: 哪個選項最有效地運用表格中的數據來完成這個例子？
+TA: 最高水溫只有 29.1°C，而且只有 19% 的珊瑚群體白化。
+TB: 湧升流出現了 14 天，而奧拉礁只有 1 天。
+TC: 最高水溫高於米倫淺灘，但白化的珊瑚群體較少。
+TD: 白化的珊瑚群體比其他任何地點都少，儘管最高水溫是最高的。
+L: Show the outcome, not the premise｜要呈現結果，而不是重述前提
+
+@@ gc-014 hum C
+F: {"type":"bar","title":"Blue Pigments in Paintings by Joos Verhaecke, by Type of Buyer","x":["Church commissions","Aristocratic commissions","Merchant commissions","Painted for open market"],"series":[{"name":"Ultramarine","values":[82,74,41,12]},{"name":"Azurite","values":[18,26,59,88]}],"ymin":0,"ymax":100,"step":20,"ylab":"Share of blue paint areas (%)","xlab":"Type of buyer"}
+P: Ultramarine, ground from lapis lazuli mined in distant mountains, was so costly in the seventeenth century that it could rival gold in price, whereas azurite, a copper mineral, offered a cheaper if less luminous blue. Art historian Odile Castelnau used microscopic pigment analysis on 63 paintings by the Flemish painter Joos Verhaecke to elucidate how he allocated these materials. She argues that his choices were dictated less by artistic predilection than by pecuniary constraints: he lavished ultramarine on works whose patrons paid for it but was frugal when the financial risk was his own. The contrast is starkest between his church commissions and the canvases he painted on speculation for sale at market: whereas ultramarine accounted for 82% of the blue in the former, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: azurite accounted for 59% of the blue in his merchant commissions.
+B: it accounted for 74% of the blue in his aristocratic commissions.
+C: it accounted for just 12% in the latter, which relied on azurite for 88%.
+D: azurite accounted for a smaller share than ultramarine did in the latter.
+E: "Whereas" sets the church commissions (82% ultramarine) against the open-market canvases, so the blank must give the open-market figures. C does: ultramarine supplied just 12% of their blue and azurite 88%. B is the most tempting distractor because its figure is accurate and comes from another commissioned category, but aristocratic commissions are not "the latter," and 74% hardly contrasts with 82%. A is accurate but describes merchant commissions, which the sentence does not mention, and D reverses the open-market bars (azurite 88%, ultramarine 12%).
+Z: whereas 把教會委託作品（群青 82%）與為市場而畫的作品對比，所以空格必須提供為市場而畫作品的數字。C 正是如此：群青只占其藍色的 12%，石青則占 88%。B 最容易誤選，因為數字正確，也來自另一類委託作品，但貴族委託並不是「後者」，而且 74% 和 82% 幾乎構不成對比。A 數字正確，但描述的是句子沒有提到的商人委託作品；D 把為市場而畫那一組的長條看反了（石青 88%、群青 12%）。
+T: 群青是由開採自遙遠山區的青金石研磨而成，在十七世紀昂貴到價格可與黃金匹敵；而石青是一種銅礦物，提供較便宜、但光澤較遜的藍色。藝術史學家奧蒂爾．卡斯泰爾諾對法蘭德斯畫家約斯．費哈克的 63 幅畫作進行顯微顏料分析，以闡明他如何分配這些材料。她認為他的選擇與其說取決於藝術上的偏好，不如說受制於金錢：對於贊助人付錢購買的作品，他慷慨地使用群青；當財務風險由自己承擔時，他就十分節省。這種對比在他的教會委託作品與他預先畫好、準備在市場上出售的畫作之間最為鮮明：群青在前者的藍色中占 82%，而 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 石青占他的商人委託作品藍色部分的 59%。
+TB: 它（群青）占他的貴族委託作品藍色部分的 74%。
+TC: 它（群青）在後者中只占 12%，後者有 88% 依賴石青。
+TD: 在後者中，石青所占的比例小於群青。
+L: "The latter" = open-market works｜the latter＝為市場而畫的作品
+
+@@ gc-015 soc A
+F: {"type":"line","title":"Prices for Fresh Fish in Port Severin; Cooperative Cold-Storage Facility Opened in Year 3","x":["Year 1","Year 2","Year 3","Year 4","Year 5","Year 6"],"series":[{"name":"Price paid to fishers","values":[20,21,34,38,39,40]},{"name":"Retail price in city markets","values":[90,91,92,91,93,92]}],"ymin":0,"ymax":100,"step":20,"ylab":"Price (dollars per 10 kilograms)","xlab":"Year"}
+P: In small fishing ports, fishers often have little bargaining power: because fresh fish is highly perishable, they must sell each day's catch immediately, frequently to a single wholesaler who can dictate a meager price, leaving their livelihoods precarious. Economist Sefa Aumua scrutinized Port Severin, where fishers pooled resources to open a cooperative cold-storage facility in Year 3, allowing them to withhold their catch until offers improved. Skeptics had predicted that any gain for fishers would simply be passed along to urban shoppers as higher retail prices. Aumua's data refute this conjecture, indicating that the facility augmented fishers' income without burdening consumers: between Year 2 and Year 6, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: the price paid to fishers nearly doubled, rising from $21 to $40 per 10 kilograms, while the retail price moved only from $91 to $92.
+B: the retail price remained more than twice the price paid to fishers, ending at $92 per 10 kilograms compared with $40.
+C: the price paid to fishers rose more between Year 4 and Year 6 than it had between Year 2 and Year 4.
+D: the price paid to fishers and the retail price each rose by roughly the same amount, about $19 per 10 kilograms.
+E: The blank must show two things at once: fishers gained, and consumers did not pay more. A captures both: the fishers' price rose from $21 to $40 (nearly double) while the retail price barely moved ($91 to $92). B is the most tempting distractor because it is accurate—the retail price stayed more than twice the fishers' price throughout—but that gap says nothing about whether fishers gained or consumers were spared. C reverses the timing (the fishers' price rose $17 from Year 2 to Year 4 but only $2 from Year 4 to Year 6), and D is false because the retail price rose by just $1.
+Z: 空格必須同時呈現兩件事：漁民獲益，而消費者沒有付更多錢。A 兩者兼具：漁民收購價從 21 美元升到 40 美元（將近翻倍），零售價幾乎沒動（91 美元到 92 美元）。B 最容易誤選，因為內容正確——零售價始終是漁民收購價的兩倍以上——但這個差距無法說明漁民是否獲益、消費者是否免於負擔。C 把時間弄反了（漁民收購價在第 2 到第 4 年上漲 17 美元，第 4 到第 6 年只漲 2 美元）；D 錯誤，因為零售價只漲了 1 美元。
+T: 在小漁港裡，漁民往往缺乏議價能力：由於鮮魚極易腐壞，他們必須立刻賣掉每天的漁獲，而且常常只能賣給一個能隨意壓低價格的批發商，使他們的生計岌岌可危。經濟學家塞法．奧穆亞仔細研究了塞維林港，那裡的漁民在第 3 年集資開設了合作社冷藏設施，讓他們能把漁獲留著，等出價變好再賣。懷疑者曾預測，漁民的任何收益都只會以較高零售價的形式轉嫁給城市消費者。奧穆亞的數據駁斥了這個推測，顯示這項設施增加了漁民的收入，卻沒有加重消費者的負擔：在第 2 年到第 6 年之間，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 漁民的收購價將近翻倍，從每 10 公斤 21 美元升至 40 美元，而零售價只從 91 美元變為 92 美元。
+TB: 零售價始終是漁民收購價的兩倍以上，最後為每 10 公斤 92 美元，而收購價為 40 美元。
+TC: 漁民收購價在第 4 年到第 6 年間的漲幅，大於第 2 年到第 4 年間的漲幅。
+TD: 漁民收購價與零售價各自上漲了大致相同的金額，約每 10 公斤 19 美元。
+L: Two-part claim → both lines needed｜雙重主張 → 兩條線都要用到
+
+@@ gc-016 hum B
+F: {"type":"table","title":"Grooms Who Signed Their Own Names in the Marriage Register of Aldwick Parish, by Occupation","cols":["Occupation","1760s (%)","1800s (%)","1840s (%)"],"rows":[["Merchants and shopkeepers","92","95","97"],["Artisans","48","71","86"],["Farm laborers","14","19","38"],["Domestic servants","21","24","44"]],"note":"Signing one's name, rather than making a mark, is a common historical measure of basic literacy."}
+P: Because parish clerks required every bride and groom to sign the marriage register or else make a mark, these records offer historians a rare, if rudimentary, gauge of ordinary people's literacy. Historian Colm Ardagh scrutinized a century of registers from Aldwick Parish and contends that literacy did not diffuse evenly through society. Instead, he argues, it burgeoned first among artisans, whose trades increasingly required reading orders and keeping written accounts, and reached rural laborers only decades later, once village schools became prevalent. In the era before such schools were commonplace, for instance, Ardagh found that between the 1760s and the 1800s, _______
+S: Which choice most effectively uses data from the table to complete the example?
+A: the share of merchants and shopkeepers who signed remained above 90%.
+B: the share of artisans who signed rose from 48% to 71%, while that of farm laborers rose only from 14% to 19%.
+C: the share of farm laborers who signed doubled, rising from 19% to 38%.
+D: the share of domestic servants who signed rose more sharply than did the share of artisans who signed.
+E: Ardagh's claim has two parts—artisans' literacy surged early, laborers' lagged—so the example must contrast the two groups during the early period. B does: from the 1760s to the 1800s, artisans rose 23 points (48% to 71%), laborers just 5 (14% to 19%). A is the most tempting distractor because it is accurate, but merchants' already high and nearly unchanged rate says nothing about artisans versus laborers. C draws on the wrong time span: laborers' rate doubled from 19% to 38% only between the 1800s and the 1840s, the later period when schools had spread. D is false, since servants rose just 3 points (21% to 24%).
+Z: 阿達的主張有兩部分——工匠的識字率較早大幅上升，勞工則落後——所以例子必須對比這兩個群體在早期的表現。B 正是如此：1760 年代到 1800 年代，工匠上升 23 個百分點（48% 到 71%），農場勞工只上升 5 個百分點（14% 到 19%）。A 最容易誤選，因為內容正確，但商人原本就很高、幾乎沒變的比例，無法說明工匠與勞工之間的差異。C 用錯了時段：勞工比例從 19% 倍增到 38% 是 1800 年代到 1840 年代的事，也就是學校普及後的晚期。D 錯誤，因為僕役只上升 3 個百分點（21% 到 24%）。
+T: 由於教區書記要求每位新娘和新郎在婚姻登記簿上簽名，否則就要畫個記號，這些紀錄為歷史學家提供了一種罕見（雖然粗略）的指標，用來衡量一般人的識字能力。歷史學家柯姆．阿達仔細審查了阿德威克教區一個世紀的登記簿，主張識字能力並非平均地擴散到整個社會。他認為，識字能力首先在工匠之間迅速增長，因為他們的行業越來越需要閱讀訂單和記帳；而直到數十年後，村莊學校普及了，識字能力才傳到農村勞工。例如，在這類學校還不普遍的年代，阿達發現從 1760 年代到 1800 年代，_______
+TS: 哪個選項最有效地運用表格中的數據來完成這個例子？
+TA: 能簽名的商人與店主比例一直維持在 90% 以上。
+TB: 能簽名的工匠比例從 48% 升至 71%，而農場勞工的比例只從 14% 升至 19%。
+TC: 能簽名的農場勞工比例倍增，從 19% 升至 38%。
+TD: 能簽名的家庭僕役比例，上升幅度大於能簽名的工匠比例。
+L: Right groups AND right decades｜群體要對，年代也要對
+
+@@ gc-017 sci D
+F: {"type":"line","title":"Soil Moisture in Two Adjacent Fields During a 40-Day Dry Spell","x":["Day 0","Day 10","Day 20","Day 30","Day 40"],"series":[{"name":"Tilled field (residue plowed under)","values":[30,22,15,10,8]},{"name":"No-till field (residue left on surface)","values":[31,28,24,19,15]}],"ymin":0,"ymax":35,"step":5,"ylab":"Soil moisture in top 20 cm (% by volume)","xlab":"Days since last rainfall"}
+P: Plowing buries the stalks and leaves left after harvest, exposing bare soil to sun and wind; in no-till farming, by contrast, this residue is left on the surface as a protective mulch. Agronomist Priya Haldane meticulously monitored two adjacent fields—one tilled, one not—through a 40-day dry spell that afflicted crops across an arid region. She contends that the mulch's benefit is cumulative rather than immediate: by shading the soil and mitigating evaporation, residue slows moisture loss only modestly at first, but the advantage compounds as a drought lengthens. Her data corroborate this view: on the last day of rainfall, the two fields held nearly identical amounts of moisture, but _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: on Day 0, the no-till field held 31% moisture, compared with 30% in the tilled field.
+B: the no-till field's moisture fell by 16 percentage points between Day 0 and Day 40.
+C: by Day 20, the tilled field held more moisture than the no-till field did.
+D: by Day 40, the no-till field held 15% moisture, nearly twice the tilled field's 8%.
+E: The "but" must contrast with the nearly identical starting values by showing the gap widening as the drought wore on. D does: by Day 40, the no-till field held 15% moisture versus 8% in the tilled field, a gap that grew from 1 point to 7. B is the most tempting distractor because it is accurate (31% to 15%), but it describes only one field and, if anything, highlights how much moisture the no-till field lost; it says nothing about its advantage over the tilled field. A merely restates the similar starting point, and C reverses the Day 20 values (24% no-till versus 15% tilled).
+Z: but 必須與「起初幾乎相同」形成對比，顯示乾旱持續時差距擴大。D 正是如此：到第 40 天，免耕田含水量 15%，翻耕田只有 8%，差距從 1 個百分點擴大到 7 個。B 最容易誤選，因為數字正確（31% 到 15%），但它只描述一塊田，甚至凸顯免耕田流失了多少水分，完全沒提到它相對於翻耕田的優勢。A 只是重述相近的起點；C 把第 20 天的數值看反了（免耕 24%、翻耕 15%）。
+T: 犁田會把收成後留下的莖葉埋入土中，使裸露的土壤暴露在陽光和風中；相較之下，免耕農法把這些殘株留在地表，作為保護性的覆蓋物。農藝學家普莉雅．霍爾丹在一段折磨著整個乾旱地區作物的 40 天無雨期間，一絲不苟地監測了兩塊相鄰的田——一塊翻耕，一塊免耕。她主張覆蓋物的好處是逐漸累積的，而不是立即顯現：殘株藉由遮蔭土壤並減緩蒸發，一開始只能稍微減緩水分流失，但乾旱拉得越長，這項優勢就越大。她的數據證實了這個觀點：在最後一天降雨時，兩塊田的含水量幾乎相同，但 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 第 0 天時，免耕田含水量 31%，翻耕田為 30%。
+TB: 免耕田的含水量在第 0 天到第 40 天之間下降了 16 個百分點。
+TC: 到第 20 天時，翻耕田的含水量高於免耕田。
+TD: 到第 40 天時，免耕田含水量 15%，將近是翻耕田 8% 的兩倍。
+L: Contrast the start with the widening gap at the end｜把起點與終點擴大的差距對比
+
+@@ gc-018 sci C
+F: {"type":"table","title":"Monthly Measurements at a Monitoring Station in the Gulf of Teruna","cols":["Month","Surface water temperature (°C)","Water temperature at 100 m depth (°C)","Surface chlorophyll (mg per cubic meter)"],"rows":[["March","9","8","0.4"],["April","12","8","2.6"],["May","16","9","1.8"],["June","20","9","0.5"],["July","23","10","0.3"]],"note":"Chlorophyll concentration is a standard indicator of the abundance of phytoplankton."}
+P: Each spring in temperate seas, lengthening days trigger a bloom of phytoplankton, the microscopic algae at the base of the marine food web. Yet the bloom is ephemeral. Oceanographer Yusuf Penhallow attributes its decline to stratification: as the sun warms the surface far faster than the depths, a warm, buoyant layer forms atop colder water and impedes the vertical mixing that would otherwise replenish the nutrients the algae deplete. If his account is correct, phytoplankton should dwindle as the temperature disparity between surface and deep water widens. Penhallow's meticulous measurements in the Gulf of Teruna bear this out: the bloom peaked in April, when the surface was just 4 degrees warmer than the water at 100 meters, but by July, _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: the surface water had warmed by 14 degrees since March, reaching 23°C.
+B: the water at 100 meters had warmed by only 2 degrees since April, reaching 10°C.
+C: when the surface was 13 degrees warmer than the water at 100 meters, surface chlorophyll had fallen to 0.3 mg per cubic meter.
+D: surface chlorophyll had fallen below its March level, even though the temperature difference between the layers had shrunk.
+E: Penhallow predicts that phytoplankton decline as the gap between surface and deep temperatures grows, so the July example must report both a large gap and low chlorophyll. C does: 23°C versus 10°C is a 13-degree gap, and chlorophyll had dropped from 2.6 to 0.3 mg per cubic meter. A is the most tempting distractor because it is accurate and suggests strong surface warming, but it never mentions phytoplankton or the deep water, so it cannot show the predicted relationship. B is likewise accurate but omits chlorophyll, and D misstates the temperature data: the gap widened from 1 degree in March to 13 in July.
+Z: 潘哈洛預測，表層與深層的溫差越大，浮游植物就越少，所以七月的例子必須同時呈現很大的溫差與很低的葉綠素。C 正是如此：23°C 對 10°C，溫差 13 度，葉綠素也從每立方公尺 2.6 毫克降到 0.3 毫克。A 最容易誤選，因為內容正確，也顯示表層大幅增溫，但它完全沒提到浮游植物或深層水，因此無法呈現預測中的關係。B 同樣正確卻沒有提到葉綠素；D 把溫度數據說錯了：溫差從三月的 1 度擴大到七月的 13 度。
+T: 每年春天，在溫帶海域中，白晝變長會引發浮游植物大量繁殖；浮游植物是海洋食物網底層的微小藻類。然而這種繁盛是短暫的。海洋學家尤素福．潘哈洛把它的衰退歸因於分層作用：由於陽光讓表層增溫的速度遠快於深層，一層溫暖、浮力較大的水會在較冷的水上方形成，阻礙原本能補充藻類所耗盡養分的垂直混合。如果他的解釋正確，浮游植物應該會隨著表層與深層水的溫差擴大而減少。潘哈洛在特魯納灣一絲不苟的測量證實了這一點：藻華在四月達到高峰，當時表層只比 100 公尺深處的水溫高 4 度，但到了七月，_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 表層海水自三月以來已升溫 14 度，達到 23°C。
+TB: 100 公尺深處的海水自四月以來只升溫 2 度，達到 10°C。
+TC: 表層比 100 公尺深處的水溫高 13 度，表層葉綠素已降至每立方公尺 0.3 毫克。
+TD: 表層葉綠素已降到低於三月的水準，儘管兩層之間的溫差已經縮小。
+L: Prediction links two variables → cite both｜預測連結兩個變數 → 兩者都要引用
+
+@@ gc-019 soc B
+F: {"type":"bar","title":"Use of Double Modals (Such as might could) by Residents of Pellham County, by Speaking Situation","x":["With family","With neighbors","With strangers","In job interviews"],"series":[{"name":"Rural residents","values":[64,51,23,9]},{"name":"Town residents","values":[38,27,11,3]}],"ymin":0,"ymax":70,"step":10,"ylab":"Use of double modals (% of eligible contexts)","xlab":"Speaking situation"}
+P: In some regional dialects of American English, speakers may combine two helping verbs, as in "I might could help you," a construction linguists call the double modal. Because this conspicuous idiosyncrasy is widely stigmatized as ungrammatical, some observers assume that speakers who use it are simply oblivious to the norms of standard English. Linguist Delphine Mwangaza disputes that notion. Recording residents of Pellham County in a variety of situations, she discerned that speakers deftly adjust their usage to the audience, deploying the form copiously among intimates and suppressing it when the stakes are high. Rural residents, for example, used the double modal in 64% of eligible contexts when conversing with family, but _______
+S: Which choice most effectively uses data from the graph to complete the example?
+A: town residents used it in 38% of eligible contexts when conversing with family.
+B: in only 9% of eligible contexts when speaking in job interviews.
+C: in a greater share of eligible contexts with strangers than with neighbors.
+D: in a smaller share of eligible contexts in job interviews than town residents did.
+E: The sentence sets up a contrast within one group—rural residents—between an intimate setting and a high-stakes one, so the blank must report rural residents' rate in a formal situation. B does: 9% in job interviews versus 64% with family. A is the most tempting distractor because it is accurate and also concerns family conversation, but it switches to town residents and so contrasts groups rather than situations, which does not show speakers adjusting to their audience. C reverses the rural figures (23% with strangers, 51% with neighbors), and D is false, since rural residents (9%) used the form more than town residents (3%) in interviews.
+Z: 句子在同一群人——鄉村居民——之內，對比親密場合與高風險場合，所以空格必須提供鄉村居民在正式場合的比例。B 正是如此：工作面試中 9%，與家人交談時 64%。A 最容易誤選，因為數字正確，也同樣是與家人交談的情境，但它換成了城鎮居民，變成比較不同群體而非不同場合，無法顯示說話者會依對象調整。C 把鄉村居民的數字看反了（對陌生人 23%、對鄰居 51%）；D 錯誤，因為面試時鄉村居民（9%）用得比城鎮居民（3%）多。
+T: 在美式英語的某些地區方言中，說話者可能把兩個助動詞連用，例如「I might could help you」，語言學家稱這種結構為雙情態動詞。由於這種引人注目的特殊用法普遍被汙名化為不合文法，有些觀察者認為使用它的人根本不知道標準英語的規範。語言學家德爾芬．姆旺加札反駁這種看法。她在各種情境中錄下佩勒姆郡居民的談話，發現說話者會靈巧地依聽眾調整用法：在親近的人之間大量使用，在利害攸關時則加以壓抑。例如，鄉村居民與家人交談時，在 64% 的適用語境中使用雙情態動詞，但 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這個例子？
+TA: 城鎮居民與家人交談時，在 38% 的適用語境中使用它。
+TB: 在工作面試中，只在 9% 的適用語境中使用它。
+TC: 對陌生人使用它的比例高於對鄰居。
+TD: 在工作面試中使用它的比例低於城鎮居民。
+L: Same speakers, different audience｜同一群說話者、不同對象
+
+@@ gc-020 hum A
+F: {"type":"table","title":"Infrared Examination of Paintings by Cornelia Hasebroek, by Career Period","cols":["Career period","Paintings examined","Paintings with detailed underdrawing (%)","Paintings with major compositional changes (%)"],"rows":[["Early (1610–1625)","14","93","7"],["Middle (1626–1640)","18","61","28"],["Late (1641–1652)","11","18","73"]],"note":"Major compositional changes are figures or objects that the painter moved, added, or painted over after beginning the work."}
+P: Infrared reflectography allows conservators to peer beneath a painting's surface layers, revealing the preparatory underdrawing an artist sketched on the canvas and any alterations made while the paint was being applied. Art historian Tobias Renwick used the technique to examine 43 works by the Dutch painter Cornelia Hasebroek, whose late canvases have been lauded for their seemingly spontaneous vigor. Renwick contends that this impression is no illusion: whereas the young Hasebroek planned her compositions with meticulous, almost pedantic care, the mature artist increasingly eschewed preliminary design and improvised directly on the canvas. The shift is evident in both of his measures: in her late period, _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: only 18% of the paintings had a detailed underdrawing, while 73% showed major compositional changes.
+B: 93% of the paintings had a detailed underdrawing, while only 7% showed major compositional changes.
+C: Renwick examined 11 paintings, fewer than he examined from her middle period.
+D: a smaller share of the paintings showed major compositional changes than in her middle period.
+E: To show the shift "in both of his measures," the blank must report the late-period values for underdrawing and for compositional changes, each pointing toward improvisation. A does: just 18% of late works had detailed underdrawing, and 73% showed major changes. B is the most tempting distractor because its numbers appear in the table, but they belong to the early period, which exemplifies the careful planning Renwick contrasts with her late work. C is accurate but concerns only sample size, and D reverses the comparison (73% in the late period versus 28% in the middle period).
+Z: 要呈現「兩項指標都」出現轉變，空格必須提供晚期在底稿與構圖修改兩方面的數值，而且都指向即興創作。A 正是如此：晚期作品只有 18% 有詳細底稿，73% 有重大構圖修改。B 最容易誤選，因為數字確實出現在表格中，但屬於早期，正是倫威克拿來與晚期對比的「仔細規劃」階段。C 數字正確，但只涉及樣本數；D 把比較弄反了（晚期 73%，中期 28%）。
+T: 紅外線反射成像讓修復師得以窺見畫作表層之下，揭露畫家在畫布上打的預備底稿，以及上色過程中所做的任何修改。藝術史學家托比亞斯．倫威克用這項技術檢查了荷蘭畫家科妮莉亞．哈斯布魯克的 43 件作品；她晚期的畫作因看似隨性揮灑的活力而備受讚揚。倫威克主張這種印象並非錯覺：年輕時的哈斯布魯克以一絲不苟、近乎拘泥的細心規劃構圖，而成熟後的她則越來越捨棄事先設計，直接在畫布上即興創作。這種轉變在他的兩項指標上都很明顯：在她的晚期，_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 只有 18% 的畫作有詳細底稿，而 73% 有重大構圖修改。
+TB: 93% 的畫作有詳細底稿，而只有 7% 有重大構圖修改。
+TC: 倫威克檢查了 11 幅畫作，比他檢查的中期作品少。
+TD: 有重大構圖修改的畫作比例低於她的中期。
+L: Late period + both measures｜晚期＋兩項指標都要

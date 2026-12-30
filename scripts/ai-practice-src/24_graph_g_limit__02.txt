@@ -1,0 +1,181 @@
+# Graphs & Tables — WHAT THE DATA CAN AND CANNOT SHOW (hypothetical practice scenarios; researcher names are fictional)
+
+@@ lim-011 sci C
+P: Copper is toxic to many microbes, so hospitals have begun to experiment with copper-alloy coatings on the fixtures that patients and staff touch incessantly. Microbiologist Emeka Obiorah compared two otherwise identical wards, one with standard stainless-steel fixtures and one with copper-coated fixtures, both cleaned on the same stringent schedule. To gauge contamination, he meticulously swabbed surfaces and measured adenosine triphosphate (ATP), a molecule present in all living cells; a swab's reading, in relative light units (RLU), rises with the amount of organic residue present, whether that residue comes from bacteria, shed skin cells, or spilled food. Obiorah contends that the consistently lower readings on the coated surfaces corroborate his premise that copper curtails the virulent bacteria lurking on hospital fixtures.
+S: Which choice best explains why the data in the graph cannot by themselves establish Obiorah's contention?
+F: {"type":"bar","title":"Average ATP Readings on Standard and Copper-Coated Hospital Fixtures","x":["Bed rails","Door handles","Tray tables","Call buttons"],"xlab":"Type of fixture","ylab":"Average ATP reading (relative light units)","ymin":0,"ymax":600,"step":100,"series":[{"name":"Standard stainless steel","values":[480,520,390,310]},{"name":"Copper-coated","values":[210,240,260,150]}]}
+A: On the coated tray tables, the average reading (260) was higher than it was on the coated door handles (240).
+B: The gap between standard and coated fixtures was smaller for tray tables than for any other type of fixture.
+C: The readings detect residue from any living source, so lower readings need not mean fewer bacteria.
+D: The coated fixtures had lower average readings than the standard fixtures for only some of the four types of fixtures shown in the graph.
+E: Obiorah's contention is specifically about bacteria, but the text explains that an ATP reading rises with organic residue of any kind, including skin cells and food. The coated fixtures might simply hold less of that other residue, so lower readings are only an indirect proxy for bacterial numbers; C identifies this gap between what was measured and what was claimed. B is the most tempting choice because it is accurate (the gap is 130 RLU for tray tables versus 270, 280, and 160 for the others) and seems to temper the result, but a smaller difference on one fixture does not undermine the claim that copper lowered readings everywhere. A is accurate but irrelevant, and D is false: every coated bar is lower than its standard counterpart.
+Z: 奧比奧拉的主張特別針對「細菌」，但文中說明 ATP 讀數會隨任何種類的有機殘留物增加，包括皮膚細胞和食物。鍍銅設備可能只是其他殘留物比較少，所以讀數較低只是細菌數量的間接替代指標；C 指出了「量到的東西」與「主張的東西」之間的落差。B 最誘人，因為它正確（餐桌板的差距是 130 RLU，其他設備則是 270、280、160），看起來也削弱了結果，但某一種設備差距較小，並不能推翻「銅讓各處讀數都降低」的說法。A 正確但無關；D 錯誤：每一個鍍銅長條都低於對應的標準長條。
+T: 銅對許多微生物有毒，因此醫院開始在病人和員工不停觸摸的設備上試用銅合金塗層。微生物學家埃梅卡．奧比奧拉比較了兩間其他條件完全相同的病房：一間使用標準不鏽鋼設備，另一間使用鍍銅設備，兩者都依同樣嚴格的時程清潔。為了評估汙染程度，他一絲不苟地擦拭表面採樣並測量三磷酸腺苷（ATP）——一種存在於所有活細胞中的分子；採樣棒的讀數以相對光單位（RLU）表示，會隨著有機殘留物的數量增加，不論這些殘留物來自細菌、脫落的皮膚細胞還是灑出的食物。奧比奧拉主張，鍍銅表面讀數一貫較低，證實了他的前提：銅能抑制潛伏在醫院設備上的致病細菌。
+TS: 哪個選項最能解釋為何圖中的數據本身無法證實奧比奧拉的主張？
+TA: 在鍍銅的餐桌板上，平均讀數（260）高於鍍銅門把的讀數（240）。
+TB: 標準與鍍銅設備之間的差距，以餐桌板最小，小於其他任何一種設備。
+TC: 這些讀數偵測的是來自任何生物來源的殘留物，所以讀數較低不一定代表細菌較少。
+TD: 在圖中所示的四種設備中，只有部分設備的鍍銅平均讀數低於標準設備。
+L: The measure (any organic residue) is only a proxy for the claim (bacteria)｜量到的（任何有機殘留）只是主張對象（細菌）的替代指標
+
+@@ lim-012 soc D
+P: Proponents of a four-day workweek argue that rested employees accomplish as much in four days as their fatigued counterparts do in five. To test this premise, two firms in Norrvik, Brannick Logistics and Kestly Design, adopted a four-day schedule for six months while retaining the exacting weekly performance targets they had used before the trial. Labor researcher Sunniva Hjelmeland diligently recorded the share of each firm's weekly targets that teams met during every month of the trial. Because both firms met more than 85% of their targets in every month, and the shares generally rose as the trial progressed, Hjelmeland concludes that switching to a four-day week did not diminish, and may even have bolstered, the firms' productivity. Skeptics, however, urge caution.
+S: Which additional information would be most useful in evaluating Hjelmeland's conclusion?
+F: {"type":"line","title":"Weekly Performance Targets Met at Two Norrvik Firms During a Six-Month Four-Day-Week Trial","x":["Month 1","Month 2","Month 3","Month 4","Month 5","Month 6"],"xlab":"Month of trial","ylab":"Weekly targets met (%)","ymin":80,"ymax":100,"step":5,"series":[{"name":"Brannick Logistics","values":[88,90,91,93,92,94]},{"name":"Kestly Design","values":[92,91,94,95,96,96]}]}
+A: The share of employees at each firm who said they preferred the four-day schedule
+B: The number of hours employees at each firm spent in meetings each week during the trial
+C: The weekly performance targets that other firms in Norrvik set for their own employees
+D: The share of weekly targets each firm met in the months before the trial began
+E: To say that the switch did not diminish productivity, one must compare performance under the four-day week with performance under the five-day week it replaced. The graph shows only the trial months, so the high figures (88% to 96%) could still be lower than what the firms achieved before; because the targets themselves were unchanged, the firms' pre-trial success rates (D) would supply exactly the missing baseline. A is the most tempting choice because employee satisfaction seems relevant to a workweek experiment, but preferences say nothing about output. B describes how time was spent rather than what was accomplished, and C concerns other firms' targets, which do not reveal whether these two firms' performance changed.
+Z: 要說改制「沒有降低」生產力，就必須把四天工作週的表現與它所取代的五天工作週相比。圖中只呈現試行期間，所以這些高數字（88% 到 96%）仍可能低於兩家公司先前的表現；由於目標本身沒有改變，試行前的達成率（D）正好能提供缺少的基準。A 最誘人，因為員工滿意度似乎與工作週實驗有關，但偏好無法說明產出。B 描述的是時間怎麼用，而不是完成了什麼；C 涉及其他公司的目標，無法顯示這兩家公司的表現是否改變。
+T: 四天工作週的支持者主張，休息充足的員工四天完成的工作，和疲憊的同事五天完成的一樣多。為了檢驗這個前提，諾維克的兩家公司——布蘭尼克物流和凱斯特利設計——實施了為期六個月的四天工作制，同時保留試行前所用的嚴格每週績效目標。勞動研究者孫妮娃．耶爾梅蘭勤勉地記錄了試行期間每個月各公司團隊達成每週目標的比例。由於兩家公司每個月都達成了超過 85% 的目標，而且比例大致隨試行進展而上升，耶爾梅蘭斷定改為四天工作週並沒有降低、甚至可能提升了這兩家公司的生產力。不過，懷疑者呼籲謹慎看待。
+TS: 哪項額外資訊對評估耶爾梅蘭的結論最有用？
+TA: 各公司表示偏好四天工作制的員工比例
+TB: 試行期間各公司員工每週花在會議上的時數
+TC: 諾維克其他公司為自家員工設定的每週績效目標
+TD: 試行開始之前的幾個月，各公司達成每週目標的比例
+L: "Did not diminish" needs a before-the-change baseline｜「沒有降低」需要改變前的基準
+
+@@ lim-013 sci A
+P: Many tree seedlings respond to drought by investing in deeper roots, a prudent strategy that lets them tap moisture far below the parched surface. Plant biologist Mei-ling Chiou planted 600 valley oak seedlings in an arid valley during three consecutive drought years, dividing them evenly among three treatments: irrigation every summer, irrigation in the first summer only, and no irrigation at all. At the end of the third summer she painstakingly excavated every surviving seedling and measured the length of its longest root. Survivors that had received less water had conspicuously deeper roots, and Chiou infers that the scarcity of water prompted individual seedlings to grow deeper roots than they would have grown had water been ample.
+S: Which choice best explains why the data in the table cannot by themselves establish Chiou's inference?
+F: {"type":"table","title":"Survival and Root Depth of Valley Oak Seedlings After Three Drought Summers, by Irrigation Treatment","cols":["Treatment","Seedlings planted","Seedlings surviving","Average length of longest root among survivors (cm)"],"rows":[["Irrigated every summer","200","182","46"],["Irrigated first summer only","200","118","57"],["Never irrigated","200","64","71"]]}
+A: Only survivors were measured, and drought may simply have killed the shallow-rooted seedlings while sparing deep-rooted ones.
+B: The same number of seedlings (200) was planted under every treatment, so the three treatments cannot be meaningfully compared.
+C: Fewer seedlings survived without irrigation (64) than with irrigation every summer (182), which shows that drought is harmful to oak seedlings.
+D: The average length of the longest root rose from 46 cm to 71 cm as irrigation was reduced, which is consistent with Chiou's inference.
+E: Chiou claims that drought changed how individual seedlings grew, but only the survivors were measured, and survival differed sharply (182 versus 64 of 200). If seedlings that happened to have deep roots were the ones that survived without irrigation, the survivors' average would be high even if no seedling grew differently, so the pattern could reflect who survived rather than how they grew. A identifies this survivorship problem. D is the most tempting choice because it is accurate and appears to support Chiou, but agreement with her inference is not an explanation of why the data cannot establish it. C is accurate but addresses a different question, and B is backward, since equal starting numbers make the treatments easier, not harder, to compare.
+Z: 邱美玲主張乾旱改變了「個別」幼苗的生長方式，但只有存活者被測量，而且存活率差異極大（200 株中 182 株對 64 株）。如果沒有灌溉時存活下來的，剛好是原本根就比較深的幼苗，那麼即使沒有任何幼苗改變生長方式，存活者的平均根長也會偏高；所以這個模式可能反映的是「誰活了下來」，而不是「它們怎麼長」。A 指出了這種存活者偏差。D 最誘人，因為它正確而且看似支持邱美玲，但「與推論一致」並不能解釋數據為何無法證實推論。C 正確但回答的是另一個問題；B 則把邏輯弄反了，起始數量相同反而讓各處理更容易比較。
+T: 許多樹苗會以長出更深的根來因應乾旱，這是讓它們能汲取乾裂地表下深處水分的審慎策略。植物生物學家邱美玲在一個乾旱的山谷中，於連續三個乾旱年份種下 600 株河谷橡樹幼苗，並平均分成三種處理：每年夏天灌溉、只在第一個夏天灌溉，以及完全不灌溉。第三個夏天結束時，她煞費苦心地挖出每一株存活的幼苗，測量其最長根的長度。得到較少水分的存活幼苗，根明顯較深；邱美玲因此推論，缺水促使個別幼苗長出比水分充足時更深的根。
+TS: 哪個選項最能解釋為何表中的數據本身無法證實邱美玲的推論？
+TA: 只有存活者被測量，而乾旱可能只是淘汰了淺根幼苗、留下了深根幼苗。
+TB: 每種處理都種了相同數量的幼苗（200 株），所以三種處理無法有意義地比較。
+TC: 沒有灌溉時存活的幼苗（64 株）少於每年夏天灌溉時（182 株），這顯示乾旱對橡樹幼苗有害。
+TD: 隨著灌溉減少，最長根的平均長度從 46 公分增加到 71 公分，這與邱美玲的推論一致。
+L: Measuring only survivors: selection can mimic change｜只量存活者：篩選效果可能看起來像改變
+
+@@ lim-014 hum B
+P: Conservatory teachers routinely exhort students to practice more, yet surprisingly little rigorous evidence quantifies how practice relates to performance. Music psychologist Oskar Wierzbicki divided 72 piano students at the Hallowell Conservatory into three equal groups according to their scores on the end-of-semester jury, a performance examination judged by an impartial faculty panel. A week after the students received their scores, he asked each of them to estimate on a questionnaire how many hours per week, on average, they had practiced during the semester. Wierzbicki reports that students in the highest-scoring group practiced roughly twice as much as those in the lowest-scoring group, a discrepancy he regards as a compelling rebuke to the notion that innate talent alone determines success.
+S: Which choice best identifies a limitation of the data for evaluating Wierzbicki's report?
+F: {"type":"table","title":"Reported Weekly Practice Time of 72 Piano Students at the Hallowell Conservatory, by Jury Score","cols":["Jury score group","Students","Reported average practice (hours per week)"],"rows":[["Highest third","24","21.5"],["Middle third","24","15.0"],["Lowest third","24","10.5"]]}
+A: The groups were defined by jury scores rather than by practice time, so the data cannot show how much each group practiced.
+B: The students estimated their own practice time after learning their scores, so the figures may not reflect their actual practice.
+C: The middle group's reported practice (15.0 hours) was closer to the lowest group's figure than to the highest group's figure.
+D: Students in the highest-scoring group reported practicing more hours per week, on average, than students in either of the other two groups did.
+E: Wierzbicki reports how much the students practiced, but his data record only what the students recalled and reported, and they did so a week after learning their scores. Students who did well might generously round up their hours, and those who did poorly might understate theirs, which could exaggerate the apparent twofold gap (21.5 versus 10.5 hours). B identifies this self-report problem. D is the most tempting choice because it is accurate and directly relevant, but it restates Wierzbicki's finding rather than identifying a weakness in it. C is also accurate (4.5 hours from the lowest group versus 6.5 from the highest) but irrelevant, and A is wrong because grouping by score does not prevent the table from reporting each group's practice.
+Z: 維日比茨基報告的是學生「練習了多少」，但他的數據只記錄了學生回想並自報的時數，而且是在得知成績一週後才填寫的。表現好的學生可能大方地把時數往上算，表現差的學生則可能少報，這可能誇大了表面上兩倍的差距（21.5 對 10.5 小時）。B 指出了這個自我陳述的問題。D 最誘人，因為它正確且直接相關，但它只是重述維日比茨基的發現，並未指出其中的弱點。C 也正確（與最低組差 4.5 小時，與最高組差 6.5 小時），但無關；A 錯在依成績分組並不妨礙表格呈現各組的練習時數。
+T: 音樂學院的老師經常勸勉學生多練習，但令人意外的是，很少有嚴謹的證據能量化練習與表現之間的關係。音樂心理學家奧斯卡．維日比茨基根據哈洛威爾音樂學院 72 名鋼琴學生的期末術科評審成績（由公正的教師評審團評分的演奏考試），把他們分成人數相等的三組。學生拿到成績一週後，他請每位學生在問卷上估計自己這學期平均每週練習幾小時。維日比茨基報告說，成績最高組學生的練習量大約是最低組的兩倍；他認為這個差距有力地駁斥了「成功只取決於天賦」的看法。
+TS: 哪個選項最能指出這些數據在評估維日比茨基的報告時的一項局限？
+TA: 各組是依評審成績而非練習時間劃分的，所以數據無法顯示各組練習了多少。
+TB: 學生是在得知成績後自行估計練習時間的，所以這些數字可能無法反映他們實際的練習量。
+TC: 中間組自報的練習時數（15.0 小時）比較接近最低組，而不是最高組。
+TD: 成績最高組的學生自報的平均每週練習時數，比其他兩組的學生都多。
+L: Self-report after knowing the outcome invites bias｜得知結果後的自我陳述容易產生偏差
+
+@@ lim-015 soc C
+P: Coins lost or discarded at ancient ports offer archaeologists a tangible record of commercial activity. Archaeologist Farida Haidari meticulously excavated equal areas of four successive occupation layers at the harbor settlement of Tel Marun, dating each layer by its pottery. The layers represent periods of disparate lengths, because over roughly eight centuries the settlement flourished, languished, and revived. Haidari initially reasoned that commerce was most vigorous during Period I, which yielded the most coins, but she later conceded that this interpretation overlooked a crucial consideration. She now contends that only a more nuanced comparison can elucidate how intensely the port traded in each period.
+S: Which conclusion about coin deposition at Tel Marun is NOT supported by the data in the table?
+F: {"type":"table","title":"Coins Recovered from Four Occupation Layers of Equal Area at Tel Marun","cols":["Period","Approximate length of period (years)","Coins recovered"],"rows":[["Period I (earliest)","400","240"],["Period II","100","150"],["Period III","250","200"],["Period IV (latest)","50","90"]]}
+A: Period I yielded more coins than any other period did.
+B: Period IV yielded the fewest coins of any period, even though coins accumulated more quickly per year then than during Period I.
+C: Coins accumulated more quickly per year during Period I than during any later period.
+D: Period II, which lasted about 100 years, yielded more coins than Period IV, which lasted about 50 years.
+E: The consideration Haidari overlooked is that the periods differ in length, so raw counts must be converted to rates. Doing so reverses her first impression: Period I's 240 coins over 400 years is 0.6 coins per year, the slowest rate of all (Period II: 1.5; Period III: 0.8; Period IV: 1.8). C is therefore contradicted by the data. A is the most tempting wrong answer because it sounds like the same claim, but it concerns the total number of coins, and 240 is indeed the largest count. B is supported (90 is the fewest coins, yet 1.8 per year exceeds 0.6), and D is supported because 150 is more than 90.
+Z: 海達里先前忽略的考量是：各時期長短不同，所以原始數量必須換算成比率。換算後，她的第一印象被推翻：第一期 400 年間有 240 枚硬幣，等於每年 0.6 枚，是所有時期中最慢的（第二期 1.5、第三期 0.8、第四期 1.8）。因此 C 與數據矛盾。A 是最誘人的錯誤選項，因為它聽起來像同一個主張，但它談的是硬幣「總數」，而 240 確實是最大的數量。B 有數據支持（90 枚最少，但每年 1.8 枚高於 0.6 枚）；D 也有支持，因為 150 多於 90。
+T: 遺落或丟棄在古代港口的硬幣，為考古學家提供了商業活動的具體紀錄。考古學家法麗達．海達里在港口聚落馬倫丘一絲不苟地發掘了四個相繼的居住層，各層發掘面積相等，並依陶器判定各層年代。這些地層代表的時期長短懸殊，因為在大約八個世紀中，這個聚落曾經興盛、衰落，又再度復興。海達里起初推論第一期的商業最為活躍，因為該期出土的硬幣最多，但她後來承認這個解讀忽略了一個關鍵的考量。她現在主張，只有更細緻的比較，才能闡明這座港口在各時期的貿易有多頻繁。
+TS: 關於馬倫丘的硬幣沉積，哪個結論沒有得到表中數據的支持？
+TA: 第一期出土的硬幣比其他任何時期都多。
+TB: 第四期出土的硬幣是各時期中最少的，儘管那時每年累積硬幣的速度比第一期快。
+TC: 第一期每年累積硬幣的速度，比之後任何一個時期都快。
+TD: 持續約 100 年的第二期，出土的硬幣比持續約 50 年的第四期多。
+L: Unequal periods: convert totals to rates before comparing｜時期長短不一：先把總數換算成比率再比較
+
+@@ lim-016 sci D
+P: Juvenile brown hares face a precarious first winter, when sparse vegetation leaves them exposed to foxes and birds of prey. Wildlife ecologist Rosalind Vanterpool fitted radio collars to young hares in four habitats on the Wenlow estate and tracked how many survived until spring. Collaring hares is arduous, and in the open grassland, where hares were scarce that autumn, her team managed to capture only a few despite diligent effort. Vanterpool hopes her findings will guide the prudent management of the estate's land, but she cautions that not every inference one might draw from her table is warranted.
+S: Which conclusion is NOT supported by the data in the table?
+F: {"type":"table","title":"Winter Survival of Radio-Collared Juvenile Hares on the Wenlow Estate, by Habitat","cols":["Habitat","Hares collared","Hares surviving to spring","Hares surviving to spring (%)"],"rows":[["Hedgerow farmland","60","36","60"],["Forest edge","48","24","50"],["Open grassland","5","4","80"],["Wetland margin","40","14","35"]]}
+A: More collared hares survived to spring in hedgerow farmland than in any of the other three habitats on the estate.
+B: Fewer than half of the hares collared in the wetland margin survived to spring.
+C: A smaller percentage of collared hares survived to spring in the forest edge than in hedgerow farmland.
+D: Open grassland protects juvenile hares through the winter better than the other three habitats do.
+E: Open grassland's 80% survival rate comes from just 5 collared hares, so a single death would have dropped it to 60% and two deaths to 40%. A figure that fragile cannot show that the habitat genuinely offers better protection, so D generalizes far beyond the data. D is tempting because 80% really is the highest percentage in the table. The remaining choices stay within the data: A is supported because 36 is the largest number of survivors, B because 14 of 40 (35%) is less than half, and C because 50% is lower than 60%.
+Z: 開闊草原 80% 的存活率只來自 5 隻戴項圈的野兔，所以只要多死一隻，比例就會降到 60%，多死兩隻就降到 40%。這麼不穩定的數字，無法證明該棲地真的提供較佳保護，所以 D 的推論遠遠超出數據範圍。D 之所以誘人，是因為 80% 確實是表中最高的比例。其餘選項都沒有超出數據：A 有支持，因為 36 是最多的存活數；B 有支持，因為 40 隻中 14 隻（35%）不到一半；C 有支持，因為 50% 低於 60%。
+T: 幼年歐洲野兔面臨岌岌可危的第一個冬天，因為稀疏的植被讓牠們暴露在狐狸和猛禽之下。野生動物生態學家羅莎琳．范特普爾在溫洛莊園的四種棲地為幼兔戴上無線電項圈，追蹤有多少隻活到春天。為野兔戴項圈是件費力的工作，而在當年秋天野兔稀少的開闊草原，她的團隊雖然勤奮努力，也只捕到幾隻。范特普爾希望她的發現能指引莊園土地的審慎管理，但她提醒，並不是每一個可能從她的表格得出的推論都站得住腳。
+TS: 哪個結論沒有得到表中數據的支持？
+TA: 在樹籬農地活到春天的戴項圈野兔，比莊園上其他三種棲地都多。
+TB: 在濕地邊緣戴上項圈的野兔，活到春天的不到一半。
+TC: 在森林邊緣，戴項圈野兔活到春天的百分比低於樹籬農地。
+TD: 開闊草原在冬季對幼兔的保護比其他三種棲地都好。
+L: A percentage from 5 animals is too fragile to rank habitats｜只有 5 隻動物的百分比太不穩定，無法用來排名
+
+@@ lim-017 soc A
+P: Debates over whether app-based gig workers should be classified as employees are often contentious, and they frequently hinge on what the workers themselves want. Labor sociologist Noor Rahimzadeh recruited 1,400 respondents through a popular online forum where avid app workers exchange tips on maximizing their earnings, and she asked whether they would prefer to keep doing gig work or to take a conventional job with comparable pay. In every category of work she examined, a decisive majority favored gig work. Rahimzadeh deems it evident that most of the nation's gig workers would oppose any reclassification that curtailed the flexibility they currently enjoy.
+S: Which choice best identifies a limitation of the data for evaluating Rahimzadeh's conclusion?
+F: {"type":"bar","title":"Forum Respondents Preferring Gig Work to a Conventional Job, by Type of App Work","x":["Ride-hailing","Food delivery","Grocery shopping","Home repair"],"xlab":"Type of app work","ylab":"Respondents preferring gig work (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Forum respondents","values":[78,71,69,74]}]}
+A: The respondents came from a forum for dedicated app workers, who may like gig work more than gig workers in general do.
+B: Respondents doing food delivery (71%) were less likely to prefer gig work than were respondents doing ride-hailing (78%).
+C: In every category of work, some respondents preferred a conventional job, so the respondents disagreed too much for any conclusion to be drawn.
+D: The survey asked about workers' preferences rather than their earnings, so it cannot show which kind of work pays better.
+E: Rahimzadeh draws a conclusion about "most of the nation's gig workers," but her respondents came from a forum for avid app workers who trade tips on maximizing earnings. People committed enough to join such a forum are likely to be the workers most attached to gig work, while those who are dissatisfied, work only occasionally, or have quit are underrepresented. A identifies this sampling problem. D is the most tempting choice because it is true, but Rahimzadeh's conclusion concerns preferences, not pay, so the missing earnings data do not weaken it. B is accurate but irrelevant, and C misreads the data: a minority preferring conventional jobs does not erase the clear majority (69% to 78%) favoring gig work in every category.
+Z: 拉希姆扎德的結論是關於「全國大多數零工工作者」，但她的受訪者來自一個熱衷的平台工作者交流增加收入技巧的論壇。投入到會加入這種論壇的人，很可能正是最依戀零工工作的一群，而不滿意的、只偶爾接案的或已經離開的人則代表性不足。A 指出了這個抽樣問題。D 最誘人，因為它屬實，但拉希姆扎德的結論談的是偏好而不是薪資，所以缺少收入數據並不會削弱它。B 正確但無關；C 誤讀了數據：少數人偏好傳統工作，並不能抹去每一類工作中都有明顯多數（69% 到 78%）偏好零工的事實。
+T: 關於應用程式零工工作者是否應被歸類為受僱員工的爭論常常充滿爭議，而且往往取決於工作者本身想要什麼。勞動社會學家努爾．拉希姆扎德透過一個熱門的線上論壇招募了 1,400 名受訪者——熱衷的平台工作者在這個論壇上交流如何讓收入最大化的技巧——並詢問他們寧願繼續做零工，還是接受一份薪資相當的傳統工作。在她調查的每一類工作中，都有壓倒性的多數偏好零工。拉希姆扎德認為顯而易見的是：全國大多數零工工作者會反對任何限縮他們目前所享有之彈性的重新分類。
+TS: 哪個選項最能指出這些數據在評估拉希姆扎德的結論時的一項局限？
+TA: 受訪者來自一個專為投入的平台工作者設立的論壇，他們可能比一般零工工作者更喜歡零工工作。
+TB: 從事外送餐點的受訪者（71%）偏好零工的比例，低於從事網約車的受訪者（78%）。
+TC: 每一類工作中都有部分受訪者偏好傳統工作，所以受訪者意見太分歧，無法得出任何結論。
+TD: 這項調查詢問的是工作者的偏好而不是收入，所以無法顯示哪一種工作待遇較好。
+L: A forum of enthusiasts cannot speak for all workers｜熱衷者的論壇無法代表所有工作者
+
+@@ lim-018 sci B
+P: Fluoroquinolones are potent antibiotics, but their prolific use has made strains of Escherichia coli that resist them increasingly prevalent. Hoping to reverse this trend, St. Oriel Hospital imposed stringent restrictions on fluoroquinolone prescriptions at the start of the year, and clinical microbiologist Dagny Skjeldal tracked the share of E. coli samples from patients that proved resistant. The share declined in each of the three months after the restriction took effect. Skjeldal concludes that if the policy is sustained, resistant strains will eventually be eradicated from the hospital altogether, though skeptical colleagues counter that resistance genes can linger in bacterial populations long after the antibiotic that favored them is withdrawn.
+S: Which additional information would be most useful in evaluating Skjeldal's conclusion?
+F: {"type":"line","title":"Fluoroquinolone-Resistant E. coli Samples at St. Oriel Hospital Before and After Prescriptions Were Restricted","x":["2 months before","1 month before","Month 1","Month 2","Month 3"],"xlab":"Time relative to restriction","ylab":"E. coli samples resistant to fluoroquinolones (%)","ymin":0,"ymax":40,"step":10,"series":[{"name":"Resistant samples","values":[34,33,30,27,25]}]}
+A: The share of resistant E. coli samples at hospitals in other countries during the same months
+B: The share of resistant E. coli samples at St. Oriel Hospital over the next several years while the restriction remains in place
+C: The number of patients admitted to St. Oriel Hospital in each month shown in the graph
+D: The share of resistant E. coli samples at St. Oriel Hospital during the full year before the restriction
+E: Skjeldal predicts that resistance will "eventually" disappear, a claim about the long run, yet her data cover just three months after the policy began, during which the share fell only from 33% to 25%. The colleagues' point that resistance genes can linger means the decline could slow or stall well above zero. Only a longer record under the same policy (B) could test whether the share keeps falling toward zero. D is the most tempting choice because a fuller baseline seems useful, but more data from before the restriction cannot reveal where the trend after it will end. A concerns other hospitals with different policies, and C is unnecessary because the graph already reports percentages.
+Z: 謝爾達爾預測抗藥性「最終」會消失，這是關於長期的主張，但她的數據只涵蓋政策實施後三個月，期間比例只從 33% 降到 25%。同事指出抗藥基因可能長期殘留，代表這個下降可能在遠高於零的地方減緩或停滯。只有在同一政策下更長期的紀錄（B）才能檢驗比例是否持續降向零。D 最誘人，因為更完整的基準似乎有用，但限制實施「之前」的更多數據，無法顯示「之後」的趨勢會停在哪裡。A 涉及政策不同的其他醫院；C 則不必要，因為圖中已經是百分比。
+T: 氟喹諾酮類是藥效強大的抗生素，但它們的大量使用使得能抵抗它們的大腸桿菌菌株越來越普遍。為了扭轉這個趨勢，聖奧瑞爾醫院在年初對氟喹諾酮類處方實施了嚴格限制，臨床微生物學家達格妮．謝爾達爾則追蹤病人的大腸桿菌樣本中具有抗藥性的比例。在限制生效後的三個月中，這個比例每個月都下降。謝爾達爾斷定，只要政策持續下去，抗藥菌株最終將從醫院中完全根除；但抱持懷疑的同事反駁說，即使當初造成選擇壓力的抗生素已經停用，抗藥基因仍可能在細菌族群中長期殘留。
+TS: 哪項額外資訊對評估謝爾達爾的結論最有用？
+TA: 同一時期其他國家醫院的大腸桿菌抗藥樣本比例
+TB: 在限制持續實施的情況下，聖奧瑞爾醫院往後數年的大腸桿菌抗藥樣本比例
+TC: 圖中每個月份聖奧瑞爾醫院收治的病人人數
+TD: 限制實施前一整年間，聖奧瑞爾醫院的大腸桿菌抗藥樣本比例
+L: "Eventually" needs a long record, not three months｜「最終」需要長期紀錄，而非三個月
+
+@@ lim-019 soc C
+P: Transit agencies frequently grapple with whether lowering fares would lure enough new riders to offset the lost revenue. In a rigorous yearlong experiment, the transit authority of Port Esslyn varied its bus fare every few months among four levels and recorded average weekday ridership. Economist Mateo Huanca analyzed the results separately for peak hours, when most riders are commuters with few viable alternatives, and for off-peak hours, when trips are more optional. City council members who advocate abolishing fares entirely have eagerly cited his graph, but Huanca warns that some of the conclusions they draw from it are spurious extrapolations rather than warranted inferences.
+S: Which conclusion is NOT supported by the data in the graph?
+F: {"type":"line","title":"Average Weekday Bus Riders in Port Esslyn at Four Fare Levels, by Time of Day","x":["1.50","2.00","2.50","3.00"],"xlab":"Bus fare (dollars)","ylab":"Average weekday riders (thousands)","ymin":0,"ymax":40,"step":10,"series":[{"name":"Peak hours","values":[33,32,31,30]},{"name":"Off-peak hours","values":[24,19,15,12]}]}
+A: As the fare rose from $1.50 to $3.00, off-peak ridership fell by more than peak ridership did.
+B: At every fare tested, more riders traveled during peak hours than during off-peak hours.
+C: Eliminating the fare entirely would raise off-peak ridership well above the level recorded at a fare of $1.50.
+D: Peak ridership changed by no more than one thousand riders between any two adjacent fares that were tested in the experiment.
+E: The lowest fare in the experiment was $1.50, so the graph contains no observations at a fare of zero. Off-peak ridership rises as fares fall within the tested range, but nothing in the data shows how riders would respond to a free system; the response could grow, shrink, or level off. C therefore extrapolates beyond the data. C is tempting because the off-peak line climbs steeply toward the left edge of the graph, inviting readers to extend it. A is supported (off-peak ridership fell from 24 to 12 thousand, peak only from 33 to 30 thousand), B is supported at all four fares, and D is supported because peak ridership moved by exactly one thousand at each step.
+Z: 實驗中最低的票價是 1.50 美元，所以圖中沒有任何票價為零的觀察值。在測試範圍內，離峰搭乘人數隨票價下降而增加，但數據完全無法顯示乘客對免費制度會如何反應；反應可能變大、變小或趨於平緩。因此 C 是超出數據的外推。C 之所以誘人，是因為離峰曲線往圖的左端陡升，引人把它延伸出去。A 有支持（離峰從 2.4 萬降到 1.2 萬，尖峰只從 3.3 萬降到 3 萬）；B 在四種票價下都成立；D 也有支持，因為每一步尖峰人數都正好變動一千人。
+T: 交通機構常常為一個問題傷腦筋：降低票價能否吸引足夠的新乘客，以彌補減少的收入。在一項嚴謹的、為期一年的實驗中，艾斯林港交通局每隔幾個月就把公車票價在四個價位之間調整，並記錄平日平均搭乘人數。經濟學家馬特奧．瓦恩卡把結果分成尖峰時段（大多數乘客是幾乎沒有其他可行選擇的通勤者）和離峰時段（行程比較可有可無）分別分析。主張完全廢除票價的市議員熱切地引用他的圖表，但瓦恩卡警告，他們從中得出的某些結論是似是而非的外推，而不是有根據的推論。
+TS: 哪個結論沒有得到圖中數據的支持？
+TA: 票價從 1.50 美元漲到 3.00 美元時，離峰搭乘人數的降幅大於尖峰搭乘人數。
+TB: 在每一種測試票價下，尖峰時段的乘客都比離峰時段多。
+TC: 完全取消票價會讓離峰搭乘人數遠高於票價 1.50 美元時所記錄的水準。
+TD: 在實驗所測試的任兩個相鄰票價之間，尖峰搭乘人數的變動都不超過一千人。
+L: No data at a zero fare: extending the line is extrapolation｜沒有零票價的數據：延伸曲線就是外推
+
+@@ lim-020 hum D
+P: Theater companies are apprehensive that their audiences are aging, and many have introduced pay-what-you-can performances, at which patrons choose their own ticket price, in hopes of cultivating younger spectators. Arts researcher Amara Sesay diligently surveyed audiences at five regional companies and found that the companies offering more such performances drew a larger share of patrons under 30. She concludes that the pricing scheme itself is a potent lure for young theatergoers. Sesay candidly acknowledges, however, that the two companies offering the most pay-what-you-can performances, Bellweather Theatre and Tidewater Ensemble, are both based in cities with large universities, whereas the other three are located in towns with no university, a caveat that skeptics deem salient.
+S: Which choice best explains why the data in the table cannot by themselves establish Sesay's conclusion?
+F: {"type":"table","title":"Pay-What-You-Can Performances and Audience Age at Five Regional Theater Companies","cols":["Theater company","Pay-what-you-can performances per season","Audience members under 30 (%)"],"rows":[["Greyfield Stage","0","11"],["Penrose Players","4","15"],["Rookwood Rep","8","19"],["Bellweather Theatre","15","27"],["Tidewater Ensemble","20","34"]]}
+A: Greyfield Stage offered no pay-what-you-can performances, yet 11% of its audience members were under 30.
+B: The share of audience members under 30 rose with every increase in the number of pay-what-you-can performances shown in the table.
+C: The company with the most pay-what-you-can performances (20) had the largest share of audience members under 30 (34%), showing that such performances attract young people.
+D: Both companies offering the most pay-what-you-can performances are in university cities, so students, not pricing, could explain their younger audiences.
+E: Sesay claims that the pricing scheme itself draws young people, but the two companies with by far the most pay-what-you-can performances (15 and 20) and the youngest audiences (27% and 34%) are also the only ones in university cities, where young people are plentiful regardless of ticket prices. D identifies this confounding factor. C is the most tempting choice because its numbers are correct, but it simply repeats the correlation and asserts causation, which is precisely the inference that cannot be drawn. B is accurate but describes the pattern rather than explaining its limitation, and A is accurate but irrelevant, since some young patrons attend even without discounted tickets.
+Z: 塞賽主張是定價方式「本身」吸引了年輕人，但隨意付費演出遠多於其他公司（15 場和 20 場）、觀眾也最年輕（27% 和 34%）的兩家公司，同時也是唯二位於大學城的公司——在那裡，不管票價如何，年輕人都很多。D 指出了這個干擾因素。C 最誘人，因為它的數字正確，但它只是重述相關性並斷言因果，而這正是無法得出的推論。B 正確，但只描述了模式，沒有解釋其局限；A 正確但無關，因為即使沒有優惠票，也有一些年輕觀眾會來看戲。
+T: 劇團擔心觀眾日漸老化，許多劇團因此推出「隨意付費」演出，讓觀眾自己決定票價，希望藉此培養較年輕的觀眾。藝術研究者阿瑪拉．塞賽勤勉地調查了五個地方劇團的觀眾，發現提供較多這類演出的劇團，30 歲以下觀眾的比例也較高。她斷定這種定價方式本身就是吸引年輕觀眾的強大誘因。不過，塞賽坦白承認，隨意付費演出最多的兩個劇團——貝爾威瑟劇院和潮水劇團——都位於設有大型大學的城市，而其他三個劇團則位於沒有大學的城鎮；懷疑者認為這項但書十分關鍵。
+TS: 哪個選項最能解釋為何表中的數據本身無法證實塞賽的結論？
+TA: 格雷菲爾德舞台沒有提供任何隨意付費演出，但仍有 11% 的觀眾未滿 30 歲。
+TB: 表中隨意付費演出的場數每增加一次，30 歲以下觀眾的比例就跟著上升。
+TC: 隨意付費演出最多（20 場）的劇團，30 歲以下觀眾的比例也最高（34%），這顯示此類演出能吸引年輕人。
+TD: 隨意付費演出最多的兩個劇團都位於大學城，所以可能是學生而不是定價方式，造成了它們較年輕的觀眾群。
+L: Correlation with a lurking third factor (a university) is not causation｜相關背後藏著第三因素（大學）：不等於因果

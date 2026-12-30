@@ -60,3 +60,7 @@
 .oc-q .question-passage b{color:#153a4a}
 .question-passage.oc-paper{background:#f7f9fa;border:1px solid var(--line);border-left:4px solid #153a4a;border-radius:10px;padding:.8rem 1rem}
 .question-passage.oc-paper b{display:inline-block;font:700 .72rem/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#153a4a;border-radius:4px;padding:.22rem .4rem;margin-right:.25rem}
+
+.oc-split{display:block;margin-top:.15rem;font-weight:600}
+.oc-group{margin:1.4rem 0 .7rem;padding-bottom:.35rem;border-bottom:2px solid var(--line);font-size:1.05rem;color:var(--ink)}
+.oc-group:first-child{margin-top:.2rem}

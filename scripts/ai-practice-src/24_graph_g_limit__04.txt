@@ -1,0 +1,181 @@
+# Graphs & Tables — WHAT THE DATA CAN AND CANNOT SHOW (hypothetical practice scenarios; researcher names are fictional)
+
+@@ lim-031 sci B
+P: Lithium-ion batteries inevitably lose capacity as they are repeatedly charged and discharged, partly because their liquid electrolyte slowly degrades, and elevated temperatures are known to exacerbate this degradation. Chemist Arjun Mehrotra formulated an electrolyte additive intended to curb the loss. Owing to a scheduling conflict, the two batches of cells containing the additive were cycled at his team's North laboratory, while the two batches without it were cycled at a partner facility, the South laboratory. After 500 charge-discharge cycles, the cells with the additive retained conspicuously more of their original capacity. Mehrotra, an ardent proponent of the additive, presumes that it was responsible for the difference and has begun negotiating with manufacturers who might adopt it.
+S: Which choice best explains why the data in the table cannot by themselves establish that the additive was responsible for the difference in capacity retained?
+F: {"type":"table","title":"Capacity Retained by Four Batches of Lithium-Ion Cells After 500 Charge-Discharge Cycles","cols":["Cell batch","Testing site","Testing temperature (°C)","Capacity remaining after 500 cycles (%)"],"rows":[["Batch 1 (with additive)","North laboratory","25","91"],["Batch 2 (with additive)","North laboratory","25","90"],["Batch 3 (without additive)","South laboratory","35","80"],["Batch 4 (without additive)","South laboratory","35","78"]]}
+A: The two batches with the additive retained nearly identical capacity (91% and 90%), so the additive's effect cannot be distinguished from random variation between batches.
+B: The cells with the additive were also tested at a lower temperature than the cells without it, so the difference in capacity may reflect temperature rather than the additive.
+C: The cells were charged and discharged only 500 times, so the data cannot show how either kind of cell would perform over a much longer service life.
+D: The cells without the additive still retained most of their capacity (80% and 78%), so the additive is unnecessary for a battery to remain usable.
+E: Every cell with the additive was cycled at 25°C, and every cell without it was cycled at 35°C. Since the passage notes that heat exacerbates electrolyte degradation, the cooler testing conditions alone could explain why Batches 1 and 2 kept more capacity; temperature is a confound, so B is correct. C is the most tempting choice because 500 cycles is indeed a limited test, but the claim concerns the difference observed after those 500 cycles, and a longer test would not separate the additive's effect from temperature's. A gets it backward, since consistent results within each pair make random variation less likely, and D addresses usability rather than the cause of the difference.
+Z: 所有含添加劑的電池都在 25°C 下循環，所有不含添加劑的電池則在 35°C 下循環。既然文章指出高溫會加劇電解液劣化，單是較低的測試溫度就可能解釋第 1、2 批為何保留較多電量；溫度是干擾變因，所以 B 正確。C 最誘人，因為 500 次循環確實是有限的測試，但主張談的是這 500 次循環後觀察到的差異，更長的測試也無法把添加劑的效果與溫度的效果分開。A 把道理說反了：每組兩批的結果一致，反而降低了隨機變異的可能；D 談的是電池是否堪用，而不是差異的成因。
+T: 鋰離子電池在反覆充放電時無可避免地會流失容量，部分原因是其液態電解液會慢慢劣化，而高溫已知會加劇這種劣化。化學家阿爾瓊．梅赫羅特拉研發了一種電解液添加劑，用來抑制這種流失。由於時程衝突，兩批含添加劑的電池在他團隊的北實驗室進行循環測試，兩批不含添加劑的電池則在合作機構南實驗室進行。經過 500 次充放電循環後，含添加劑的電池明顯保留了較多的原始容量。梅赫羅特拉是這種添加劑的熱烈支持者，他認定差異是添加劑造成的，並已開始與可能採用它的製造商洽談。
+TS: 哪個選項最能解釋為什麼表中的數據本身無法證實添加劑是造成保留容量差異的原因？
+TA: 兩批含添加劑的電池保留的容量幾乎相同（91% 和 90%），因此無法把添加劑的效果與批次之間的隨機變異區分開來。
+TB: 含添加劑的電池同時也是在比不含添加劑的電池更低的溫度下測試的，因此容量差異可能反映的是溫度，而不是添加劑。
+TC: 這些電池只充放電了 500 次，因此數據無法顯示兩種電池在長得多的使用壽命中表現如何。
+TD: 不含添加劑的電池仍保留了大部分容量（80% 和 78%），因此電池不需要添加劑也能維持堪用。
+L: Confound: the treatment groups also differed in temperature｜干擾變因：兩組在溫度上也不同
+
+@@ lim-032 soc D
+P: Working memory, the mental workspace that holds information briefly while we manipulate it, is integral to tasks ranging from mental arithmetic to following multistep directions. Psychologist Mele Fifita surveyed 400 students at three secondary schools about how many hours a week they spent practicing a musical instrument and gave each student a standard working-memory test. Average scores rose steadily with practice time, a salient pattern that a local music teacher has enthusiastically extolled as an argument for making instrumental practice compulsory. Fifita herself is more cautious. She notes that her survey is a snapshot of students at a single moment, and that many plausible factors, such as family resources or innate aptitude, might influence both how much a student practices and how well he or she performs on the test.
+S: Which conclusion is NOT supported by the data in the table?
+F: {"type":"table","title":"Working-Memory Scores of 400 Secondary Students, by Weekly Music Practice","cols":["Weekly music practice","Number of students","Average working-memory score (points)"],"rows":[["None","160","11.2"],["1–3 hours","110","12.0"],["4–6 hours","80","12.9"],["7 or more hours","50","13.5"]]}
+A: The difference in average score between adjacent practice groups was smallest between the two groups that practiced the most.
+B: Students who practiced 4–6 hours a week had a higher average score than did students who practiced 1–3 hours a week.
+C: Fewer than half of the 400 students surveyed reported spending no time each week practicing an instrument.
+D: A student who began practicing more hours each week would, as a result, most likely achieve a higher working-memory score.
+E: The table shows only that students who practice more tend to score higher at one point in time; it cannot show that practice causes higher scores, since, as Fifita notes, other factors could drive both. D asserts exactly such a causal effect for an individual student, so it is not supported. A is the most tempting choice because it requires arithmetic, but it is supported: the gaps are 0.8 (11.2 to 12.0), 0.9 (12.0 to 12.9), and 0.6 (12.9 to 13.5), and 0.6 is the smallest. B is supported (12.9 versus 12.0), and C is supported because 160 is fewer than half of 400.
+Z: 表格只顯示：在某一時間點上，練習越多的學生分數往往越高；它無法證明練習「造成」分數提高，因為正如菲菲塔所指出的，其他因素可能同時影響兩者。D 正是對個別學生斷言這種因果效果，所以無法被支持。A 最誘人，因為它需要計算，但它有數據支持：相鄰兩組的差距分別是 0.8（11.2 到 12.0）、0.9（12.0 到 12.9）和 0.6（12.9 到 13.5），0.6 最小。B 有支持（12.9 對 12.0）；C 也有支持，因為 160 不到 400 的一半。
+T: 工作記憶是在我們處理資訊時短暫保存資訊的心智工作空間，從心算到遵循多步驟指示等各種任務都不可或缺。心理學家梅勒．菲菲塔調查了三所中學的 400 名學生每週花多少小時練習樂器，並讓每位學生接受一項標準的工作記憶測驗。平均分數隨練習時間穩定上升；一位當地音樂老師熱烈讚揚這個顯著的模式，把它當作應該強制學生練習樂器的論據。菲菲塔本人則比較謹慎。她指出，她的調查只是學生在單一時間點的快照，而且有許多合理的因素——例如家庭資源或天生的資質——可能同時影響學生練習多少以及測驗表現多好。
+TS: 哪一個結論「無法」由表中數據支持？
+TA: 相鄰練習組之間平均分數的差距，以練習最多的兩組之間最小。
+TB: 每週練習 4–6 小時的學生，平均分數高於每週練習 1–3 小時的學生。
+TC: 在接受調查的 400 名學生中，表示每週完全不練習樂器的不到一半。
+TD: 一名學生如果開始每週練習更多小時，很可能會因此在工作記憶測驗中得到更高的分數。
+L: A snapshot correlation cannot show what would happen if practice changed｜單一時間點的相關，無法顯示改變練習量後會怎樣
+
+@@ lim-033 sci A
+P: Meteorites, the fragments of asteroids that survive their fiery plunge through the atmosphere, come in three broad types: stony, iron, and stony-iron. Planetary scientist Paulo Ferraz led a diligent five-year search of the Kessrin Plain, an arid expanse where the sparse vegetation makes fallen rocks unusually conspicuous. His team combed the plain on foot, aided by sensitive metal detectors, and recovered 200 meteorites. Because meteoroids strike all parts of Earth's surface with equal likelihood, Ferraz notes, the mix of types landing on the Kessrin Plain should mirror the mix landing anywhere. Citing his tally, a science writer has asserted that roughly a third of the meteoroids that reach Earth's surface are iron, a figure she deems ample evidence that iron asteroids are more prevalent than many astronomers presume.
+S: Which choice best explains why the data in the table cannot by themselves establish the science writer's assertion?
+F: {"type":"table","title":"Meteorites Recovered from the Kessrin Plain over Five Years, by Type","cols":["Meteorite type","Meteorites recovered (number)","Share of meteorites recovered (%)"],"rows":[["Stony","120","60"],["Iron","66","33"],["Stony-iron","14","7"],["Total","200","100"]]}
+A: The searchers used metal detectors, which find iron meteorites more readily than stony ones, so iron meteorites may be overrepresented among those recovered.
+B: Stony meteorites made up 60% of those recovered, more than iron and stony-iron meteorites combined, so iron meteorites must be rare among asteroids.
+C: All the meteorites were recovered from a single plain, so the shares of the three types would probably be quite different for meteorites that fell elsewhere.
+D: The table does not report how much each meteorite weighed, so it cannot show whether iron meteorites tend to be larger than stony ones.
+E: The writer treats the 33% share of recovered meteorites as the share of all meteoroids that land. But the team searched with metal detectors, a method that flags iron meteorites far more easily than stony ones, so stony meteorites lying on the plain may simply have been missed. A identifies this selection bias. C is the most tempting choice because a single location often limits a study, but the passage explicitly says meteoroids land everywhere with equal likelihood, so the plain's mix should mirror the global mix. B misuses accurate data to reach a conclusion about asteroids that the table cannot support, and D raises size, which the writer's claim does not concern.
+Z: 這位作者把「找到的隕石中 33% 是鐵隕石」當成「落到地面的所有流星體中有 33% 是鐵質」。但團隊是用金屬探測器搜尋的，這種方法找到鐵隕石要比找到石隕石容易得多，所以平原上的石隕石可能只是被漏掉了。A 點出了這種選樣偏差。C 最誘人，因為只在單一地點研究常是一種限制，但文章明確指出流星體落在任何地方的機率都相同，所以這片平原上的組成應該反映全球的組成。B 誤用了正確的數據，推出表格無法支持的關於小行星的結論；D 談的是大小，而作者的主張與大小無關。
+T: 隕石是小行星的碎片，在穿越大氣層的熾熱墜落中倖存下來，大致分為三類：石隕石、鐵隕石和石鐵隕石。行星科學家保羅．費拉茲帶領團隊在凱斯林平原進行了為期五年的勤奮搜尋；這片乾旱的廣闊土地植被稀疏，使掉落的岩石格外顯眼。他的團隊在靈敏的金屬探測器輔助下徒步搜遍平原，共找到 200 顆隕石。費拉茲指出，由於流星體落在地表任何地方的機率都相同，落在凱斯林平原上的隕石類型組成，應該與落在其他任何地方的相同。一位科學作家引用他的統計，主張到達地表的流星體大約有三分之一是鐵質，並認為這個數字是充分的證據，證明鐵質小行星比許多天文學家所推定的更普遍。
+TS: 哪個選項最能解釋為什麼表中的數據本身無法證實這位科學作家的主張？
+TA: 搜尋人員使用了金屬探測器，而金屬探測器找到鐵隕石比找到石隕石容易，因此鐵隕石在找到的隕石中可能比例偏高。
+TB: 石隕石占找到的隕石的 60%，比鐵隕石和石鐵隕石加起來還多，因此鐵隕石在小行星中必定很罕見。
+TC: 所有隕石都是在同一片平原上找到的，因此在其他地方落下的隕石中，三種類型的比例很可能大不相同。
+TD: 表中沒有列出每顆隕石的重量，因此無法顯示鐵隕石是否往往比石隕石大。
+L: Selection bias: the search method favored one type｜選樣偏差：搜尋方法偏向某一類型
+
+@@ lim-034 soc C
+P: The Quillan Middle School launched an after-school tutoring program for sixth graders whose reading scores lagged conspicuously behind those of their peers. Students met with diligent volunteer tutors twice a week from September through June, and education researcher Joyce Wekesa meticulously tracked their progress on a standardized reading assessment administered four times during the year. On this assessment, scores are reported on a continuous scale designed so that students' progress can be compared across grades, and typical students' scores climb throughout a school year as they mature and receive ordinary classroom instruction. Pleased with the steady gains, the program's zealous director credits the tutoring with the participants' 40-point improvement and is lobbying the district to augment the program's funding, though Wekesa, a cautious and candid evaluator, regards that inference as premature.
+S: Which additional information would be most useful in evaluating the director's claim?
+F: {"type":"line","title":"Average Reading Score of Students in the Quillan Tutoring Program over One School Year","x":["September","December","March","June"],"xlab":"Month of assessment","ylab":"Average reading score (scale points)","ymin":380,"ymax":470,"step":15,"series":[{"name":"Tutored students","values":[412,425,440,452]}]}
+A: The number of volunteer tutors who worked in the program during each month of the school year
+B: Whether the tutored students' average score rose more between September and December or between March and June
+C: The change in average reading score over the same school year for comparable students at the school who were not tutored
+D: The titles of the books that tutors and students read together during the program's sessions
+E: Because typical students' scores climb over a school year anyway, the tutored students' rise from 412 to 452 cannot be credited to tutoring without knowing how much similar untutored students improved over the same period. A comparison group (C) would supply that missing baseline: if untutored peers gained about as much, the tutoring added little. B is the most tempting choice because it focuses on the pattern of gains, but it is already answerable from the graph (13 points versus 12) and says nothing about what would have happened without tutoring. A and D describe the program's operation rather than its effect.
+Z: 由於一般學生的分數本來就會在一學年中上升，受輔導學生從 412 分升到 452 分，不能直接歸功於輔導，除非知道條件相近、未受輔導的學生在同一期間進步了多少。對照組（C）能提供這個缺少的基準：如果未受輔導的同儕進步幅度差不多，那麼輔導的額外效果就很小。B 最誘人，因為它關注進步的模式，但從圖中就能回答（13 分對 12 分），而且無法說明沒有輔導時會怎樣。A 和 D 描述的是計畫的運作，而不是它的效果。
+T: 奎蘭中學為閱讀成績明顯落後同儕的六年級學生開辦了課後輔導計畫。從九月到六月，學生每週與勤奮的志工輔導員見面兩次；教育研究者喬伊絲．韋凱薩仔細地以一年中施測四次的標準化閱讀評量追蹤他們的進步。這項評量的分數以連續量尺呈現，設計上可以跨年級比較學生的進步；一般學生的分數在一學年中會隨著他們的成長和一般課堂教學而上升。熱心的計畫主任對穩定的進步感到滿意，把參與學生 40 分的進步歸功於輔導，並正在遊說學區增加計畫經費，不過審慎而坦率的評估者韋凱薩認為這個推論言之過早。
+TS: 哪一項額外資訊對評估這位主任的主張最有用？
+TA: 學年中每個月在計畫中服務的志工輔導員人數
+TB: 受輔導學生的平均分數在九月到十二月之間，還是在三月到六月之間上升得較多
+TC: 在同一學年中，該校條件相近、未受輔導的學生平均閱讀分數的變化
+TD: 輔導員與學生在計畫課程中一起閱讀的書名
+L: Gains need a baseline: how much would scores have risen anyway?｜進步需要基準：沒有輔導本來會進步多少？
+
+@@ lim-035 sci B
+P: Light-emitting diodes (LEDs) convert electricity into visible light far more efficiently than the fluorescent tubes they commonly replace. In 2020, Ardmont University retrofitted every building on its campus with LED fixtures; over the same period, the university was in the midst of a sweeping expansion, opening several new laboratory and residence buildings. Engineer Linh Vuong scrutinized the campus's utility records and tabulated the electricity used for lighting along with the total floor area the university lit. A columnist for the student newspaper, noting that more electricity was used for lighting in 2023 than in 2019, has derided the retrofit as a costly and futile gesture and urged administrators to be skeptical of future proposals touted as energy-saving measures.
+S: Which choice identifies a limitation of the evidence the columnist uses to evaluate the LED retrofit?
+F: {"type":"table","title":"Lit Floor Area and Electricity Used for Lighting at Ardmont University","cols":["Year","Lit floor area (thousands of square meters)","Electricity used for lighting (megawatt-hours)"],"rows":[["2019 (before retrofit)","62","410"],["2021 (after retrofit)","88","380"],["2023","118","460"]]}
+A: Electricity used for lighting fell between 2019 and 2021, so the columnist overlooked a year in which the campus used less electricity for lighting than it had in 2019.
+B: Total electricity used for lighting does not account for the growth in lit floor area, which nearly doubled between 2019 and 2023.
+C: The table does not report how much electricity the campus used for heating and cooling, which together account for most of a campus's energy use.
+D: Lit floor area grew by more between 2021 and 2023 than between 2019 and 2021, which shows that the campus is now expanding faster than it did before.
+E: The columnist compares totals, but the campus lit far more space in 2023 (118 thousand square meters) than in 2019 (62 thousand), nearly twice as much. Per thousand square meters, lighting used about 6.6 MWh in 2019 but only about 3.9 MWh in 2023, so the retrofit may well have saved energy; B names the flaw of using an absolute total instead of a rate. A is the most tempting choice because its data are accurate (380 is less than 410), but pointing to 2021 does not explain why 2023 use exceeded 2019 use, so it leaves the columnist's comparison unanswered. C concerns energy uses the claim is not about, and D is accurate (30 versus 26 thousand square meters) but irrelevant to efficiency.
+Z: 專欄作家比較的是總量，但校園在 2023 年照明的面積（11.8 萬平方公尺）遠大於 2019 年（6.2 萬平方公尺），幾乎是兩倍。以每千平方公尺計算，照明用電在 2019 年約為 6.6 百萬瓦時，2023 年只約 3.9 百萬瓦時，因此這次更換很可能確實省了電；B 指出了用絕對總量而非比率來比較的缺陷。A 最誘人，因為它的數據正確（380 小於 410），但指出 2021 年並不能解釋為什麼 2023 年的用電超過 2019 年，因此沒有回應專欄作家的比較。C 談的是主張未涉及的能源用途；D 雖然正確（3 萬對 2.6 萬平方公尺），但與能源效率無關。
+T: 發光二極體（LED）把電能轉換成可見光的效率，遠高於它們通常取代的螢光燈管。2020 年，阿德蒙特大學把校園內每棟建築的燈具都換成了 LED；同一時期，這所大學正在進行全面擴建，啟用了數棟新的實驗大樓和宿舍。工程師武玲仔細檢視了校園的公用事業紀錄，把照明用電量與大學照明的總樓地板面積製成表格。一位學生報專欄作家注意到 2023 年的照明用電比 2019 年多，便嘲諷這次更換是昂貴又徒勞的姿態，並呼籲校方對未來標榜節能的提案抱持懷疑。
+TS: 哪個選項指出了專欄作家用來評估 LED 更換工程的證據有何限制？
+TA: 照明用電在 2019 年到 2021 年之間下降，因此專欄作家忽略了校園照明用電比 2019 年少的一個年份。
+TB: 照明總用電量沒有考慮到照明樓地板面積的成長，而這個面積在 2019 年到 2023 年間幾乎增加為兩倍。
+TC: 表中沒有列出校園用於暖氣與冷氣的電量，而這兩者合計占校園能源使用的大部分。
+TD: 2021 年到 2023 年間照明樓地板面積的增加，多於 2019 年到 2021 年間的增加，這顯示校園現在擴張得比以前快。
+L: Absolute totals vs. rates: more space lit means more total use｜絕對總量與比率：照明面積變大，總用電自然增加
+
+@@ lim-036 hum D
+P: In the early 1950s, nearly every program on the fledgling Tessmore Television Network was broadcast live, and the performances were ephemeral: preserving one required filming a monitor screen during the broadcast, an expensive process that the network undertook only selectively. Of the thousands of episodes the network aired between 1950 and 1954, archivists today hold just 250. Media historian Rosalind Kraemer has meticulously catalogued these surviving recordings by type of program. A television critic, reviewing Kraemer's catalogue, has inferred that prestigious drama anthologies, which featured a new play each week, dominated Tessmore's schedule in those years, and she laments that the network's later lineup degenerated into the comparatively mundane fare of variety and game shows.
+S: Which choice identifies a limitation of the data for evaluating the critic's inference?
+F: {"type":"table","title":"Surviving Recordings of Tessmore Television Network Episodes Aired 1950–1954, by Type of Program","cols":["Type of program","Surviving episodes (number)","Share of surviving episodes (%)"],"rows":[["Drama anthology","140","56"],["Variety show","60","24"],["News program","30","12"],["Children's program","20","8"]]}
+A: Variety shows accounted for only 24% of the surviving episodes, less than half the share accounted for by drama anthologies (56%).
+B: The table combines news programs and children's programs into a single category, so it cannot show how often either type of program was aired.
+C: The table does not show how many viewers watched each type of program, so it cannot reveal which type of program audiences preferred.
+D: The table counts only episodes that were preserved, and the network may have chosen to preserve some types of programs more often than others.
+E: The critic treats the surviving recordings as a picture of the whole schedule, but the network preserved episodes only selectively, so the 250 survivors may overrepresent whatever the network chose to keep, perhaps its prestigious dramas. D identifies this survivorship and selection problem. C is the most tempting choice because viewership is indeed missing from the table, but the critic's inference concerns what dominated the schedule, not what audiences preferred. A restates accurate data (24 is less than half of 56) without exposing any limitation, and B misreads the table, which lists news and children's programs separately.
+Z: 這位評論家把留存下來的錄影當成整個節目表的縮影，但電視網只選擇性地保存節目，因此這 250 集倖存的節目，可能過度代表了電視網選擇保留的類型，也許正是那些聲望較高的戲劇節目。D 點出了這個倖存與選樣的問題。C 最誘人，因為表中確實缺少收視資料，但評論家的推論談的是節目表以什麼為主，而不是觀眾偏好什麼。A 只是重述正確的數據（24 不到 56 的一半），並未揭露任何限制；B 誤讀了表格，表中新聞節目和兒童節目是分開列出的。
+T: 在 1950 年代初期，新興的泰斯莫爾電視網幾乎每個節目都是現場直播，演出稍縱即逝：要保存一集，必須在播出時拍攝監視螢幕，這是一個昂貴的過程，電視網只有選擇性地進行。在該電視網 1950 年到 1954 年間播出的數千集節目中，檔案管理員如今只保有 250 集。媒體史學家羅莎琳．克雷默依節目類型，仔細整理了這些留存錄影的目錄。一位電視評論家看了克雷默的目錄後推論，每週推出一齣新劇的高水準戲劇選集節目，在那幾年主導了泰斯莫爾的節目表，並感嘆該電視網後來的節目陣容淪為相形之下平淡無奇的綜藝和遊戲節目。
+TS: 哪個選項指出了這些數據在評估評論家的推論時的一項限制？
+TA: 綜藝節目只占留存集數的 24%，不到戲劇選集節目所占比例（56%）的一半。
+TB: 表中把新聞節目和兒童節目合併成單一類別，因此無法顯示這兩種節目各自播出的頻率。
+TC: 表中沒有顯示每種節目有多少觀眾收看，因此無法揭示觀眾偏好哪一種節目。
+TD: 表中只計算了被保存下來的集數，而電視網可能比較常選擇保存某些類型的節目。
+L: What was kept is not what was aired｜保存下來的不等於當初播出的
+
+@@ lim-037 soc C
+P: In the fen country of Marsholt, the verb <i>stog</i>, meaning to tramp heavily through mud, is a venerable part of the local vernacular, though many younger residents regard it as rustic, even uncouth, and some admit to feeling embarrassed when outsiders hear them use regional words. Linguist Anja Grünewald mailed questionnaires to a random sample of Marsholt households asking each respondent whether he or she ordinarily uses <i>stog</i> in everyday conversation. Noting the marked decline in reported use from the oldest group to the youngest, Grünewald concludes that younger residents seldom use the word when talking among themselves and that it is likely to dwindle further. A colleague, however, considers that conclusion tentative and has urged her to corroborate it with additional evidence.
+S: Which additional information would be most useful in evaluating Grünewald's conclusion?
+F: {"type":"bar","title":"Marsholt Respondents Reporting That They Ordinarily Use Stog, by Age Group","x":["18–29","30–49","50–69","70 and older"],"xlab":"Age group (years)","ylab":"Respondents reporting use (%)","ymin":0,"ymax":60,"step":10,"series":[{"name":"Respondents reporting use of stog","values":[12,19,34,51]}]}
+A: The percentage of respondents in each age group who said that they would recognize the word <i>stog</i> if they heard it
+B: The earliest date at which the word <i>stog</i> appears in printed documents produced in the Marsholt region
+C: Recordings of residents' everyday conversations showing how often members of each age group actually use <i>stog</i>
+D: The percentage of respondents in each age group who reported using the standard verb <i>trudge</i> instead of <i>stog</i>
+E: The graph reflects what respondents say they do, and the passage notes that many younger residents find the word uncouth and feel embarrassed using regional words, so they may underreport using it. Recordings of actual conversations (C) would reveal whether the low reported figures (12% and 19% among the two youngest groups) match real usage. D is the most tempting choice because it seems to complete the picture, but reports of using <i>trudge</i> would come from the same self-reports and could be skewed in the same way. A measures recognition, not use, and B concerns the word's history rather than its current use.
+Z: 圖中反映的是受訪者「自稱」的行為，而文章指出許多年輕居民覺得這個詞粗俗、使用方言詞彙時會感到難為情，所以他們可能會少報自己的使用情形。實際對話的錄音（C）能揭示偏低的自報數字（最年輕兩組的 12% 和 19%）是否符合真實使用情況。D 最誘人，因為它似乎能讓整體圖像更完整，但使用 <i>trudge</i> 的報告同樣來自自我報告，也可能以相同方式失真。A 衡量的是認得這個詞，而不是使用它；B 關於這個詞的歷史，而不是它目前的使用情形。
+T: 在馬肖特的沼澤地區，動詞 <i>stog</i>（意思是在泥濘中沉重地跋涉）是當地方言中歷史悠久的一部分，不過許多年輕居民認為這個詞土氣、甚至粗俗，有些人也承認，被外地人聽到自己使用方言詞彙時會覺得難為情。語言學家安雅．格呂內瓦爾德把問卷寄給馬肖特隨機抽樣的家戶，詢問每位受訪者在日常對話中是否經常使用 <i>stog</i>。格呂內瓦爾德注意到，自報使用的比例從最年長組到最年輕組明顯下降，因此斷定年輕居民彼此交談時很少使用這個詞，而且這個詞很可能進一步式微。然而，一位同事認為這個結論尚屬初步，敦促她以其他證據加以證實。
+TS: 哪一項額外資訊對評估格呂內瓦爾德的結論最有用？
+TA: 每個年齡組中表示聽到 <i>stog</i> 這個詞時能認得的受訪者百分比
+TB: <i>stog</i> 這個詞最早出現在馬肖特地區印刷文件中的日期
+TC: 居民日常對話的錄音，顯示每個年齡組的人實際上多常使用 <i>stog</i>
+TD: 每個年齡組中自報使用標準動詞 <i>trudge</i> 而不使用 <i>stog</i> 的受訪者百分比
+L: Self-report vs. actual behavior, especially for a stigmatized word｜自我報告與實際行為，尤其是帶有汙名的詞彙
+
+@@ lim-038 sci A
+P: Structural adhesives are increasingly supplanting bolts and rivets in lightweight vehicles, but their bond strength is notoriously sensitive to temperature, and many polymer adhesives that are pliant at room temperature turn glassy and brittle when the cold becomes severe. Materials scientist Tomás Barreto measured the bond strength of a new adhesive, joining pairs of aluminum strips and pulling them apart at five temperatures. Noting that the adhesive grew stronger at every decrease in temperature he tested, the manufacturer's zealous marketing team has extolled the adhesive as ideal for vehicles used at remote polar research stations, where winter temperatures can plunge to −40°C, claiming that it will be stronger there than in any of Barreto's trials. Barreto, prudently wary of the claim, declined to substantiate it.
+S: Which choice best explains why the data in the graph cannot by themselves establish the marketing team's claim?
+F: {"type":"line","title":"Bond Strength of a New Structural Adhesive at Five Test Temperatures","x":["20","30","40","50","60"],"xlab":"Test temperature (°C)","ylab":"Bond strength (MPa)","ymin":0,"ymax":20,"step":4,"series":[{"name":"New adhesive","values":[18.0,17.4,16.6,15.1,12.8]}]}
+A: The adhesive was tested only between 20°C and 60°C, so the data cannot show how strong it is at temperatures far below that range.
+B: The adhesive's strength fell with every increase in temperature, which shows that it is weakened by any change in temperature, whether upward or downward.
+C: The strength dropped more between 50°C and 60°C than between 20°C and 30°C, which shows that Barreto's measurements were inconsistent.
+D: The bond strength was reported in megapascals, a unit that cannot be used to compare adhesives tested at different temperatures.
+E: The trend is clear within the tested range: strength rises from 12.8 MPa at 60°C to 18.0 MPa at 20°C. But the marketing claim concerns −40°C, sixty degrees colder than the coldest test, and the passage warns that many adhesives turn brittle in severe cold, so the upward trend could reverse. A identifies this unwarranted extrapolation. C is the most tempting choice because its first half is accurate (a drop of 2.3 MPa versus 0.6 MPa), but a steeper decline at high temperature is a pattern, not an inconsistency. B overgeneralizes from data that show only heating weakening the bond, and D is simply false about the unit.
+Z: 在測試範圍內，趨勢很清楚：強度從 60°C 時的 12.8 MPa 上升到 20°C 時的 18.0 MPa。但行銷主張談的是 −40°C，比最冷的測試溫度還低六十度，而文章提醒許多黏著劑在嚴寒中會變脆，所以上升的趨勢可能會反轉。A 點出了這種沒有根據的外推。C 最誘人，因為它的前半正確（降幅 2.3 MPa 對 0.6 MPa），但高溫時下降較陡是一種模式，而不是不一致。B 從只顯示「加熱會削弱黏合」的數據過度概括；D 對單位的說法根本錯誤。
+T: 結構用黏著劑正逐漸取代輕型車輛中的螺栓和鉚釘，但它們的黏合強度是出了名地對溫度敏感，許多在室溫下柔韌的聚合物黏著劑，在嚴寒時會變得像玻璃一樣又硬又脆。材料科學家托馬斯．巴雷托測量了一種新黏著劑的黏合強度：他把成對的鋁條黏合起來，在五個溫度下將其拉開。製造商熱切的行銷團隊注意到，在他測試的範圍內，溫度每降低一次，黏著劑就變得更強，於是大力讚揚這種黏著劑非常適合偏遠極地研究站使用的車輛——那裡的冬季氣溫可能驟降到 −40°C——並聲稱它在那裡會比巴雷托的任何一次試驗都更強。巴雷托審慎地對這項主張心存戒備，拒絕為它背書。
+TS: 哪個選項最能解釋為什麼圖中的數據本身無法證實行銷團隊的主張？
+TA: 這種黏著劑只在 20°C 到 60°C 之間測試過，因此數據無法顯示它在遠低於這個範圍的溫度下有多強。
+TB: 溫度每升高一次，黏著劑的強度就下降，這顯示無論溫度升高或降低，任何溫度變化都會削弱它。
+TC: 50°C 到 60°C 之間的強度降幅大於 20°C 到 30°C 之間的降幅，這顯示巴雷托的測量結果不一致。
+TD: 黏合強度以百萬帕斯卡表示，而這個單位無法用來比較在不同溫度下測試的黏著劑。
+L: Extrapolation far below the tested range｜外推到遠低於測試範圍的條件
+
+@@ lim-039 soc D
+P: Street trees are widely lauded for cooling neighborhoods, filtering air, and making blocks more pleasant to walk. Urban geographer Rustam Dzhumaev meticulously compiled data on tree canopy cover, the share of a neighborhood's land shaded by tree crowns, along with median home prices and median household incomes for five neighborhoods of the city of Pellridge. Home prices climbed in lockstep with canopy cover, a pattern so salient that a city council member, an ardent advocate of urban greening, has cited it as compelling evidence that planting trees will raise property values. He has proposed an ambitious program to plant trees in the neighborhoods where trees are least prevalent, partly on the grounds that it would augment homeowners' wealth there.
+S: Which choice identifies the most significant limitation of the data for evaluating the council member's conclusion?
+F: {"type":"table","title":"Tree Canopy, Home Prices, and Household Incomes in Five Pellridge Neighborhoods","cols":["Neighborhood","Tree canopy cover (%)","Median home price (thousands of dollars)","Median household income (thousands of dollars)"],"rows":[["Ashby Flats","8","210","41"],["Cordell","14","265","52"],["Riverside","21","330","63"],["Linden Park","29","415","80"],["Elmwood Heights","38","520","97"]]}
+A: Median home prices rose by more between Linden Park and Elmwood Heights (105 thousand dollars) than between Ashby Flats and Cordell (55 thousand dollars), so the trees' effect grows as canopy increases.
+B: The table includes no neighborhood without any tree canopy at all, so it cannot show how much the first trees planted on a bare block would raise prices.
+C: The neighborhood with the least canopy cover, Ashby Flats, did not have the lowest median household income of the five neighborhoods.
+D: Neighborhoods with more tree canopy also had higher household incomes, so the higher home prices may reflect residents' wealth rather than the trees.
+E: Canopy cover, home prices, and incomes all rise together across the five neighborhoods (incomes go from 41 to 97 thousand dollars), so wealth is a plausible confound: wealthier areas may command higher prices and also have planted and maintained more trees. Because the data cannot separate these influences, D names the most significant limitation. B is the most tempting choice because it points to a genuine gap, but even data from a treeless neighborhood would leave the income confound untouched, so it is a lesser concern. A uses accurate differences (520 − 415 = 105; 265 − 210 = 55) to draw a causal conclusion the table cannot support, and C misreads the table, since Ashby Flats had the lowest income.
+Z: 在五個社區中，樹冠覆蓋率、房價和收入一起上升（收入從 4.1 萬美元到 9.7 萬美元），所以財富是一個合理的干擾變因：較富裕的地區可能房價較高，同時也種植並維護了較多樹木。由於數據無法把這些影響分開，D 指出了最重大的限制。B 最誘人，因為它指出了一個真實的缺口，但即使有沒有樹的社區的數據，收入這個干擾變因仍然存在，所以它是次要問題。A 用了正確的差值（520 − 415 = 105；265 − 210 = 55），卻推出表格無法支持的因果結論；C 誤讀了表格，因為艾許比平地的收入正是最低的。
+T: 行道樹因能為社區降溫、過濾空氣、讓街區更適合步行而廣受讚揚。都市地理學家魯斯塔姆．朱馬耶夫仔細彙整了佩爾里奇市五個社區的樹冠覆蓋率（社區土地被樹冠遮蔭的比例），以及各社區的房價中位數和家庭收入中位數。房價隨樹冠覆蓋率同步攀升，這個模式醒目到讓一位熱衷推動都市綠化的市議員引用它，作為「種樹會提高房產價值」的有力證據。他提議推動一項雄心勃勃的計畫，在樹木最稀少的社區種樹，理由之一是這能增加當地屋主的財富。
+TS: 哪個選項指出了這些數據在評估市議員的結論時最重大的限制？
+TA: 林登公園與榆木高地之間的房價中位數差距（10.5 萬美元），大於艾許比平地與科德爾之間的差距（5.5 萬美元），因此樹木的效果隨樹冠增加而變大。
+TB: 表中沒有完全沒有樹冠的社區，因此無法顯示在光禿禿的街區種下第一批樹能使房價提高多少。
+TC: 樹冠覆蓋率最低的社區艾許比平地，並不是五個社區中家庭收入中位數最低的。
+TD: 樹冠覆蓋率較高的社區，家庭收入也較高，因此較高的房價可能反映的是居民的財富，而不是樹木。
+L: Confound: a third factor (income) rises with both｜干擾變因：第三個因素（收入）與兩者一起上升
+
+@@ lim-040 hum B
+P: Proponents of daylit design have long held that natural light enhances learning, and the proportion of a classroom's floor area matched by window area is a ubiquitous rule of thumb for gauging how much daylight a room will admit. Architectural historian Greta Hoffmeyer meticulously measured this ratio on the original drawings for classrooms in forty schools in one region. Ratios shrank in the 1970s, when soaring energy costs prompted designers to minimize glazing, and later rebounded. Recent schools, however, frequently use tinted, low-transmission glass to mitigate solar heat gain, and drawings inherently omit trees, neighboring buildings, and alterations made during construction. Hoffmeyer nonetheless contends that classrooms in schools from the 2010s receive more daylight than those from any earlier decade in her sample, a conclusion some skeptical colleagues regard as dubious.
+S: Which additional information would be most useful in evaluating Hoffmeyer's conclusion?
+F: {"type":"bar","title":"Average Window-to-Floor Area Ratio of Classrooms in 40 Schools, by Decade of Construction","x":["1950s","1970s","1990s","2010s"],"xlab":"Decade of construction","ylab":"Window-to-floor area ratio","ymin":0,"ymax":0.3,"step":0.05,"series":[{"name":"Average ratio from original drawings","values":[0.22,0.12,0.16,0.25]}]}
+A: The number of schools from each decade that were included among the 40 schools in Hoffmeyer's sample
+B: Measurements of daylight levels taken inside classrooms of schools built in each decade
+C: The window-to-floor area ratios recommended by regional building codes in each decade
+D: Whether the architects of the 1970s schools, whose classrooms had an average ratio of 0.12, also designed schools in other decades
+E: Hoffmeyer's conclusion is about how much daylight classrooms actually receive, but her figure measures window area on paper, a proxy that ignores tinted glass, trees, neighboring buildings, and changes made during construction, all of which the passage mentions. Direct light-level measurements in real classrooms (B) would test whether the 2010s schools are in fact brightest. C is the most tempting choice because it relates to the ratios in the graph, but code recommendations are yet another paper standard and say nothing about the light that reaches students. A could refine the averages but would not address the proxy problem, and D concerns authorship rather than daylight.
+Z: 霍夫邁爾的結論談的是教室「實際」獲得多少日光，但她的數據衡量的是圖紙上的窗戶面積，這個替代指標忽略了文章提到的染色玻璃、樹木、鄰近建築以及施工時的變更。在真實教室中直接測量光照（B），才能檢驗 2010 年代的學校是否真的最明亮。C 最誘人，因為它與圖中的比值有關，但建築法規的建議只是另一項紙上標準，無法說明實際照到學生身上的光線。A 也許能讓平均值更精確，卻無法解決替代指標的問題；D 談的是設計者，與日光無關。
+T: 主張採光設計的人長久以來認為自然光有助於學習，而窗戶面積與教室樓地板面積的比例，是估計房間能引進多少日光時普遍使用的經驗法則。建築史學家葛蕾塔．霍夫邁爾仔細地在同一地區四十所學校教室的原始設計圖上測量了這個比例。這個比例在 1970 年代縮小——當時飛漲的能源成本促使設計師盡量減少玻璃窗——之後又回升。然而，近年的學校經常使用透光率低的染色玻璃來減少太陽熱能進入，而且設計圖本來就不會記錄樹木、鄰近建築以及施工期間所做的變更。儘管如此，霍夫邁爾仍主張，2010 年代學校的教室所獲得的日光，比她樣本中任何更早年代的教室都多；一些抱持懷疑態度的同事認為這個結論站不住腳。
+TS: 哪一項額外資訊對評估霍夫邁爾的結論最有用？
+TA: 霍夫邁爾樣本的 40 所學校中，各年代學校的數量
+TB: 在各年代興建的學校教室內實際測得的日光量
+TC: 各年代地區建築法規所建議的窗地面積比
+TD: 1970 年代學校（教室平均比值為 0.12）的建築師是否也設計了其他年代的學校
+L: Proxy: window area on drawings is not measured daylight｜替代指標：設計圖上的窗戶面積不等於實測日光

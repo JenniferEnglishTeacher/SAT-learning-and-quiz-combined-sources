@@ -1,0 +1,171 @@
+# Studies & Arguments — what can be inferred from a study (surprising results; studies that question earlier assumptions). Hypothetical practice scenarios; researcher names are fictional.
+
+@@ si-001 sci C
+P: Many coral reef fish are thought to recognize predators innately: a larva that has never met a predator, the reasoning goes, should flee its odor on first exposure, since a single misjudgment can be fatal. Marine ecologist Raúl Alvarado scrutinized this assumption with damselfish larvae reared in the laboratory. Larvae exposed to the odor of a predatory rockcod alone showed no avoidance whatsoever. But larvae that had once smelled rockcod odor mixed with chemical cues released by injured damselfish—a ubiquitous alarm signal among reef fish—subsequently shunned rockcod odor on its own, and the aversion persisted for days. Larvae exposed to the alarm cue paired with the odor of a harmless herbivorous fish, meanwhile, came to avoid that herbivore's odor instead. These results suggest that ______
+S: Which choice most logically completes the text?
+A: damselfish larvae are innately averse to the odors of predatory fish but not to the odors of herbivorous fish.
+B: the alarm cue released by injured damselfish prompts no avoidance at all unless it is paired with a predator's odor.
+C: damselfish larvae learn which odors signal danger by linking them with the alarm cue rather than recognizing predators from birth.
+D: after encountering the alarm cue, damselfish larvae avoid any unfamiliar odor for several days, whatever its source.
+E: Naive larvae ignored rockcod odor, so recognition is not inborn; larvae avoided whichever odor had been paired with the alarm cue—even a harmless herbivore's—so they learn by association (C). D is the most tempting because it fits the alarm-cue larvae's behavior at first glance, but the herbivore group avoided the herbivore's odor "instead," that is, not the rockcod odor, so the aversion was specific to the paired odor rather than to anything unfamiliar. A contradicts the finding that unpaired rockcod odor produced "no avoidance whatsoever," and B goes beyond the study, which never tested the alarm cue by itself.
+Z: 沒有經驗的仔魚對石斑魚氣味毫無反應，可見辨識能力並非天生；仔魚會避開任何曾與警報訊號配對的氣味——連無害草食魚的氣味也一樣——所以牠們是靠聯結學習（C）。D 最誘人，因為乍看符合接觸過警報訊號的仔魚的行為；但草食魚組「轉而」避開草食魚的氣味，也就是並不避開石斑魚氣味，可見這種厭惡只針對配對過的氣味，而不是任何陌生氣味。A 與「單獨的石斑魚氣味完全沒有引起迴避」相矛盾；B 超出研究範圍——研究從未單獨測試警報訊號。
+T: 許多珊瑚礁魚類被認為天生就能辨認掠食者：照這個推論，從未遇過掠食者的仔魚，第一次聞到牠的氣味就應該逃開，因為一次誤判就可能致命。海洋生態學家勞爾．阿爾瓦拉多以實驗室飼養的雀鯛仔魚仔細檢驗了這個假設。只接觸掠食性石斑魚氣味的仔魚，完全沒有出現迴避行為。但曾經聞過「石斑魚氣味混合受傷雀鯛釋放的化學訊號」——一種在礁魚之間普遍存在的警報訊號——的仔魚，之後單獨遇到石斑魚氣味也會避開，而且這種厭惡持續好幾天。另一方面，接觸「警報訊號配上一種無害草食魚氣味」的仔魚，則轉而學會避開那種草食魚的氣味。這些結果顯示 ______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 雀鯛仔魚天生厭惡掠食性魚類的氣味，但不厭惡草食性魚類的氣味。
+TB: 受傷雀鯛釋放的警報訊號，若不與掠食者的氣味配對，就完全不會引起迴避。
+TC: 雀鯛仔魚是透過把氣味與警報訊號聯結起來，學會哪些氣味代表危險，而不是天生就認得掠食者。
+TD: 遇到警報訊號後，雀鯛仔魚會在幾天內避開任何陌生的氣味，不論其來源為何。
+L: Naive animals ignore the cue; paired cue is avoided → learned, specific association｜未經驗者無反應、配對後才迴避 → 學習而來且具特定性
+
+@@ si-002 soc A
+P: Linguists studying sound change often rely on "apparent time": they record speakers of different ages at a single moment and presume that each speaker's pronunciation, largely fixed in adolescence, preserves the usage of the era in which he or she grew up. A discrepancy between old and young speakers is thus construed as a historical change in progress. Sociolinguist Niamh Coyle scrutinized the premise that adult usage is stable by re-recording sixty residents of a port city twenty-five years after a survey had first documented their speech. Contrary to the premise—the tacit foundation of countless apparent-time studies—many speakers who had been middle-aged at the first survey now used an innovative vowel far more often than they had before, though still less often than the city's younger residents did.
+S: Based on the text, what can most reasonably be inferred from Coyle's study?
+A: A single-moment comparison of age groups could understate how far the new vowel has spread through the community over time.
+B: The innovative vowel will eventually be used by every resident of the port city, regardless of age.
+C: The original survey must have mismeasured how often middle-aged residents used the innovative vowel.
+D: A single-moment comparison of age groups would exaggerate how much the city's pronunciation has changed.
+E: Apparent time reads the gap between old and young speakers as the amount of change. Coyle found that older speakers themselves adopted the new vowel; if older speakers keep moving toward the innovation, they look more innovative than they were in their youth, which shrinks the age gap. A snapshot of age groups therefore could understate the change (A). D is the most tempting because Coyle's study undermines the apparent-time premise, but it gets the direction backward: adult change narrows the gap rather than inflating it. B is a prediction the data cannot support, and C attributes the difference to error, whereas the passage presents it as genuine change in the same speakers.
+Z: 「表面時間」法把老年與年輕使用者之間的差距，解讀為語言變化的幅度。柯伊爾發現年長者本身也採用了新母音；如果年長者持續向新形式靠攏，他們看起來就會比年輕時更「新潮」，年齡差距因而縮小。所以只比較同一時刻的年齡層，可能會低估變化的程度（A）。D 最誘人，因為柯伊爾的研究確實動搖了表面時間法的前提，但方向弄反了：成人的改變會縮小差距，而不是放大差距。B 是資料無法支持的預測；C 把差異歸因於測量錯誤，而本文呈現的是同一批人真實的改變。
+T: 研究語音變化的語言學家常倚賴「表面時間」法：他們在同一時刻錄下不同年齡層使用者的語音，並假設每個人的發音大致在青少年時期就已定型，保存了他或她成長時代的用法。因此，老年與年輕使用者之間的差異，就被解讀為一個正在進行的歷史變化。社會語言學家妮芙．柯伊爾仔細檢驗了「成人用法穩定不變」這個前提：在一項調查首次記錄某港市六十位居民的口語二十五年後，她重新錄下這些人的語音。與這個前提——無數表面時間研究默認的基礎——相反，許多在第一次調查時已是中年的人，如今使用一個新興母音的頻率遠高於以往，雖然仍比該市的年輕居民少。
+TS: 根據本文，從柯伊爾的研究最能合理推論出什麼？
+TA: 只在同一時刻比較各年齡層，可能會低估這個新母音隨時間在社群中擴散的程度。
+TB: 這個新興母音終將被該港市的每一位居民使用，不分年齡。
+TC: 原先的調查必定錯誤測量了中年居民使用新興母音的頻率。
+TD: 只在同一時刻比較各年齡層，會誇大該市發音改變的幅度。
+L: If the "fixed" baseline moves, the measured gap shrinks｜若「固定」的基準本身在移動，測得的差距就會縮小
+
+@@ si-003 sci D
+P: Urbanization is widely presumed to impoverish pollinator communities, since pavement and buildings supplant the flowers and nesting sites on which bees depend. Ecologist Priya Chaudhry surveyed wild bees at forty-five sites in a region where cities are encircled by intensively farmed land—vast, homogeneous monocultures of maize and soybeans—and by a few scattered nature reserves. Bee species richness was highest in the reserves, as expected. Yet urban gardens and vacant lots harbored conspicuously more species than the farmland did, including several ground-nesting bees that meticulous farmland surveys had never recorded in the region. Chaudhry notes that the farmland offers a paucity of flowers outside a brief crop bloom, whereas city plantings flower from spring through autumn.
+S: Based on the text, which conclusion about urbanization is best supported by Chaudhry's results?
+A: Urban land generally offers bees better habitat than undisturbed natural areas do, because city plantings bloom over a longer season.
+B: Converting farmland to urban land would increase the diversity of wild bees in any agricultural region.
+C: Pesticides applied to the region's farmland are the main reason the farmland supported fewer bee species.
+D: Its effect on bee diversity may depend heavily on what kind of land it replaces or is compared with.
+E: Cities had fewer bee species than reserves but more than farmland, so whether urban land looks "impoverished" depends on the comparison: relative to natural land it loses species, relative to monoculture farmland it gains them (D). B is the most tempting because the urban sites did beat the farmland, but one region's results cannot justify "any agricultural region," and the claim ignores the reserves entirely. A contradicts the finding that reserves had the highest richness, and C names a cause—pesticides—that the passage never mentions; Chaudhry points instead to the timing of flowering.
+Z: 城市的蜂種比保護區少、卻比農地多，所以都市化是否算是「使授粉者貧乏」，取決於拿什麼來比較：與自然土地相比會失去物種，與單一作物農地相比反而增加（D）。B 最誘人，因為都市地點確實勝過農地，但單一地區的結果不能推廣到「任何農業地區」，而且這個說法完全忽略了保護區。A 與「保護區物種最豐富」的發現矛盾；C 提出本文從未提及的原因（農藥）——查德里指出的是開花時間的差異。
+T: 一般普遍認為都市化會使授粉昆蟲群落貧乏，因為路面與建築取代了蜜蜂賴以生存的花朵和築巢地點。生態學家普莉亞．查德里在一個地區的四十五個地點調查野生蜂；該地區的城市被集約耕作的農地——大片單調一致的玉米與大豆單一作物田——以及少數零星的自然保護區所環繞。正如預期，蜂種豐富度在保護區最高。然而，都市花園與空地所藏的蜂種明顯比農地多，包括幾種在當地縝密的農地調查中從未記錄過的地棲蜂。查德里指出，農地除了作物短暫的花期之外幾乎沒有花，而城市裡的植栽從春天到秋天都會開花。
+TS: 根據本文，查德里的結果最能支持下列哪一個關於都市化的結論？
+TA: 都市土地一般而言比未受干擾的自然地區提供蜜蜂更好的棲地，因為城市植栽的花期較長。
+TB: 把農地轉變為都市土地，會增加任何農業地區的野生蜂多樣性。
+TC: 該地區農地所施用的農藥，是農地支持的蜂種較少的主要原因。
+TD: 它對蜂類多樣性的影響，可能在很大程度上取決於它所取代或拿來比較的是哪一種土地。
+L: The effect depends on the baseline｜效應取決於比較基準
+
+@@ si-004 sci D
+P: The prevailing explanation of play fighting among young mammals is rehearsal: by wrestling with littermates, the reasoning goes, juveniles hone skills they will need as adults in genuine combat. Zoologist Obiora Anyanwu tested this hypothesis in wild meerkats, meticulously tracking forty pups from weaning to adulthood. Pups that play fought more often did not win more of their adult contests, nor did they become more adroit fighters by any measure he devised—results that render the rehearsal account dubious. Play frequency did, however, predict something else: pups that played more often were groomed more often by their former playmates as adults and were less often the targets of their aggression. Anyanwu therefore surmises that ______
+S: Which choice most logically completes the text?
+A: meerkat pups that play fight frequently are likely to become the dominant members of their groups as adults.
+B: play fighting in meerkats serves no discernible function and persists only as a by-product of juvenile vigor.
+C: adult meerkats that win the most contests were probably the ones groomed most often by their playmates as pups.
+D: whatever benefits play fighting confers on meerkats may lie less in honing combat skills than in fostering lasting social bonds.
+E: Frequent players were no better fighters, which undercuts the rehearsal explanation, but they later enjoyed more grooming and less aggression from their playmates—signs of durable social ties. The reasonable conclusion is that play's benefit may be social rather than martial (D). B is the most tempting because the skill hypothesis failed, but the study did find a correlate of play—better treatment by former playmates—so "no discernible function" ignores half the results. A assumes that frequent players win status, yet they did not win more contests; C links contest winning to grooming, two measures the study never connects.
+Z: 常玩打鬧遊戲的幼獴並沒有成為更好的戰士，這削弱了「演練」的解釋；但牠們成年後從昔日玩伴那裡得到更多理毛、受到較少攻擊——這是持久社會關係的跡象。合理的結論是：遊戲的好處可能在社交而非戰鬥（D）。B 最誘人，因為技能假說確實失敗了，但研究的確發現了與遊戲相關的結果（受到昔日玩伴較好的對待），說「沒有可辨識的功能」等於忽略了一半的結果。A 假設常玩的幼獴會取得地位，但牠們並沒有贏得更多爭鬥；C 把贏得爭鬥與理毛連在一起，而研究從未連結這兩項測量。
+T: 對年幼哺乳動物打鬧遊戲的主流解釋是「演練」：照這個推論，幼獸藉由和同窩手足扭打，磨練成年後真正打鬥時需要的技能。動物學家奧比奧拉．阿尼揚烏在野生狐獴身上檢驗這個假說，一絲不苟地追蹤了四十隻幼獴從斷奶到成年的過程。較常玩打鬧遊戲的幼獴，成年後並沒有贏得更多爭鬥，以他設計的任何指標衡量，也沒有變成更靈巧的戰士——這些結果使演練之說顯得可疑。不過，遊戲頻率確實能預測另一件事：較常玩耍的幼獴，成年後得到昔日玩伴理毛的次數較多，成為牠們攻擊對象的次數也較少。阿尼揚烏因此推測 ______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 常玩打鬧遊戲的狐獴幼獸，成年後很可能成為群體中的優勢成員。
+TB: 狐獴的打鬧遊戲沒有任何可辨識的功能，只是幼年精力旺盛的副產品而存在。
+TC: 贏得最多爭鬥的成年狐獴，可能就是幼年時最常得到玩伴理毛的那些個體。
+TD: 打鬧遊戲為狐獴帶來的好處，可能較不在於磨練戰鬥技能，而在於培養持久的社會關係。
+L: Predicted outcome absent, another outcome present → revise the function｜預期結果沒出現、另一結果出現 → 修正功能的解釋
+
+@@ si-005 soc C
+P: Early studies reported a conspicuous deficit: children raised bilingually seemed to lag behind their monolingual peers in vocabulary, a finding that some advisers construed as grounds for urging parents to abandon a second language. Developmental linguist Marisol Carrasco found the comparison dubious, since those studies had tallied a bilingual child's words in only one of the child's two languages, tacitly treating that language as the measure of everything the child knew. Carrasco meticulously assessed 120 toddlers acquiring both Spanish and English, recording each child's words in both languages and counting only once any concept the child could name in either. Measured in a single language, the bilingual toddlers did trail their monolingual counterparts; measured by the total number of concepts they could name, the discrepancy vanished, and the two groups were statistically indistinguishable. These findings suggest that ______
+S: Which choice most logically completes the text?
+A: learning two languages slows children's acquisition of words in each language but accelerates their grasp of new concepts.
+B: bilingual toddlers know more words in their dominant language than monolingual toddlers know in their only language.
+C: the lag reported in earlier studies may reflect how vocabulary was measured rather than a deficit in what bilingual children know.
+D: parents raising children bilingually can expect each of the child's vocabularies to match a monolingual's by school age.
+E: Counted in one language, bilinguals trailed; counted by total concepts, they matched monolinguals. So the apparent lag depends on the measure, and bilingual children know as many concepts overall (C). D is the most tempting because it sounds like a reassuring practical conclusion, but the study assessed toddlers at one point and says nothing about whether each language catches up by school age. A claims bilingualism "accelerates" concept learning, yet the groups were "indistinguishable," not different; B contradicts the finding that bilinguals trailed when measured in a single language.
+Z: 只算一種語言時，雙語幼兒落後；按能說出的概念總數計算時，他們與單語幼兒相當。所以表面上的落後取決於測量方式，雙語兒童整體所知的概念並不比較少（C）。D 最誘人，因為它聽起來像令人安心的實用結論，但研究只在一個時間點評估幼兒，完全沒說到上學時每種語言能否追上。A 說雙語「加快」概念學習，但兩組是「無法區分」，而非有差異；B 與「只用單一語言衡量時雙語幼兒落後」的發現相矛盾。
+T: 早期研究報告了一個明顯的缺陷：以雙語養育的兒童在詞彙量上似乎落後於單語同儕，一些顧問把這項發現解讀為力勸父母放棄第二種語言的理由。發展語言學家瑪麗索爾．卡拉斯科認為這種比較可疑，因為那些研究只計算雙語兒童兩種語言中其中一種的詞彙，等於默默把那一種語言當成衡量孩子所知一切的標準。卡拉斯科縝密地評估了 120 名同時學習西班牙語與英語的幼兒，記錄每個孩子在兩種語言中的詞彙，而孩子能用任一種語言說出的同一個概念只算一次。若只用單一語言衡量，雙語幼兒確實落後於單語幼兒；若以能說出的概念總數衡量，差距便消失了，兩組在統計上無法區分。這些發現顯示 ______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 學習兩種語言會減緩兒童在每種語言中習得詞彙的速度，但會加快他們掌握新概念的速度。
+TB: 雙語幼兒在優勢語言中認得的詞，比單語幼兒在其唯一語言中認得的詞還多。
+TC: 早期研究所報告的落後，可能反映的是詞彙的測量方式，而不是雙語兒童所知有所欠缺。
+TD: 以雙語養育孩子的父母，可以預期孩子每一種語言的詞彙量到了學齡時都會趕上單語兒童。
+L: The deficit was an artifact of the measure｜「落後」是測量方式造成的假象
+
+@@ si-006 sci D
+P: Migratory songbirds were long assumed to find their wintering grounds in much the same way at every age, guided by an innate sense of direction. Behavioral ecologist Ulrike Brückner, finding that assumption dubious, put it to a rigorous test. She captured garden warblers during autumn migration in southern Sweden, transported them about 1,000 kilometers east, and released them. Adults, which had made the journey before, promptly altered course toward the southwest and reached their customary wintering region. First-year birds, migrating for the first time, flew on the same south-southwesterly heading they would have followed from Sweden, a trajectory that eventually deposited them conspicuously far east of the usual wintering grounds. Brückner's tracking data showed no discernible difference between the two groups in flight speed or stamina.
+S: Based on the text, what can most reasonably be inferred about the garden warblers?
+A: First-year birds are unable to orient by any external cue and therefore depend on following experienced adults.
+B: Adults and first-year birds use the same navigational strategy, but adults are better able to sustain long flights.
+C: Displacement disrupted the adults' sense of direction but left the first-year birds' sense of direction intact.
+D: The capacity to compensate for displacement and steer toward a particular destination appears to require prior migratory experience.
+E: Both groups held a steady heading, so both have a working sense of direction; only the adults, who had migrated before, corrected for being moved and headed for the familiar wintering region. The ability to navigate to a goal, not just to hold a direction, thus seems to depend on experience (D). C is the most tempting because the adults changed course while the young did not, but the adults' new course led them correctly to their wintering grounds, so displacement did not disrupt their sense of direction; it was the young birds that went astray. A is wrong because the young birds, released on their own, held a consistent heading, which requires some cue, and B contradicts both the differing strategies and the finding of no difference in speed or stamina.
+Z: 兩組鳥都維持穩定的方向，可見都有正常運作的方向感；但只有遷徙過的成鳥會修正被移位的影響，飛向熟悉的越冬地。因此，「朝特定目的地導航」而不只是「維持方向」的能力，似乎取決於經驗（D）。C 最誘人，因為成鳥改了航向而幼鳥沒有；但成鳥的新航向正確地帶牠們到越冬地，所以移位並沒有擾亂牠們的方向感，迷失的反而是幼鳥。A 錯在幼鳥獨自被釋放後仍維持一致的方向，這需要某種線索；B 與兩組策略不同、以及速度與耐力無差別的發現都相矛盾。
+T: 長久以來，人們以為候鳥不論年齡大小，都以大致相同的方式找到越冬地，靠的是與生俱來的方向感。行為生態學家烏爾麗克．布呂克納認為這個假設可疑，對它進行了嚴謹的檢驗。她在瑞典南部於秋季遷徙期間捕捉庭園林鶯，把牠們往東運送約一千公里後釋放。曾經飛過這段旅程的成鳥，很快就把航向轉往西南，抵達牠們慣常的越冬地區。第一次遷徙的幼鳥，則沿著牠們若從瑞典出發本會採取的南南西方向飛行，這條航線最終把牠們帶到明顯遠在一般越冬地以東的地方。布呂克納的追蹤資料顯示，兩組在飛行速度或耐力上沒有可辨識的差異。
+TS: 根據本文，關於庭園林鶯最能合理推論出什麼？
+TA: 幼鳥無法依任何外在線索定向，因此必須跟隨有經驗的成鳥。
+TB: 成鳥和幼鳥使用相同的導航策略，但成鳥更能維持長途飛行。
+TC: 移位擾亂了成鳥的方向感，卻沒有影響幼鳥的方向感。
+TD: 修正移位並朝特定目的地前進的能力，似乎需要先前的遷徙經驗。
+L: Holding a heading ≠ navigating to a goal｜維持方向 ≠ 朝目標導航
+
+@@ si-007 sci D
+P: Because invasive plants are usually blamed for degrading native habitat, ecologists were surprised to find that northern cardinals in one woodland built nests in an invasive honeysuckle shrub far more often than in native shrubs. Ecologist Gemma Callister monitored nearly 400 nests over four seasons. Nests in honeysuckle were indeed abundant, but they fledged conspicuously fewer young: the shrub leafs out early in spring, enticing cardinals to nest in it, yet its branches are low and lack the thorns of native hawthorns, leaving nests vulnerable to raccoons and snakes. The shrub's allure, in other words, is deceptive. Callister concludes that land managers who gauge habitat quality by counting nests alone ______
+S: Which choice most logically completes the text?
+A: are likely to underestimate how strongly cardinals prefer native hawthorns to invasive honeysuckle.
+B: will find that invasive shrubs support more successful nests than native shrubs do in most woodlands.
+C: will reach accurate conclusions only in years when the honeysuckle leafs out later than native shrubs.
+D: may mistake a shrub that attracts nesting birds for one that actually helps them raise young.
+E: Honeysuckle drew many nests but produced few fledglings, so the number of nests in a plant measures its attractiveness, not its value for reproduction. A manager counting nests would rate honeysuckle highly and be misled (D). C is the most tempting because it builds on the detail about early leafing, but Callister never compares years, and even if the shrub leafed out later its low, thornless branches would still expose nests to predators. A reverses the preference—cardinals chose honeysuckle "far more often"—and B contradicts the finding that honeysuckle nests fledged "conspicuously fewer young."
+Z: 忍冬吸引了很多巢，卻只養出很少的雛鳥，所以一種植物裡的巢數衡量的是它的吸引力，而不是它對繁殖的價值。只計算巢數的管理者會給忍冬很高的評價而被誤導（D）。C 最誘人，因為它延伸了「提早長葉」這個細節，但卡利斯特從未比較不同年份；就算忍冬較晚長葉，它低矮、無刺的枝條仍會讓鳥巢暴露在掠食者面前。A 把偏好說反了——主紅雀「遠比較常」選擇忍冬；B 與「忍冬裡的巢養出的雛鳥明顯較少」的發現矛盾。
+T: 由於入侵植物通常被認為會破壞原生棲地，生態學家驚訝地發現，某片林地中的北美主紅雀在一種入侵性忍冬灌木中築巢的次數，遠多於在原生灌木中築巢的次數。生態學家潔瑪．卡利斯特在四個繁殖季中監測了近四百個巢。忍冬中的巢確實很多，但養大離巢的雛鳥明顯較少：這種灌木春天很早就長出葉子，引誘主紅雀在其中築巢，但它的枝條低矮，又沒有原生山楂的刺，使鳥巢容易遭到浣熊和蛇的侵襲。換句話說，這種灌木的吸引力是騙人的。卡利斯特的結論是，只靠計算巢數來衡量棲地品質的土地管理者 ______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 很可能低估了主紅雀偏好原生山楂勝過入侵性忍冬的程度。
+TB: 會發現在大多數林地中，入侵灌木比原生灌木支持更多成功的巢。
+TC: 只有在忍冬比原生灌木晚長葉的年份，才能得出正確的結論。
+TD: 可能把一種吸引鳥類築巢的灌木，誤當成真正有助於牠們養育雛鳥的灌木。
+L: Attractiveness ≠ quality (ecological trap)｜吸引力 ≠ 品質（生態陷阱）
+
+@@ si-008 soc B
+P: In a few mountainous regions, communities convert their spoken language into whistles that carry across deep valleys. Because whistling strips away much of the acoustic detail of speech, the prevailing view among linguists held that whistled messages were confined to a meager repertoire of stock phrases—greetings, warnings, summonses—that listeners recognize as wholes. Linguist Tendai Chikwanha scrutinized this assumption in a village where a whistled form of the local language is still in use. Fluent whistlers listened to whistled sentences that Chikwanha had composed for the experiment, many describing improbable situations no one had ever encountered, and correctly identified about 80 percent of the words. Their errors clustered on consonants, which whistling renders less distinctly than vowels, a discrepancy that listeners often resolved from context.
+S: Based on the text, what can most reasonably be inferred from Chikwanha's study?
+A: Whistled speech conveys consonants and vowels with roughly equal clarity, although consonants take longer to identify.
+B: The whistled form of a language can convey novel messages rather than only memorized formulas.
+C: Fluent whistlers understand whistled sentences more accurately than they understand spoken sentences.
+D: Whistled forms of language arose because whistles carry farther than ordinary speech in mountainous terrain.
+E: The sentences were newly composed and described "improbable situations no one had ever encountered," so listeners could not have known them as stock phrases; yet they identified most words. Whistled speech can therefore carry new messages, contrary to the prevailing view (B). D is the most tempting because the passage does say whistles "carry across deep valleys," but the study concerns what whistles can convey, not why the practice began, and nothing establishes that origin. A contradicts the finding that consonants are rendered "less distinctly," and C makes a comparison with spoken sentences that the study never tested.
+Z: 這些句子是新編的，描述「從未有人遇過的不太可能的情境」，聽者不可能把它們當成固定用語來記；但他們仍辨認出大部分的詞。可見哨語能傳達新的訊息，與主流看法相反（B）。D 最誘人，因為本文確實說哨聲能「傳過深谷」，但這項研究探討的是哨語能傳達什麼，而非這種做法為何出現，文中沒有任何內容證實它的起源。A 與「子音被表現得較不清楚」的發現矛盾；C 與口語句子做了研究從未測試的比較。
+T: 在少數山區，社群會把他們的口語轉換成能傳過深谷的哨聲。由於吹哨會去除口語中大量的聲學細節，語言學家的主流看法認為，哨語訊息只限於一小套固定用語——問候、警告、召喚——聽者把它們當作整體來辨認。語言學家騰代．奇克萬哈在一個仍在使用當地語言哨語形式的村莊仔細檢驗了這個假設。熟練的吹哨者聆聽奇克萬哈為實驗新編的哨語句子，其中許多描述從未有人遇過的不太可能的情境，結果他們正確辨認出約百分之八十的詞。他們的錯誤集中在子音上——吹哨表現子音不如母音清楚——而聽者常能靠上下文化解這種落差。
+TS: 根據本文，從奇克萬哈的研究最能合理推論出什麼？
+TA: 哨語表現子音與母音的清晰度大致相同，只是子音需要較長時間辨認。
+TB: 一種語言的哨語形式能傳達新的訊息，而不只是背熟的固定用語。
+TC: 熟練的吹哨者理解哨語句子比理解口語句子更準確。
+TD: 哨語之所以出現，是因為在山區地形中哨聲比一般口語傳得更遠。
+L: Novel test items rule out memorization｜新編的測試材料排除了死記的可能
+
+@@ si-009 sci A
+P: The geometry of an orb web has long been regarded as the output of a rigid instinctive program: a spider reared in isolation, never having seen a web, still builds a recognizable orb on its first attempt. Arachnologist Bisi Bankole meticulously examined whether experience might nonetheless modulate this program. She housed garden spiders for a week in narrow frames that constrained them to build tall, asymmetric webs, then moved them to spacious frames that permitted any shape. In the spacious frames, these spiders continued to build conspicuously asymmetric webs for several days before gradually reverting to symmetric orbs. Spiders kept in spacious frames throughout built symmetric orbs from the outset, and the two web shapes showed no discernible difference in prey capture.
+S: Based on the text, what can most reasonably be inferred about garden spiders' web building?
+A: Web geometry, though rooted in instinct, is also influenced by a spider's recent building experience.
+B: Spiders reared in isolation build asymmetric webs until they have observed the webs of other spiders.
+C: Building in narrow frames permanently altered the spiders' instinctive program for web construction.
+D: Spiders retain the asymmetric shape when possible because it captures more prey than a symmetric orb does.
+E: Isolated spiders build orbs without ever seeing one, so the program is instinctive; yet spiders that had recently built in narrow frames kept building asymmetric webs in open space for days, so recent experience shapes the output too (A). C is the most tempting because the narrow frames clearly had an effect, but the spiders "gradually revert[ed] to symmetric orbs," so the change was temporary, not permanent. B contradicts the statement that isolated spiders build a recognizable orb on the first try, and D is undercut by the finding of "no discernible difference in prey capture" between the shapes.
+Z: 單獨飼養、從未見過網的蜘蛛也能結出圓網，可見這套程序是本能的；但最近在窄框中結網的蜘蛛，到了寬敞空間仍持續好幾天結不對稱的網，可見近期的經驗也會影響結果（A）。C 最誘人，因為窄框顯然造成了影響，但蜘蛛「逐漸恢復成對稱的圓網」，所以改變是暫時的，而非永久。B 與「單獨飼養的蜘蛛第一次就能結出可辨認的圓網」矛盾；D 則被「兩種網形的捕獵量沒有可辨識的差異」這項發現所推翻。
+T: 長久以來，圓網的幾何形狀被視為一套僵固本能程序的產物：單獨飼養、從未見過蛛網的蜘蛛，第一次結網就能結出可辨認的圓網。蛛形學家比西．班科勒縝密地探究經驗是否仍會調整這套程序。她把十字園蛛養在狹窄的框架中一週，迫使牠們結出高而不對稱的網，然後把牠們移到容許任何形狀的寬敞框架中。在寬敞框架中，這些蜘蛛又持續結了好幾天明顯不對稱的網，才逐漸恢復成對稱的圓網。一直養在寬敞框架中的蜘蛛，從一開始就結對稱的圓網，而兩種網形的捕獵量沒有可辨識的差異。
+TS: 根據本文，關於十字園蛛結網最能合理推論出什麼？
+TA: 蛛網的幾何形狀雖然根植於本能，也會受到蜘蛛近期結網經驗的影響。
+TB: 單獨飼養的蜘蛛會結不對稱的網，直到牠們觀察過其他蜘蛛的網為止。
+TC: 在窄框中結網永久改變了蜘蛛結網的本能程序。
+TD: 蜘蛛只要有可能就保持不對稱的網形，因為它比對稱的圓網捕到更多獵物。
+L: Instinctive does not mean unmodifiable｜本能不等於無法調整
+
+@@ si-010 hum B
+P: Modern readers often treat rhymes such as "love"/"prove" and "wind"/"mind" in Renaissance poetry as "eye rhymes"—pairs that look alike on the page but, it is presumed, never sounded alike. Literary scholar Fiona Ballantyne found this presumption dubious. Analyzing some 12,000 rhyming pairs in poems written between 1580 and 1620, she found that poets who were otherwise scrupulous about sound paired such words as readily as they paired "day" and "may," and that private letters of the period, corroborating the pattern, often spelled the same words in ways that implied a shared vowel. Pairs known to have been imperfect rhymes in that era, by contrast, appeared only sporadically and chiefly in the work of careless, prolific versifiers. Thus, Ballantyne concludes that ______
+S: Which choice most logically completes the text?
+A: Renaissance poets deliberately chose eye rhymes to signal that their poems were meant to be read silently rather than aloud.
+B: many pairs now regarded as eye rhymes were probably genuine rhymes in the pronunciation of the time.
+C: the pronunciation of English vowels has changed little since the Renaissance, even though spelling has changed greatly.
+D: Renaissance poets were generally less scrupulous about the sound of their rhymes than modern poets are.
+E: Careful poets used "love"/"prove" as freely as true rhymes like "day"/"may," letters of the period spelled these words with a shared vowel, and known imperfect rhymes were rare. Together these suggest the pairs actually rhymed when the poems were written (B). C is the most tempting because it also concerns pronunciation, but it gets the history backward: if the words rhymed then and do not now, the vowels must have changed. A assumes the pairs were eye rhymes, the very presumption Ballantyne rejects, and D contradicts her description of the poets as "scrupulous about sound."
+Z: 嚴謹的詩人使用「love／prove」就像使用「day／may」這種真正的押韻一樣自然；當時的書信把這些詞拼成同一個母音；而已知不完美的押韻則很少見。綜合起來，這些證據顯示這些詞在詩寫成時確實押韻（B）。C 最誘人，因為它也談發音，但把歷史弄反了：如果這些詞當時押韻、現在不押韻，那母音一定已經改變。A 假設這些詞是視韻，正是芭蘭坦所否定的前提；D 與她說這些詩人「對聲音一絲不苟」相矛盾。
+T: 現代讀者常把文藝復興時期詩歌中的「love／prove」、「wind／mind」這類押韻當成「視韻」——在紙面上看起來相似，但一般推定從來沒有讀音相同過。文學學者菲歐娜．芭蘭坦認為這個推定可疑。她分析了 1580 年到 1620 年間詩作中約一萬兩千組押韻詞，發現那些在其他方面對聲音一絲不苟的詩人，使用這類詞配對的頻率和使用「day」與「may」配對一樣；而且當時的私人信件也印證了這個模式，常以暗示母音相同的方式拼寫這些詞。相較之下，已知在那個時代就是不完美押韻的詞組只零星出現，而且主要出現在粗心而多產的打油詩人的作品中。因此，芭蘭坦的結論是 ______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 文藝復興時期的詩人刻意選擇視韻，以表示他們的詩是供默讀而非朗讀的。
+TB: 許多現今被視為視韻的詞組，在當時的發音中可能是真正的押韻。
+TC: 自文藝復興以來，英語母音的發音幾乎沒有改變，儘管拼字變化很大。
+TD: 文藝復興時期的詩人一般而言不如現代詩人那樣講究押韻的聲音。
+L: Converging evidence overturns an assumed category｜多方證據推翻原本預設的分類

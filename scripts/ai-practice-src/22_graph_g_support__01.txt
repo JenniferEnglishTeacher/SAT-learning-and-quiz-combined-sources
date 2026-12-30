@@ -1,0 +1,181 @@
+# Graphs & Tables — data that SUPPORT or WEAKEN a claim (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gs-001 sci C
+F: {"type":"table","title":"Seedling Emergence from Caged and Exposed Wildflower Seeds on the Wexcombe Prairie, by Seed Mass","cols":["Seed mass","Seeds producing seedlings, caged (%)","Seeds producing seedlings, exposed (%)"],"rows":[["Tiny (under 1 mg)","22","21"],["Small (1–10 mg)","35","29"],["Medium (10–100 mg)","41","18"],["Large (over 100 mg)","48","6"]],"note":"Cages excluded rodents; exposed seeds were accessible to rodents."}
+P: In many grasslands, mice and other rodents voraciously consume seeds before they can germinate. Ecologist Corinne Haverkamp painstakingly sowed seeds of sixteen native wildflower species, ranging from minuscule to comparatively hefty, in plots on the Wexcombe Prairie; half of the seeds were covered by wire cages that rodents could not penetrate, while the rest were left exposed. Haverkamp deems rodents far from indiscriminate foragers. Because a large seed offers a copious reward for the effort of finding it, she argues, rodents preferentially seek out the biggest seeds, so that the toll of seed predation—and therefore the benefit of protecting seeds from rodents—escalates with seed size.
+S: Which choice best describes data from the table that support Haverkamp's claim?
+A: In every seed-mass class, fewer than half of the caged seeds produced seedlings.
+B: Among caged seeds, the percentage producing seedlings rose from 22% for tiny seeds to 48% for large seeds.
+C: Caging raised the percentage of seeds producing seedlings by only 1 percentage point for tiny seeds but by 42 percentage points for large seeds.
+D: Among exposed seeds, medium seeds produced seedlings at a lower rate than large seeds did.
+E: Haverkamp claims that the benefit of protection from rodents grows with seed size, so the supporting data must compare caged and exposed seeds and show that the gap widens as seeds get larger. C does exactly that: the gap is 1 point for tiny seeds (22% vs. 21%) but 42 points for large seeds (48% vs. 6%). B is the most tempting distractor because its numbers are accurate, but it describes caged seeds only—seeds that rodents could not reach—so it reveals nothing about rodent predation; larger seeds may simply be hardier. A is true but irrelevant to how the benefit changes with size, and D reverses the exposed column (18% for medium seeds vs. 6% for large seeds).
+Z: 哈佛坎普主張「免於鼠類侵害」的好處隨種子變大而增加，所以支持的數據必須比較有籠子與暴露的種子，並顯示差距隨種子變大而擴大。C 正是如此：微小種子的差距只有 1 個百分點（22% 對 21%），大型種子則達 42 個百分點（48% 對 6%）。B 最容易誤選，因為數字正確，但它只描述有籠子的種子——鼠類根本吃不到——因此完全無法說明鼠類捕食的情形；大種子也許只是本身較強健。A 雖然正確，但與好處如何隨大小變化無關；D 把暴露那一欄看反了（中型種子 18%，大型種子 6%）。
+T: 在許多草原上，老鼠和其他囓齒動物會在種子發芽前貪婪地把它們吃掉。生態學家柯琳．哈佛坎普煞費苦心地在韋克斯康草原的樣區中播下十六種原生野花的種子，種子從極微小到相對粗大都有；其中一半的種子用囓齒動物鑽不進去的鐵絲籠罩住，其餘則保持暴露。哈佛坎普認為，囓齒動物絕不是不加選擇的覓食者。她認為，由於大種子能為「找到它」的努力提供豐厚的回報，囓齒動物會優先尋找最大的種子，因此種子被捕食的損失——以及保護種子免受囓齒動物侵害的好處——會隨著種子大小而增加。
+TS: 哪個選項最能描述表格中支持哈佛坎普主張的數據？
+TA: 在每一個種子重量等級中，有籠子的種子長出幼苗的比例都不到一半。
+TB: 在有籠子的種子中，長出幼苗的比例從微小種子的 22% 上升到大型種子的 48%。
+TC: 籠子只讓微小種子長出幼苗的比例提高 1 個百分點，卻讓大型種子提高 42 個百分點。
+TD: 在暴露的種子中，中型種子長出幼苗的比例低於大型種子。
+L: Benefit of protection = caged minus exposed, growing with size｜保護的好處＝有籠減暴露，且隨大小遞增
+
+@@ gs-002 soc A
+F: {"type":"bar","title":"Recall of Memorized Appointments by Two Groups Across Three Sessions","x":["Session 1 (offloading group could take notes)","Session 2 (1 day later, no notes)","Session 3 (1 week later, no notes)"],"series":[{"name":"Offloading group","values":[91,48,31]},{"name":"No-offloading group","values":[74,63,52]}],"ymin":0,"ymax":100,"step":20,"ylab":"Appointments recalled correctly (%)","xlab":"Testing session"}
+P: Smartphones and cloud storage allow people to delegate the work of remembering to external devices, a practice psychologists call cognitive offloading. To scrutinize this practice, psychologist Rafferty Bramwell asked volunteers to memorize lists of fictitious appointments. During the first session, one group could jot notes and consult them, while the other could not; in two later sessions, neither group was allowed any notes. Bramwell hypothesizes that offloading confers an advantage that is immediate but ephemeral: it bolsters performance as long as the external aid is available, yet it fosters a complacency that leaves people's own memories tenuous, so that once the aid is gone they ultimately recall less than people who never relied on it at all.
+S: Which choice best describes data from the graph that support Bramwell's hypothesis?
+A: The offloading group outperformed the no-offloading group in Session 1 (91% vs. 74%) but performed worse than that group in Session 3 (31% vs. 52%).
+B: The no-offloading group's recall fell from 74% in Session 1 to 52% in Session 3.
+C: The offloading group recalled a greater percentage of appointments than the no-offloading group did in every session.
+D: In Session 3, the offloading group recalled 48% of the appointments, compared with 52% for the no-offloading group.
+E: Bramwell's hypothesis has two parts: offloading helps while notes are available and hurts once they are gone. A supports both parts with the correct figures: 91% vs. 74% in Session 1, when notes were allowed, and 31% vs. 52% in Session 3. D is the most tempting distractor because it draws the right kind of comparison, but 48% is the offloading group's Session 2 score, not its Session 3 score. B is accurate but describes only the group that never offloaded, so it says nothing about the effect of offloading, and C is false for Sessions 2 and 3.
+Z: 布拉姆威爾的假說有兩部分：有筆記可用時，卸載記憶有幫助；筆記拿走後，反而有害。A 用正確數字同時支持這兩部分：可以使用筆記的第 1 次測驗是 91% 對 74%，第 3 次測驗則是 31% 對 52%。D 最容易誤選，因為它做的是正確類型的比較，但 48% 是卸載組第 2 次的成績，不是第 3 次。B 雖然正確，但只描述從未卸載的那一組，無法說明卸載的影響；C 在第 2、3 次測驗都不成立。
+T: 智慧型手機和雲端儲存讓人們能把記憶的工作委託給外部裝置，心理學家稱這種做法為「認知卸載」。為了仔細研究這種做法，心理學家拉弗蒂．布拉姆威爾請志願者記住幾份虛構的約會清單。在第一次測驗時，一組可以隨手記筆記並查看，另一組則不行；在之後的兩次測驗中，兩組都不准使用任何筆記。布拉姆威爾提出假說：卸載帶來的優勢是立即但短暫的——只要外部輔助還在，它就能提升表現，但它也會助長一種自滿，使人們自己的記憶變得薄弱，以致輔助一旦消失，他們最終記得的會比從未依賴它的人還少。
+TS: 哪個選項最能描述圖表中支持布拉姆威爾假說的數據？
+TA: 卸載組在第 1 次測驗中表現優於未卸載組（91% 對 74%），但在第 3 次測驗中表現較差（31% 對 52%）。
+TB: 未卸載組的回想率從第 1 次的 74% 降到第 3 次的 52%。
+TC: 在每一次測驗中，卸載組正確回想的比例都高於未卸載組。
+TD: 在第 3 次測驗中，卸載組回想出 48% 的約會，而未卸載組為 52%。
+L: Two-part hypothesis → need the early lead AND the later deficit｜兩段式假說 → 要有前期領先「和」後期落後
+
+@@ gs-003 soc D
+F: {"type":"table","title":"Retail Sales on Four Commercial Streets in Brennick, Two Years After Bike Lanes Were Added to Two of Them","cols":["Street","Protected bike lane added?","Curbside parking spaces removed","Change in retail sales (%)"],"rows":[["Alder Avenue","Yes","38","+9"],["Ferris Street","Yes","24","+12"],["Mill Road","No","0","+4"],["Quay Street","No","0","+3"]]}
+P: When a city proposes replacing curbside parking with protected bike lanes, merchants often vehemently object, fearing that customers who arrive by car will forsake their shops. Urban planner Ines Ruhinda scrutinized retail sales on four comparable commercial streets in the city of Brennick, two of which received protected lanes at the cost of dozens of parking spaces. She argues that the merchants' trepidation, though understandable, proved unfounded: rather than impeding commerce, the lanes appear to have bolstered it, perhaps because cyclists, who tend to make frequent small purchases, constitute a more lucrative clientele than shopkeepers presume.
+S: Which choice best describes data from the table that support Ruhinda's argument?
+A: Alder Avenue lost more curbside parking spaces (38) than Ferris Street did (24).
+B: Retail sales on Mill Road and Quay Street, which did not receive bike lanes, rose by 4% and 3%, respectively.
+C: Retail sales rose by a greater percentage on Alder Avenue than on Ferris Street.
+D: Retail sales rose on both streets that received bike lanes, and by a greater percentage than on either street that did not.
+E: Ruhinda argues that the lanes did not hurt business and even helped it, so the supporting data must show that sales on the bike-lane streets rose, and rose more than on comparable streets without lanes. D does so: +9% and +12% on Alder Avenue and Ferris Street versus +4% and +3% on Mill Road and Quay Street. B is the most tempting distractor because its figures are accurate, but it reports only the streets without lanes, which by themselves cannot show any effect of the lanes. A is accurate but concerns parking losses, not sales, and C reverses the table (+9% on Alder Avenue vs. +12% on Ferris Street).
+Z: 魯欣達主張自行車道沒有損害生意，甚至有所助益，所以支持的數據必須顯示有自行車道的街道銷售額上升，而且升幅大於沒有自行車道的可比較街道。D 正是如此：阿爾德大道與費里斯街分別 +9% 與 +12%，磨坊路與碼頭街則是 +4% 與 +3%。B 最容易誤選，因為數字正確，但它只報告沒有自行車道的街道，單靠這些無法顯示自行車道的任何影響。A 正確，但談的是減少的停車位，而非銷售額；C 把表格看反了（阿爾德大道 +9%，費里斯街 +12%）。
+T: 當一座城市提議以有保護設施的自行車道取代路邊停車位時，商家常常強烈反對，擔心開車來的顧客會捨棄他們的店。都市規劃師伊妮絲．魯欣達仔細研究了布雷尼克市四條條件相當的商業街的零售銷售額，其中兩條街設置了有保護設施的自行車道，代價是減少了數十個停車位。她主張，商家的憂慮雖然可以理解，事後證明卻是沒有根據的：自行車道非但沒有妨礙商業，反而似乎提振了商業，原因或許是騎自行車的人往往經常少量購物，比店主所以為的更能帶來利潤。
+TS: 哪個選項最能描述表格中支持魯欣達論點的數據？
+TA: 阿爾德大道減少的路邊停車位（38 個）比費里斯街（24 個）多。
+TB: 沒有設置自行車道的磨坊路與碼頭街，零售銷售額分別上升 4% 與 3%。
+TC: 阿爾德大道零售銷售額的升幅大於費里斯街。
+TD: 兩條設置自行車道的街道零售銷售額都上升，而且升幅都大於兩條沒有設置的街道。
+L: Effect of the lanes = compare lane streets with no-lane streets｜自行車道的效果＝有車道街與無車道街相比
+
+@@ gs-004 hum B
+F: {"type":"line","title":"Cinema Attendance and Television Ownership in One Country, 1946–1958","x":["1946","1949","1952","1955","1958"],"series":[{"name":"Cinema attendance (% of 1946 level)","values":[100,82,66,55,41]},{"name":"Households owning a television (%)","values":[0,1,4,22,51]}],"ymin":0,"ymax":100,"step":20,"ylab":"Percent (%)","xlab":"Year"}
+P: In the decade after 1946, cinema attendance in one European country plummeted, and film historian Teodor Pajari attributes this decline chiefly to television, arguing that audiences forsook the theaters once moving images became ubiquitous in the comfort of home. Other scholars deem this account overly facile. They note that the postwar years also brought a mass migration to the suburbs, which left many families far from the ornate downtown picture palaces, and that rival leisure pursuits, from motoring to organized sports, burgeoned in the same period. To help ascertain which view is more tenable, a student meticulously compiled national data on both cinema attendance and television ownership.
+S: Which choice best describes data from the graph that weaken Pajari's argument?
+A: Between 1955 and 1958, television ownership rose from 22% to 51% of households while cinema attendance fell from 55% to 41% of its 1946 level.
+B: By 1952, cinema attendance had already fallen to 66% of its 1946 level, even though only 4% of households owned a television.
+C: Cinema attendance fell during every interval shown, from 100% of its 1946 level in 1946 to 41% in 1958.
+D: Television ownership rose more between 1946 and 1952 than it did between 1952 and 1958.
+E: If television were chiefly responsible, attendance should not have dropped much before many households owned sets. B shows that it did: attendance fell by about a third (to 66% of its 1946 level) by 1952, when only 4% of households had a television, so something other than television must have driven much of the early decline. A is the most tempting distractor because its figures are accurate, but a decline that coincides with soaring television ownership is consistent with Pajari's argument, not damaging to it. C is accurate but only restates that attendance fell, without bearing on the cause, and D is false (a rise of 4 points vs. 47 points).
+Z: 如果電視是主因，那麼在擁有電視的家庭還不多之前，觀影人數不應該大幅下降。B 顯示確實下降了：到 1952 年，觀影人數已減少約三分之一（降到 1946 年水準的 66%），而當時只有 4% 的家庭擁有電視，因此早期的下降大多必定另有原因。A 最容易誤選，因為數字正確，但觀影人數下降與電視擁有率暴增同時發生，正符合帕亞里的論點，並未削弱它。C 正確，但只是重述觀影人數下降，與原因無關；D 錯誤（前段只增加 4 個百分點，後段增加 47 個百分點）。
+T: 1946 年後的十年間，某個歐洲國家的電影院觀影人數暴跌，電影史學家特奧多爾．帕亞里把這個下降主要歸因於電視，主張動態影像一旦在舒適的家中變得隨處可見，觀眾就捨棄了電影院。其他學者則認為這種說法過於簡單。他們指出，戰後那些年也出現了大規模遷往郊區的潮流，使許多家庭遠離市中心華麗的電影宮殿；而且同一時期，從開車兜風到有組織的運動，相互競爭的休閒活動也蓬勃發展。為了幫忙確定哪一種觀點較站得住腳，一名學生一絲不苟地彙整了全國的觀影人數與電視擁有率數據。
+TS: 哪個選項最能描述圖表中削弱帕亞里論點的數據？
+TA: 1955 年到 1958 年間，電視擁有率從 22% 上升到 51% 的家庭，而觀影人數則從 1946 年水準的 55% 降到 41%。
+TB: 到了 1952 年，觀影人數已降到 1946 年水準的 66%，儘管當時只有 4% 的家庭擁有電視。
+TC: 在圖中的每一段期間，觀影人數都在下降，從 1946 年的 100% 降到 1958 年的 41%。
+TD: 1946 年到 1952 年間電視擁有率的增幅，大於 1952 年到 1958 年間的增幅。
+L: Weaken a cause: the effect appeared before the cause did｜削弱因果：結果在原因出現之前就已發生
+
+@@ gs-005 soc A
+F: {"type":"table","title":"Cargo Passing Through the Brask Strait Before and After the Toll Was Abolished in 1857","cols":["Commodity","Average annual cargo, 1850–1856 (thousand tons)","Average annual cargo, 1858–1864 (thousand tons)","Change (%)"],"rows":[["Timber","210","378","+80"],["Grain","340","510","+50"],["Wine","42","48","+14"],["Silk","3.0","3.3","+10"]]}
+P: For more than four centuries, every merchant ship passing through the narrow Brask Strait paid a toll to the kingdom that controlled its shores, a levy that traders long denounced as onerous. Economic historian Mireille Ferreiro, who painstakingly reconstructed the strait's customs ledgers, notes that because the toll was assessed by weight, regardless of a cargo's value, it constituted a proportionally far heavier burden on cheap, bulky commodities than on costly, compact ones: a ton of silk could easily absorb the charge, but a ton of timber could not. She therefore posits that when the toll was finally abolished in 1857, the ensuing surge in shipping was far from uniform but conspicuously concentrated among low-value bulk goods.
+S: Which choice best describes data from the table that support Ferreiro's claim?
+A: Timber and grain shipments increased by 80% and 50%, respectively, whereas wine and silk shipments increased by only 14% and 10%.
+B: Grain was shipped in greater quantities than any other commodity both before and after the toll was abolished.
+C: Shipments of every commodity in the table increased by at least 50% after the toll was abolished.
+D: Silk shipments increased by a larger percentage than wine shipments did after the toll was abolished.
+E: Ferreiro predicts that cheap, bulky goods (timber and grain) gained far more from abolition than costly, compact ones (wine and silk), so the supporting data must compare the percentage changes across these groups. A does: +80% and +50% versus +14% and +10%. B is the most tempting distractor because it is true (340 and 510 thousand tons were the largest quantities in each period), but the sheer amount of grain shipped says nothing about which goods benefited most from the toll's removal. C overgeneralizes, since wine and silk rose by far less than 50%, and D reverses the table (+10% for silk vs. +14% for wine).
+Z: 費雷羅預測：便宜而笨重的貨物（木材、穀物）從廢除通行費中獲益，遠多於昂貴而小巧的貨物（葡萄酒、絲綢），所以支持的數據必須比較這兩類貨物的百分比變化。A 正是如此：+80% 與 +50% 對 +14% 與 +10%。B 最容易誤選，因為它是真的（34 萬與 51 萬噸是各時期最大的運量），但穀物運量多少，無法說明哪些貨物最受惠於取消通行費。C 過度概括，葡萄酒和絲綢的增幅都遠低於 50%；D 把表格看反了（絲綢 +10%，葡萄酒 +14%）。
+T: 四百多年來，每一艘通過狹窄的布拉斯克海峽的商船，都要向控制兩岸的王國繳交通行費，商人們長期譴責這項稅負過於沉重。經濟史學家米蕾耶．費雷羅煞費苦心地重建了海峽的海關帳簿，她指出，由於通行費是按重量而不按貨物價值計算，它對便宜笨重的商品所造成的負擔，按比例而言遠重於昂貴小巧的商品：一噸絲綢很容易就能吸收這筆費用，一噸木材卻不行。因此她主張，當通行費終於在 1857 年廢除後，隨之而來的航運激增絕非均勻分布，而是明顯集中在低價值的大宗貨物上。
+TS: 哪個選項最能描述表格中支持費雷羅主張的數據？
+TA: 木材與穀物的運量分別增加了 80% 與 50%，而葡萄酒與絲綢只分別增加了 14% 與 10%。
+TB: 在通行費廢除前後，穀物的運量都比其他任何商品多。
+TC: 通行費廢除後，表中每一種商品的運量都增加了至少 50%。
+TD: 通行費廢除後，絲綢運量的增加百分比大於葡萄酒。
+L: Compare % change of bulky vs. compact goods｜比較笨重貨與小巧貨的變化百分比
+
+@@ gs-006 sci C
+F: {"type":"bar","title":"Recall of Word Pairs After a 12-Hour Interval, by Condition and Expectation of Testing","x":["12 hours awake (daytime)","12 hours including a 90-minute nap","12 hours including a night of sleep"],"series":[{"name":"Pairs participants expected to be tested on","values":[54,66,78]},{"name":"Pairs participants did not expect to be tested on","values":[51,52,55]}],"ymin":0,"ymax":100,"step":20,"ylab":"Word pairs recalled correctly (%)","xlab":"Condition during the 12-hour interval"}
+P: Neuroscientists have long known that sleep helps consolidate newly acquired memories, but whether the process is indiscriminate has remained something of an enigma. To scrutinize this question, neuroscientist Priya Kyprianou had volunteers meticulously memorize 60 word pairs and told them that only some of the pairs would appear on a later test—though, in fact, every pair was tested. The volunteers then spent twelve hours awake, twelve hours that included a brief nap, or twelve hours that included a full night's sleep. Kyprianou contends that the sleeping brain is no passive repository that preserves everything indiscriminately: <u>it judiciously prioritizes the memories that the sleeper anticipates needing, while largely neglecting the rest.</u>
+S: Which choice most effectively uses data from the graph to support the underlined claim?
+A: Volunteers who slept through the night recalled 78% of the pairs they expected to be tested on, compared with 54% for volunteers who stayed awake.
+B: In every condition, volunteers recalled more than half of the pairs they did not expect to be tested on.
+C: After a night of sleep, volunteers recalled 78% of the pairs they expected to be tested on but only 55% of the other pairs, whereas volunteers who stayed awake recalled the two kinds of pairs at similar rates (54% and 51%).
+D: Volunteers who took a nap recalled a greater percentage of the pairs they expected to be tested on than did volunteers who slept through the night.
+E: The underlined claim is that sleep is selective: it strengthens expected-to-be-needed memories more than others. C supports this by showing a large gap between the two kinds of pairs after sleep (78% vs. 55%) but almost none after staying awake (54% vs. 51%). A is the most tempting distractor because its figures are accurate, but it shows only that sleep improved recall of expected pairs; without the comparison to unexpected pairs, it cannot show that sleep prioritizes some memories over others. B is true but says nothing about prioritization, and D reverses the bars (66% after a nap vs. 78% after a night of sleep).
+Z: 畫線的主張是：睡眠是有選擇性的——它強化預期會用到的記憶多於其他記憶。C 顯示睡了一夜之後兩類詞對差距很大（78% 對 55%），而保持清醒的人幾乎沒有差距（54% 對 51%），因此支持這個主張。A 最容易誤選，因為數字正確，但它只顯示睡眠提高了對「預期會考」詞對的回想；沒有和「不預期會考」的詞對比較，就無法顯示睡眠會優先處理某些記憶。B 雖然正確，但與「優先處理」無關；D 把長條看反了（小睡後 66%，睡一夜後 78%）。
+T: 神經科學家早就知道睡眠有助於鞏固新獲得的記憶，但這個過程是否不加區別，一直是個謎。為了仔細探究這個問題，神經科學家普麗雅．基普里亞努請志願者仔細記住 60 組詞對，並告訴他們之後的測驗只會出現其中一部分——但事實上每一組都會測。接著志願者度過十二小時：有的全程清醒，有的期間小睡片刻，有的期間睡了一整夜。基普里亞努主張，睡眠中的大腦並不是被動、不加區別地保存一切的儲藏庫：<u>它會審慎地優先處理睡眠者預期會用到的記憶，而大致忽略其餘的記憶。</u>
+TS: 哪個選項最有效地運用圖表中的數據來支持畫線的主張？
+TA: 睡了一整夜的志願者能回想出 78% 預期會考的詞對，而保持清醒的志願者只有 54%。
+TB: 在每一種情況下，志願者都能回想出超過一半不預期會考的詞對。
+TC: 睡了一夜之後，志願者能回想出 78% 預期會考的詞對，但其他詞對只有 55%；而保持清醒的志願者對兩類詞對的回想率相近（54% 與 51%）。
+TD: 小睡的志願者回想出預期會考詞對的比例，高於睡了一整夜的志願者。
+L: "Prioritizes" = expected vs. unexpected gap after sleep, not awake｜「優先處理」＝睡後兩類差距大，清醒時則無
+
+@@ gs-007 sci D
+F: {"type":"table","title":"Crater Counts in Four Regions of the Icy Moon Velloran","cols":["Region","Distance from the Calder Rift (km)","Average elevation (km)","Craters wider than 1 km per 10,000 km²"],"rows":[["Region 1","15","0.6","4"],["Region 2","120","1.4","19"],["Region 3","340","0.9","52"],["Region 4","610","1.1","88"]]}
+P: Impact craters accumulate on a planetary surface at a roughly steady rate, so sparsely cratered terrain is generally presumed to be young, its older scars having been erased. On the icy moon Velloran, planetary geologist Lucan Ingvaldsen has found that cratering is conspicuously uneven. He postulates that the discrepancy stems from cryovolcanism: slushy water welling up through the Calder Rift, a long system of fissures in the moon's frozen crust, periodically floods the surrounding terrain and obliterates its craters, while regions far from the rift are seldom, if ever, resurfaced. To scrutinize this idea, Ingvaldsen tallied the craters in four regions of Velloran lying at varying distances from the rift.
+S: Which choice best describes data from the table that support Ingvaldsen's hypothesis?
+A: Region 2 had the highest average elevation of the four regions, at 1.4 kilometers.
+B: Every region had at least 4 craters wider than 1 kilometer per 10,000 square kilometers.
+C: Region 1, the region nearest the Calder Rift, had the most craters per 10,000 square kilometers.
+D: The closer a region lies to the Calder Rift, the fewer craters per 10,000 square kilometers it has.
+E: If eruptions from the Calder Rift erase craters nearby but rarely reach distant terrain, crater density should rise with distance from the rift. D describes exactly that relationship: at 15, 120, 340, and 610 kilometers from the rift, the regions have 4, 19, 52, and 88 craters per 10,000 square kilometers. B is the most tempting distractor because it is true (the lowest count is 4), but the fact that every region has some craters says nothing about whether proximity to the rift reduces them. A is accurate but concerns elevation, which the hypothesis does not address and which shows no consistent pattern, and C reverses the table: Region 1 has the fewest craters, not the most.
+Z: 如果卡爾德裂谷的噴發會抹除附近的隕石坑、卻很少波及遠處地形，那麼隕石坑密度應隨著與裂谷的距離而增加。D 描述的正是這種關係：距裂谷 15、120、340、610 公里的區域，每一萬平方公里分別有 4、19、52、88 個隕石坑。B 最容易誤選，因為它是真的（最低是 4 個），但「每個區域都有一些隕石坑」無法說明靠近裂谷是否會減少隕石坑。A 正確，但談的是海拔，與假說無關，而且並沒有一致的模式；C 把表格看反了：第 1 區的隕石坑最少，而非最多。
+T: 撞擊坑以大致穩定的速率在行星表面累積，因此隕石坑稀少的地形一般被推定為年輕的地形，較古老的痕跡已被抹去。在冰衛星維洛蘭上，行星地質學家盧坎．英瓦爾德森發現隕石坑的分布明顯不均。他假設這種差異源於冰火山作用：泥漿般的水從卡爾德裂谷——衛星冰凍地殼上一長串的裂縫——湧出，週期性地淹沒周圍地形並抹除那裡的隕石坑，而遠離裂谷的區域則很少（甚至從未）被重新覆蓋。為了仔細檢驗這個想法，英瓦爾德森統計了維洛蘭上與裂谷距離不同的四個區域的隕石坑數量。
+TS: 哪個選項最能描述表格中支持英瓦爾德森假說的數據？
+TA: 第 2 區是四個區域中平均海拔最高的，達 1.4 公里。
+TB: 每個區域每一萬平方公里都至少有 4 個寬度超過 1 公里的隕石坑。
+TC: 最靠近卡爾德裂谷的第 1 區，每一萬平方公里的隕石坑最多。
+TD: 一個區域越靠近卡爾德裂谷，每一萬平方公里的隕石坑就越少。
+L: Erasing near the rift → crater count rises with distance｜裂谷附近被抹除 → 隕石坑數隨距離增加
+
+@@ gs-008 hum A
+F: {"type":"line","title":"Average Length of Instrumental Introductions in the Year's 50 Most Popular Songs, 1995–2020","x":["1995","2000","2005","2010","2015","2020"],"series":[{"name":"Top 50 songs of the year","values":[20,16,12,8,6,5]}],"ymin":0,"ymax":25,"step":5,"ylab":"Average introduction length (seconds)","xlab":"Year"}
+P: Musicologist Delphine Arkwright has observed that hit songs now conspicuously dispense with lengthy instrumental introductions, often launching into the vocals almost immediately. She attributes this trend to streaming services, which became the dominant—indeed ubiquitous—way to hear recorded music only in the early 2010s and which count a play—and pay a royalty—only if a listener stays with a song for at least 30 seconds. Such a scheme, which she deems punitive, penalizes any song whose opening fails to captivate fickle listeners at once, compelling songwriters to curtail their introductions. Her colleague Marek Szilagyi, skeptical of this causal account, meticulously compiled the average introduction length of the year's 50 most popular songs at five-year intervals.
+S: Which choice best describes data from the graph that weaken Arkwright's explanation?
+A: The average introduction length fell from 20 seconds in 1995 to 8 seconds in 2010, before streaming services became the dominant way to hear music.
+B: The average introduction length fell from 8 seconds in 2010 to 5 seconds in 2020.
+C: The average introduction length was shorter in 2020 than in any other year shown.
+D: The average introduction length rose between 2010 and 2015.
+E: Arkwright credits streaming, which became dominant only in the early 2010s, for the shrinking of introductions. A weakens that explanation by showing that most of the shrinking had already happened before then: from 20 seconds in 1995 to 8 seconds in 2010, a drop of 12 seconds, compared with just 3 more seconds afterward. B is the most tempting distractor because it is accurate, but a decline during the streaming era is what Arkwright's explanation predicts, so it supports rather than weakens her. C is true but simply notes where the trend ended, and D is false, since the length fell from 8 to 6 seconds.
+Z: 阿克萊特把前奏縮短歸功於串流，而串流到 2010 年代初期才成為主流。A 顯示大部分的縮短在那之前就已發生——從 1995 年的 20 秒降到 2010 年的 8 秒，少了 12 秒，之後只再少 3 秒——因此削弱了她的解釋。B 最容易誤選，因為它正確，但串流時代的下降正是阿克萊特的解釋所預測的，反而支持她。C 雖然正確，但只說明趨勢的終點；D 錯誤，因為長度從 8 秒降到 6 秒。
+T: 音樂學家黛芬．阿克萊特觀察到，如今的熱門歌曲明顯省去了冗長的器樂前奏，常常幾乎一開始就進入人聲。她把這個趨勢歸因於串流服務：串流服務直到 2010 年代初期才成為聆聽錄製音樂的主要——甚至無所不在的——方式，而且只有在聽眾聽一首歌至少 30 秒時，才會計為一次播放並支付版稅。她認為這種機制帶有懲罰性：它懲罰任何開頭無法立刻吸引善變聽眾的歌曲，迫使詞曲作者縮短前奏。她的同事馬雷克．西拉吉對這個因果解釋抱持懷疑，一絲不苟地彙整了每隔五年當年最受歡迎的 50 首歌曲的平均前奏長度。
+TS: 哪個選項最能描述圖表中削弱阿克萊特解釋的數據？
+TA: 平均前奏長度從 1995 年的 20 秒降到 2010 年的 8 秒，那是在串流服務成為聆聽音樂的主要方式之前。
+TB: 平均前奏長度從 2010 年的 8 秒降到 2020 年的 5 秒。
+TC: 2020 年的平均前奏長度比圖中其他任何一年都短。
+TD: 平均前奏長度在 2010 年到 2015 年間上升。
+L: Weaken a cause: most of the change came before the cause｜削弱因果：大部分變化發生在原因之前
+
+@@ gs-009 sci B
+F: {"type":"table","title":"Visits to Flowers of the Sarrow Beardtongue at Four Elevations","cols":["Elevation of population (m)","Visits made by bees (%)","Visits made by hummingbirds (%)","Average visits per flower per day"],"rows":[["1,200","81","19","6.4"],["1,900","63","37","5.1"],["2,600","34","66","3.8"],["3,300","12","88","2.9"]]}
+P: The scarlet-flowered Sarrow beardtongue grows across a broad range of elevations in the Sarrow Mountains. Bees are prolific pollinators in warm lowlands, but they become sluggish in cold air, whereas hummingbirds, which generate their own body heat, remain vigorous even on frigid mornings. Botanist Yusra Callender therefore hypothesizes that as one ascends the mountains, hummingbirds gradually supplant bees as the plant's principal visitors—a shift that might, over many generations, engender divergent flower shapes in high- and low-elevation populations. To test the first part of this hypothesis, she observed flowers at four elevations and recorded which animals visited them.
+S: Which choice best describes data from the table that support Callender's hypothesis?
+A: The average number of visits per flower per day declined from 6.4 at 1,200 meters to 2.9 at 3,300 meters.
+B: The share of visits made by hummingbirds rose with elevation, exceeding the share made by bees at 2,600 and 3,300 meters.
+C: Bees made most of the visits to flowers at every elevation above 1,900 meters.
+D: Hummingbirds made more than half of the visits to flowers at 1,900 meters.
+E: Callender hypothesizes that with increasing elevation, hummingbirds gradually replace bees as the main visitors. B supports both elements: the hummingbird share climbs steadily (19%, 37%, 66%, 88%) and overtakes the bee share at 2,600 meters (66% vs. 34%) and 3,300 meters (88% vs. 12%). A is the most tempting distractor because it is accurate, but the total number of visits says nothing about which animals made them. C is false (bees made only 34% and 12% of visits above 1,900 meters), and D misreads the table, since hummingbirds made only 37% of visits at 1,900 meters.
+Z: 卡倫德的假說是：隨著海拔升高，蜂鳥逐漸取代蜜蜂成為主要訪客。B 同時支持這兩點：蜂鳥所占比例穩定上升（19%、37%、66%、88%），並在 2,600 公尺（66% 對 34%）與 3,300 公尺（88% 對 12%）超過蜜蜂。A 最容易誤選，因為它正確，但造訪的總次數無法說明是哪些動物造訪的。C 錯誤（1,900 公尺以上蜜蜂只占 34% 和 12%）；D 看錯表格，1,900 公尺處蜂鳥只占 37%。
+T: 開猩紅色花的薩羅鉤鐘柳生長在薩羅山脈廣泛的海拔範圍內。蜜蜂在溫暖的低地是多產的授粉者，但在寒冷的空氣中會變得遲緩；而蜂鳥能自行產生體熱，即使在嚴寒的早晨也依然活力充沛。因此植物學家尤絲拉．卡倫德提出假說：越往山上走，蜂鳥會逐漸取代蜜蜂，成為這種植物的主要訪客——經過許多世代後，這種轉變可能使高、低海拔族群的花形產生分歧。為了檢驗這個假說的第一部分，她在四個海拔觀察花朵，並記錄哪些動物來造訪。
+TS: 哪個選項最能描述表格中支持卡倫德假說的數據？
+TA: 每朵花每天的平均造訪次數，從 1,200 公尺處的 6.4 次降到 3,300 公尺處的 2.9 次。
+TB: 蜂鳥造訪所占的比例隨海拔上升，並在 2,600 與 3,300 公尺處超過蜜蜂所占的比例。
+TC: 在 1,900 公尺以上的每一個海拔，大多數的造訪都來自蜜蜂。
+TD: 在 1,900 公尺處，蜂鳥的造訪超過一半。
+L: "Supplant" = who visits, not how often｜「取代」＝誰來造訪，不是造訪多頻繁
+
+@@ gs-010 soc C
+F: {"type":"bar","title":"Average Weekday Traffic Before and After Lindenport's Superblock Was Created","x":["Interior streets","Perimeter streets","All streets combined"],"series":[{"name":"Year before","values":[24,41,65]},{"name":"Year after","values":[5,47,52]}],"ymin":0,"ymax":70,"step":10,"ylab":"Vehicles per weekday (thousands)","xlab":"Streets in and around the superblock"}
+P: Planners in the city of Lindenport recently converted a grid of nine blocks into a "superblock," closing its interior streets to through traffic and transforming them into plazas and play areas. Critics vociferously warned that the scheme would merely displace congestion, funneling cars onto the surrounding perimeter roads and exacerbating gridlock there. Urban planner Benedikt Amankwah, who scrutinized traffic counts before and after the change, deems such fears exaggerated. Invoking a phenomenon known as "traffic evaporation," he contends that when driving becomes less convenient, people consolidate errands, switch to transit, or relinquish some trips altogether, so that a substantial portion of the traffic expelled from the interior streets does not reappear elsewhere but simply vanishes, so that overall traffic diminishes.
+S: Which choice best describes data from the graph that support Amankwah's claim?
+A: Average weekday traffic on the interior streets fell from 24,000 vehicles to 5,000 vehicles.
+B: Average weekday traffic on the perimeter streets rose from 41,000 vehicles to 47,000 vehicles.
+C: Although weekday traffic on the perimeter streets rose by 6,000 vehicles, traffic on the interior streets fell by 19,000, so that total traffic fell from 65,000 to 52,000 vehicles.
+D: Average weekday traffic on the perimeter streets was lower in the year after the superblock was created than in the year before.
+E: Amankwah claims that much of the traffic removed from the interior streets did not simply move to the perimeter but disappeared. C supports this: the perimeter gained only 6,000 vehicles while the interior lost 19,000, leaving a net drop of 13,000 (65,000 to 52,000). A is the most tempting distractor because it is accurate, but it shows only that the closure emptied the interior streets, which both Amankwah and his critics expect; it says nothing about where those cars went. B, on its own, is evidence of displacement and so would suit the critics better, and D is false, since perimeter traffic rose.
+Z: 阿曼夸主張，從內部街道移走的車流，大部分不是單純轉移到外圍道路，而是消失了。C 支持這一點：外圍只增加 6,000 輛，內部卻減少 19,000 輛，總量淨減 13,000 輛（從 65,000 降到 52,000）。A 最容易誤選，因為它正確，但它只顯示封路使內部街道車流大減——阿曼夸和批評者都預期如此——卻沒有說明那些車去了哪裡。B 單獨來看是車流轉移的證據，反而對批評者較有利；D 錯誤，因為外圍車流是增加的。
+T: 林登港市的規劃人員最近把九個街區組成的網格改造成一個「超級街區」，禁止過境車輛駛入內部街道，並把這些街道改成廣場和遊戲區。批評者大聲警告，這個計畫只會轉移壅塞，把車輛導向周邊的外圍道路，使那裡的交通堵塞更加惡化。都市規劃師班尼迪克．阿曼夸仔細研究了改造前後的車流計數，認為這種擔憂被誇大了。他援引一種稱為「交通蒸發」的現象，主張當開車變得較不方便時，人們會把差事合併處理、改搭大眾運輸，或乾脆放棄某些行程，因此從內部街道被趕出來的車流，有相當大一部分並不會在別處重新出現，而是就此消失，使總車流量減少。
+TS: 哪個選項最能描述圖表中支持阿曼夸主張的數據？
+TA: 內部街道的平日平均車流量從 24,000 輛降到 5,000 輛。
+TB: 外圍街道的平日平均車流量從 41,000 輛增加到 47,000 輛。
+TC: 雖然外圍街道的平日車流量增加了 6,000 輛，內部街道卻減少了 19,000 輛，因此總車流量從 65,000 輛降到 52,000 輛。
+TD: 超級街區設立後一年，外圍街道的平日平均車流量低於設立前一年。
+L: "Vanishes" = the total drops, not just the interior｜「消失」＝總量下降，而不只是內部減少

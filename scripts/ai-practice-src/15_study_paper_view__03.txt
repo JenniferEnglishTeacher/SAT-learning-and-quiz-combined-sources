@@ -1,0 +1,251 @@
+# Studies & Arguments — two papers: how one author would view the other's argument, method or conclusion (hypothetical practice scenarios; researcher names are fictional)
+
+@@ pv-021 sci A
+P: <b>Text 1</b>
+Sediment at the bottom of some placid lakes accumulates in couplets called varves: a pale layer laid down each summer and a dark one each winter. Paleoclimatologist Desmond Hargreaves tallied 1,140 couplets in a core from Lake Tallow and, finding a run of conspicuously thin ones, dated a protracted drought to a span beginning exactly 812 years before the core's uppermost layer.
+
+<b>Text 2</b>
+Sedimentologist Noor Jaffari assiduously monitored a lake with sediment traps for a decade. In years with sporadic but violent autumn storms, a deluge of silt deposited an extra pale layer, producing two couplets in a single year that were indistinguishable from ordinary varves; in other years, currents scoured away a winter layer entirely. Varve tallies, she cautions, are not as infallible as their resemblance to tree rings implies.
+S: Based on the texts, how would Jaffari (Text 2) most likely view the method Hargreaves used in Text 1?
+A: As liable to produce an erroneous date, because a core's couplets need not match the number of years it spans
+B: As flawed chiefly because a run of unusually thin layers is more likely to signal cold winters than a prolonged drought
+C: As sound for undisturbed lakes such as Lake Tallow but unsuitable for lakes that are monitored with sediment traps
+D: As more trustworthy than counting tree rings, since storms disrupt the growth of trees more than they disrupt lake sediments
+E: Hargreaves's date depends on the assumption that each couplet equals one year. Jaffari observed storms adding an extra couplet in some years and currents erasing a layer in others, so a tally of couplets can miscount the years (A). B is the most tempting distractor because it also challenges Hargreaves, but Jaffari says nothing about what thin layers mean; her objection is to the counting, not to the drought interpretation. C treats sediment traps as a kind of lake rather than as her monitoring tool, and nothing indicates Lake Tallow is "undisturbed." D invents a comparison: Text 2 mentions tree rings only to say varve tallies are less reliable than the resemblance suggests.
+Z: 哈格里夫斯的年代推定，建立在「每一組層代表一年」的假設上。賈法里觀察到：有些年份暴風雨會多造出一組層，有些年份水流又把一層沖掉，因此數層數可能數錯年數（A）。B 是最誘人的干擾項，因為它也在質疑哈格里夫斯，但賈法里完全沒談薄層代表什麼；她反對的是「計數」，而不是「乾旱」這個解讀。C 把沉積物捕集器誤當成一種湖泊，而不是她的監測工具，文中也沒說塔洛湖「未受擾動」。D 憑空捏造比較：文本二提到年輪，只是為了說明紋泥計數不如兩者的相似性所暗示的那麼可靠。
+T: 文本一
+在某些平靜湖泊的湖底，沉積物會堆積成成對的層，稱為「紋泥」：每年夏天沉積一層淺色層，每年冬天沉積一層深色層。古氣候學家戴斯蒙．哈格里夫斯在塔洛湖的一段岩芯中數出 1,140 組層，並因為發現一連串明顯偏薄的層，把一場漫長的乾旱定年為：始於岩芯最上層之前整整 812 年。
+
+文本二
+沉積學家努爾．賈法里孜孜不倦地用沉積物捕集器監測一座湖泊長達十年。在偶發但猛烈的秋季暴風雨來襲的年份，大量湧入的泥沙會多沉積出一層淺色層，使同一年產生兩組與一般紋泥無從分辨的層；在其他年份，水流則把整層冬季層沖刷殆盡。她提醒，紋泥計數並不像它與樹木年輪的相似性所暗示的那樣萬無一失。
+TS: 根據兩篇文本，賈法里（文本二）最可能如何看待哈格里夫斯在文本一中使用的方法？
+TA: 認為它可能得出錯誤的年代，因為岩芯中的層組數不一定與其涵蓋的年數相符
+TB: 認為它的主要缺陷在於：一連串異常偏薄的層，比較可能代表寒冷的冬天，而非長期乾旱
+TC: 認為它適用於像塔洛湖這樣未受擾動的湖泊，但不適用於以沉積物捕集器監測的湖泊
+TD: 認為它比計算樹木年輪更可靠，因為暴風雨對樹木生長的干擾大於對湖泊沉積物的干擾
+L: The method's core assumption (one couplet = one year) can fail｜方法的核心假設（一組層＝一年）可能不成立
+
+@@ pv-022 sci C
+P: <b>Text 1</b>
+Seismologist Marco Gutiérrez scrutinized the weeks preceding a magnitude 7.1 earthquake on the Varela Fault and found a conspicuous swarm of small tremors clustered near the eventual epicenter. Such swarms, he argues, are reliable harbingers of major quakes: had this one been heeded, residents could have been warned days in advance.
+
+<b>Text 2</b>
+Seismologist Ayodele Ibekwe painstakingly catalogued every swarm of comparable intensity recorded along three faults over forty years. Of 212 swarms, only nine preceded a large earthquake; the rest abated without incident. Studies that start from a devastating quake and search backward for precursors, she observes, will inevitably turn up swarms, but they never tally the far more numerous swarms that portended nothing.
+S: Based on the texts, how would Ibekwe (Text 2) most likely regard the argument Gutiérrez makes in Text 1?
+A: As compelling, because swarms of small tremors preceded most of the large earthquakes in her catalog
+B: As mistaken, because small tremors rarely cluster near the epicenter of an impending large earthquake
+C: As unwarranted, because looking back from a single earthquake hides how seldom such swarms lead to one
+D: As sound in principle but impractical, because swarms are too faint for instruments to detect in time
+E: Gutiérrez generalizes from one quake that a swarm preceded. Ibekwe shows that of 212 swarms only nine were followed by a large quake and explains that backward-looking studies miss the swarms "that portended nothing," so swarms are poor predictors (C). A is the most tempting distractor: it sounds like her data, but she reports how many swarms were followed by quakes, not how many quakes were preceded by swarms, and nine of 212 is the opposite of "reliable." B contradicts nothing she says about epicenters—she never disputes that the Varela swarm occurred—and D is undercut by her own catalog of recorded swarms.
+Z: 古鐵雷斯從單一一次「之前出現群震」的地震就做出概括。伊貝奎則指出，212 次群震中只有 9 次後來發生大地震，並解釋從大地震往回找前兆的研究，會漏掉那些「什麼也沒預示」的群震，所以群震並不是可靠的預測指標（C）。A 是最誘人的干擾項：它聽起來像她的數據，但她報告的是「群震之後有多少次發生地震」，而不是「地震之前有多少次出現群震」，而且 212 次中只有 9 次，恰恰與「可靠」相反。B 與她對震央的說法毫無關係——她從未否認瓦雷拉斷層確實發生過群震；D 則被她自己記錄下來的大量群震推翻。
+T: 文本一
+地震學家馬可．古鐵雷斯仔細檢視了瓦雷拉斷層一場規模 7.1 地震發生前的幾週，發現在後來的震央附近，有一群明顯聚集的小型震動。他主張，這類群震是大地震可靠的前兆：要是當時有人留意這次群震，就能提前好幾天警告居民。
+
+文本二
+地震學家阿約德蕾．伊貝奎不辭辛勞地把四十年來三條斷層上記錄到的、強度相當的每一次群震都編入目錄。在 212 次群震中，只有 9 次之後發生了大地震；其餘都平息下來，什麼事也沒發生。她指出，從一場災難性地震出發、再往回搜尋前兆的研究，必然會找到群震，但這些研究從不計算那些數量多得多、卻什麼也沒預示的群震。
+TS: 根據兩篇文本，伊貝奎（文本二）最可能如何看待古鐵雷斯在文本一中提出的論點？
+TA: 認為它很有說服力，因為在她的目錄中，大多數大地震之前都出現過小型震動的群震
+TB: 認為它是錯的，因為小型震動很少聚集在即將發生的大地震震央附近
+TC: 認為它缺乏根據，因為從單一地震往回看，會掩蓋這類群震其實很少導致大地震
+TD: 認為它在原則上正確但不切實際，因為群震太微弱，儀器無法及時偵測
+L: Retrospective selection: counting only the hits｜回溯式選樣：只計算「命中」的例子
+
+@@ pv-023 soc B
+P: <b>Text 1</b>
+Cognitive psychologist Lorena Garnier had students study a passage on glacial geology and then either reread it twice or take two practice recall tests without feedback. A week later, the students who had been tested recalled markedly more. Garnier concludes that retrieval practice is a more efficacious study strategy than rereading, a technique students favor even though its benefits may be specious.
+
+<b>Text 2</b>
+Psychologist Tomás Jaramillo replicated Garnier's procedure meticulously but varied the interval before the final test. When students were tested after five minutes, rereaders outperformed those who had practiced retrieval; the advantage of retrieval practice emerged only at intervals of two days or longer, and it was amplified as the interval lengthened. Rereading, he notes, confers a transient but genuine benefit that wanes quickly.
+S: Based on the texts, how would Jaramillo (Text 2) most likely respond to the conclusion Garnier draws in Text 1?
+A: By rejecting it, since his results show that rereading leads to better recall than retrieval practice does
+B: By accepting it for long-term retention while noting that it fails when recall is needed almost at once
+C: By arguing that her result reflects the difficulty of the passage on glacial geology rather than the strategy used
+D: By endorsing it without reservation, since his replication found the same advantage at every interval he tested
+E: Jaramillo confirms Garnier's result at long intervals—retrieval practice wins after two days or more—but finds that rereading is better when the test comes five minutes later. He would therefore accept her conclusion for long-term retention with a qualification about immediate recall (B). A is the most tempting distractor because rereading did win in one of his conditions, but that advantage was "transient," and at longer intervals his data agree with hers, so outright rejection overstates his position. C introduces a factor neither text discusses, and D contradicts his finding that the result reversed at five minutes.
+Z: 哈拉米約在長間隔下證實了加尼耶的結果——兩天以上時，提取練習較佳——但他發現若五分鐘後就考試，重讀反而表現較好。因此他會接受她對「長期記憶」的結論，但加上關於「立即回想」的限定（B）。A 是最誘人的干擾項，因為在他的某個條件下重讀確實勝出，但那種優勢是「短暫的」，而在較長間隔下他的數據與她一致，所以完全否定是誇大了他的立場。C 引進兩篇文本都沒討論的因素；D 與他「五分鐘時結果反轉」的發現矛盾。
+T: 文本一
+認知心理學家蘿蕾娜．加尼耶讓學生研讀一篇關於冰川地質的文章，接著讓他們把文章重讀兩遍，或是在沒有回饋的情況下做兩次練習回想測驗。一週後，做過測驗的學生記得的內容明顯更多。加尼耶的結論是：提取練習是比重讀更有效的讀書策略，而學生偏好重讀，儘管其好處可能只是錯覺。
+
+文本二
+心理學家托馬斯．哈拉米約一絲不苟地重複了加尼耶的程序，但改變了期末測驗前的間隔。若學生在五分鐘後接受測驗，重讀組的表現勝過提取練習組；提取練習的優勢要到間隔兩天以上才出現，而且間隔越長，差距越大。他指出，重讀帶來的是一種短暫但真實、很快就消散的好處。
+TS: 根據兩篇文本，哈拉米約（文本二）最可能如何回應加尼耶在文本一中得出的結論？
+TA: 否定它，因為他的結果顯示重讀比提取練習帶來更好的回想表現
+TB: 就長久記憶而言接受它，但指出當幾乎需要立即回想時，這個結論並不成立
+TC: 主張她的結果反映的是那篇冰川地質文章的難度，而非所使用的策略
+TD: 毫無保留地支持它，因為他的重複實驗在他測試的每一種間隔下都發現同樣的優勢
+L: Agree with a qualification: the effect depends on the delay｜有條件地同意：效果取決於間隔長短
+
+@@ pv-024 sci D
+P: <b>Text 1</b>
+Oceanographer Kwame Gyamfi moored sediment traps—funnel-shaped collectors—at a depth of 1,000 meters in the subtropical Pacific to gauge how much carbon sinks there as "marine snow," the flakes of dead plankton and debris that drift downward. Because his traps amassed only scant material, he concludes that the region is a negligible conduit for carbon bound for the deep ocean.
+
+<b>Text 2</b>
+Oceanographer Leena Hiltunen deployed underwater cameras at the same depth. Much of the sinking material, she found, consists of minute, fragile aggregates that descend so sluggishly that lateral currents sweep them past the mouths of funnels, and flakes that do arrive often disintegrate against the rim. Yet these slow aggregates, her images suggest, carry a substantial share of the sinking carbon. Traps, she contends, register mainly the large, rapidly sinking particles—a conspicuously unrepresentative sample.
+S: Based on the texts, how would Hiltunen (Text 2) most likely view the conclusion Gyamfi draws in Text 1?
+A: As accurate, because slowly sinking aggregates break apart before they reach 1,000 meters and so deliver no carbon to the deep ocean
+B: As mistaken, because marine snow in the subtropical Pacific consists mostly of large, rapidly sinking particles rather than slow ones
+C: As well supported, because her cameras and his traps recorded roughly similar quantities of sinking material at that depth
+D: As likely to understate the region's carbon export, because his traps probably missed much of the slowly sinking material
+E: Hiltunen found that much of the sinking material is slow and fragile, so currents carry it past the traps or it breaks on the rim; traps therefore catch mainly fast particles. Gyamfi's "scant material" may reflect what the traps missed, so his conclusion probably understates the carbon flux (D). A is the most tempting distractor, but Hiltunen observed these aggregates sinking at 1,000 meters on camera; they disintegrate on contact with a trap, not before reaching that depth. B reverses her finding that much of the material is slow, and C contradicts her claim that traps give an unrepresentative sample.
+Z: 希爾圖寧發現，下沉物質有很大一部分既慢又脆弱，因此不是被水流帶過捕集器，就是撞到漏斗邊緣就碎裂；捕集器收集到的主要是快速下沉的顆粒。賈姆菲所說的「材料稀少」，可能只反映了捕集器漏掉的部分，所以他的結論很可能低估了碳通量（D）。A 是最誘人的干擾項，但希爾圖寧是在 1,000 公尺深處用攝影機拍到這些聚集體正在下沉；它們是碰到捕集器才碎裂，而不是在到達那個深度之前就瓦解。B 與她「很大一部分物質下沉緩慢」的發現相反；C 與她「捕集器的樣本不具代表性」的主張矛盾。
+T: 文本一
+海洋學家夸梅．賈姆菲在亞熱帶太平洋 1,000 公尺深處繫留了沉積物捕集器——漏斗狀的收集器——用來估算有多少碳以「海洋雪」的形式在那裡下沉；海洋雪是由死亡浮游生物和碎屑構成、向下飄落的絮片。由於他的捕集器只收集到稀少的物質，他斷定這片海域是把碳輸送到深海的一條微不足道的管道。
+
+文本二
+海洋學家莉娜．希爾圖寧在同樣深度布放了水下攝影機。她發現，下沉物質有很大一部分是微小而脆弱的聚集體，下沉得非常緩慢，以致側向水流會把它們從漏斗口旁邊帶走；而確實抵達的絮片，也常在撞到邊緣時碎裂。然而她的影像顯示，這些緩慢下沉的聚集體承載了相當大比例的下沉碳。她主張，捕集器記錄到的主要是大而快速下沉的顆粒——這是一個明顯不具代表性的樣本。
+TS: 根據兩篇文本，希爾圖寧（文本二）最可能如何看待賈姆菲在文本一中得出的結論？
+TA: 認為它是準確的，因為緩慢下沉的聚集體在抵達 1,000 公尺之前就已碎裂，因此不會把任何碳送到深海
+TB: 認為它是錯的，因為亞熱帶太平洋的海洋雪主要由大而快速下沉的顆粒組成，而非緩慢下沉的顆粒
+TC: 認為它有充分根據，因為她的攝影機和他的捕集器在該深度記錄到的下沉物質數量大致相同
+TD: 認為它很可能低估了該海域的碳輸出量，因為他的捕集器大概漏掉了很多緩慢下沉的物質
+L: Flawed measuring tool biases the result downward｜測量工具有偏差，使結果偏低
+
+@@ pv-025 sci B
+P: <b>Text 1</b>
+In a Greenland ice core, climatologist Rahim Hussain identified an abrupt spike in sulfate, the residue of aerosols that a colossal volcanic eruption injects into the stratosphere. Tree rings from Scandinavia and Siberia show stunted growth for the following four summers. Hussain contends that the eruption's aerosols permeated the stratosphere worldwide and depressed global temperatures for several years.
+
+<b>Text 2</b>
+Glaciologist Signe Jensen examined Antarctic ice cores spanning the same years and found no corresponding sulfate spike; tree rings from Patagonia and New Zealand, moreover, show no conspicuous decline in growth throughout the period. Jensen surmises that the eruption occurred at a high northern latitude, where stratospheric circulation tends to confine aerosols to the hemisphere in which they originate.
+S: Based on the texts, how would Jensen (Text 2) most likely view Hussain's contention in Text 1?
+A: As implausible, because the sulfate in the Greenland core more likely came from a source other than a volcano
+B: As overstated, because the evidence is consistent with a cooling confined largely to the Northern Hemisphere
+C: As confirmed, because the tree rings from Patagonia and New Zealand record the same stunted growth as in Scandinavia
+D: As correct about how far the cooling extended but mistaken about how many years the cooling lasted
+E: Jensen accepts that an eruption occurred—she places it "at a high northern latitude"—but finds no sulfate in Antarctica and normal tree growth in the Southern Hemisphere. She would therefore regard Hussain's claim of a global cooling as going beyond the evidence, which points to a northern, hemispheric effect (B). A is tempting because it also disputes Hussain, but Jensen never questions the volcanic origin of the sulfate. C reverses what the southern tree rings show, and D gets her objection backward: she disputes the geographic extent of the cooling, not its duration.
+Z: 延森接受確實發生過一次火山爆發——她把它定位在「北方高緯度地區」——但她在南極冰芯中找不到硫酸鹽，南半球的樹木生長也很正常。因此她會認為胡笙「全球降溫」的主張超出了證據，證據指向的是北半球的區域性效應（B）。A 很誘人，因為它也在反駁胡笙，但延森從未質疑硫酸鹽來自火山。C 與南半球年輪所顯示的情況相反；D 把她的反對點弄反了：她質疑的是降溫的地理範圍，而不是持續時間。
+T: 文本一
+氣候學家拉希姆．胡笙在格陵蘭的一段冰芯中，發現硫酸鹽突然激增；硫酸鹽是巨大火山爆發噴入平流層的氣膠所留下的殘跡。斯堪地那維亞與西伯利亞的樹木年輪顯示，接下來的四個夏天樹木生長受阻。胡笙主張，這次爆發的氣膠瀰漫了全球的平流層，使全球氣溫連續數年下降。
+
+文本二
+冰川學家西涅．延森檢視了涵蓋同樣年份的南極冰芯，沒有發現相對應的硫酸鹽激增；此外，巴塔哥尼亞與紐西蘭的樹木年輪顯示，整段期間樹木生長並無明顯衰退。延森推測，這次爆發發生在北方高緯度地區，而那裡的平流層環流往往會把氣膠局限在它們產生的那個半球。
+TS: 根據兩篇文本，延森（文本二）最可能如何看待胡笙在文本一中的主張？
+TA: 認為它難以置信，因為格陵蘭冰芯中的硫酸鹽比較可能來自火山以外的來源
+TB: 認為它言過其實，因為證據符合的是一次大致局限於北半球的降溫
+TC: 認為它得到證實，因為巴塔哥尼亞與紐西蘭的年輪記錄到與斯堪地那維亞相同的生長受阻
+TD: 認為它對降溫範圍的看法正確，但對降溫持續了幾年的看法錯誤
+L: Overgeneralized: hemispheric evidence stretched to a global claim｜過度概括：把半球性的證據延伸成全球性的主張
+
+@@ pv-026 soc D
+P: <b>Text 1</b>
+Psychologist Celeste Gaudreau asked participants to list as many uses as they could for a brick. Halfway through, some took a twelve-minute break to sort cards—a monotonous task that invites the mind to wander—while others persisted without interruption. In the second half, the break group listed forty percent more uses. Gaudreau concludes that idle mind-wandering bolsters creativity.
+
+<b>Text 2</b>
+Psychologist Ji-ho Hwang repeated Gaudreau's procedure but also had a panel of impartial judges rate how inventive each idea was. Again, participants who took the break listed more uses, yet the judges rated their ideas no more original than those of the uninterrupted group. The surplus, Hwang found, consisted largely of mundane variants—"doorstop," "bookend," "paperweight"—that differed only trivially from one another.
+S: Based on the texts, how would Hwang (Text 2) most likely assess the conclusion Gaudreau draws in Text 1?
+A: As refuted, because his results show that breaks actually diminish the originality of the ideas people produce
+B: As consistent with his findings, because in both studies the break improved the originality of participants' ideas
+C: As limited, because the card-sorting task in her study was more mentally taxing than the task in his study
+D: As questionable, because the sheer number of uses listed may not be a valid gauge of creativity
+E: Hwang reproduced Gaudreau's increase in the number of uses but found no gain in originality; the extra ideas were near-duplicates. Her conclusion about creativity rests on a count that, by his evidence, does not capture creativity (D). A is the most tempting distractor, but Hwang found the break group's ideas "no more original," not less original, so he has no basis to say breaks diminish originality. B misstates his ratings, and C invents a difference: he used the same procedure, card sorting included.
+Z: 黃智浩重現了戈德羅「用途數量增加」的結果，卻發現原創性沒有提升；多出來的點子幾乎都是彼此重複的變體。她關於「創造力」的結論，建立在一個依他的證據並不能反映創造力的計數上（D）。A 是最誘人的干擾項，但黃智浩發現休息組的點子「並沒有更有原創性」，而不是「比較沒有原創性」，所以他沒有根據說休息會降低原創性。B 說錯了他的評分結果；C 捏造了差異：他用的是同一套程序，包括整理卡片。
+T: 文本一
+心理學家瑟萊絲特．戈德羅請受試者盡可能列出一塊磚頭的用途。進行到一半時，有些人休息十二分鐘去整理卡片——這是一項單調、會讓思緒四處遊蕩的工作——其他人則不間斷地繼續。在後半段，休息組列出的用途多了百分之四十。戈德羅的結論是：閒散的思緒漫遊會增進創造力。
+
+文本二
+心理學家黃智浩重複了戈德羅的程序，但另外請一組公正的評審評估每個點子有多新穎。休息過的受試者同樣列出了較多用途，但評審認為他們的點子並不比不間斷組的點子更有原創性。黃智浩發現，多出來的部分大多是平凡的變體——「門擋」、「書擋」、「紙鎮」——彼此之間只有微不足道的差異。
+TS: 根據兩篇文本，黃智浩（文本二）最可能如何評價戈德羅在文本一中得出的結論？
+TA: 認為它已被推翻，因為他的結果顯示，休息其實會降低人們所產生點子的原創性
+TB: 認為它與他的發現一致，因為在兩項研究中，休息都提高了受試者點子的原創性
+TC: 認為它有局限，因為她研究中的整理卡片工作比他研究中的工作更耗費心力
+TD: 認為它值得懷疑，因為列出用途的數量本身，未必是衡量創造力的有效指標
+L: The measure (quantity) does not capture the concept (creativity)｜測量指標（數量）無法反映所要衡量的概念（創造力）
+
+@@ pv-027 sci B
+P: <b>Text 1</b>
+Before a concrete seawall was built along the town of Port Calder, the bluff on which the town sits receded nearly a meter a year as waves gnawed at its base. Since the wall's completion, coastal engineer Pedro Jurado reports, retreat of the bluff behind it has ceased entirely. Jurado deems the wall an unequivocal success and recommends comparable walls for other vulnerable coastal towns.
+
+<b>Text 2</b>
+Geomorphologist Adaeze Igwe surveyed shorelines around seawalls similar to Port Calder's. Waves deflected by a wall, she found, expend their energy on the unprotected stretches at its ends, where erosion often intensified threefold, and because the wall impedes waves from replenishing the sand, the beach in front of it dwindles until it is submerged at high tide.
+S: Based on the texts, how would Igwe (Text 2) most likely respond to Jurado's assessment in Text 1?
+A: By disputing it, because seawalls like Port Calder's typically fail to halt the erosion of the land directly behind them
+B: By arguing that it attends only to the shore the wall shields and overlooks the wall's effects on the adjacent shoreline
+C: By accepting it, because the accelerated erosion at the ends of such walls subsides once the walls have stood for a few years
+D: By suggesting that the bluff at Port Calder would have stopped receding by itself even if the wall had not been built
+E: Jurado judges the wall solely by the halted retreat of the bluff behind it. Igwe does not deny that effect; she shows that such walls accelerate erosion at their ends and starve the beach in front of them, costs that his "unequivocal success" ignores (B). A is the most tempting distractor because Igwe is critical of seawalls, but her findings concern neighboring stretches and the beach, not the land the wall protects. C invents a claim about erosion subsiding, and D offers an alternative explanation that Text 2 never raises.
+Z: 胡拉多只用「牆後崖壁不再後退」來評判這道牆。伊格威並不否認這個效果；她指出，這類海堤會加速兩端的侵蝕，並讓堤前的海灘得不到沙源補充——這些代價都被他所說的「無可置疑的成功」忽略了（B）。A 是最誘人的干擾項，因為伊格威對海堤持批評態度，但她的發現涉及的是相鄰的海岸與海灘，而不是海堤所保護的陸地。C 捏造了侵蝕會減緩的說法；D 提出一個文本二從未提及的替代解釋。
+T: 文本一
+在卡爾德港沿岸興建混凝土海堤之前，小鎮所在的崖壁每年後退將近一公尺，因為海浪不斷啃蝕崖壁底部。海岸工程師佩德羅．胡拉多報告說，海堤完工以來，堤後崖壁的後退已完全停止。胡拉多認為這道海堤是無可置疑的成功，並建議其他易受侵襲的沿海城鎮興建類似的海堤。
+
+文本二
+地形學家阿黛澤．伊格威調查了與卡爾德港類似的海堤周圍的海岸線。她發現，被海堤反射的海浪會把能量消耗在海堤兩端沒有保護的岸段，那裡的侵蝕往往加快為三倍；而且海堤會阻礙沙子的自然補充，使堤前的海灘逐漸縮小，直到漲潮時完全被淹沒。
+TS: 根據兩篇文本，伊格威（文本二）最可能如何回應胡拉多在文本一中的評價？
+TA: 反駁它，因為像卡爾德港那樣的海堤，通常無法阻止緊鄰其後的陸地遭到侵蝕
+TB: 主張它只關注海堤所保護的那段海岸，而忽略了海堤對鄰近海岸線的影響
+TC: 接受它，因為這類海堤兩端加速的侵蝕，在海堤矗立幾年之後就會減緩
+TD: 暗示即使沒有興建海堤，卡爾德港的崖壁也會自行停止後退
+L: Incomplete evaluation: benefits counted, side effects ignored｜評估不完整：只算好處，忽略副作用
+
+@@ pv-028 hum A
+P: <b>Text 1</b>
+Historian Lucía Gallardo argues that the naturalist Anselm Ebersbach repudiated Neptunism—the doctrine that rocks such as basalt crystallized from a primordial ocean—after visiting Vesuvius in 1791. In notebook entries written after the trip, Ebersbach describes basalt as "congealed fire," a phrase Gallardo construes as a definitive conversion to the rival view that basalt is volcanic in origin.
+
+<b>Text 2</b>
+Historian Owen Hartigan notes that for twelve years after the trip Ebersbach continued to propagate Neptunist doctrine in his lectures and textbooks, and that his notebooks teem with extravagant conjectures he never repeated anywhere else. A vivid private metaphor, Hartigan contends, is tenuous evidence of a steadfast conviction.
+S: Based on the texts, how would Hartigan (Text 2) most likely respond to Gallardo's interpretation of the notebook entries in Text 1?
+A: By contending that the entries may record a passing speculation rather than a genuine change of mind
+B: By asserting that Ebersbach most likely never traveled to Vesuvius and invented his account of the visit
+C: By agreeing that the entries reveal a conversion that Ebersbach concealed in his lectures out of professional caution
+D: By arguing that the phrase "congealed fire" is in fact an accurate description of how basalt originally formed
+E: Hartigan points out that Ebersbach kept teaching Neptunism for twelve years and that his notebooks are full of conjectures he never repeated; a "private metaphor" is "tenuous evidence" of "a steadfast conviction." He would thus say the entries may reflect speculation, not conversion (A). C is the most tempting distractor because it reconciles the notebooks with the lectures, but Hartigan uses the lectures as evidence against a conversion, not as a cover for one. B questions the trip itself, which Hartigan accepts ("after the trip"), and D turns a historiographical dispute into a geological judgment that Text 2 never makes.
+Z: 哈蒂根指出，埃伯斯巴赫此後十二年仍持續講授水成論，而且他的筆記中充滿從未在別處重提的猜想；一個「私下的比喻」只是「堅定信念」的「薄弱證據」。所以他會說，這些筆記可能只反映了猜測，而非改變立場（A）。C 是最誘人的干擾項，因為它把筆記與講課調和起來，但哈蒂根是用講課內容作為「反對改宗」的證據，而不是把它當作掩飾。B 質疑那趟旅行本身，但哈蒂根接受確有其事（「在這趟旅行之後」）；D 把史學上的爭論變成地質學判斷，而文本二從未做出這種判斷。
+T: 文本一
+歷史學家露西亞．加亞多主張，博物學家安瑟姆．埃伯斯巴赫在 1791 年造訪維蘇威火山之後，摒棄了水成論——這種學說認為，玄武岩之類的岩石是從原始海洋中結晶而成。在這趟旅行之後寫下的筆記中，埃伯斯巴赫把玄武岩描述為「凝結的火」，加亞多把這句話解讀為他確定無疑地改信對立的觀點，即玄武岩源自火山。
+
+文本二
+歷史學家歐文．哈蒂根指出，在這趟旅行之後的十二年裡，埃伯斯巴赫仍在講課和教科書中傳布水成論，而且他的筆記中充斥著從未在其他地方重提的奇特猜想。哈蒂根主張，一個生動的私下比喻，只是堅定信念的薄弱證據。
+TS: 根據兩篇文本，哈蒂根（文本二）最可能如何回應加亞多在文本一中對筆記內容的詮釋？
+TA: 主張這些筆記可能記錄的只是一時的猜測，而不是真正改變了想法
+TB: 斷言埃伯斯巴赫很可能從未去過維蘇威火山，而是捏造了這次造訪的經過
+TC: 同意這些筆記顯示他已改變立場，只是出於職業上的謹慎而在講課中加以隱瞞
+TD: 主張「凝結的火」這句話其實正確描述了玄武岩最初的形成方式
+L: Weak evidence: private speculation ≠ settled belief｜證據薄弱：私下猜想不等於確立的信念
+
+@@ pv-029 soc D
+P: <b>Text 1</b>
+Legal psychologist Anika Jankowski reviewed trial transcripts in which eyewitnesses identified a defendant who was later exonerated by DNA evidence. In the overwhelming majority, the witness had testified with unwavering certainty. Jankowski concludes that a witness's confidence is a worthless guide to accuracy and that jurors should be instructed to disregard it entirely.
+
+<b>Text 2</b>
+In laboratory lineups, psychologist Halima Greaves recorded each witness's confidence at the very moment of a first identification. Identifications made with high initial confidence proved correct about 95 percent of the time; those made tentatively were far less credible. When the same witnesses were questioned months later, after repeated interviews and affirming feedback, their confidence had swelled—among mistaken and correct witnesses alike.
+S: Based on the texts, how would Greaves (Text 2) most likely view the conclusion Jankowski draws in Text 1?
+A: As accurate, because confidence becomes inflated in every witness once a first identification has been made
+B: As misguided, because DNA evidence is a less dependable indicator of guilt than an eyewitness's confidence
+C: As appropriate for laboratory lineups but not for the identifications that witnesses make in actual trials
+D: As too sweeping, because confidence expressed at an initial identification can be a strong indicator of accuracy
+E: Greaves found that confidence measured at the first identification is highly diagnostic, whereas confidence measured later becomes inflated for everyone. Jankowski's trial testimony reflects the later, inflated confidence, so her claim that confidence is "worthless" ignores the value of initial confidence (D). A is the most tempting distractor because Greaves did find later inflation, but that finding explains Jankowski's data rather than endorsing her blanket conclusion; and Greaves says nothing about "every" witness. B invents a comparison with DNA evidence, and C reverses the logic: Greaves's results suggest courtroom confidence is unreliable precisely because it is measured late.
+Z: 格里夫斯發現，在第一次指認時測得的信心很有參考價值，而事後才測得的信心則對每個人都會膨脹。揚科夫斯基所用的法庭證詞反映的是事後膨脹的信心，因此她說信心「毫無價值」，忽略了初次信心的價值（D）。A 是最誘人的干擾項，因為格里夫斯確實發現信心事後會膨脹，但這個發現是在解釋揚科夫斯基的數據，而不是支持她一概而論的結論；而且格里夫斯並沒有說「每一位」證人都如此。B 捏造與 DNA 證據的比較；C 把邏輯弄反了：格里夫斯的結果恰恰說明，法庭上的信心之所以不可靠，正是因為它是在很晚才測得的。
+T: 文本一
+法律心理學家阿妮卡．揚科夫斯基檢視了一些審判紀錄：其中目擊證人指認的被告，後來因 DNA 證據而洗清罪名。在絕大多數案例中，證人作證時都表現出毫不動搖的確定。揚科夫斯基的結論是：證人的信心對判斷正確與否毫無參考價值，應該指示陪審員完全不予理會。
+
+文本二
+在實驗室的列隊指認中，心理學家哈莉瑪．格里夫斯在每位證人第一次指認的那一刻，就記錄下他們的信心程度。初次信心高的指認，大約百分之九十五是正確的；猶豫不決的指認則遠不可信。幾個月後，在經過多次面談與肯定性的回饋之後再詢問同一批證人，他們的信心都膨脹了——無論是指認錯誤還是正確的證人都一樣。
+TS: 根據兩篇文本，格里夫斯（文本二）最可能如何看待揚科夫斯基在文本一中得出的結論？
+TA: 認為它是準確的，因為一旦做出第一次指認，每位證人的信心都會膨脹
+TB: 認為它是錯誤的，因為 DNA 證據作為有罪的指標，不如目擊證人的信心可靠
+TC: 認為它適用於實驗室的列隊指認，但不適用於證人在實際審判中所做的指認
+TD: 認為它太過籠統，因為在初次指認時所表達的信心，可以是正確與否的有力指標
+L: Overgeneralized: ignores when confidence is measured｜過度概括：忽略了信心是在何時測得的
+
+@@ pv-030 sci B
+P: <b>Text 1</b>
+Biogeochemist Karin Haugen incubated thawed permafrost soil in sealed jars held at summer temperatures, and the jars emitted copious methane, a potent greenhouse gas. Extrapolating from these rates to the vast expanse of Arctic permafrost now thawing, Haugen projects methane releases large enough to accelerate global warming substantially within a few decades.
+
+<b>Text 2</b>
+Ecologist Tariq Hakimi placed gas-collecting chambers directly on thawing tundra. He found that much of the methane generated deep in the waterlogged soil is consumed by methane-oxidizing bacteria in the aerated upper layers before it can escape. The emissions he measured at the surface amounted to a meager fraction of what sealed-jar incubations of the same soils would predict.
+S: Based on the texts, how would Hakimi (Text 2) most likely view Haugen's projection in Text 1?
+A: As too conservative, because field chambers detect methane released from deep layers that sealed jars cannot capture
+B: As likely inflated, because her jars excluded a process that removes much methane before it escapes
+C: As irrelevant, because thawing permafrost produces no methane at all under the conditions found in the field
+D: As sound, because the methane-consuming bacteria he observed are absent from permafrost that has recently thawed
+E: Hakimi showed that in intact tundra, bacteria in the upper soil consume much of the methane produced below, so surface emissions are far smaller than jar incubations imply. Haugen's projection extrapolates from jars that lack this filter, so Hakimi would expect it to overestimate releases (B). A is the most tempting distractor, but it reverses the comparison: Hakimi's field measurements were lower, not higher, than the jars predict. C overstates his finding—methane is produced, but much of it is consumed—and D invents a claim about recently thawed permafrost that would, if anything, contradict his own observations on thawing ground.
+Z: 哈基米證明，在未經擾動的凍原上，上層土壤中的細菌會消耗掉下層產生的大量甲烷，所以地表排放量遠小於罐中培養所暗示的量。霍根的推估是從缺少這道「過濾層」的密封罐外推而來，因此哈基米會預期它高估了排放量（B）。A 是最誘人的干擾項，但它把比較方向弄反了：哈基米在野外測得的數值比密封罐預測的低，而不是高。C 誇大了他的發現——甲烷確實會產生，只是大部分被消耗掉；D 捏造了關於新近解凍永凍土的說法，這反而會與他在解凍地面上的觀察相矛盾。
+T: 文本一
+生物地球化學家卡琳．霍根把解凍的永凍土土壤放在密封罐中，維持在夏季的溫度下培養，結果罐子釋放出大量甲烷——一種威力強大的溫室氣體。霍根把這些速率外推到目前正在解凍的廣大北極永凍土，推估其甲烷釋放量之大，足以在幾十年內大幅加速全球暖化。
+
+文本二
+生態學家塔里克．哈基米把集氣箱直接放在正在解凍的凍原上。他發現，在積水土壤深處產生的甲烷，有很大一部分在逸出之前，就被通氣良好的上層土壤中的甲烷氧化菌消耗掉了。他在地表測得的排放量，只有同樣土壤以密封罐培養所預測數值的區區一小部分。
+TS: 根據兩篇文本，哈基米（文本二）最可能如何看待霍根在文本一中的推估？
+TA: 認為它太保守，因為野外集氣箱能偵測到密封罐無法收集的、從深層釋放的甲烷
+TB: 認為它很可能被誇大了，因為她的密封罐排除了一個能在甲烷逸出前就移除大量甲烷的過程
+TC: 認為它無關緊要，因為在野外的條件下，解凍的永凍土根本不會產生甲烷
+TD: 認為它是合理的，因為他觀察到的消耗甲烷的細菌，並不存在於新近解凍的永凍土中
+L: Lab conditions omit a real-world process → overestimate｜實驗室條件遺漏了真實世界的過程→高估

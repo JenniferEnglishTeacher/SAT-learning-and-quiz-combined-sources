@@ -1,0 +1,181 @@
+# Graphs & Tables — data that SUPPORT or WEAKEN a claim (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gs-031 hum D
+F: {"type":"table","title":"Grain Storage in Houses at a Neolithic Village Site, by Occupation Phase","cols":["Occupation phase","Houses excavated","Average storage capacity per house (liters)","Share of village storage capacity in the three largest houses (%)"],"rows":[["Phase I","14","410","24"],["Phase II","19","450","27"],["Phase III","23","470","51"],["Phase IV","21","430","63"]]}
+P: Archaeologists have long debated when farming villages ceased to be egalitarian. Because surplus grain was a tangible form of wealth, archaeologist Hana Iwasaki reasoned that the distribution of storage bins among houses could serve as a barometer of inequality. At a village site occupied over four successive phases, she meticulously measured the capacity of every storage bin. Iwasaki concludes that inequality emerged abruptly in Phase III, and she is careful to distinguish this change from mere prosperity: the typical household did not amass appreciably more grain than before, she argues; rather, an augmented share of the village's storage was suddenly concentrated in a few large houses, a trend that only intensified in Phase IV.
+S: Which choice best describes data from the table that support Iwasaki's conclusion?
+A: The number of houses excavated rose from 14 in Phase I to 23 in Phase III, the largest number of houses in any phase.
+B: The average storage capacity per house was greater in Phase IV than it was in any of the three earlier phases.
+C: The share of storage capacity held by the three largest houses fell from Phase III to Phase IV.
+D: The share held by the three largest houses nearly doubled from Phase II to Phase III (27% to 51%), while average capacity per house barely changed.
+E: Iwasaki's conclusion combines a sudden concentration of storage in Phase III with little change in the typical household's capacity. D supplies both: the three largest houses' share jumped from 27% to 51%, while the average per house moved only from 450 to 470 liters. A is the most tempting distractor because it is accurate, but the number of houses indicates the village's size, not how storage was divided among households. B is false (430 liters in Phase IV is less than 450 and 470), and C reverses the trend, since the share rose from 51% to 63%.
+Z: 岩崎的結論結合了兩點：第三期儲藏量突然集中，而一般家戶的容量變化不大。D 兩者兼具：最大三戶的比例從 27% 跳升到 51%，而每戶平均只從 450 公升變為 470 公升。A 最容易誤選，因為內容正確，但房屋數量反映的是村落規模，而不是儲藏量在各戶之間如何分配。B 錯誤（第四期 430 公升低於 450 與 470）；C 把趨勢看反了，比例是從 51% 升到 63%。
+T: 考古學家長久以來爭論農耕村落何時不再平等。由於剩餘穀物是一種具體的財富形式，考古學家岩崎花推論，儲藏容器在各戶之間的分布可以作為不平等的指標。在一處歷經四個連續時期有人居住的村落遺址，她一絲不苟地測量了每個儲藏容器的容量。岩崎的結論是：不平等在第三期突然出現，而且她謹慎地把這項變化與單純的富裕區分開來：她認為，一般家戶所囤積的穀物並沒有比以前明顯增加；而是村落中有越來越大比例的儲藏量突然集中到少數大房屋，這個趨勢到第四期只有更加劇烈。
+TS: 哪個選項最能描述表格中支持岩崎結論的數據？
+TA: 出土房屋數量從第一期的 14 棟增加到第三期的 23 棟，是各時期中最多的。
+TB: 第四期每戶平均儲藏容量大於前三個時期中的任何一期。
+TC: 最大三戶所持有的儲藏容量比例，從第三期到第四期下降了。
+TD: 最大三戶所持有的比例從第二期到第三期幾乎翻倍（27% 到 51%），而每戶平均容量幾乎沒變。
+L: Concentration rose in Phase III while the average stayed flat｜第三期集中度上升而平均值持平
+
+@@ gs-032 sci B
+F: {"type":"line","title":"Infants' Accuracy in Distinguishing Two Mandarin Speech Sounds, by Type of Exposure","x":["6 months","8 months","10 months","12 months"],"series":[{"name":"Live sessions with a Mandarin speaker","values":[71,72,70,69]},{"name":"Video recordings of the same sessions","values":[70,64,58,53]},{"name":"No Mandarin exposure","values":[71,63,57,52]}],"ymin":40,"ymax":80,"step":10,"ylab":"Correct responses (%; 50% = chance)","xlab":"Infants' age"}
+P: Newborns can discern virtually every speech sound used in the world's languages, but by their first birthday infants become markedly less adept at distinguishing sounds absent from the language that pervades their surroundings. Developmental psychologist Priya Valdés exposed English-learning infants to Mandarin, either through live play sessions with a Mandarin speaker or through video recordings of the identical sessions, and assiduously tested whether they could tell apart two Mandarin sounds that English does not distinguish; a third group had no Mandarin exposure. Valdés hypothesizes that social interaction is integral to sustaining this ability: exposure through a screen, she predicts, confers no discernible benefit, whereas live exposure forestalls the decline that the other infants undergo.
+S: Which choice best describes data from the graph that support Valdés's hypothesis?
+A: At 6 months, infants in all three groups distinguished the two Mandarin sounds with an accuracy of either 70% or 71%.
+B: Infants who watched videos declined from 70% to 53% accuracy, closely tracking the infants with no exposure, while infants with live sessions stayed near 70%.
+C: Infants who had live sessions with a Mandarin speaker were more accurate at 12 months than they had been at 6 months.
+D: At 10 months, infants who watched video recordings were less accurate than infants with no Mandarin exposure were.
+E: Valdés predicts two things: video exposure will be no better than none, and live exposure will prevent the decline. B confirms both, showing the video group falling from 70% to 53%, almost exactly like the no-exposure group (71% to 52%), while the live group held between 69% and 72%. A is the most tempting distractor because it is accurate, but it describes only the starting point, before exposure could have had any effect, so it cannot reveal which kind of exposure helped. C is false (69% at 12 months versus 71% at 6 months), and D misreads the lines, since the video group (58%) was slightly more accurate than the no-exposure group (57%) at 10 months.
+Z: 瓦爾德斯預測兩件事：影片接觸的效果與完全沒有接觸相同，而真人接觸能防止能力下降。B 兩者都證實：影片組從 70% 降到 53%，幾乎與無接觸組（71% 到 52%）一模一樣，而真人組一直維持在 69% 到 72% 之間。A 最容易誤選，因為內容正確，但它只描述起點——那時接觸還來不及產生任何效果——因此無法顯示哪種接觸有幫助。C 錯誤（12 個月為 69%，6 個月為 71%）；D 看錯折線，10 個月時影片組（58%）其實略高於無接觸組（57%）。
+T: 新生兒幾乎能分辨世界各語言所使用的每一種語音，但到了一歲時，嬰兒分辨周遭充斥的語言中所沒有的語音的能力會明顯下降。發展心理學家普莉亞．瓦爾德斯讓學習英語的嬰兒接觸華語，方式是與一位說華語的人進行真人遊戲時段，或是觀看相同時段的錄影，並孜孜不倦地測試他們能否分辨兩個英語不加區分的華語語音；第三組則完全沒有接觸華語。瓦爾德斯的假說是：社交互動對維持這項能力不可或缺。她預測，透過螢幕接觸不會帶來任何可察覺的益處，而真人接觸則能預先阻止其他嬰兒所經歷的能力衰退。
+TS: 哪個選項最能描述圖表中支持瓦爾德斯假說的數據？
+TA: 在 6 個月大時，三組嬰兒分辨這兩個華語語音的正確率都是 70% 或 71%。
+TB: 觀看影片的嬰兒正確率從 70% 降到 53%，與無接觸的嬰兒極為相近，而參加真人時段的嬰兒一直維持在 70% 左右。
+TC: 與說華語者進行真人時段的嬰兒，在 12 個月時的正確率高於 6 個月時。
+TD: 在 10 個月大時，觀看錄影的嬰兒正確率低於沒有接觸華語的嬰兒。
+L: Video ≈ none, live = no decline｜影片≈無接觸，真人＝不下降
+
+@@ gs-033 sci C
+F: {"type":"table","title":"Calls Recorded from Gray Whales off a Shipping Lane, by Level of Background Noise","cols":["Background noise level","Average call duration (seconds)","Average call loudness at source (decibels)","Calls per whale per hour"],"rows":[["Low","2.1","158","46"],["Moderate","2.2","164","44"],["High","2.1","171","39"],["Very high","2.0","176","31"]]}
+P: The din of ship engines pervades many coastal waters, and marine biologists worry that it masks the calls whales use to keep in contact. Animals can compensate for a noisy setting in several ways: by calling louder, by calling more or less often, or by drawing out each call so that a listener has more time to discern it. Marine biologist Tobias Nakashima hypothesizes that gray whales rely on the last of these stratagems, predicting that their calls become longer as background noise intensifies. To scrutinize his hypothesis, a team deployed underwater microphones along a busy shipping lane and painstakingly classified thousands of gray whale calls according to the level of noise prevailing when each call was made.
+S: Which choice best describes data from the table that weaken Nakashima's hypothesis?
+A: As the level of background noise increased from low to very high, the average loudness of the whales' calls rose from 158 to 176 decibels.
+B: The whales made the fewest calls per hour, 31, when background noise was at the very high level.
+C: Average call duration stayed between 2.0 and 2.2 seconds at every noise level and was shortest when noise was very high.
+D: The whales' average call duration was longer when background noise was high than when it was low.
+E: Nakashima predicts that calls will lengthen as noise rises, so data showing no such lengthening would weaken his hypothesis. C does: duration barely varied (2.0 to 2.2 seconds) and was actually shortest (2.0 seconds) at the noisiest level. A is the most tempting distractor because it is accurate and shows the whales adjusting to noise, but calling louder is a different strategy from the one Nakashima proposes, so it neither confirms nor refutes his claim about duration. B is accurate but concerns call rate rather than duration, and D misreads the table, since duration was 2.1 seconds at both the high and the low levels.
+Z: 中島預測噪音增加時叫聲會變長，因此顯示叫聲並未變長的數據會削弱他的假說。C 正是如此：叫聲長度幾乎不變（2.0 到 2.2 秒），而且在最吵的情況下反而最短（2.0 秒）。A 最容易誤選，因為內容正確，也顯示鯨魚會因應噪音做調整，但叫得更大聲是另一種策略，與中島提出的策略不同，因此既不能證實也不能駁斥他關於叫聲長度的主張。B 正確但談的是叫聲頻率而非長度；D 看錯表格，高噪音與低噪音時的叫聲長度都是 2.1 秒。
+T: 船隻引擎的噪音瀰漫在許多沿岸水域，海洋生物學家擔心這會遮蔽鯨魚用來保持聯繫的叫聲。動物可以用幾種方式來補償嘈雜的環境：叫得更大聲、改變鳴叫的頻率，或是拉長每一聲叫聲，讓聽者有更多時間辨識。海洋生物學家托比亞斯．中島提出假說，認為灰鯨依賴的是最後一種策略，並預測隨著背景噪音加劇，牠們的叫聲會變得更長。為了檢驗他的假說，一個團隊沿著一條繁忙的航道布放水下麥克風，並煞費苦心地依據每次鳴叫時的噪音程度，把數千筆灰鯨叫聲分類。
+TS: 哪個選項最能描述表格中削弱中島假說的數據？
+TA: 隨著背景噪音從低增加到非常高，鯨魚叫聲的平均音量從 158 分貝上升到 176 分貝。
+TB: 背景噪音非常高時，鯨魚每小時鳴叫的次數最少，為 31 次。
+TC: 在每一種噪音程度下，平均叫聲長度都維持在 2.0 到 2.2 秒之間，而且在噪音非常高時最短。
+TD: 背景噪音高時，鯨魚的平均叫聲長度比噪音低時更長。
+L: Hypothesis is about DURATION — loudness is a different strategy｜假說關於「長度」——音量是另一種策略
+
+@@ gs-034 soc A
+F: {"type":"bar","title":"Support for a Proposed Regional Transit Tax Before and After a Citizens' Forum","x":["Forum participants","Briefing readers (no forum)","Control group"],"series":[{"name":"Support before (%)","values":[38,37,39]},{"name":"Support after (%)","values":[57,41,38]}],"ymin":0,"ymax":70,"step":10,"ylab":"Respondents supporting the tax (%)","xlab":"Group"}
+P: Proponents of deliberative democracy contend that ordinary citizens, given time to reason together, will revise opinions that pollsters often treat as immutable. Skeptics counter that any such shift is superficial, merely reflecting new information that citizens could just as easily have gleaned by reading. Political scientist Amara Pellegrini randomly assigned residents of one region to three groups: one attended a two-day forum in which participants studied an impartial briefing on a proposed transit tax and then debated it in small groups; a second received the identical briefing to read at home; a third received nothing. <u>Pellegrini concludes that it was the forum's deliberation, not merely the information supplied to participants, that substantially altered opinion.</u>
+S: Which choice most effectively uses data from the graph to support the underlined claim?
+A: Support among forum participants rose from 38% to 57%, whereas support among residents who only read the briefing rose just from 37% to 41%.
+B: Before the forum took place, support for the tax was similar in all three groups, ranging only from 37% to 39%.
+C: Support for the tax in the control group, which received neither the briefing nor the forum, rose slightly over the same period.
+D: After the forum took place, more than half of the residents in each of the three groups supported the proposed tax.
+E: To show that deliberation, rather than information alone, changed minds, the data must compare the forum group with the group that received the same briefing without the forum. A does: forum participants rose 19 points (38% to 57%), while briefing readers rose only 4 points (37% to 41%). B is the most tempting distractor because it is accurate, but similar starting levels show only that the groups were comparable, not that the forum made a difference. C is false (support in the control group fell from 39% to 38%), and D is false because only the forum group exceeded 50% (57%).
+Z: 要證明改變想法的是審議而不只是資訊，數據必須比較論壇組與「只拿到相同簡報、沒參加論壇」的那一組。A 正是如此：論壇參與者上升 19 個百分點（38% 到 57%），只讀簡報的人只上升 4 個百分點（37% 到 41%）。B 最容易誤選，因為內容正確，但起點相近只說明各組可以相互比較，並不能證明論壇造成差異。C 錯誤（對照組的支持率從 39% 降到 38%）；D 錯誤，因為只有論壇組超過 50%（57%）。
+T: 審議式民主的支持者主張，一般公民若有時間一起推理，就會修正民調專家常視為一成不變的意見。懷疑者反駁說，任何這類轉變都很表面，只是反映新的資訊，而這些資訊公民大可透過閱讀輕易取得。政治學家阿瑪拉．佩萊格里尼把某地區的居民隨機分成三組：第一組參加為期兩天的論壇，參與者先研讀一份關於擬議交通稅的公正簡報，再分成小組辯論；第二組拿到同一份簡報在家閱讀；第三組什麼也沒拿到。<u>佩萊格里尼的結論是：大幅改變意見的是論壇中的審議，而不只是提供給參與者的資訊。</u>
+TS: 哪個選項最有效地運用圖表中的數據來支持畫線的主張？
+TA: 論壇參與者的支持率從 38% 升到 57%，而只閱讀簡報的居民支持率只從 37% 升到 41%。
+TB: 論壇舉行之前，三組對這項稅的支持率相近，只在 37% 到 39% 之間。
+TC: 既沒拿到簡報也沒參加論壇的對照組，支持率在同一期間略為上升。
+TD: 論壇舉行之後，三組中每一組都有超過一半的居民支持這項擬議的稅。
+L: Isolate deliberation: forum group vs briefing-only group｜孤立審議的效果：論壇組對只讀簡報組
+
+@@ gs-035 sci D
+F: {"type":"line","title":"Power Output of Turbines in a Wind Farm, by Row, for Two Layouts","x":["Row 1","Row 2","Row 3","Row 4","Row 5"],"series":[{"name":"Aligned layout","values":[100,71,64,61,60]},{"name":"Staggered layout","values":[100,86,81,79,78]}],"ymin":50,"ymax":100,"step":10,"ylab":"Output (% of row 1 output)","xlab":"Turbine row (front to back, in the prevailing wind direction)"}
+P: Each wind turbine leaves behind it a turbulent "wake" of slowed air, so turbines positioned downwind of others languish in diminished breezes and generate less power. In most wind farms, turbines stand in aligned rows, each directly behind another. Energy engineer Henrik Esterhazy surmised that offsetting alternate rows, so that each turbine faces a gap in the row ahead of it, would mitigate these losses. Using a meticulously calibrated computer model of a coastal wind farm, he compared the output of five rows of turbines under the two layouts. Esterhazy claims that the staggered layout ameliorates wake losses throughout the farm: in his view, its benefit is not confined to the second row but persists at every row behind the first.
+S: Which choice best describes data from the graph that support Esterhazy's claim?
+A: In both the aligned layout and the staggered layout, the turbines in row 1 produced 100% of row 1 output.
+B: In the aligned layout, output dropped more sharply between row 1 and row 2 than between any other pair of adjacent rows.
+C: In row 5, turbines in the aligned layout produced a greater percentage of row 1 output than turbines in the staggered layout did.
+D: In each of rows 2 through 5, turbines in the staggered layout produced between 78% and 86% of row 1 output, versus 60% to 71% in the aligned layout.
+E: Esterhazy claims that staggering helps at every row behind the first, so the data must show the staggered layout ahead in rows 2, 3, 4, and 5. D does: the staggered rows produced 86%, 81%, 79%, and 78%, each well above the aligned rows' 71%, 64%, 61%, and 60%. B is the most tempting distractor because it is accurate (a 29-point drop from row 1 to row 2), but it describes the aligned layout alone and so cannot show any advantage of staggering. A is true by definition and says nothing about wake losses, and C reverses the graph (60% versus 78% in row 5).
+Z: 埃斯特哈齊主張交錯排列在第一排之後的每一排都有幫助，因此數據必須顯示交錯排列在第 2、3、4、5 排都領先。D 正是如此：交錯排列各排為 86%、81%、79%、78%，都遠高於對齊排列的 71%、64%、61%、60%。B 最容易誤選，因為內容正確（從第 1 排到第 2 排下降 29 個百分點），但它只描述對齊排列，無法顯示交錯排列的任何優勢。A 依定義必然成立，與尾流損失無關；C 把圖表看反了（第 5 排為 60% 對 78%）。
+T: 每座風力渦輪機後方都會留下一道減速空氣形成的紊亂「尾流」，因此位於其他渦輪機下風處的渦輪機只能在減弱的風中苦撐，發電量也較少。在大多數風場中，渦輪機排成對齊的橫排，每一座都正對著前方的另一座。能源工程師亨里克．埃斯特哈齊推測，把相鄰各排錯開，讓每座渦輪機都面對前排的空隙，便能減輕這些損失。他使用一套經過精密校準的沿海風場電腦模型，比較五排渦輪機在兩種排列方式下的發電量。埃斯特哈齊主張，交錯排列能改善整座風場的尾流損失：在他看來，它的益處不只限於第二排，而是延續到第一排之後的每一排。
+TS: 哪個選項最能描述圖表中支持埃斯特哈齊主張的數據？
+TA: 在對齊排列與交錯排列中，第 1 排渦輪機的發電量都是第 1 排發電量的 100%。
+TB: 在對齊排列中，第 1 排到第 2 排之間的發電量下降幅度，比其他任何相鄰兩排之間都大。
+TC: 在第 5 排，對齊排列的渦輪機發電量佔第 1 排的百分比，高於交錯排列的渦輪機。
+TD: 在第 2 到第 5 排的每一排，交錯排列的渦輪機發電量都在第 1 排的 78% 到 86% 之間，而對齊排列則在 60% 到 71% 之間。
+L: "Every row behind the first" → staggered ahead in rows 2–5｜「第一排之後的每一排」→ 第 2–5 排交錯都領先
+
+@@ gs-036 soc B
+F: {"type":"table","title":"Average Weekly Household Spending on Fresh Produce Before and During a Farmers' Market Voucher Program","cols":["Household group","Before program ($)","During program ($)","Change ($)"],"rows":[["Frequent market shoppers (before program)","21.40","23.10","+1.70"],["Occasional market shoppers","12.80","19.60","+6.80"],["Rare or nonshoppers at markets","6.20","15.90","+9.70"],["Eligible households not enrolled","9.50","9.80","+0.30"]]}
+P: A city introduced a program that matched, dollar for dollar, the meager food assistance that low-income households spent at farmers' markets. Detractors argued that such a subsidy would be squandered on families who already frequented the markets, merely defraying purchases they would have made anyway. Economist Lucía Arbeláez scrutinized receipts from enrolled households, grouped by how often they had shopped at markets before the program, as well as from eligible households that did not enroll. She contends that the detractors' prediction is specious: the program's most salient benefit, she maintains, accrued not to habitual market shoppers but to households that had seldom or never set foot in a market before, whose produce purchases rose the most.
+S: Which choice best describes data from the table that support Arbeláez's claim?
+A: During the program, frequent market shoppers spent more on fresh produce each week ($23.10) than households in any other group did.
+B: Households that had rarely or never shopped at markets increased their weekly produce spending by $9.70, compared with $1.70 for frequent shoppers.
+C: Weekly produce spending by eligible households that were not enrolled in the program declined while the program was in effect.
+D: Occasional market shoppers increased their weekly produce spending by more than households that had rarely or never shopped at markets did.
+E: Arbeláez claims that households new to markets gained the most, while habitual shoppers gained little. B compares exactly those groups: the rare-or-nonshopper group's spending rose $9.70, the largest increase in the table, versus only $1.70 for frequent shoppers. A is the most tempting distractor because its figure is accurate, but it reports a level of spending, not a change; frequent shoppers spent the most before the program as well, so the figure does not show who benefited from it. C misreads the table (the nonenrolled group rose by $0.30), and D reverses the comparison ($6.80 versus $9.70).
+Z: 阿韋拉埃斯主張，新接觸市集的家戶受益最多，而經常光顧的家戶受益很少。B 正是比較這兩組：很少或從未光顧者的支出增加 9.70 美元，是表中最大的增幅，而常客只增加 1.70 美元。A 最容易誤選，因為數字正確，但它報告的是支出「水準」而非「變化」；常客在計畫前本來就花最多，因此這個數字無法顯示誰從計畫中受益。C 看錯表格（未登記家戶增加了 0.30 美元）；D 把比較弄反了（6.80 對 9.70 美元）。
+T: 某市推出一項計畫：低收入家戶在農夫市集使用的微薄食物補助，每花一元就再配一元。批評者認為，這種補貼會被浪費在本來就常逛市集的家庭身上，只是替他們支付原本就會購買的東西。經濟學家露西亞．阿韋拉埃斯仔細檢視了登記家戶的收據——依照他們在計畫前逛市集的頻率分組——以及符合資格但未登記之家戶的收據。她主張批評者的預測似是而非：她堅稱，這項計畫最顯著的好處並非落在習慣逛市集的人身上，而是落在以前很少或從未踏進市集的家戶，他們的蔬果購買量增加最多。
+TS: 哪個選項最能描述表格中支持阿韋拉埃斯主張的數據？
+TA: 計畫期間，常逛市集的家戶每週在新鮮蔬果上的花費（23.10 美元）比其他任何組別都多。
+TB: 很少或從未逛市集的家戶，每週蔬果支出增加了 9.70 美元，而常客只增加 1.70 美元。
+TC: 符合資格但未登記計畫的家戶，在計畫實施期間每週蔬果支出減少了。
+TD: 偶爾逛市集的家戶，每週蔬果支出的增加幅度大於很少或從未逛市集的家戶。
+L: Claim is about CHANGE, not spending level｜主張關於「變化量」而非支出水準
+
+@@ gs-037 hum A
+F: {"type":"line","title":"Composition of Concert Programs of Five Orchestras, Selected Seasons","x":["1880","1910","1940","1970","2000"],"series":[{"name":"Works by living composers","values":[62,48,27,14,11]},{"name":"Works composed within the previous 10 years","values":[21,15,8,4,3]}],"ymin":0,"ymax":70,"step":10,"ylab":"Share of works performed (%)","xlab":"Concert season"}
+P: Today's symphony orchestras are often derided as museums, perpetually reviving the canonical works of long-dead composers while neglecting the music of their own era. Some critics attribute this conservatism to a single precipitating event, such as the advent of recorded music or an abrupt shift in audiences' tastes after a war. Music historian Wen Calloway, who painstakingly compiled the programs of five orchestras across more than a century, regards such explanations as dubious. She argues that the orchestras' retreat into the past was not a sudden rupture but an inexorable, incremental process: in her data, the share of performed works by living composers shrank in every period she examined.
+S: Which choice best describes data from the graph that support Calloway's argument?
+A: The share of performed works by living composers fell in each successive season shown, from 62% in 1880 to 11% in 2000.
+B: Between 1910 and 1940, the share of performed works by living composers fell from 48% to 27%.
+C: Works composed within the previous 10 years made up a larger share of the works performed in 1940 than in 1910.
+D: In every season shown, more than one in ten works performed had been composed within the previous 10 years.
+E: Calloway argues that the decline was gradual and continuous, with the share of living composers shrinking in every period. A shows exactly that: 62%, 48%, 27%, 14%, 11%, a drop between every pair of seasons. B is the most tempting distractor because it is accurate, but it covers only one interval; a single steep drop could just as well fit the critics' idea of one sudden rupture. C reverses the data (8% in 1940 versus 15% in 1910), and D is false because recent works fell to 8%, 4%, and 3% after 1910.
+Z: 卡洛威主張衰退是漸進而持續的，在世作曲家的比例在每個時期都縮小。A 正是如此：62%、48%、27%、14%、11%，每兩個樂季之間都下降。B 最容易誤選，因為內容正確，但它只涵蓋一個區間；單一的陡降同樣可以符合批評者「一次突然斷裂」的看法。C 把數據看反了（1940 年為 8%，1910 年為 15%）；D 錯誤，因為 1910 年之後近期作品降到 8%、4% 和 3%。
+T: 今日的交響樂團常被嘲諷為博物館，不斷重演早已過世的作曲家的經典作品，卻忽略自己時代的音樂。有些評論家把這種保守歸因於某個單一的觸發事件，例如錄音音樂的出現，或戰後觀眾品味的突然轉變。音樂史學家溫．卡洛威煞費苦心地彙整了五個樂團一個多世紀以來的節目單，她認為這類解釋令人存疑。她主張，樂團退回過去並不是一次突然的斷裂，而是一個無可阻擋、逐步累積的過程：在她的資料中，在世作曲家作品所佔的演出比例，在她檢視的每一個時期都在縮小。
+TS: 哪個選項最能描述圖表中支持卡洛威論點的數據？
+TA: 在世作曲家作品的演出比例在圖中每個相繼的樂季都下降，從 1880 年的 62% 降到 2000 年的 11%。
+TB: 從 1910 年到 1940 年，在世作曲家作品的演出比例從 48% 降到 27%。
+TC: 近十年內創作的作品在 1940 年演出作品中所佔比例，大於 1910 年。
+TD: 在圖中每個樂季，演出作品中都有超過十分之一是近十年內創作的。
+L: "Every period" → decline at each step, not one interval｜「每個時期」→ 每一段都下降，而非單一區間
+
+@@ gs-038 sci C
+F: {"type":"table","title":"Flowering Plants and Native Bees Recorded in Five Urban Community Gardens","cols":["Garden","Area (square meters)","Flowering plant species","Native bee species recorded"],"rows":[["Garden P","1,200","9","11"],["Garden Q","150","31","27"],["Garden R","640","18","19"],["Garden S","2,300","12","13"],["Garden T","300","26","24"]]}
+P: As cities sprawl, urban planners frequently presume that only large green spaces can harbor appreciable populations of wild pollinators. Ecologist Dagny Holmqvist doubts that sheer acreage is what matters. Over two summers, she and a team of volunteers meticulously surveyed five community gardens of disparate sizes in one city, cataloguing every species of flowering plant and every species of native bee observed. Holmqvist argues that the diversity of native bees in a garden depends far more on the profusion of plant species in bloom than on the garden's area, a finding that, if corroborated, would vindicate planting even diminutive lots with a wide variety of flowers.
+S: Which choice best describes data from the table that support Holmqvist's argument?
+A: Garden S had the largest area of the five gardens surveyed, at 2,300 square meters.
+B: Garden P had more species of flowering plants than Garden R did.
+C: Garden Q, the smallest garden, had the most flowering plant species (31) and the most native bee species (27), while Garden S, the largest, had only 13 bee species.
+D: Garden T had more species of native bees than any of the other four gardens surveyed did.
+E: Holmqvist argues that bee diversity tracks plant diversity rather than area, so the best evidence pairs a small, flower-rich garden with a large, flower-poor one. C does: tiny Garden Q (150 square meters) had 31 plant species and 27 bee species, while Garden S, more than fifteen times larger, had just 13 bee species. A is the most tempting distractor because it is accurate, but it reports area alone and says nothing about bees or flowers. B misreads the table (9 species in Garden P versus 18 in Garden R), and D is false because Garden Q's 27 bee species exceed Garden T's 24.
+Z: 霍姆奎斯特主張蜜蜂多樣性取決於植物多樣性而非面積，因此最好的證據是把一個面積小、花種多的花園和一個面積大、花種少的花園並列。C 正是如此：極小的 Q 花園（150 平方公尺）有 31 種植物和 27 種蜜蜂，而面積大十五倍以上的 S 花園只有 13 種蜜蜂。A 最容易誤選，因為內容正確，但它只報告面積，完全沒提到蜜蜂或花。B 看錯表格（P 花園 9 種，R 花園 18 種）；D 錯誤，因為 Q 花園的 27 種蜜蜂多於 T 花園的 24 種。
+T: 隨著城市擴張，都市規劃者常認定只有大型綠地才能容納可觀的野生授粉者族群。生態學家達格妮．霍姆奎斯特懷疑單純的面積才是關鍵。在兩個夏天裡，她和一群志工一絲不苟地調查了同一城市中五座大小懸殊的社區花園，記錄觀察到的每一種開花植物和每一種原生蜜蜂。霍姆奎斯特主張，一座花園的原生蜜蜂多樣性，取決於開花植物種類的豐富程度遠多於取決於花園面積；這項發現若獲得證實，將證明即使是極小的空地，也值得種上各式各樣的花。
+TS: 哪個選項最能描述表格中支持霍姆奎斯特論點的數據？
+TA: S 花園是五座受調查花園中面積最大的，有 2,300 平方公尺。
+TB: P 花園的開花植物種類多於 R 花園。
+TC: 最小的 Q 花園有最多的開花植物種類（31）和最多的原生蜜蜂種類（27），而最大的 S 花園只有 13 種蜜蜂。
+TD: T 花園的原生蜜蜂種類比其他四座受調查花園都多。
+L: Flowers vs area: small-but-diverse beats large-but-sparse｜花種對面積：小而多樣勝過大而稀少
+
+@@ gs-039 soc B
+F: {"type":"bar","title":"Average Vocabulary of 30-Month-Old Children, by Home Language Environment","x":["Many words, many turns","Many words, few turns","Few words, many turns","Few words, few turns"],"series":[{"name":"Words the child could produce","values":[520,340,490,310]}],"ymin":0,"ymax":600,"step":100,"ylab":"Average vocabulary (words)","xlab":"Adult words heard per day and conversational turns per day"}
+P: An influential body of research has engendered the conviction that a child's vocabulary depends chiefly on the sheer abundance of words the child hears. Citing that work, education commentator Farah Mendelsohn exhorts parents simply to narrate their days aloud, asserting that the number of words a child overhears is paramount, mattering more than anything else about the home's language environment. Developmental researchers who meticulously recorded full days of speech in hundreds of homes, however, distinguished words heard from "conversational turns," exchanges in which an adult and the child respond to each other. They classified each home as high or low on each measure and compared the children's vocabularies at 30 months, data that cast Mendelsohn's assertion in a dubious light.
+S: Which choice best describes data from the graph that weaken Mendelsohn's assertion?
+A: Children in homes with many words and many conversational turns had the largest average vocabulary of the four groups, at 520 words.
+B: Children who heard few words but engaged in many conversational turns had larger vocabularies (490 words) than those who heard many words but engaged in few turns (340).
+C: Children who heard many words but engaged in few conversational turns had smaller vocabularies than children who heard few words and engaged in few turns.
+D: The average vocabulary of the children in each of the four groups exceeded 300 words.
+E: Mendelsohn asserts that the number of words heard matters more than anything else, so data showing that conversational turns outweigh word count would weaken her claim. B does: children with few words but many turns averaged 490 words, far more than the 340 of children with many words but few turns. A is the most tempting distractor because it is accurate, but the home rich in both words and turns has the edge on both measures, so it cannot show which factor matters more and is fully consistent with Mendelsohn's view. C reverses the bars (340 versus 310), and D is accurate but irrelevant to the comparison between word count and conversational turns.
+Z: 孟德爾頌斷言聽到的詞彙數量比其他任何因素都重要，因此顯示對話輪次比詞彙數量更重要的數據會削弱她的主張。B 正是如此：詞少但輪次多的孩子平均有 490 個詞，遠多於詞多但輪次少的孩子的 340 個詞。A 最容易誤選，因為內容正確，但詞量與輪次都多的家庭在兩項指標上都佔優勢，因此無法顯示哪個因素更重要，也完全符合孟德爾頌的看法。C 把長條看反了（340 對 310）；D 正確但與詞彙量和對話輪次的比較無關。
+T: 一批具影響力的研究使人深信，孩子的詞彙量主要取決於孩子聽到的詞彙總量。教育評論家法拉．孟德爾頌引用這些研究，勸告父母只要把一天的生活大聲說出來就好，並斷言孩子無意中聽到的詞彙數量至關重要，比家庭語言環境中的其他任何因素都重要。然而，一絲不苟地在數百個家庭錄下整天對話的發展研究人員，把聽到的詞彙與「對話輪次」——大人和孩子彼此回應的交流——區分開來。他們把每個家庭在這兩項指標上各分為高或低，並比較孩子在 30 個月大時的詞彙量，這些數據讓孟德爾頌的斷言顯得可疑。
+TS: 哪個選項最能描述圖表中削弱孟德爾頌斷言的數據？
+TA: 在詞多且對話輪次多的家庭中，孩子的平均詞彙量是四組中最大的，為 520 個詞。
+TB: 聽到的詞少但對話輪次多的孩子，詞彙量（490 個詞）大於聽到的詞多但對話輪次少的孩子（340 個詞）。
+TC: 聽到的詞多但對話輪次少的孩子，詞彙量小於聽到的詞少且對話輪次也少的孩子。
+TD: 四組孩子的平均詞彙量都超過 300 個詞。
+L: Weaken "words matter most" → few words + many turns beats many words + few turns｜削弱「詞量最重要」→ 詞少輪次多勝過詞多輪次少
+
+@@ gs-040 hum D
+F: {"type":"table","title":"Orientation of Five Medieval Churches in One Region Compared with Sunrise on Each Patron Saint's Feast Day","cols":["Church","Patron saint's feast day","Direction of sunrise on the feast day (degrees)","Direction of the church's main axis (degrees)"],"rows":[["Church 1","March 21","90","91"],["Church 2","June 24","50","52"],["Church 3","August 15","72","70"],["Church 4","November 11","116","114"],["Church 5","December 6","124","125"]],"note":"Directions are measured clockwise from true north; due east is 90 degrees."}
+P: Medieval churches were customarily built with the altar at the eastern end, yet surveyors have long noticed that many deviate conspicuously from due east. Some scholars ascribe these deviations to haphazard construction or to builders' inexact instruments. Architectural historian Ottavio Saarinen finds that explanation unconvincing. Having painstakingly surveyed five churches in one region and consulted records identifying each church's patron saint, he contends that the builders' choices were deliberate: each church, he argues, was aligned with the point on the horizon where the sun rose on the feast day of its patron saint, even when that point lay far from due east.
+S: Which choice best describes data from the table that support Saarinen's argument?
+A: The main axis of Church 1 pointed in a direction (91 degrees) almost exactly matching due east (90 degrees).
+B: The patron saint of Church 5 has a feast day that falls later in the year than that of any other church's patron saint.
+C: The main axes of all five churches pointed in directions within 5 degrees of due east (90 degrees).
+D: Each church's axis lay within 2 degrees of sunrise on its patron's feast day, including Church 2, whose axis (52 degrees) lay far from due east.
+E: Saarinen argues that each church faces sunrise on its patron's feast day, even when that direction is far from east. D supports both parts: every axis is within 2 degrees of the feast-day sunrise (91/90, 52/50, 70/72, 114/116, 125/124), and Church 2's 52-degree axis is 38 degrees from due east. A is the most tempting distractor because it is accurate, but Church 1's feast day falls at the equinox, when the sun rises due east, so its alignment fits the conventional east-facing custom just as well as Saarinen's theory. B is accurate but irrelevant to the churches' alignment, and C is false because Churches 2, 4, and 5 deviate from 90 degrees by 38, 24, and 35 degrees.
+Z: 薩里寧主張，每座教堂都朝向主保聖人節日當天的日出方向，即使那個方向離正東很遠。D 支持了兩部分：每座教堂的主軸都與節日日出方向相差不到 2 度（91/90、52/50、70/72、114/116、125/124），而 2 號教堂的主軸為 52 度，偏離正東 38 度。A 最容易誤選，因為內容正確，但 1 號教堂的節日在春分，太陽正好從正東升起，因此它的方位同樣符合「朝東」的傳統慣例，無法特別支持薩里寧的理論。B 正確但與教堂方位無關；C 錯誤，因為 2、4、5 號教堂分別偏離 90 度達 38、24、35 度。
+T: 中世紀教堂習慣上把祭壇建在東端，但測量人員早已注意到許多教堂明顯偏離正東。有些學者把這些偏差歸因於隨意的施工，或建造者不精確的儀器。建築史學家奧塔維奧．薩里寧認為這種解釋缺乏說服力。他煞費苦心地測量了同一地區的五座教堂，並查閱記錄每座教堂主保聖人的文獻後主張，建造者的選擇是刻意的：他認為每座教堂都對準其主保聖人節日當天太陽從地平線升起的位置，即使那個位置離正東很遠。
+TS: 哪個選項最能描述表格中支持薩里寧論點的數據？
+TA: 1 號教堂主軸的方向（91 度）幾乎與正東（90 度）完全一致。
+TB: 5 號教堂主保聖人的節日，在一年中比其他任何教堂主保聖人的節日都晚。
+TC: 五座教堂的主軸方向都在正東（90 度）的 5 度以內。
+TD: 每座教堂的主軸都與其主保聖人節日當天的日出方向相差不到 2 度，包括主軸（52 度）遠離正東的 2 號教堂。
+L: Match axis to feast-day sunrise, especially far from east｜主軸對準節日日出，尤其是遠離正東的例子

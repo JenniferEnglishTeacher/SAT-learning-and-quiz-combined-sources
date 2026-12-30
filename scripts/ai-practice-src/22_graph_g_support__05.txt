@@ -1,0 +1,181 @@
+# Graphs & Tables — data that SUPPORT or WEAKEN a claim (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gs-041 sci B
+F: {"type":"table","title":"Survival of Four Bacterial Strains After a 10-Minute Chlorine Disinfectant Treatment","cols":["Bacterial strain","Free-floating cells surviving (%)","Biofilm cells surviving (%)"],"rows":[["K-2","4","38"],["M-7","1","22"],["P-4","9","61"],["R-1","2","47"]]}
+P: Hospital sink drains are notoriously difficult to sanitize because the bacteria living there often grow in biofilms, slimy communities encased in a protective matrix of sugars and proteins. Microbiologist Ingrid Vaarala cultivated four bacterial strains in two forms—as free-floating cells and as mature biofilms—and then exposed each to a chlorine disinfectant for ten minutes. Some colleagues had conjectured that only a few inherently hardy strains withstand such treatment. Vaarala, however, asserts that the biofilm itself confers robust protection: in her trials, cells in biofilms were far more resilient than free-floating cells of the same strain, a pattern that was conspicuous in every strain she tested, regardless of how susceptible its free-floating cells were.
+S: Which choice best describes data from the table that support Vaarala's assertion?
+A: Among free-floating cells, Strain P-4 survived at a higher rate, 9%, than did any of the other three strains.
+B: For each strain, the percentage of biofilm cells that survived was at least five times the percentage of free-floating cells that survived.
+C: Biofilm cells of Strain M-7 survived the disinfectant at a higher rate than did biofilm cells of Strain R-1.
+D: For each strain, more than half of the biofilm cells survived the ten-minute disinfectant treatment.
+E: Vaarala claims that biofilms protect bacteria in every strain, whatever the strain's own hardiness, so the support must show a large biofilm advantage across all four strains. B does: the biofilm survival rates are 9.5 times (38% vs. 4%), 22 times (22% vs. 1%), about 6.8 times (61% vs. 9%), and 23.5 times (47% vs. 2%) the free-floating rates. A is the most tempting distractor because it is accurate, but it compares strains' inherent hardiness among free-floating cells only; it says nothing about the effect of growing in a biofilm. C reverses the table (22% vs. 47%), and D is false because only Strain P-4 (61%) exceeded half.
+Z: Vaarala 主張生物膜能保護每一個菌株，與菌株本身強不強韌無關，因此支持的數據必須顯示四個菌株都有明顯的生物膜優勢。B 正是如此：生物膜存活率分別是游離細胞的 9.5 倍（38% 對 4%）、22 倍（22% 對 1%）、約 6.8 倍（61% 對 9%）和 23.5 倍（47% 對 2%）。A 最容易誤選，因為數據正確，但它只比較游離細胞中各菌株本身的強韌程度，完全沒有談到生長在生物膜中的效果。C 把表格看反了（22% 對 47%）；D 錯誤，因為只有 P-4 菌株（61%）超過一半。
+T: 醫院的水槽排水管出了名地難以消毒，因為生活在那裡的細菌常以生物膜的形式生長——生物膜是一種黏滑的群落，包覆在由醣類與蛋白質構成的保護性基質中。微生物學家英格麗．瓦拉拉以兩種形式培養了四個細菌菌株——游離細胞與成熟的生物膜——然後讓每一組接觸含氯消毒劑十分鐘。有些同事曾推測，只有少數天生強韌的菌株能撐過這種處理。然而，瓦拉拉主張，是生物膜本身提供了強大的保護：在她的試驗中，生物膜中的細胞比同一菌株的游離細胞耐受力強得多，而且這個模式在她測試的每一個菌株中都很明顯，不論該菌株的游離細胞多麼容易受影響。
+TS: 哪個選項最能描述表格中支持瓦拉拉主張的數據？
+TA: 在游離細胞中，P-4 菌株的存活率為 9%，高於其他三個菌株。
+TB: 每個菌株的生物膜細胞存活百分比，都至少是游離細胞存活百分比的五倍。
+TC: M-7 菌株的生物膜細胞在消毒劑下的存活率高於 R-1 菌株的生物膜細胞。
+TD: 每個菌株都有超過一半的生物膜細胞撐過了十分鐘的消毒處理。
+L: Claim covers every strain → need biofilm vs. free-floating for all four｜主張涵蓋每個菌株 → 需要四個菌株都比較生物膜與游離細胞
+
+@@ gs-042 soc A
+F: {"type":"bar","title":"Popcorn Sizes Chosen by Cinema Customers Under Two Menus","x":["Small ($4.00)","Medium ($7.00)","Large ($7.50)"],"series":[{"name":"Menu without medium size","values":[61,0,39]},{"name":"Menu with medium size","values":[24,6,70]}],"ymin":0,"ymax":80,"step":10,"ylab":"Popcorn buyers choosing size (%)","xlab":"Popcorn size (price)"}
+P: Marketers have long speculated that shoppers do not evaluate options in isolation but by comparison with whatever else is on the menu. To scrutinize this idea, consumer psychologist Beatrix Sundqvist altered the popcorn menu at a small cinema on alternating weeks. One version offered only a small bag ($4.00) and a large bag ($7.50); the other added a medium bag priced at $7.00—a choice so manifestly inferior to the large bag that almost no buyer would select it. Sundqvist asserts that such a "decoy" is far from superfluous: although it is seldom purchased itself, its mere presence makes the adjacent option seem like a bargain and conspicuously augments that option's sales.
+S: Which choice best describes data from the graph that support Sundqvist's assertion?
+A: When the medium size was offered, only 6% of buyers chose it, yet the share choosing the large size rose from 39% to 70%.
+B: When the medium size was not offered, more buyers chose the small size (61%) than chose the large size (39%).
+C: When the medium size was offered, a greater share of buyers chose it than chose the small size.
+D: Under both versions of the menu, the large size was chosen by a greater share of buyers than any other size.
+E: Sundqvist makes two points: the decoy itself is rarely bought, and its presence boosts sales of the neighboring large size. A supports both: only 6% chose the medium bag, while the large bag's share jumped from 39% to 70%. B is the most tempting distractor because it is accurate, but it describes only the menu without the decoy, so it cannot show any effect of adding the decoy. C misreads the bars (6% vs. 24%), and D is false because without the medium size, the small size (61%) beat the large (39%).
+Z: Sundqvist 提出兩點：誘餌選項本身很少有人買，而它的存在會提升相鄰大份的銷量。A 兩點都支持：只有 6% 選中份，而大份的比例從 39% 跳升到 70%。B 最容易誤選，因為數據正確，但它只描述沒有誘餌的菜單，無法顯示加入誘餌後的任何效果。C 看錯長條（6% 對 24%）；D 錯誤，因為沒有中份時，小份（61%）勝過大份（39%）。
+T: 行銷人員長久以來推測，購物者並不是單獨評估各個選項，而是拿它與菜單上其他選項比較。為了仔細檢驗這個想法，消費心理學家碧翠絲．松德奎斯特每隔一週更換一家小型電影院的爆米花菜單。一個版本只提供小份（4.00 美元）和大份（7.50 美元）；另一個版本則加入定價 7.00 美元的中份——這個選項明顯比大份划不來，幾乎沒有顧客會選它。松德奎斯特主張，這樣的「誘餌」絕非多餘：雖然它本身很少被購買，但它的存在會讓相鄰的選項看起來很划算，並明顯提高該選項的銷量。
+TS: 哪個選項最能描述圖表中支持松德奎斯特主張的數據？
+TA: 提供中份時，只有 6% 的顧客選它，但選擇大份的比例卻從 39% 升到 70%。
+TB: 不提供中份時，選擇小份的顧客（61%）多於選擇大份的顧客（39%）。
+TC: 提供中份時，選擇中份的顧客比例高於選擇小份的比例。
+TD: 在兩種菜單下，大份被選擇的比例都高於其他任何尺寸。
+L: Decoy claim = decoy rarely chosen + neighbor's share jumps｜誘餌主張＝誘餌很少被選＋相鄰選項比例大增
+
+@@ gs-043 hum C
+F: {"type":"table","title":"Visitor Behavior at Artworks, by Length of Wall Label","cols":["Wall label length","Average time spent at artwork (seconds)","Visitors who read the label (%)"],"rows":[["Under 50 words","21","72"],["50–99 words","34","64"],["100–149 words","47","55"],["150 words or more","52","41"]]}
+P: When the Harrowgate Museum of Art redesigned its galleries, curator Ottoline Barrass argued for drastically abridging the wall labels. Lengthy, esoteric texts, she contended, deter visitors: confronted with a dense paragraph, most people glance at it and promptly move on, so that a long label ends up curtailing, rather than augmenting, the time they spend looking at the artwork itself. Museum educator Kofi Boateng was skeptical of this claim. Before the redesign, he unobtrusively observed several thousand visitors, recording how long each one lingered in front of works whose labels varied in length and whether the visitor read the label.
+S: Which choice best describes data from the table that weaken Barrass's argument?
+A: The percentage of visitors who read the label was lower for labels of 150 words or more (41%) than for labels of under 50 words (72%).
+B: Fewer than half of the visitors who stopped at works with labels of 100–149 words read the label.
+C: Visitors spent an average of 52 seconds at works with labels of 150 words or more, compared with 21 seconds at works with labels of under 50 words.
+D: Visitors spent more time, on average, at works with labels of 50–99 words than at works with labels of 100–149 words.
+E: Barrass argues that long labels reduce the time visitors spend with the artwork. C weakens that claim directly: time at the artwork rose with label length, from 21 seconds for the shortest labels to 52 seconds for the longest. A is the most tempting distractor because its numbers are accurate, but fewer people reading long labels is consistent with Barrass's view, so it does not weaken her argument about time spent. B misreads the table (55% read labels of 100–149 words), and D reverses the comparison (34 vs. 47 seconds).
+Z: Barrass 主張長說明牌會減少觀眾欣賞作品的時間。C 直接削弱這個主張：停留時間隨說明牌長度增加，從最短說明牌的 21 秒增加到最長說明牌的 52 秒。A 最容易誤選，因為數字正確，但閱讀長說明牌的人較少，這與 Barrass 的看法一致，因此無法削弱她關於停留時間的論點。B 看錯表格（100–149 字的說明牌有 55% 的人閱讀）；D 把比較弄反了（34 秒對 47 秒）。
+T: 哈洛蓋特美術館重新設計展廳時，策展人奧托琳．巴拉斯主張大幅刪減牆上的說明牌。她認為，冗長又艱澀的文字會讓觀眾卻步：面對一大段密密麻麻的文字，大多數人瞄一眼就立刻走開，因此長說明牌最後反而縮短、而非增加觀眾觀看作品本身的時間。博物館教育人員科菲．博騰對這個說法存疑。在改裝之前，他不動聲色地觀察了數千名觀眾，記錄每個人在說明牌長度不同的作品前停留多久，以及是否閱讀了說明牌。
+TS: 哪個選項最能描述表格中削弱巴拉斯論點的數據？
+TA: 閱讀說明牌的觀眾比例，150 字以上的說明牌（41%）低於 50 字以下的說明牌（72%）。
+TB: 在說明牌為 100–149 字的作品前停下的觀眾中，閱讀說明牌的不到一半。
+TC: 觀眾在說明牌 150 字以上的作品前平均停留 52 秒，而在說明牌 50 字以下的作品前只停留 21 秒。
+TD: 觀眾在說明牌 50–99 字的作品前平均停留的時間，多於在說明牌 100–149 字的作品前。
+L: Claim is about TIME at the artwork, not label reading｜主張談的是觀看作品的「時間」，不是閱讀說明牌
+
+@@ gs-044 sci D
+F: {"type":"line","title":"Summer Fog at Two Weather Stations in the Morrow Valley, 1970–2020","x":["1970","1980","1990","2000","2010","2020"],"series":[{"name":"Coastal station","values":[420,410,405,395,390,380]},{"name":"Inland station (near Port Ellery)","values":[360,320,270,230,180,140]}],"ymin":0,"ymax":450,"step":50,"ylab":"Hours of fog per summer","xlab":"Year"}
+P: Summer fog is a vital source of moisture for the conifers that cling to the slopes of the Morrow Valley, ameliorating the effects of an otherwise arid season. Climatologist Renata Pohjola has assiduously scrutinized decades of records from two weather stations: one on the exposed coast and one inland, adjacent to the rapidly expanding city of Port Ellery. Pohjola hypothesizes that heat radiating from the city's ever-growing expanse of pavement is primarily responsible for the valley's dwindling fog. If she is right, she reasons, the decline should be far more pronounced near the city than on the coast, where the ocean's cooling influence remains predominant.
+S: Which choice best describes data from the graph that support Pohjola's hypothesis?
+A: In every year shown, the coastal station recorded more hours of summer fog than the inland station did.
+B: The number of hours of summer fog at the coastal station rose steadily from 1970 to 2020.
+C: By 2020, the inland station recorded more hours of summer fog than the coastal station did.
+D: From 1970 to 2020, summer fog declined by 220 hours at the inland station but by only 40 hours at the coastal station.
+E: Pohjola predicts that if urban heat is responsible, fog should decline much more near the city than on the coast. D confirms this: the inland station fell from 360 to 140 hours (a drop of 220), while the coastal station fell only from 420 to 380 hours (a drop of 40). A is the most tempting distractor because it is accurate, but a station having more fog in every year says nothing about which station's fog declined faster, which is what the hypothesis predicts. B is false because coastal fog fell slightly, and C reverses the 2020 values (140 vs. 380 hours).
+Z: Pohjola 預測，如果是都市熱造成的，靠近城市的霧減少幅度應遠大於海岸。D 證實了這一點：內陸站從 360 小時降到 140 小時（減少 220），而海岸站只從 420 小時降到 380 小時（減少 40）。A 最容易誤選，因為它是正確的，但某一站每年霧都比較多，並不能說明哪一站的霧減少得較快，而後者才是假說的預測。B 錯誤，因為海岸的霧略有減少；C 把 2020 年的數值弄反了（140 小時對 380 小時）。
+T: 夏季的霧是攀附在莫羅谷山坡上的針葉樹重要的水分來源，能緩和原本乾旱季節的影響。氣候學家蕾娜塔．波約拉孜孜不倦地仔細檢視了兩個氣象站數十年來的紀錄：一個位於暴露的海岸，一個位於內陸、緊鄰快速擴張的埃勒里港市。波約拉假設，城市日益擴大的鋪面所散發的熱，是山谷霧氣日漸減少的主因。她推論，如果她是對的，靠近城市處的減少幅度應該遠比海岸明顯，因為在海岸，海洋的降溫作用仍占主導地位。
+TS: 哪個選項最能描述圖表中支持波約拉假設的數據？
+TA: 在圖中的每一年，海岸站記錄的夏季霧時數都多於內陸站。
+TB: 海岸站的夏季霧時數從 1970 年到 2020 年穩定上升。
+TC: 到了 2020 年，內陸站記錄的夏季霧時數多於海岸站。
+TD: 從 1970 年到 2020 年，內陸站的夏季霧減少了 220 小時，而海岸站只減少了 40 小時。
+L: Prediction is about the SIZE of the decline at each station｜預測談的是各站「減少幅度」的大小
+
+@@ gs-045 soc A
+F: {"type":"table","title":"Letters, Emigration, and Farm Size in Four Mountain Villages","cols":["Village","Letters received from abroad, 1880–1889","Emigrants per 1,000 residents, 1890–1899","Average farm size (hectares)"],"rows":[["Lorvenne","640","148","3.1"],["Kessenich","410","96","2.4"],["Mardale","190","51","3.6"],["Saint-Aubry","75","22","2.2"]]}
+P: Historians have often attributed the mass departures from rural Europe in the late nineteenth century to sheer destitution: families scraping by on meager plots, the argument goes, had little choice but to leave. Examining parish records from four villages in a mountainous province, historian Aurelio Bettancourt found that account inadequate. Letters from relatives already abroad, he contends, allayed the apprehensions of would-be emigrants by describing jobs and lodging in vivid detail. Bettancourt therefore argues that information, not poverty, was paramount: the volume of letters a village received in one decade was a far more cogent predictor of its emigration rate in the next than was the size of its farms.
+S: Which choice best describes data from the table that support Bettancourt's argument?
+A: The more letters a village received in the 1880s, the higher its emigration rate in the 1890s, yet Saint-Aubry, with the smallest farms, had the lowest rate.
+B: Lorvenne received more letters from abroad in the 1880s than Kessenich and Mardale did combined: 640 letters compared with 600.
+C: Mardale had both the largest average farm size and the highest emigration rate of the four villages in the 1890s.
+D: The two villages with the smallest average farms, Saint-Aubry and Kessenich, had the two highest emigration rates in the 1890s.
+E: Bettancourt argues that letters predicted emigration better than farm size did. A supports both halves: the villages rank identically by letters (640, 410, 190, 75) and by emigration rate (148, 96, 51, 22), while Saint-Aubry, the poorest by farm size (2.2 hectares), had the lowest rate. B is the most tempting distractor because it is accurate (640 vs. 410 + 190 = 600), but a comparison of letter totals alone neither links letters to emigration nor addresses farm size. C misreads Mardale's rate (51, not the highest), and D is false because Saint-Aubry had the lowest rate.
+Z: Bettancourt 主張，信件比農地大小更能預測移民人數。A 兩方面都支持：各村依信件數（640、410、190、75）與依移民率（148、96、51、22）的排名完全相同，而農地最小（2.2 公頃）、最窮的聖歐布里移民率反而最低。B 最容易誤選，因為它正確（640 對 410 + 190 = 600），但只比較信件總數，既沒有把信件與移民連結起來，也沒有談到農地大小。C 看錯馬代爾的移民率（51，並非最高）；D 錯誤，因為聖歐布里的移民率最低。
+T: 歷史學家常把十九世紀末歐洲鄉村的大規模出走歸因於赤貧：這種論點認為，在貧瘠小塊土地上勉強度日的家庭別無選擇，只能離開。歷史學家奧瑞里歐．貝當古檢視了一個山區省份四個村莊的教區紀錄，發現這種解釋並不充分。他認為，已經在海外的親人寄回的信件，生動詳細地描述工作與住處，消除了準移民的疑慮。因此貝當古主張，資訊而非貧窮才是關鍵：一個村莊在某個十年收到的信件數量，比農地大小更能有力地預測該村下一個十年的移民率。
+TS: 哪個選項最能描述表格中支持貝當古論點的數據？
+TA: 一個村莊在 1880 年代收到的信件越多，1890 年代的移民率就越高；然而農地最小的聖歐布里，移民率卻最低。
+TB: 洛凡在 1880 年代收到的海外信件比凱瑟尼希與馬代爾加起來還多：640 封對 600 封。
+TC: 在 1890 年代，馬代爾的平均農地面積最大，移民率也是四個村莊中最高。
+TD: 平均農地最小的兩個村莊——聖歐布里與凱瑟尼希——在 1890 年代的移民率是最高的兩個。
+L: Letters track emigration; farm size doesn't｜信件與移民率同步，農地大小則否
+
+@@ gs-046 sci C
+F: {"type":"bar","title":"Honeybee Survival 10 Days After Treatment, by Gut-Microbe Condition","x":["Normal gut microbes","Microbes removed","Microbes removed, then restored"],"series":[{"name":"Not exposed to parasite","values":[92,85,90]},{"name":"Exposed to parasite","values":[74,31,70]}],"ymin":0,"ymax":100,"step":20,"ylab":"Bees surviving (%)","xlab":"Gut-microbe condition"}
+P: The honeybee gut harbors a small but remarkably consistent community of bacteria, and entomologist Saoirse Delahunt suspects that these microbes are a bulwark against disease. She meticulously raised three groups of bees: one with its normal gut microbes, one whose microbes had been eradicated with antibiotics, and one whose microbes were eradicated and then restored by feeding the bees gut contents from healthy hives. Half of each group was then exposed to a virulent gut parasite. Delahunt found that eliminating the microbes rendered bees far more susceptible to the parasite and that <u>restoring the microbes largely reversed the antibiotic-treated bees' heightened vulnerability.</u>
+S: Which choice most effectively uses data from the graph to support the underlined claim?
+A: Among bees not exposed to the parasite, those with normal gut microbes had the highest survival rate of any group, 92%.
+B: Among bees whose microbes were removed, survival was higher for those exposed to the parasite than for those not exposed.
+C: Among bees exposed to the parasite, 70% of those whose microbes were restored survived, compared with 31% of those whose microbes were removed.
+D: Among bees exposed to the parasite, those whose microbes were restored survived at a higher rate than those with normal gut microbes.
+E: The underlined claim concerns parasite-exposed bees: restoring the microbes should bring survival back close to normal. C shows this: survival jumped from 31% (microbes removed) to 70% (restored), near the 74% of normal bees. A is the most tempting distractor because it is accurate, but it describes unexposed bees, so it says nothing about vulnerability to the parasite. B reverses the bars (31% vs. 85%), and D is false because restored bees (70%) survived at a slightly lower rate than normal bees (74%).
+Z: 畫線主張談的是接觸寄生蟲的蜜蜂：恢復微生物後，存活率應回到接近正常的水準。C 正好顯示這點：存活率從 31%（移除微生物）跳升到 70%（恢復微生物），接近正常蜜蜂的 74%。A 最容易誤選，因為數據正確，但它描述的是沒有接觸寄生蟲的蜜蜂，與對寄生蟲的易感性無關。B 把長條看反了（31% 對 85%）；D 錯誤，因為恢復組（70%）的存活率略低於正常組（74%）。
+T: 蜜蜂腸道中住著一個規模小但組成相當穩定的細菌群落，昆蟲學家莎爾莎．德拉漢特懷疑這些微生物是抵禦疾病的屏障。她一絲不苟地飼養了三組蜜蜂：一組保有正常的腸道微生物，一組的微生物被抗生素清除，另一組的微生物先被清除，再透過餵食健康蜂巢的腸道內容物加以恢復。接著，每一組都有一半接觸一種毒性很強的腸道寄生蟲。德拉漢特發現，清除微生物使蜜蜂對這種寄生蟲變得更容易感染，而且<u>恢復微生物在很大程度上逆轉了經抗生素處理的蜜蜂所增加的脆弱性。</u>
+TS: 哪個選項最有效地運用圖表中的數據來支持畫線的主張？
+TA: 在沒有接觸寄生蟲的蜜蜂中，擁有正常腸道微生物的蜜蜂存活率是所有組別中最高的，為 92%。
+TB: 在微生物被移除的蜜蜂中，接觸寄生蟲者的存活率高於未接觸者。
+TC: 在接觸寄生蟲的蜜蜂中，微生物被恢復的有 70% 存活，而微生物被移除的只有 31% 存活。
+TD: 在接觸寄生蟲的蜜蜂中，微生物被恢復者的存活率高於擁有正常腸道微生物者。
+L: "Reversed vulnerability" → compare exposed bees: removed vs. restored｜「逆轉脆弱性」→ 比較接觸寄生蟲的移除組與恢復組
+
+@@ gs-047 hum B
+F: {"type":"table","title":"Technical Analysis of Four Paintings Attributed to Clara Ostendijk","cols":["Painting","Blue pigment detected","Year pigment first became available","Earliest felling date of panel's oak"],"rows":[["Woman with a Lute","Natural ultramarine","Before 1400","1652"],["Harbor at Dusk","Prussian blue","1706","1655"],["Still Life with Quinces","Smalt","About 1550","1660"],["The Linen Market","Azurite","Before 1400","1648"]]}
+P: Four small oil paintings in a provincial collection have long been ascribed to the Dutch painter Clara Ostendijk, who died in 1671. Conservator Henrike Aalbers, however, is skeptical of one of them. Because forgers sometimes procured genuine seventeenth-century oak panels to lend their counterfeits a veneer of antiquity, she argues, the age of a panel is not a definitive criterion of authenticity; the pigments in the paint itself furnish more cogent evidence. After meticulously analyzing all four works, Aalbers concludes that Harbor at Dusk, though painted on a panel from Ostendijk's era, cannot be her work and must have been created after her death.
+S: Which choice best describes data from the table that support Aalbers's conclusion?
+A: The oak used for the panel of Harbor at Dusk was felled no earlier than 1655, during Ostendijk's lifetime.
+B: Harbor at Dusk contains Prussian blue, a pigment first available in 1706, decades after Ostendijk's death.
+C: Each of the four paintings contains a blue pigment that was already available before Ostendijk's death in 1671.
+D: The Linen Market and Woman with a Lute contain the same blue pigment, which was available before 1400.
+E: Aalbers concludes that Harbor at Dusk was painted after Ostendijk died in 1671, and she says pigments, not panels, are the telling evidence. B supplies exactly that: the painting contains Prussian blue, which did not exist until 1706. A is the most tempting distractor because it is accurate, but the panel's date is the very evidence Aalbers dismisses as unreliable, and an old panel does nothing to show the painting is late. C is false because Prussian blue (1706) came after her death, and D misreads the table (ultramarine vs. azurite).
+Z: Aalbers 的結論是〈黃昏港口〉繪於 Ostendijk 1671 年去世之後，而且她說能說明問題的是顏料而非畫板。B 正好提供這項證據：這幅畫含有普魯士藍，而這種顏料直到 1706 年才出現。A 最容易誤選，因為數據正確，但畫板年代正是 Aalbers 認為不可靠的證據，而且畫板老舊完全無法證明畫作是後來才畫的。C 錯誤，因為普魯士藍（1706 年）出現在她去世之後；D 看錯表格（天然群青對石青）。
+T: 某地方收藏中的四幅小型油畫，長久以來被認為出自荷蘭畫家克拉拉．奧斯滕代克之手，她於 1671 年去世。然而，修復師亨麗克．阿爾博斯對其中一幅存疑。她認為，由於偽造者有時會取得真正的十七世紀橡木畫板，讓贗品披上古老的外衣，因此畫板的年代並不是判定真偽的決定性標準；畫中顏料本身才是更有力的證據。一絲不苟地分析四幅作品後，阿爾博斯得出結論：〈黃昏港口〉雖然畫在奧斯滕代克時代的畫板上，卻不可能是她的作品，一定是在她死後才創作的。
+TS: 哪個選項最能描述表格中支持阿爾博斯結論的數據？
+TA: 〈黃昏港口〉畫板所用的橡木最早在 1655 年砍伐，正值奧斯滕代克在世期間。
+TB: 〈黃昏港口〉含有普魯士藍，這種顏料最早在 1706 年才出現，比奧斯滕代克去世晚了數十年。
+TC: 四幅畫作含有的藍色顏料，在奧斯滕代克於 1671 年去世之前就都已經存在。
+TD: 〈亞麻市場〉與〈彈魯特琴的女子〉含有相同的藍色顏料，這種顏料在 1400 年前就已存在。
+L: Pigment date after 1671 proves a later painting; panel date can't｜顏料年代晚於 1671 年才能證明是後來的畫，畫板年代不能
+
+@@ gs-048 soc D
+F: {"type":"line","title":"Average Monthly Store Visits per Fennimore Market Customer, Before and After the Loyalty App Launch in May","x":["Jan","Mar","May","Jul","Sep","Nov"],"series":[{"name":"Customers who joined the app","values":[5.2,5.3,6.4,6.6,6.7,6.8]},{"name":"Customers who did not join the app","values":[3.1,3.2,4.3,4.5,4.6,4.7]}],"ymin":0,"ymax":8,"step":1,"ylab":"Average store visits per month","xlab":"Month"}
+P: In May, the grocery chain Fennimore Market launched a loyalty app offering digital coupons. Months later, an executive hailed the app as an unequivocal success, noting that customers who had joined it visited the stores more often than those who had not, and claimed that the app had caused members to shop more frequently. Marketing analyst Dashiell Quarrington was wary of that ostensibly compelling evidence. Shoppers who were already avid customers, he observed, would be the most likely to download the app, so a discrepancy between members and nonmembers might predate the app entirely. He also noted that a rival chain had closed several nearby stores that spring, which could have augmented traffic among all shoppers.
+S: Which choice best describes data from the graph that weaken the executive's claim?
+A: In every month shown, customers who joined the app made more store visits, on average, than customers who did not join it.
+B: Average monthly visits by customers who joined the app declined after the app was launched in May.
+C: Customers who did not join the app made more visits per month in November than members made in January.
+D: From March to July, average monthly visits rose by about the same amount for customers who did not join the app as for those who did.
+E: If the app caused the increase, members' visits should have risen more than nonmembers'. D weakens the claim: from March to July both groups rose by 1.3 visits (5.3 to 6.6 and 3.2 to 4.5), suggesting something affecting all shoppers, such as the rival's closures. A is the most tempting distractor because it is accurate, but it is the executive's own evidence, and the gap already existed in January, before the launch, so it does not weaken the claim. B is false because members' visits rose, and C misreads the graph (4.7 vs. 5.2).
+Z: 如果是應用程式造成的增加，會員的來店次數應該比非會員增加得更多。D 削弱了這個主張：從三月到七月，兩組都增加了 1.3 次（5.3 到 6.6、3.2 到 4.5），顯示是影響所有顧客的因素，例如競爭對手關店。A 最容易誤選，因為它正確，但這正是主管自己引用的證據，而且一月、也就是推出應用程式前就已存在差距，因此它無法削弱主張。B 錯誤，因為會員的來店次數是上升的；C 看錯圖表（4.7 對 5.2）。
+T: 雜貨連鎖店芬尼摩爾市場在五月推出了一款提供電子折價券的會員應用程式。幾個月後，一位主管稱讚這款應用程式無疑是一大成功，指出加入的顧客比沒加入的顧客更常到店，並聲稱是這款應用程式讓會員更頻繁地購物。行銷分析師達希爾．夸靈頓對這個表面上很有說服力的證據持保留態度。他指出，原本就熱衷光顧的顧客最有可能下載應用程式，因此會員與非會員之間的差異可能在應用程式推出前就已存在。他還提到，那年春天一家競爭連鎖店關閉了附近幾家分店，這可能讓所有顧客的來店次數都增加了。
+TS: 哪個選項最能描述圖表中削弱該主管主張的數據？
+TA: 在圖中的每個月份，加入應用程式的顧客平均來店次數都多於沒有加入的顧客。
+TB: 加入應用程式的顧客，平均每月來店次數在五月應用程式推出後下降了。
+TC: 沒有加入應用程式的顧客在十一月的每月來店次數，多於會員在一月的來店次數。
+TD: 從三月到七月，沒有加入應用程式的顧客與加入的顧客，平均每月來店次數增加的幅度大致相同。
+L: Causal claim weakened when both groups change equally｜兩組變化相同時，因果主張就被削弱
+
+@@ gs-049 sci A
+F: {"type":"table","title":"Cooling and Water Use of Four Mature Street-Tree Species in San Teodoro","cols":["Tree species","Ground-surface cooling under canopy (°C)","Summer water use (liters per day)","Canopy width at 15 years (meters)"],"rows":[["London plane","11.2","410","14"],["Honey locust","7.8","160","11"],["Cork oak","9.6","120","12"],["Silver maple","10.5","520","13"]]}
+P: As heat waves grow more frequent, many cities are planting trees to mitigate scorching summer temperatures, but in drought-prone regions, a thirsty tree can exacerbate water shortages. Urban forester Mireille Duquesne monitored mature trees of four species along the streets of the arid city of San Teodoro. Some planners have advocated the London plane, a ubiquitous street tree prized for its copious shade. Duquesne, however, asserts that the cork oak is a more prudent choice for San Teodoro: in her measurements, it furnished cooling nearly commensurate with that of the most effective species while consuming only a small fraction of the water that species required.
+S: Which choice best describes data from the table that support Duquesne's assertion?
+A: Cork oak cooled the ground by 9.6°C, close to the London plane's 11.2°C, while using 120 liters of water per day compared with the plane's 410 liters.
+B: London plane provided the most ground-surface cooling of the four species, 11.2°C, and had the widest canopy at 15 years, 14 meters.
+C: Honey locust used less water per day than any of the other three species while providing 7.8°C of ground-surface cooling.
+D: Silver maple provided more ground-surface cooling than any of the other species while using the least water per day.
+E: Duquesne claims the cork oak cools almost as well as the most effective species (the London plane) while using a small fraction of its water. A gives both comparisons: 9.6°C vs. 11.2°C of cooling, and 120 vs. 410 liters per day (under a third). B is the most tempting distractor because it is accurate, but it only praises the London plane and says nothing about the cork oak. C is false because cork oak (120 liters) used less water than honey locust (160), and D is false on both counts: silver maple cooled less than the plane and used the most water (520 liters).
+Z: Duquesne 主張，栓皮櫟的降溫效果幾乎與最有效的樹種（倫敦梧桐）相當，用水量卻只有其一小部分。A 同時提供兩項比較：降溫 9.6°C 對 11.2°C，用水每天 120 公升對 410 公升（不到三分之一）。B 最容易誤選，因為數據正確，但它只稱讚倫敦梧桐，完全沒提到栓皮櫟。C 錯誤，因為栓皮櫟（120 公升）用水比皂莢（160 公升）少；D 兩方面都錯：銀楓降溫效果不如梧桐，用水量（520 公升）也是最多。
+T: 隨著熱浪越來越頻繁，許多城市種樹來緩解酷熱的夏季氣溫；但在容易乾旱的地區，耗水的樹木可能加劇缺水問題。都市林務員米蕾．杜肯在乾燥的聖特奧多羅市街道上監測了四種成熟樹種。有些規劃人員主張種植倫敦梧桐，這是一種隨處可見、以濃密樹蔭著稱的行道樹。然而杜肯主張，栓皮櫟對聖特奧多羅來說是更明智的選擇：根據她的測量，栓皮櫟提供的降溫效果幾乎與最有效的樹種相當，消耗的水卻只有該樹種所需的一小部分。
+TS: 哪個選項最能描述表格中支持杜肯主張的數據？
+TA: 栓皮櫟使地表降溫 9.6°C，接近倫敦梧桐的 11.2°C，而每天用水 120 公升，梧桐則用 410 公升。
+TB: 倫敦梧桐是四種樹中地表降溫效果最好的，為 11.2°C，15 年時的樹冠也最寬，為 14 公尺。
+TC: 皂莢每天的用水量少於其他三種樹，並提供 7.8°C 的地表降溫。
+TD: 銀楓的地表降溫效果勝過其他所有樹種，每天用水量卻最少。
+L: Two-part claim: near-equal cooling + far less water｜兩部分主張：降溫相近＋用水少得多
+
+@@ gs-050 hum C
+F: {"type":"bar","title":"Listeners' Ratings of One Recorded Violin Performance, by What They Were Told About the Instrument","x":["Professional violinists","Amateur musicians","Nonmusicians"],"series":[{"name":"Told the violin was antique","values":[7.4,7.9,8.2]},{"name":"Told the violin was modern","values":[6.1,6.3,6.4]}],"ymin":0,"ymax":10,"step":2,"ylab":"Average tone rating (1–10 scale)","xlab":"Listener group"}
+P: Antique Italian violins command staggering prices, and their admirers aver that the instruments possess an inimitable tone. Musicologist Thaddeus Orlowski suspects that this reputation is partly a matter of expectation. He recorded a violinist performing a short passage on a single modern violin and played the recording for three groups of listeners. Half of each group was told the instrument was a venerable eighteenth-century violin; the other half was told it was newly made. Orlowski hypothesizes that the label alone sways judgments of tone—and that this bias is not confined to untrained ears but is discernible even among listeners whose expertise should make them skeptical of such cues.
+S: Which choice best describes data from the graph that support Orlowski's hypothesis?
+A: Nonmusicians who were told the violin was antique gave the highest average rating of any group of listeners, 8.2.
+B: Professional violinists rated the performance higher when told the violin was modern than when told it was antique.
+C: Professional violinists rated the performance 7.4 when told the violin was antique but only 6.1 when told it was modern.
+D: In each listener group, ratings were more than 2 points higher when listeners were told the violin was antique than when told it was modern.
+E: The distinctive part of Orlowski's hypothesis is that even experts are swayed by the label. C shows that professional violinists, who heard the identical recording, rated it 1.3 points higher (7.4 vs. 6.1) when told the violin was antique. A is the most tempting distractor because it is accurate, but it concerns only nonmusicians and makes no comparison with a "modern" label, so it cannot show the bias reaches experts. B reverses the bars, and D is false because the gaps were 1.3, 1.6, and 1.8 points.
+Z: Orlowski 假說最關鍵的部分是：連專家也會受標籤影響。C 顯示，專業小提琴家聽的是完全相同的錄音，被告知是古董琴時給 7.4 分，被告知是新琴時只給 6.1 分，高了 1.3 分。A 最容易誤選，因為數據正確，但它只談非音樂人，也沒有和「新琴」標籤比較，因此無法證明偏見延伸到專家。B 把長條看反了；D 錯誤，因為差距分別是 1.3、1.6 和 1.8 分。
+T: 義大利古董小提琴價格驚人，愛好者斷言這些樂器擁有無可模仿的音色。音樂學家撒迪厄斯．奧爾洛夫斯基懷疑，這種名聲有一部分來自期待心理。他錄下一位小提琴家用同一把現代小提琴演奏的一小段樂曲，並播放給三組聽眾聽。每組有一半的人被告知這把琴是一把備受尊崇的十八世紀小提琴；另一半則被告知這是新製的琴。奧爾洛夫斯基假設，光是標籤就會左右人們對音色的判斷——而且這種偏見不只出現在未受訓練的耳朵上，甚至在那些專業知識理應讓他們對這類暗示存疑的聽眾身上也看得出來。
+TS: 哪個選項最能描述圖表中支持奧爾洛夫斯基假設的數據？
+TA: 被告知小提琴是古董的非音樂人，給出的平均評分是所有聽眾群體中最高的，為 8.2 分。
+TB: 專業小提琴家被告知小提琴是現代琴時，給這段演奏的評分高於被告知是古董琴時。
+TC: 專業小提琴家被告知小提琴是古董時給這段演奏 7.4 分，被告知是現代琴時只給 6.1 分。
+TD: 在每個聽眾群體中，被告知小提琴是古董時的評分，都比被告知是現代琴時高出 2 分以上。
+L: "Even experts" → the professional violinists' gap｜「連專家都」→ 看專業小提琴家的差距

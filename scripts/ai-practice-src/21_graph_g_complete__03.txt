@@ -1,0 +1,181 @@
+# Graphs & Tables — use data from the table / graph to COMPLETE a statement or example (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gc-021 sci C
+F: {"type":"line","title":"Weekly Counts of Small Earthquakes at Two Volcanoes","x":["Week 1","Week 2","Week 3","Week 4","Week 5","Week 6"],"series":[{"name":"Mount Ardel (erupted in Week 7)","values":[12,18,30,46,63,80]},{"name":"Mount Brisco (did not erupt)","values":[10,20,34,49,58,71]}],"ymin":0,"ymax":100,"step":20,"ylab":"Number of earthquakes per week","xlab":"Week of monitoring"}
+P: Before an eruption, magma forcing its way toward the surface fractures the surrounding rock, generating swarms of small earthquakes, so seismic monitoring is a staple of volcano forecasting. Volcanologist Lucía Zubiondo cautions, however, that a burgeoning earthquake count is not by itself a reliable harbinger of eruption, because magma can also stall underground, producing copious tremors without ever breaching the surface. Comparing two volcanoes monitored during the same six-week period, she argues that forecasters who rely solely on seismic data risk issuing spurious warnings or, conversely, overlooking genuine danger. Her meticulous records illustrate the ambiguity: in Week 6, _______
+S: Which choice most effectively uses data from the graph to complete the example?
+A: Mount Ardel recorded 80 earthquakes, more than six times as many as it had recorded in Week 1.
+B: Mount Brisco recorded fewer earthquakes than it had recorded the week before.
+C: Mount Brisco, which never erupted, recorded 71 earthquakes, nearly matching the 80 at Mount Ardel, which erupted a week later.
+D: Mount Brisco recorded more earthquakes than Mount Ardel did, even though only Mount Ardel went on to erupt.
+E: Zubiondo's point is that rising earthquake counts cannot distinguish a volcano about to erupt from one that will not, so the blank must show the two volcanoes with similar counts but different outcomes. C does: in Week 6, Mount Brisco (no eruption) had 71 earthquakes, close to Mount Ardel's 80, yet only Ardel erupted. A is the most tempting distractor because it is accurate (80 is more than six times 12), but it describes only the volcano that did erupt, so it makes the earthquake count look like a good predictor rather than illustrating the ambiguity. B misreads the graph (Brisco rose from 58 to 71), and D is false for Week 6, when Ardel's 80 exceeded Brisco's 71.
+Z: 蘇比翁多的重點是：地震次數上升無法區分即將噴發與不會噴發的火山，所以空格必須呈現兩座火山地震次數相近、結果卻不同。C 正是如此：第 6 週，布里斯科山（未噴發）有 71 次地震，接近阿德爾山的 80 次，但只有阿德爾山噴發。A 最容易誤選，因為內容正確（80 是 12 的六倍以上），但它只描述確實噴發的那座火山，反而讓地震次數看起來是很好的預測指標，而不是說明其模稜兩可。B 看錯圖表（布里斯科山從 58 次增加到 71 次）；D 在第 6 週並不成立，當時阿德爾山的 80 次多於布里斯科山的 71 次。
+T: 火山噴發之前，岩漿向地表擠壓前進，使周圍岩石破裂，引發成群的小地震，因此地震監測是火山預報的主要工具。然而，火山學家露西亞．蘇比翁多提醒，地震次數迅速增加本身並不是噴發的可靠前兆，因為岩漿也可能停滯在地底，產生大量震動卻始終沒有衝破地表。她比較了在同一段六週期間受監測的兩座火山，認為只依賴地震數據的預報員有可能發出不實的警報，或者反過來忽略了真正的危險。她一絲不苟的紀錄說明了這種模稜兩可：在第 6 週，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這個例子？
+TA: 阿德爾山記錄到 80 次地震，是它第 1 週次數的六倍以上。
+TB: 布里斯科山記錄到的地震次數比前一週少。
+TC: 從未噴發的布里斯科山記錄到 71 次地震，幾乎與一週後噴發的阿德爾山的 80 次相當。
+TD: 布里斯科山記錄到的地震次數比阿德爾山多，儘管後來只有阿德爾山噴發。
+L: Same signal, different outcome = ambiguity｜相同訊號、不同結果＝模稜兩可
+
+@@ gc-022 soc A
+F: {"type":"table","title":"Price Gaps Among 12 Rural Markets in Kessavo Province Before and After a Text-Message Price Service","cols":["Commodity","Price gap before service (%)","Price gap after service (%)"],"rows":[["Tomatoes","38","12"],["Fresh fish","44","15"],["Dried beans","14","11"],["Millet","11","9"]],"note":"Price gap = difference between the highest and lowest market price, as a percentage of the average price."}
+P: In regions with sparse communication networks, the price of the same good can vary widely from one market to the next, because traders cannot readily ascertain where it fetches the most. Economist Kwame Rasmussen scrutinized twelve rural markets in Kessavo Province after a service began texting traders daily prices from every market. He hypothesized that the service would narrow price gaps most for perishable goods: durable staples can be stored and shipped at leisure, so their prices tend to converge even without timely information, whereas perishables must be sold before they spoil, leaving traders in a precarious position amid erratic local gluts. Consistent with his hypothesis, the price gap for fresh fish shrank by 29 percentage points after the service began, whereas _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: the gap for dried beans shrank by only 3 percentage points, from 14% to 11%.
+B: the gap for tomatoes shrank by 26 percentage points, from 38% to 12%.
+C: before the service began, the gap for millet was smaller than that for any other commodity.
+D: after the service began, the gap for millet was larger than the gap for tomatoes.
+E: "Whereas" requires a contrast with the large drop for fresh fish, and Rasmussen's hypothesis predicts that durable staples will change little. A supplies that: the gap for dried beans, a storable good, fell just 3 points (14% to 11%). B is the most tempting distractor because its figures are accurate, but tomatoes are perishable, so their 26-point drop parallels the fish result rather than contrasting with it. C is accurate but describes only the gap before the service, not any change, and D is false (9% for millet versus 12% for tomatoes).
+Z: whereas 要求與鮮魚的大幅下降形成對比，而拉斯穆森的假說預測耐儲的主食幾乎不會改變。A 正好提供：可儲存的乾豆，價差只下降 3 個百分點（14% 到 11%）。B 最容易誤選，因為數字正確，但番茄是易腐商品，它下降 26 個百分點與鮮魚的結果相同，而不是形成對比。C 內容正確，但只描述服務開始前的價差，沒有涉及任何變化；D 錯誤（小米 9%，番茄 12%）。
+T: 在通訊網路稀疏的地區，同一種商品的價格在不同市場之間可能差異很大，因為商人無法輕易查明哪裡賣得到最好的價錢。經濟學家夸梅．拉斯穆森仔細研究了凱薩沃省的十二個農村市場，當時有一項服務開始每天以簡訊把各市場的價格傳給商人。他假設這項服務對易腐商品價差的縮小效果最大：耐儲的主食可以存放、從容運送，所以即使沒有及時的資訊，價格也往往會趨於一致；而易腐商品必須在壞掉前賣出，使商人在當地不穩定的供過於求中處境岌岌可危。與他的假說一致，服務開始後鮮魚的價差縮小了 29 個百分點，而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 乾豆的價差只縮小了 3 個百分點，從 14% 降到 11%。
+TB: 番茄的價差縮小了 26 個百分點，從 38% 降到 12%。
+TC: 服務開始前，小米的價差比其他任何商品都小。
+TD: 服務開始後，小米的價差大於番茄的價差。
+L: "Whereas" → the storable good that barely changed｜whereas → 幾乎沒變的耐儲商品
+
+@@ gc-023 hum D
+F: {"type":"table","title":"Personal Letters Whose Spellings Indicate a Vowel Merger, by Writer's Home and Decade","cols":["Decade","Writers from the port of Callowmouth (%)","Writers from inland villages (%)"],"rows":[["1780s","6","1"],["1800s","19","4"],["1820s","41","17"],["1840s","58","39"],["1860s","63","57"]]}
+P: Spelling in private letters, unconstrained by the standardizing hand of printers, often betrays how writers actually pronounced words. Historical linguist Hannelore Duquette meticulously scrutinized thousands of letters from one region to trace a vowel merger—the collapse of two formerly distinct sounds into one—which writers inadvertently revealed by spelling such words as "meat" and "mate" interchangeably. She conjectures that the merger originated among dockworkers in the bustling, prosperous port of Callowmouth and diffused inland only gradually, lagging there by roughly two decades. If so, inland writers should reach any given level of the merger about twenty years after port writers did, and indeed, inland writers approximated the rate that port writers had shown in the 1820s only _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: in the 1860s, when 57% of inland writers' letters showed the merged spelling, compared with 63% of port writers' letters.
+B: in the 1820s, when 17% of inland writers' letters showed the merged spelling.
+C: in the 1840s, when inland writers' letters showed the merged spelling more often than port writers' letters did.
+D: in the 1840s, when 39% of inland writers' letters showed the merged spelling, close to port writers' 41% in the 1820s.
+E: The blank must name when inland writers reached roughly the port's 1820s level (41%), and Duquette's account predicts that this should happen about two decades later. D confirms it: in the 1840s, inland writers reached 39%. A is the most tempting distractor because its figures are accurate and show inland writers nearly catching up, but it compares the two groups in the same decade, which does not address the twenty-year lag, and 57% is well above the port's 1820s level. B is accurate, but 17% is far below 41%, and C is false, since in the 1840s the port rate (58%) still exceeded the inland rate (39%).
+Z: 空格必須指出內陸寫信人何時大致達到港口 1820 年代的水準（41%），而杜蓋特的說法預測這應該在大約二十年後發生。D 證實了這點：1840 年代，內陸寫信人達到 39%。A 最容易誤選，因為數字正確，也顯示內陸幾乎追上，但它比較的是同一個十年裡的兩群人，無法回應「落後二十年」的問題，而且 57% 遠高於港口 1820 年代的水準。B 數字正確，但 17% 遠低於 41%；C 錯誤，因為 1840 年代港口的比例（58%）仍高於內陸（39%）。
+T: 私人信件的拼字不受印刷商標準化之手的約束，往往透露出寫信人實際上如何發音。歷史語言學家漢娜蘿蕾．杜蓋特一絲不苟地檢視了某地區數以千計的信件，以追溯一次母音合併——兩個原本不同的音合而為一——寫信人把 meat 和 mate 這類字互換拼寫，無意間洩露了這種合併。她推測這種合併起源於繁忙而富庶的卡洛茅斯港的碼頭工人，然後才逐漸擴散到內陸，在內陸落後大約二十年。若是如此，內陸寫信人達到任何一個合併程度的時間，應該比港口寫信人晚大約二十年；事實上，內陸寫信人要到 _______ 才接近港口寫信人在 1820 年代的比例。
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 1860 年代，當時內陸寫信人有 57% 的信件出現合併拼法，而港口寫信人為 63%。
+TB: 1820 年代，當時內陸寫信人有 17% 的信件出現合併拼法。
+TC: 1840 年代，當時內陸寫信人的信件出現合併拼法的頻率高於港口寫信人。
+TD: 1840 年代，當時內陸寫信人有 39% 的信件出現合併拼法，接近港口寫信人在 1820 年代的 41%。
+L: Match the level, then count the lag｜先對上數值，再算落後的年數
+
+@@ gc-024 sci B
+F: {"type":"bar","title":"Wheat Yields Under Two Crop Rotations at Four Nitrogen Fertilizer Rates","x":["0 kg/ha","50 kg/ha","100 kg/ha","150 kg/ha"],"series":[{"name":"Wheat following wheat","values":[2.0,3.0,4.0,4.5]},{"name":"Wheat following lentils","values":[3.5,4.0,4.5,4.5]}],"ymin":0,"ymax":5,"step":0.5,"dec":1,"ylab":"Grain yield (metric tons per hectare)","xlab":"Nitrogen fertilizer applied (kilograms per hectare)"}
+P: Lentils and other legumes harbor bacteria in their roots that convert atmospheric nitrogen into a form plants can use, enriching the soil for whatever crop is sown next. Soil scientist Rahim Cheverton contends, however, that this boon is largely redundant on farms that already apply ample synthetic fertilizer: the legume's nitrogen merely substitutes for nitrogen the farmer would otherwise purchase, so its benefit should be pronounced where fertilizer is scant and negligible where it is abundant. His meticulous field trials, which compared wheat sown after lentils with wheat sown after another wheat crop, corroborate this view: with no added nitrogen, wheat following lentils outyielded wheat following wheat by 1.5 metric tons per hectare, but _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: at 50 kilograms of nitrogen per hectare, wheat following lentils outyielded wheat following wheat by 1.0 metric ton per hectare.
+B: at 150 kilograms of nitrogen per hectare, wheat in both rotations yielded the same 4.5 metric tons per hectare.
+C: at 50 kilograms of nitrogen per hectare, wheat following wheat outyielded unfertilized wheat following lentils.
+D: wheat following lentils yielded less at 150 kilograms of nitrogen per hectare than at 100 kilograms per hectare.
+E: Cheverton predicts that the lentils' advantage will be large without fertilizer but negligible with abundant fertilizer, so after "but" the blank must show the advantage disappearing at a high rate. B does: at 150 kg/ha, both rotations yielded 4.5 metric tons per hectare. A is the most tempting distractor because it is accurate and shows the advantage shrinking, but a 1.0-ton gain at a modest fertilizer rate is hardly "negligible" and does not involve abundant fertilizer. C misreads the bars (3.0 versus 3.5 metric tons), and D is false, since wheat after lentils yielded 4.5 metric tons at both 100 and 150 kg/ha.
+Z: 切弗頓預測：沒有施肥時扁豆的優勢很大，施肥充足時則可忽略，所以 but 之後的空格必須顯示在高施肥量下優勢消失。B 正是如此：每公頃 150 公斤時，兩種輪作的產量都是每公頃 4.5 公噸。A 最容易誤選，因為數字正確，也顯示優勢在縮小，但在中等施肥量下仍多出 1.0 公噸，稱不上「可忽略」，也不是施肥充足的情況。C 看錯長條（3.0 公噸對 3.5 公噸）；D 錯誤，因為扁豆後的小麥在每公頃 100 和 150 公斤時產量都是 4.5 公噸。
+T: 扁豆等豆科植物的根部藏有細菌，能把大氣中的氮轉化為植物可利用的形式，為下一季種植的作物增加土壤養分。然而，土壤學家拉希姆．切弗頓主張，在已經施用充足化學肥料的農場上，這項好處大多是多餘的：豆科植物提供的氮只是取代了農民原本要購買的氮，因此在肥料稀少時其益處應該很明顯，在肥料充足時則微不足道。他一絲不苟的田間試驗比較了種在扁豆之後的小麥與種在另一季小麥之後的小麥，結果證實了這個觀點：在不額外施氮的情況下，扁豆後的小麥每公頃比小麥後的小麥多產 1.5 公噸，但 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 每公頃施氮 50 公斤時，扁豆後的小麥每公頃比小麥後的小麥多產 1.0 公噸。
+TB: 每公頃施氮 150 公斤時，兩種輪作的小麥產量相同，都是每公頃 4.5 公噸。
+TC: 每公頃施氮 50 公斤時，小麥後的小麥產量高於未施肥的扁豆後小麥。
+TD: 扁豆後的小麥在每公頃施氮 150 公斤時的產量，低於施氮 100 公斤時。
+L: "Negligible where abundant" → highest rate, zero gap｜「充足時可忽略」→ 最高施肥量、差距為零
+
+@@ gc-025 soc D
+F: {"type":"line","title":"Freight Shipped from the River Town of Merrowfield, by Mode of Transport","x":["1850","1855","1860","1865","1870","1875"],"series":[{"name":"River barges","values":[40,44,48,51,33,18]},{"name":"Railway","values":[0,6,21,37,62,85]}],"ymin":0,"ymax":100,"step":20,"ylab":"Freight shipped (thousands of tons per year)","xlab":"Year"}
+P: Popular histories of nineteenth-century transport often depict the arrival of the railway as an inexorable force that rendered river commerce obsolete almost overnight. Historian Marguerite Lafontant finds this narrative too facile. Scrutinizing shipping ledgers from Merrowfield, a river town that gained a rail connection in 1855, she argues that for a decade the two modes were complementary rather than antagonistic: the railway initially carried goods that had never traveled by water, and the barges' decline began only after 1865, when the line was extended to the coast. Contrary to the assumption that the railway's arrival doomed river trade at once, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: by 1870, railway freight (62,000 tons) had surpassed river freight (33,000 tons).
+B: by 1875, river freight had fallen to just 18,000 tons, less than half its 1850 level.
+C: river freight declined steadily from 1855 to 1875 as railway freight increased.
+D: river freight rose from 44,000 tons in 1855 to 51,000 tons in 1865, even as railway freight climbed to 37,000 tons.
+E: To contradict the idea that the railway doomed river trade immediately, the blank must show river trade holding up after 1855. D does: barge freight rose from 44,000 tons in 1855 to 51,000 in 1865, even while rail freight grew to 37,000 tons. A and B are the most tempting distractors because both are accurate, but they describe the situation after 1865—a decline that supports rather than contradicts the popular view and that occurred only after the extension Lafontant cites. C is false, since river freight rose until 1865.
+Z: 要反駁「鐵路一到就立刻毀了河運」的看法，空格必須顯示 1855 年後河運仍然撐住。D 正是如此：駁船貨運量從 1855 年的 44,000 噸增加到 1865 年的 51,000 噸，同時鐵路貨運也增加到 37,000 噸。A 和 B 最容易誤選，因為兩者都正確，但它們描述的是 1865 年以後的情況——這種衰退支持而非反駁一般看法，而且是在拉方坦所說的路線延伸之後才發生。C 錯誤，因為河運量一直增加到 1865 年。
+T: 關於十九世紀交通的通俗史書，常把鐵路的到來描繪成一股無法阻擋的力量，幾乎在一夜之間讓河運貿易被淘汰。歷史學家瑪格麗特．拉方坦認為這種敘述過於簡單。她仔細審查了梅羅菲爾德的航運帳簿——這座河港小鎮在 1855 年接上鐵路——主張這兩種運輸方式在十年間是互補而非對立的：鐵路起初運送的是從未走過水路的貨物，而駁船運輸的衰退要到 1865 年鐵路延伸到海岸之後才開始。與「鐵路一到就立刻毀了河運」的假設相反，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 到 1870 年，鐵路貨運量（62,000 噸）已超過河運量（33,000 噸）。
+TB: 到 1875 年，河運量已降至只剩 18,000 噸，不到 1850 年水準的一半。
+TC: 從 1855 年到 1875 年，河運量隨著鐵路貨運量增加而穩定下降。
+TD: 河運量從 1855 年的 44,000 噸增加到 1865 年的 51,000 噸，儘管同時鐵路貨運量也攀升到 37,000 噸。
+L: "Contrary to…" → evidence against an immediate decline｜「與……相反」→ 證明沒有立即衰退的證據
+
+@@ gc-026 hum C
+F: {"type":"table","title":"Works Shown at the 1878 Annual Exhibition of the Academy of Lisvaal, by Genre","cols":["Genre","Works exhibited","Works by women (%)"],"rows":[["History painting","212","2"],["Landscape","340","9"],["Portrait","295","24"],["Still life","158","41"]]}
+P: In the nineteenth century, history painting—large canvases depicting biblical, mythological, or historical scenes—was esteemed as the loftiest genre, and mastering it required years of drawing from live models. Art historian Isadora Quennell contends that the paucity of women in this prestigious genre reflected not a lack of ambition but institutional exclusion: academies barred women from life-drawing classes, steering them toward genres deemed more decorous, such as still life, which demanded no study of the human figure. Her tally of the 1878 exhibition at the Academy of Lisvaal is illuminating: women produced a mere 2% of the history paintings on display, while _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: they produced a smaller share of the landscapes than of the history paintings.
+B: history paintings outnumbered still lifes, 212 works to 158.
+C: they produced 41% of the still lifes, the largest share in any genre.
+D: they produced most of the still lifes and most of the portraits.
+E: Quennell's argument contrasts the genre that required life drawing with one that required none, so after "while" the blank should show women well represented in still life. C does: women produced 41% of still lifes, their highest share in any genre. B is the most tempting distractor because its numbers are accurate, but the total number of works in each genre says nothing about women's participation. A reverses the comparison (9% of landscapes versus 2% of history paintings), and D is false, since 41% and 24% are both less than half.
+Z: 昆內爾的論點把需要人體寫生的類型與完全不需要的類型對比，所以 while 之後的空格應該顯示女性在靜物畫中占有相當比例。C 正是如此：女性創作了 41% 的靜物畫，是她們在所有類型中比例最高的。B 最容易誤選，因為數字正確，但各類型的作品總數無法說明女性的參與程度。A 把比較弄反了（風景畫 9%，歷史畫 2%）；D 錯誤，因為 41% 與 24% 都不到一半。
+T: 在十九世紀，歷史畫——描繪聖經、神話或歷史場景的大型畫作——被尊為最崇高的畫種，而要精通它，必須花數年時間對著真人模特兒寫生。藝術史學家伊莎朵拉．昆內爾主張，這個享有盛名的畫種中女性寥寥無幾，反映的不是缺乏抱負，而是制度上的排斥：學院禁止女性參加人體寫生課，把她們導向被認為較「得體」的畫種，例如完全不需研究人體的靜物畫。她對 1878 年利斯瓦爾學院展覽的統計頗具啟發性：展出的歷史畫中只有區區 2% 出自女性之手，而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 她們創作的風景畫比例低於歷史畫比例。
+TB: 歷史畫的數量多於靜物畫，212 件對 158 件。
+TC: 她們創作了 41% 的靜物畫，是所有類型中比例最高的。
+TD: 她們創作了大多數的靜物畫和大多數的肖像畫。
+L: Contrast the excluded genre with the "decorous" one｜把被排除的畫種和「得體」的畫種對比
+
+@@ gc-027 sci A
+F: {"type":"line","title":"Rise in Relative Sea Level Since 1990 at Two Tide Gauges on the Same Coast","x":["1990","2000","2010","2020"],"series":[{"name":"Headland station (on bedrock)","values":[0,3,7,11]},{"name":"Delta station (on river sediments)","values":[0,14,29,45]}],"ymin":0,"ymax":50,"step":10,"ylab":"Rise in relative sea level since 1990 (cm)","xlab":"Year"}
+P: Tide gauges measure sea level relative to the land on which they stand, so their readings conflate two disparate processes: the rise of the ocean itself and any vertical motion of the ground. On river deltas, where soft sediments compact under their own weight and groundwater extraction exacerbates the settling, the land can sink markedly. Oceanographer Tevita Latu meticulously compared two gauges just 30 kilometers apart on the same coast, one anchored in the bedrock of a rocky headland and the other on a delta. Because both face the same open ocean, any discrepancy between them must arise from ground motion—and Latu's data elucidate how precipitously the delta is subsiding. Between 1990 and 2020, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: relative sea level rose 45 centimeters at the delta station but only 11 centimeters at the headland station.
+B: relative sea level at the headland station rose by a total of 11 centimeters.
+C: relative sea level at the delta station rose more from 1990 to 2000 than from 2010 to 2020.
+D: relative sea level at both stations rose faster in each decade than in the decade before.
+E: Latu's inference rests on a discrepancy between the two gauges, so the blank must compare their readings over the period. A does: the delta gauge recorded a 45-centimeter rise versus 11 centimeters at the headland, implying roughly 34 centimeters of subsidence. B is the most tempting distractor because it is accurate, but it reports only the headland gauge—essentially the ocean's own rise—and so reveals nothing about the delta. C misreads the delta line (14 cm in the 1990s versus 16 cm in the 2010s), and D is false because the headland rose 4 cm in both the 2000s and the 2010s.
+Z: 拉圖的推論建立在兩個潮位站讀數的差異上，所以空格必須比較兩者在這段期間的讀數。A 正是如此：三角洲站記錄到上升 45 公分，岬角站只有 11 公分，意味著約 34 公分的地層下陷。B 最容易誤選，因為數字正確，但它只報告岬角站——基本上就是海洋本身的上升——完全無法說明三角洲的情況。C 看錯三角洲站的線（1990 年代 14 公分，2010 年代 16 公分）；D 錯誤，因為岬角站在 2000 年代與 2010 年代都上升 4 公分。
+T: 潮位計測量的是相對於其所在陸地的海平面，因此讀數混合了兩種截然不同的過程：海洋本身的上升，以及地面的任何垂直移動。在河流三角洲上，鬆軟的沉積物因自身重量而壓實，抽取地下水又加劇了沉降，陸地可能明顯下沉。海洋學家特維塔．拉圖一絲不苟地比較了同一段海岸上相距僅 30 公里的兩個潮位計，一個固定在岩石岬角的基岩上，另一個位於三角洲上。由於兩者面對同一片開闊海洋，它們之間的任何差異都必定來自地面移動——而拉圖的數據闡明了三角洲下陷得有多麼急遽。在 1990 年到 2020 年之間，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 三角洲站的相對海平面上升了 45 公分，而岬角站只上升 11 公分。
+TB: 岬角站的相對海平面總共上升了 11 公分。
+TC: 三角洲站的相對海平面在 1990 到 2000 年間的上升幅度，大於 2010 到 2020 年間。
+TD: 兩個站的相對海平面每十年的上升速度都比前一個十年快。
+L: Subsidence = the gap between the two gauges｜地層下陷＝兩個潮位站之間的差距
+
+@@ gc-028 soc D
+F: {"type":"table","title":"Street Parking in Ostervale Before and After Demand-Based Pricing","cols":["Type of block","Occupancy before (%)","Occupancy after (%)","Average price after ($ per hour)"],"rows":[["Downtown core","98","85","4.50"],["Shopping district","94","86","3.25"],["Waterfront","61","74","1.25"],["Residential edge","52","71","0.75"]],"note":"Before the change, every block charged a flat $2.00 per hour."}
+P: When curbside parking is priced uniformly, the most convenient blocks become chronically saturated while others sit half empty, and drivers squander time circling in search of a space. The city of Ostervale replaced its flat rate with demand-based pricing, raising fees on crowded blocks and lowering them on underused ones, with the aim of keeping roughly 85% of spaces filled everywhere. Economist Noor Sabbagh, who scrutinized a year of parking-meter records, argues that the policy's chief virtue lies not in curtailing demand but in redistributing it: cheaper rates lure frugal drivers to peripheral blocks, alleviating congestion at the core. Her analysis bears this out: in the downtown core, a higher price pulled occupancy from a frenetic 98% down to the 85% target, and _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: in the shopping district, a higher price reduced occupancy from 94% to 86%.
+B: the average price in the downtown core rose to $4.50, the highest of any type of block.
+C: on waterfront blocks, occupancy fell after the price was reduced to $1.25 per hour.
+D: on residential-edge blocks, where the price fell to $0.75 per hour, occupancy rose from 52% to 71%.
+E: Sabbagh's claim is that pricing shifts drivers from crowded blocks to underused ones, so having described the downtown decline, the blank must show occupancy rising where prices fell. D does: on residential-edge blocks, the price dropped to $0.75 and occupancy climbed from 52% to 71%. A is the most tempting distractor because it is accurate, but it merely repeats the downtown pattern (higher price, lower occupancy), showing demand curtailed rather than redistributed. B is accurate but irrelevant to where drivers went, and C reverses the waterfront result (occupancy rose from 61% to 74%).
+Z: 薩巴格的主張是：定價會把駕駛人從擁擠的街區移往使用率低的街區，所以描述完市中心的下降之後，空格必須顯示降價的地方使用率上升。D 正是如此：在住宅邊緣街區，價格降到 0.75 美元，使用率從 52% 升到 71%。A 最容易誤選，因為數字正確，但它只是重複市中心的模式（漲價、使用率下降），呈現的是需求被抑制，而不是被重新分配。B 數字正確，但與駕駛人去了哪裡無關；C 把濱水區的結果看反了（使用率從 61% 升到 74%）。
+T: 當路邊停車採統一收費時，最便利的街區會長期客滿，其他街區卻半空著，駕駛人白白浪費時間繞圈找車位。奧斯特維爾市把固定費率改為依需求定價：擁擠街區調漲、使用率低的街區調降，目標是讓各處都維持約 85% 的車位使用率。經濟學家努爾．薩巴格仔細審查了一整年的停車計時器紀錄，她認為這項政策的主要優點不在於抑制需求，而在於重新分配需求：較便宜的費率吸引節儉的駕駛人前往外圍街區，紓解核心區的擁擠。她的分析證實了這點：在市中心核心區，較高的價格把使用率從瘋狂的 98% 拉低到 85% 的目標值，而且 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 在購物區，較高的價格使使用率從 94% 降到 86%。
+TB: 市中心核心區的平均價格漲到 4.50 美元，是所有街區類型中最高的。
+TC: 在濱水區街區，價格降到每小時 1.25 美元後，使用率下降了。
+TD: 在住宅邊緣街區，價格降到每小時 0.75 美元，使用率從 52% 升到 71%。
+L: Redistribution → where did the drivers go?｜重新分配 → 駕駛人去了哪裡？
+
+@@ gc-029 sci B
+F: {"type":"table","title":"Pebbles Sampled Along the Corvan River, by Distance Downstream from Their Source","cols":["Distance from source (km)","Median pebble diameter (mm)","Average roundness (0 = angular, 1 = perfectly round)"],"rows":[["0","112","0.21"],["5","96","0.48"],["15","81","0.62"],["40","63","0.68"],["80","44","0.70"]]}
+P: As a river tumbles rock fragments downstream, abrasive collisions chip away their corners, so river pebbles grow smaller and rounder with distance from their source. Geologist Emeka Ulvestad, who meticulously measured thousands of pebbles along the Corvan River, contends that these two transformations do not proceed in tandem. Rounding, he conjectures, is swift: angular protrusions are fragile and break off readily, so pebbles approach their ultimate shape within a few kilometers. Shrinking, by contrast, requires grinding down the robust core of each stone and therefore continues relentlessly over much greater distances. His painstaking data substantiate this account: between the source and 5 kilometers downstream, average roundness more than doubled, yet _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: at the source itself, average roundness was 0.21, lower than at any of the sampling sites downstream.
+B: between 40 and 80 kilometers, average roundness rose only from 0.68 to 0.70 even as median diameter fell from 63 to 44 millimeters.
+C: between 15 and 40 kilometers, average roundness increased more than it had between the source and 5 kilometers.
+D: at 80 kilometers downstream, the pebbles' median diameter was still more than half of what it had been at the source.
+E: Ulvestad claims rounding happens quickly and then nearly stops, whereas shrinking continues over long distances; after "yet," the blank must show that later stretch, where shrinking outpaces rounding. B does: from 40 to 80 km, roundness barely changed (0.68 to 0.70) while median diameter fell by 19 mm (63 to 44). A is the most tempting distractor because it is accurate, but it merely notes that pebbles start out angular, which says nothing about how rounding and shrinking proceed downstream. C is false (an increase of 0.06 versus 0.27), and D is false because 44 mm is less than half of 112 mm.
+Z: 烏爾維斯塔主張磨圓發生得很快、隨後幾乎停止，而縮小則會持續很長的距離；yet 之後的空格必須呈現後段河道中「縮小持續、磨圓停滯」的情形。B 正是如此：從 40 到 80 公里，圓度幾乎沒變（0.68 到 0.70），中位直徑卻減少了 19 公釐（63 到 44）。A 最容易誤選，因為內容正確，但它只指出卵石起初是有稜角的，完全沒說明磨圓與縮小在下游如何進行。C 錯誤（增加 0.06，而前段增加 0.27）；D 錯誤，因為 44 公釐不到 112 公釐的一半。
+T: 河流把岩石碎塊往下游翻滾時，具磨蝕力的碰撞會敲掉它們的稜角，因此河中卵石離源頭越遠就越小、越圓。地質學家埃梅卡．烏爾維斯塔一絲不苟地測量了科凡河沿岸數以千計的卵石，主張這兩種變化並非同步進行。他推測磨圓很迅速：突出的稜角很脆弱，容易斷落，所以卵石在幾公里內就接近最終的形狀。相較之下，縮小則需要磨蝕每顆石頭堅固的核心，因此會在遠得多的距離中不停地持續下去。他費盡心力取得的數據證實了這個說法：從源頭到下游 5 公里處，平均圓度增加了一倍以上，然而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 在源頭處，平均圓度為 0.21，比下游任何採樣點都低。
+TB: 在 40 到 80 公里之間，平均圓度只從 0.68 升到 0.70，而中位直徑卻從 63 公釐降到 44 公釐。
+TC: 在 15 到 40 公里之間，平均圓度的增加幅度大於源頭到 5 公里之間。
+TD: 在下游 80 公里處，卵石的中位直徑仍超過源頭處的一半。
+L: Find the stretch where one change stalls and the other continues｜找出一種變化停滯、另一種持續的河段
+
+@@ gc-030 hum C
+F: {"type":"bar","title":"Book Titles Printed in the City of Valderno, by Language and Decade","x":["1470s","1480s","1490s","1500s","1510s"],"series":[{"name":"Latin","values":[64,88,97,71,52]},{"name":"Vernacular (local language)","values":[9,17,31,66,93]}],"ymin":0,"ymax":100,"step":20,"ylab":"Number of titles printed","xlab":"Decade"}
+P: The first European printers catered chiefly to scholars and clergy, the cognoscenti who read Latin, and some historians assume that printing in everyday languages flourished as soon as presses were established. Historian Aurelio Pannekoek, scrutinizing surviving catalogs from the city of Valderno, offers a more nuanced chronology. Vernacular printing, he argues, grew from the outset but remained subordinate to Latin for decades; only when the Latin market became saturated did printers court a broader, less erudite readership in earnest. Though the number of vernacular titles rose in every decade, Pannekoek notes, Latin's dominance was not overturned until the 1510s, when _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: Latin titles reached their peak of 97, the most titles in either language in any decade.
+B: vernacular titles had already outnumbered Latin titles for the first time a decade earlier.
+C: vernacular titles (93) outnumbered Latin titles (52) for the first time.
+D: vernacular titles numbered 93, more than ten times the 9 printed in the 1470s.
+E: The blank must explain how Latin's dominance was "overturned" in the 1510s, so it needs vernacular titles outnumbering Latin ones in that decade. C does: 93 vernacular titles versus 52 Latin, the first decade in which vernacular led. D is the most tempting distractor because it is accurate, but growth relative to the 1470s shows only that vernacular printing expanded—which the sentence has already said—not that it overtook Latin. A describes the 1490s, not the 1510s, and B misreads the 1500s, when Latin (71) still led vernacular (66).
+Z: 空格必須說明拉丁文的主導地位如何在 1510 年代「被推翻」，因此需要這個十年裡本地語言書目多於拉丁文。C 正是如此：本地語言 93 種對拉丁文 52 種，是本地語言首次領先的十年。D 最容易誤選，因為內容正確，但與 1470 年代相比的成長只顯示本地語言印刷擴張了——這是句子已經說過的——並不代表它超越了拉丁文。A 描述的是 1490 年代而非 1510 年代；B 看錯 1500 年代，當時拉丁文（71）仍領先本地語言（66）。
+T: 最早的歐洲印刷商主要迎合學者和神職人員，也就是懂拉丁文的行家；有些歷史學家認為，印刷機一設立，以日常語言印刷的書籍就隨之興盛。歷史學家奧雷利奧．潘內庫克仔細審查了瓦爾德諾城現存的書目，提出一套更細膩的年表。他認為，本地語言印刷從一開始就在成長，但數十年來一直屈居拉丁文之下；直到拉丁文市場飽和，印刷商才認真爭取更廣大、學識較淺的讀者群。潘內庫克指出，雖然本地語言書目的數量每個十年都在增加，但拉丁文的主導地位直到 1510 年代才被推翻，當時 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 拉丁文書目達到 97 種的高峰，是任何十年中兩種語言裡最多的。
+TB: 本地語言書目早在十年前就首次超過拉丁文書目。
+TC: 本地語言書目（93 種）首次超過拉丁文書目（52 種）。
+TD: 本地語言書目有 93 種，是 1470 年代 9 種的十倍以上。
+L: "Overturned" → the crossover decade｜「被推翻」→ 交叉的那一個十年

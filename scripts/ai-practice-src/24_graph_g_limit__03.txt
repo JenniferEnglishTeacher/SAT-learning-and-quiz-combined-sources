@@ -1,0 +1,181 @@
+# Graphs & Tables — WHAT THE DATA CAN AND CANNOT SHOW (hypothetical practice scenarios; researcher names are fictional)
+
+@@ lim-021 sci A
+P: Hooke's law, the principle that the stretch of a spring or elastic cord is proportional to the force pulling on it, is a robust approximation for many materials, but only within limits: past a material's elastic limit, the tidy proportion can break down abruptly. Physicist Nils Thorsen meticulously measured how far a braided elastic cord stretched under loads from 0 to 4 kilograms. Because each added kilogram lengthened the cord by an identical 3.1 centimeters, Thorsen confidently predicted how far the cord would stretch when it bore the much heavier load anticipated in its intended use, suspending a large hanging sculpture in a museum atrium. A colleague conceded that the prediction was credible but cautioned that it had yet to be corroborated.
+S: Which choice best explains why the data in the graph cannot by themselves establish Thorsen's prediction?
+F: {"type":"line","title":"Extension of a Braided Elastic Cord Under Loads of 0 to 4 Kilograms","x":["0","1","2","3","4"],"xlab":"Load (kg)","ylab":"Extension of cord (cm)","ymin":0,"ymax":14,"step":2,"series":[{"name":"Braided elastic cord","values":[0,3.1,6.2,9.3,12.4]}]}
+A: The data cover loads only up to 4 kilograms, so they cannot show whether the cord keeps stretching by 3.1 centimeters per kilogram under a far heavier load.
+B: The extension grew by the same amount with each added kilogram, which indicates that the cord had already passed its elastic limit by the time it bore 4 kilograms.
+C: The cord's extension was recorded at only five loads, which is too few to determine whether the extension increased as the load increased.
+D: The data show how far the cord stretched but not how much force was applied to it, so they cannot be used to test Hooke's law at all.
+E: Thorsen's prediction assumes that the steady 3.1 cm-per-kilogram pattern continues far beyond the heaviest load he tested, yet the passage warns that the proportion can break down past a material's elastic limit. Data from 0 to 4 kg say nothing about whether that limit lies below the much heavier working load, so A identifies the real gap: an extrapolation beyond the range of the data. B is the most tempting choice because it mentions the elastic limit, but it reverses the evidence: a constant increase per kilogram is exactly what Hooke's law predicts below that limit. C is wrong because the five points clearly show extension rising with load, and D is wrong because the load in kilograms is the force applied.
+Z: 托森的預測假設「每公斤伸長 3.1 公分」的穩定模式會延續到遠超過他測試的最大負重，但文章提醒，超過材料的彈性限度後，這個比例關係可能會突然失效。0 到 4 公斤的數據無法說明彈性限度是否落在那個重得多的實際負重之下，所以 A 點出了真正的缺口：超出數據範圍的外推。B 最誘人，因為它提到了彈性限度，但它把證據解讀反了：每公斤增加量固定，正是彈性限度以內虎克定律所預測的情形。C 錯在五個數據點已清楚顯示伸長量隨負重增加；D 錯在以公斤表示的負重本身就是所施加的力。
+T: 虎克定律——彈簧或彈性繩的伸長量與拉力成正比的原理——對許多材料而言是可靠的近似，但只在一定範圍內成立：一旦超過材料的彈性限度，這個整齊的比例關係可能會突然失效。物理學家尼爾斯．托森仔細測量了一條編織彈性繩在 0 到 4 公斤負重下伸長了多少。由於每增加一公斤，繩子都恰好伸長 3.1 公分，托森便很有把握地預測：當這條繩子承受預期用途中那個重得多的負重——在博物館中庭懸吊一座大型雕塑——時會伸長多少。一位同事承認這項預測可信，但提醒它尚未獲得證實。
+TS: 哪個選項最能解釋為什麼圖中的數據本身無法證實托森的預測？
+TA: 數據只涵蓋最多 4 公斤的負重，因此無法顯示在重得多的負重下，繩子是否仍會以每公斤 3.1 公分的幅度伸長。
+TB: 每增加一公斤，伸長量都增加相同的幅度，這表示繩子在承受 4 公斤時已經超過了彈性限度。
+TC: 繩子的伸長量只在五個負重下記錄，數量太少，無法判斷伸長量是否隨負重增加而增加。
+TD: 數據顯示繩子伸長了多少，卻沒有顯示施加了多少力，因此完全無法用來檢驗虎克定律。
+L: Extrapolation: a pattern inside the tested range may not hold outside it｜外推：測試範圍內的模式未必適用於範圍之外
+
+@@ lim-022 soc C
+P: Rumination, the persistent replaying of unresolved worries, is a notorious and pervasive obstacle to sleep. Psychologist Grace Kanemura wondered whether a brief bedtime ritual could alleviate it. She randomly assigned university students to spend ten minutes each evening for three weeks writing either a list of their worries, a list of things they felt grateful for, or a neutral account of the day's events. Every participant was told at the outset that the study was investigating whether writing about worries could aid sleep. Each morning, participants completed a cursory questionnaire estimating how long they had slept and how many minutes they believed it had taken them to fall asleep. Kanemura asserts that her results are compelling evidence that listing worries causes students to fall asleep faster.
+S: Which choice identifies a limitation of the data for evaluating Kanemura's assertion?
+F: {"type":"table","title":"Average Nightly Sleep Reported by Students in Three Bedtime-Writing Conditions over Three Weeks","cols":["Writing condition","Number of students","Average sleep reported (hours)","Average time to fall asleep reported (minutes)"],"rows":[["Worry list","48","7.4","14"],["Gratitude list","47","7.1","18"],["Day's events (comparison)","49","6.9","23"]]}
+A: The three conditions differed considerably in size, so the averages for the smallest group, the gratitude-list condition, are unreliable.
+B: The study did not include a comparison group that wrote about something other than worries, so the 14-minute average has no meaningful point of reference.
+C: The times to fall asleep were students' own estimates, made by participants who knew the study's focus and may have expected the worry list to help.
+D: The worry-list group reported sleeping 7.4 hours, only 0.5 hours more than the comparison group, which is too small a difference to be worth studying.
+E: Every number in the table comes from participants' morning estimates, and all participants had been told the study was testing whether writing about worries aids sleep. Students in the worry-list condition may therefore have reported falling asleep faster because they expected to, so C names the key limitation: self-reported data from people who knew the hypothesis. A is tempting because unequal groups are a common weakness, but here the groups (48, 47, and 49 students) are nearly identical in size. B is false, since the day's-events group serves as a comparison, and D merely passes judgment on a difference (7.4 − 6.9 = 0.5) instead of identifying a flaw in the data.
+Z: 表中每個數字都來自參與者早上的自我估計，而且所有參與者事先都被告知研究在檢驗「寫下煩惱能否幫助睡眠」。因此，寫煩惱清單的學生可能只是因為預期會更快入睡，就報告自己更快入睡，所以 C 點出了關鍵限制：數據是由知道研究假設的人自我報告的。A 誘人，因為組別人數不均是常見缺陷，但這裡三組人數（48、47、49 人）幾乎相同。B 錯，因為「當天事件」組就是對照組；D 只是在評論差距大小（7.4 − 6.9 = 0.5），並沒有指出數據本身的缺陷。
+T: 反芻思考——反覆重播尚未解決的煩惱——是出了名且普遍的睡眠障礙。心理學家葛蕾絲．金村想知道，一個簡短的睡前習慣能否緩解這個問題。她把大學生隨機分組，讓他們連續三週每晚花十分鐘書寫：寫下自己的煩惱清單、寫下感恩事物清單，或是中性地記述當天發生的事。每位參與者一開始就被告知，這項研究在探討書寫煩惱能否幫助睡眠。每天早上，參與者填寫一份簡短問卷，估計自己睡了多久，以及他們認為自己花了幾分鐘才入睡。金村主張，她的結果是有力的證據，證明列出煩惱會使學生更快入睡。
+TS: 哪個選項指出了這些數據在評估金村的主張時的一項限制？
+TA: 三組人數差異相當大，因此人數最少的組別（感恩清單組）的平均值並不可靠。
+TB: 這項研究沒有一個書寫煩惱以外內容的對照組，因此 14 分鐘的平均值缺乏有意義的參照點。
+TC: 入睡時間是學生自己估計的，而這些參與者知道研究的重點，可能預期煩惱清單會有幫助。
+TD: 煩惱清單組報告的睡眠時間是 7.4 小時，只比對照組多 0.5 小時，差距太小，不值得研究。
+L: Self-report by participants who know the hypothesis｜知道研究假設的參與者自我報告
+
+@@ lim-023 sci B
+P: Sunflower oil is rich in polyunsaturated fats, which react with oxygen and gradually degrade, turning rancid. Chemists gauge this deterioration by the oil's peroxide value, and oil exceeding 10 milliequivalents of peroxide per kilogram (meq/kg) is generally deemed unfit for sale. Food chemist Lucía Aldana added a small amount of rosemary extract, a potent natural antioxidant, to freshly pressed sunflower oil, sealed it in amber bottles, stored it in a dark cupboard at room temperature, and meticulously measured its peroxide value every three weeks. Because the oil remained well below the 10 meq/kg threshold throughout the twelve-week trial, Aldana contends that the extract is a credible and inexpensive way to keep sunflower oil from becoming rancid.
+S: Which additional information would be most useful in evaluating Aldana's contention?
+F: {"type":"line","title":"Peroxide Value of Sunflower Oil Stored with Rosemary Extract over 12 Weeks","x":["0","3","6","9","12"],"xlab":"Weeks in storage","ylab":"Peroxide value (meq/kg)","ymin":0,"ymax":12,"step":2,"series":[{"name":"Oil with rosemary extract","values":[1.2,2.0,3.1,4.3,5.6]}]}
+A: The peroxide values of the extract-treated oil measured for several more months, to show when, if ever, it rose above the threshold for rancidity
+B: The peroxide values, over the same 12 weeks, of the same oil stored in the same way but without rosemary extract
+C: The peroxide values at which other cooking oils, such as olive oil and canola oil, are generally considered rancid
+D: The smallest amount of rosemary extract that consumers can detect by taste when it is added to sunflower oil
+E: Aldana credits the extract with keeping the oil below 10 meq/kg, but sealed, dark, room-temperature storage might have kept untreated oil below that threshold for twelve weeks as well. Only a control, B, the same oil stored the same way without the extract, could show whether the extract made any difference. A is the most tempting choice because it would reveal how long the treated oil lasts, but even a much longer record of treated oil alone could not separate the extract's effect from the storage conditions. C concerns other oils, and D concerns taste rather than rancidity.
+Z: 阿爾達娜把油能維持在 10 meq/kg 以下歸功於迷迭香萃取物，但密封、避光、室溫的儲存方式，或許也能讓未添加萃取物的油在十二週內維持在這個門檻以下。只有對照組（B：以相同方式儲存、但不加萃取物的同一種油）才能顯示萃取物究竟有沒有發揮作用。A 最誘人，因為它能揭示處理過的油能維持多久，但就算只延長記錄處理過的油，仍無法把萃取物的效果與儲存條件區分開來。C 談的是其他油品，D 談的是味道而非酸敗。
+T: 葵花油富含多元不飽和脂肪，這類脂肪會與氧氣反應而逐漸劣化、變得酸敗。化學家以油的過氧化價來衡量這種劣化，過氧化價超過每公斤 10 毫當量（meq/kg）的油一般被認為不適合販售。食品化學家露西亞．阿爾達娜在新鮮壓榨的葵花油中加入少量迷迭香萃取物（一種強效的天然抗氧化劑），把油密封在琥珀色瓶中，存放在室溫的陰暗櫥櫃裡，並每三週仔細測量一次過氧化價。由於在十二週的試驗期間，油的過氧化價始終遠低於 10 meq/kg 的門檻，阿爾達娜主張，這種萃取物是防止葵花油酸敗的可靠又便宜的方法。
+TS: 哪一項額外資訊對評估阿爾達娜的主張最有用？
+TA: 再持續幾個月測量添加萃取物的油的過氧化價，以顯示它何時（如果會的話）超過酸敗門檻
+TB: 以相同方式儲存、但未添加迷迭香萃取物的同一種油，在同樣 12 週內的過氧化價
+TC: 其他食用油（例如橄欖油和芥花油）一般被視為酸敗時的過氧化價
+TD: 在葵花油中加入迷迭香萃取物時，消費者能嚐出味道的最少添加量
+L: No untreated control: the storage alone might explain the result｜缺少未處理的對照組：結果可能只是儲存條件造成的
+
+@@ lim-024 hum D
+P: When commercial radio became ubiquitous in the 1920s, newspaper publishers were initially wary of the upstart medium, fearing that it would siphon off readers and advertisers. Some historians, discerning that the Brantford Ledger printed ever more material about radio, from program listings to reviews of broadcasts, have inferred that the paper came to devote a growing proportion of its pages to the new medium. Media historian Margit Szabó, however, is skeptical of that inference. Meticulously examining the archived weekday editions of the Ledger, she found that the paper itself expanded considerably over the same period, swelling with advertising as the city grew prosperous. Her tally of the paper's size and its radio coverage in four sample years is shown in the table.
+S: Which conclusion about the Brantford Ledger is NOT supported by the data in the table?
+F: {"type":"table","title":"Size of the Brantford Ledger and Its Coverage of Radio, Selected Years","cols":["Year","Average pages per weekday edition","Average column inches about radio per edition"],"rows":[["1924","16","40"],["1928","24","85"],["1932","40","120"],["1936","48","130"]]}
+A: The average amount of radio coverage per edition was greater in each year shown than in the year before it.
+B: The average number of pages in a weekday edition was three times as great in 1936 as in 1924.
+C: The average amount of radio coverage per edition more than doubled between 1924 and 1928.
+D: Radio coverage took up a steadily growing share of the space in each weekday edition from 1924 to 1936.
+E: The radio column climbs (40, 85, 120, 130 column inches), but so does the paper (16, 24, 40, 48 pages). Dividing gives roughly 2.5, 3.5, 3.0, and 2.7 column inches of radio per page, so radio's share of the space rose only from 1924 to 1928 and then fell: D confuses an absolute increase with a growing share, exactly the inference Szabó doubts. A is the most tempting choice for a test taker who misses the twist, yet it is supported, since each year's coverage exceeds the previous one. B is supported (48 is three times 16), and C is supported (85 is more than twice 40).
+Z: 廣播報導的欄寸數持續增加（40、85、120、130），但報紙本身的版面也在增加（16、24、40、48 頁）。兩者相除，每頁約有 2.5、3.5、3.0、2.7 欄寸的廣播報導，所以廣播所占版面的比例只有在 1924 到 1928 年間上升，之後便下降：D 把絕對數量的增加誤當成比例的增加，正是薩博所質疑的推論。對沒察覺陷阱的考生來說，A 最誘人，但它其實有數據支持，因為每一年的報導量都超過前一年。B 有支持（48 是 16 的三倍），C 也有支持（85 是 40 的兩倍多）。
+T: 1920 年代商業廣播變得無所不在時，報紙發行人起初對這個新興媒體心存戒備，擔心它會搶走讀者和廣告主。有些歷史學家察覺到《布蘭特福德紀事報》刊登了越來越多與廣播有關的內容，從節目表到廣播節目評論都有，便推論這份報紙把越來越大比例的版面留給這個新媒體。然而，媒體史學家瑪吉特．薩博對這個推論抱持懷疑。她仔細檢視該報存檔的平日版後發現，同一時期報紙本身也大幅擴張，隨著城市日益繁榮而塞滿了廣告。她統計了四個抽樣年份中該報的篇幅與廣播報導量，結果如表所示。
+TS: 關於《布蘭特福德紀事報》，哪一個結論「無法」由表中數據支持？
+TA: 在表中每一年，每期的平均廣播報導量都比前一個年份多。
+TB: 1936 年平日版的平均頁數是 1924 年的三倍。
+TC: 1924 年到 1928 年間，每期的平均廣播報導量增加為兩倍以上。
+TD: 從 1924 年到 1936 年，廣播報導在每期平日版中所占的版面比例穩定增加。
+L: More coverage is not a bigger share when the whole paper grows｜整份報紙變厚時，報導變多不等於比例變大
+
+@@ lim-025 soc A
+P: Three years ago, the city of Port Averly closed four blocks of Teller Street to cars and converted them into a pedestrian promenade lined with benches, planters, and outdoor café tables. The conversion was contentious at the outset: some merchants feared losing customers who arrived by car, and some nearby residents objected to the loss of parking. To gauge public opinion now, urban planner Ewa Mazur had surveyors approach people strolling on the promenade during four weekend afternoons and ask them to rate it. Citing the favorable ratings shown in the graph, a city council member has asserted that the promenade is now overwhelmingly popular among the city's residents and that similar conversions should be pursued on other downtown streets.
+S: Which choice identifies a limitation of the survey data for evaluating the council member's assertion?
+F: {"type":"bar","title":"Teller Street Promenade Survey Respondents Rating the Promenade Good or Excellent, by Type of Respondent","x":["Residents of adjacent blocks","Other city residents","Visitors from outside the city"],"xlab":"Type of respondent","ylab":"Respondents rating it good or excellent (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Weekend-afternoon survey","values":[81,88,93]}]}
+A: The survey reached only people who were already using the promenade, who may view it more favorably than residents who avoid it.
+B: Visitors from outside the city rated the promenade more favorably (93%) than residents of adjacent blocks did (81%), so the survey results contradict one another.
+C: The survey did not ask visitors from outside the city for their opinions, so it omitted a group that the promenade was designed to attract.
+D: Only 81% of residents of adjacent blocks rated the promenade good or excellent, which shows that most of those residents disapprove of it.
+E: Surveyors questioned only people strolling on the promenade on weekend afternoons, a sample that excludes residents who stay away, perhaps because they dislike the car-free street. Because the council member generalizes to "the city's residents" as a whole, A identifies the key limitation: the sample is not representative. B is the most tempting choice because its numbers are accurate, but different groups' giving different ratings is not a contradiction or a flaw in the data. C is false, since visitors from outside the city appear in the graph, and D misreads 81% approval as majority disapproval.
+Z: 調查員只訪問週末下午在步道上散步的人，這個樣本排除了那些刻意避開步道的居民——他們之所以不來，或許正是因為不喜歡這條禁止汽車通行的街道。由於市議員把結論推廣到「全市居民」，所以 A 指出了關鍵限制：樣本不具代表性。B 最誘人，因為其中的數字正確，但不同群體給出不同評分，並不是矛盾，也不是數據的缺陷。C 錯，因為圖中就有來自外地的訪客；D 把 81% 的好評誤讀為多數人反對。
+T: 三年前，埃弗利港市封閉泰勒街的四個街區、禁止汽車通行，將其改建為一條兩旁設有長椅、花台和戶外咖啡座的行人步道。這項改建一開始就充滿爭議：有些商家擔心失去開車前來的顧客，有些附近居民則反對停車位減少。為了了解目前的民意，都市規劃師艾娃．馬祖爾派調查員在四個週末下午攔訪在步道上散步的民眾，請他們為步道評分。一位市議員引用圖中的正面評價，主張這條步道如今廣受全市居民歡迎，並主張應該在市中心其他街道推動類似的改建。
+TS: 哪個選項指出了這份調查數據在評估市議員的主張時的一項限制？
+TA: 這項調查只訪問了已經在使用步道的人，他們對步道的看法可能比刻意避開步道的居民更正面。
+TB: 外地訪客對步道的評價（93%）比相鄰街區的居民（81%）更正面，因此調查結果互相矛盾。
+TC: 這項調查沒有詢問外地訪客的意見，因此遺漏了步道原本就想吸引的一個群體。
+TD: 相鄰街區的居民只有 81% 給予「好」或「很好」的評價，這顯示這些居民大多不贊成這條步道。
+L: Who was asked? Users of a place are not all residents｜問了誰？使用者不等於全體居民
+
+@@ lim-026 sci C
+P: Comets are elusive icy bodies that spend most of their existence in the frigid outer reaches of the solar system; only when an orbit carries one inward does it warm, sprout a glowing tail, and become conspicuous. Astronomer Elena Castellví compiled the number of comets discovered in each decade from the 1960s through the 2000s. For most of the twentieth century, new comets were found largely by diligent amateurs scanning the sky by eye or with modest telescopes; in the 1990s, automated surveys equipped with sensitive digital cameras began systematically sweeping the sky every clear night and proved remarkably prolific. A popular science blog, citing Castellví's tally, recently speculated that comets are now far more abundant in the inner solar system than they were half a century ago.
+S: Which choice best explains why the data in the graph cannot by themselves establish the blog's speculation?
+F: {"type":"bar","title":"Comets Discovered per Decade, 1960s–2000s","x":["1960s","1970s","1980s","1990s","2000s"],"xlab":"Decade of discovery","ylab":"Comets discovered (number)","ymin":0,"ymax":900,"step":150,"series":[{"name":"Comets discovered","values":[38,52,67,240,830]}]}
+A: The number of comets discovered rose in every decade shown, a pattern too consistent to have arisen by chance, so the increase must reflect a real change in the solar system.
+B: The graph reports discoveries for whole decades rather than for individual years, so it cannot reveal whether the number of comets changed within any one decade.
+C: The graph shows how many comets were discovered rather than how many existed, and its sharpest rise coincides with the advent of far more powerful search methods.
+D: The largest increase in discoveries occurred between the 1990s and the 2000s, which suggests that the counts from the 1960s through the 1980s were recorded incorrectly.
+E: Discoveries depend on how many comets there are and on how hard astronomers look. The jump from 67 in the 1980s to 240 and then 830 coincides with the automated surveys of the 1990s, so the rise could reflect better detection rather than more comets; C names this limitation. B is the most tempting choice because it is accurate that the graph uses decades, but finer time resolution would not separate detection effort from the true number of comets. A argues for the blog's claim rather than explaining a limitation, and D draws an unwarranted conclusion that the earlier counts were wrong.
+Z: 發現彗星的數量同時取決於彗星有多少，以及天文學家搜尋得多努力。從 1980 年代的 67 顆跳升到 240 顆、再到 830 顆，恰好與 1990 年代開始的自動化巡天觀測同時發生，所以這個增加可能反映的是偵測能力提升，而不是彗星變多；C 點出了這個限制。B 最誘人，因為圖中確實以十年為單位，但就算時間解析度更細，也無法把搜尋力度與彗星的實際數量區分開來。A 是在替部落格的說法辯護，而不是說明限制；D 則毫無根據地推論早期的數字有誤。
+T: 彗星是難以捉摸的冰質天體，一生中大部分時間都待在太陽系寒冷的外圍；只有當軌道把它帶往內側時，它才會變暖、長出發光的彗尾，變得醒目。天文學家艾蓮娜．卡斯特維整理了 1960 年代到 2000 年代每十年發現的彗星數量。在二十世紀的大部分時間裡，新彗星主要是由勤奮的業餘觀測者用肉眼或小型望遠鏡巡視天空而發現；到了 1990 年代，配備靈敏數位相機的自動化巡天計畫開始在每個晴朗的夜晚有系統地掃描天空，並且成果極為豐碩。一個熱門科普部落格最近引用卡斯特維的統計，推測如今內太陽系中的彗星遠比半個世紀前多。
+TS: 哪個選項最能解釋為什麼圖中的數據本身無法證實部落格的推測？
+TA: 圖中每個年代發現的彗星數量都增加，這種模式一致到不可能是偶然，因此這個增加必定反映了太陽系中的真實變化。
+TB: 圖中以整個年代而非個別年份來呈現發現數，因此無法顯示任何一個年代之內彗星數量是否有變化。
+TC: 圖中顯示的是發現了多少顆彗星，而不是實際存在多少顆，而且最劇烈的增加恰好與強大得多的搜尋方法出現的時間相同。
+TD: 發現數增加最多的是 1990 年代到 2000 年代之間，這表示 1960 年代到 1980 年代的數字記錄有誤。
+L: Counts of discoveries reflect search effort, not just what exists｜發現數量反映的是搜尋力度，不只是實際存在的數量
+
+@@ lim-027 sci B
+P: Photoluminescent paint absorbs light while a room is illuminated and then releases it slowly as a faint glow that gradually diminishes, so it has become prevalent on markings for escape routes that must remain visible if a building's power fails. Building codes in many places stipulate that such markings stay brighter than 2 millicandelas per square meter (mcd/m²), the minimum considered legible in darkness. Physicist Wen Tsao charged a panel of a new paint under standard lighting, switched off the lights, and recorded the panel's brightness at intervals afterward. The paint's manufacturer, citing Tsao's measurements, extols the paint as one that will remain legible throughout an entire night without any power. Tsao, a prudent and candid scientist, has declined to endorse the advertisement.
+S: Which choice identifies the most significant limitation of Tsao's data for evaluating the manufacturer's claim?
+F: {"type":"line","title":"Brightness of a Photoluminescent Paint Panel After the Lights Were Switched Off","x":["0","5","10","20","30"],"xlab":"Time after lights were switched off (minutes)","ylab":"Brightness (mcd/m²)","ymin":0,"ymax":450,"step":50,"series":[{"name":"New photoluminescent paint","values":[420,160,95,52,34]}]}
+A: The panel's brightness decreased between every pair of consecutive measurements, which shows that the paint will eventually stop glowing altogether.
+B: The measurements end 30 minutes after the lights were switched off, far short of the full night over which the paint is claimed to stay legible.
+C: The panel was brightest immediately after the lights were switched off, so the measurements taken later in the trial are less trustworthy than the first one.
+D: The brightness fell more during the first 5 minutes than during the rest of the measurements combined, which shows that the paint's glow is erratic.
+E: The claim concerns an entire night, but the data stop at 30 minutes, when the panel was still at 34 mcd/m², well above the 2 mcd/m² minimum. Nothing in the graph shows whether the glow stays above that minimum for hours, so the timeframe is far too short: B. A is the most tempting choice because the brightness does fall at every step, but a steadily declining glow could still stay above the minimum all night, and the data cannot tell us either way. C offers no reason later readings would be less reliable, and D begins accurately (the drop from 420 to 160 exceeds the drop from 160 to 34) but a rapid early fade is a predictable pattern, not an erratic one.
+Z: 廣告的主張涵蓋一整夜，但數據在 30 分鐘時就停止了，當時面板亮度仍有 34 mcd/m²，遠高於 2 mcd/m² 的最低標準。圖中沒有任何資訊能顯示這種光芒能否在數小時內維持在最低標準以上，所以觀測時間太短：答案是 B。A 最誘人，因為亮度確實每一步都下降，但持續減弱的光芒仍有可能整夜維持在最低標準以上，數據無法判斷。C 沒有理由說明後來的讀數比較不可靠；D 前半正確（從 420 降到 160 的幅度大於從 160 降到 34），但初期快速減弱是可預期的模式，並不是「不穩定」。
+T: 蓄光漆在室內照明時吸收光線，之後再慢慢以逐漸減弱的微弱光芒釋放出來，因此已普遍用於標示逃生路線——這些路線在建築物停電時必須仍然看得見。許多地方的建築法規規定，這類標示的亮度必須高於每平方公尺 2 毫燭光（mcd/m²），這是在黑暗中被認為可辨識的最低亮度。物理學家曹文在標準照明下為一塊新型漆料面板充光，接著關燈，並在之後的幾個時間點記錄面板的亮度。這種漆的製造商引用曹文的測量結果，大力讚揚這種漆在完全沒有電力的情況下，能整夜保持可辨識。審慎而坦率的曹文拒絕為這則廣告背書。
+TS: 哪個選項指出了曹文的數據在評估製造商的主張時最重大的限制？
+TA: 面板的亮度在每兩次相鄰的測量之間都下降，這顯示這種漆最終會完全停止發光。
+TB: 測量在關燈後 30 分鐘就結束了，遠遠不及廣告聲稱這種漆能保持可辨識的一整夜。
+TC: 面板在剛關燈時最亮，因此試驗後段的測量值不如第一次的測量值可靠。
+TD: 前 5 分鐘的亮度降幅比其餘所有測量期間加起來還大，這顯示這種漆的光芒不穩定。
+L: Timeframe too short for an all-night claim｜觀測時間太短，無法支持「整夜」的主張
+
+@@ lim-028 soc A
+P: Last year, the Brindlewood school district replaced the antiquated static digital textbook used in its ninth-grade biology course with an interactive e-textbook featuring embedded animations, quizzes, and simulations. The district's software automatically logs how many minutes each student keeps the textbook open on a school-issued tablet, and education researcher Siobhan Kearney meticulously compiled these logs for the four high schools in the district. As the graph shows, students at every school kept the new textbook open far longer than they had kept the old one open. Citing this conspicuous surge, a district administrator who is an ardent proponent of educational technology contends that the interactive e-textbook has substantially improved students' mastery of biology and that the district should adopt similar materials in other subjects.
+S: Which additional information would be most useful in evaluating the administrator's contention?
+F: {"type":"bar","title":"Average Minutes per Week Students Kept the Biology Textbook Open, by School and Textbook","x":["Ashgrove","Birchfield","Copley","Dunmore"],"xlab":"High school","ylab":"Time textbook was open (minutes per week)","ymin":0,"ymax":120,"step":20,"series":[{"name":"Previous static textbook","values":[48,52,40,61]},{"name":"Interactive e-textbook","values":[95,110,88,102]}]}
+A: Students' scores on comparable biology assessments in the year before and the year after the switch
+B: The number of minutes per week students kept the interactive e-textbook open on weekends as opposed to weekdays
+C: The number of animations, quizzes, and simulations included in each chapter of the interactive e-textbook
+D: Whether students at Copley kept each textbook open for fewer minutes than did students at the other three schools
+E: The graph measures minutes a textbook was open, a proxy that may say little about learning: a student can leave a tablet open while doing something else, and engaging features can absorb time without deepening understanding. To evaluate a claim about mastery of biology, the administrator needs a direct measure of learning, such as assessment scores before and after the switch (A). B is the most tempting choice because it would refine the usage data, but more detail about minutes is still more of the same proxy. C describes the textbook rather than its effect, and D is already answerable from the graph (Copley's 40 and 88 are the lowest values) and says nothing about learning.
+Z: 圖中衡量的是課本「開啟的分鐘數」，這個替代指標未必能反映學習成效：學生可能讓平板開著卻在做別的事，吸引人的功能也可能占用時間卻沒有加深理解。要評估關於「生物學精熟程度」的主張，這位行政人員需要直接衡量學習的指標，例如更換課本前後的評量成績（A）。B 最誘人，因為它能讓使用數據更精細，但更多關於分鐘數的細節，仍然只是同一個替代指標。C 描述的是課本本身而不是它的效果；D 從圖中就能回答（科普利高中的 40 和 88 是最低值），而且與學習無關。
+T: 去年，布林德伍德學區把九年級生物課使用的老舊靜態電子課本，換成內嵌動畫、小測驗和模擬實驗的互動式電子課本。學區的軟體會自動記錄每位學生在學校配發的平板上開啟課本的分鐘數，教育研究者希歐涵．科尼仔細彙整了學區內四所高中的這些紀錄。如圖所示，每所學校的學生開啟新課本的時間都遠比舊課本長。一位熱衷推動教育科技的學區行政人員引用這個顯著的激增，主張互動式電子課本大幅提升了學生對生物學的精熟程度，並主張學區應該在其他科目採用類似的教材。
+TS: 哪一項額外資訊對評估這位行政人員的主張最有用？
+TA: 更換課本前一年與後一年，學生在可相互比較的生物學評量中的成績
+TB: 學生每週在週末與平日開啟互動式電子課本的分鐘數
+TC: 互動式電子課本每一章所包含的動畫、小測驗和模擬實驗的數量
+TD: 科普利高中的學生開啟兩種課本的分鐘數，是否都比其他三所學校的學生少
+L: Time spent is a proxy; the claim is about learning｜使用時間只是替代指標，主張談的是學習成效
+
+@@ lim-029 soc D
+P: In the hill country of Ostrel, older speakers traditionally call a small walled orchard a <i>tun</i>, but this rustic word has dwindled as residents have increasingly adopted the standard term. Linguist Iker Zubiri mailed questionnaires to randomly selected households across the region, asking each respondent which word he or she ordinarily uses for such an orchard, and sorted the returned questionnaires by the respondent's age. Zubiri acknowledges that the word is moribund among younger speakers, but he maintains that it remains the predominant term among Ostrel's oldest residents and is therefore not yet obsolete. He points to the salient figure for respondents aged 75 and older as decisive evidence for this view.
+S: Which choice identifies a limitation of the data for evaluating Zubiri's claim about Ostrel's oldest residents?
+F: {"type":"table","title":"Ostrel Questionnaire Respondents Who Ordinarily Use the Word Tun, by Age Group","cols":["Age group (years)","Number of respondents","Respondents who use tun (%)"],"rows":[["18–34","212","9"],["35–54","188","21"],["55–74","164","38"],["75 and older","11","82"]]}
+A: Respondents aged 18–34 used <i>tun</i> at the lowest rate, 9%, which is too low to reveal anything meaningful about how the word is used in the region.
+B: The age groups in the table span different numbers of years, so the percentages for the four groups cannot be compared with one another in any way.
+C: The figure of 82% for respondents aged 75 and older is so much higher than the figures for the other groups that it must have resulted from a recording error.
+D: The figure for respondents aged 75 and older is based on only 11 people, far fewer than in any other group, so it may not reflect that age group as a whole.
+E: Zubiri rests his claim on the 82% figure, but only 11 respondents aged 75 and older returned questionnaires, compared with 164 to 212 in each other group. With so few people, a handful of answers could swing the percentage dramatically, so D identifies the limitation: a very small subgroup. C is the most tempting choice because it also casts doubt on the 82% figure, but a striking value is not evidence of an error; the problem is the tiny base, not the recording. A judges the youngest group irrelevantly, and B overstates a minor issue: groups of different widths can still be compared.
+Z: 蘇比里的主張建立在 82% 這個數字上，但 75 歲以上的受訪者只有 11 人寄回問卷，其他各組則有 164 到 212 人。人數這麼少，只要少數幾個人的答案不同，百分比就可能大幅波動，所以 D 指出了限制：子群體樣本太小。C 最誘人，因為它也質疑 82% 這個數字，但一個驚人的數值並不能證明記錄有誤；問題在於樣本基數太小，而不是記錄。A 對最年輕組的評論與主張無關；B 誇大了一個小問題：年齡跨度不同的組別仍然可以比較。
+T: 在奧斯特爾的丘陵地區，年長的說話者傳統上把有圍牆的小果園稱為 <i>tun</i>，但隨著居民越來越常採用標準用語，這個帶有鄉土氣息的詞已逐漸式微。語言學家伊克爾．蘇比里把問卷寄給全區隨機抽選的家戶，詢問每位受訪者平常用哪個詞稱呼這種果園，並依受訪者的年齡整理寄回的問卷。蘇比里承認這個詞在年輕說話者之間已奄奄一息，但他堅持它仍是奧斯特爾最年長居民之間的主要用語，因此尚未過時。他指出 75 歲以上受訪者那個醒目的數字，作為支持這個觀點的決定性證據。
+TS: 哪個選項指出了這些數據在評估蘇比里關於奧斯特爾最年長居民的主張時的一項限制？
+TA: 18–34 歲的受訪者使用 <i>tun</i> 的比例最低，只有 9%，低到無法揭示這個詞在該地區使用情形的任何有意義資訊。
+TB: 表中各年齡組涵蓋的年數不同，因此四個組別的百分比完全無法互相比較。
+TC: 75 歲以上受訪者的 82% 遠高於其他組別，因此必定是記錄錯誤造成的。
+TD: 75 歲以上受訪者的數字只根據 11 個人，遠少於其他任何組別，因此可能無法反映整個年齡層的情況。
+L: A dramatic percentage from a tiny subgroup｜驚人的百分比來自極小的子群體
+
+@@ lim-030 hum C
+P: The venerable farmhouses of the Haldervik Valley that date from the seventeenth century are admired for their enduring timber frames, and architectural historian Henrik Vikström has meticulously catalogued every one of them still standing. He recorded how each house's frame meets the ground: on a raised plinth of stone, on a horizontal timber sill laid directly on the soil, or on upright earth-fast posts sunk into the ground. Timber in contact with damp soil is notoriously susceptible to rot, whereas a stone plinth keeps the frame dry. On the basis of Vikström's catalogue, a regional heritage guide asserts that the valley's seventeenth-century builders overwhelmingly favored stone plinths over the alternatives.
+S: Which choice best explains why the data in the table cannot by themselves establish that most farmhouses built in the Haldervik Valley in the 1600s rested on stone plinths?
+F: {"type":"table","title":"Surviving Haldervik Valley Farmhouses Built 1600–1699, by Type of Foundation","cols":["Type of foundation","Surviving houses (number)","Share of surviving houses (%)"],"rows":[["Stone plinth","40","80"],["Timber sill on soil","7","14"],["Earth-fast posts","3","6"],["Total","50","100"]]}
+A: Only 3 of the surviving houses rest on earth-fast posts, too few for the catalogue to show how such houses were constructed.
+B: The table reports both counts and percentages, and the two kinds of figures could lead to conflicting conclusions about the houses.
+C: The table includes only houses that are still standing, and houses on stone plinths were probably more likely than others to survive.
+D: All the houses in the table were built in the 1600s, so the data cannot show how farmhouses in the valley were built in later centuries.
+E: Vikström catalogued only survivors. Because timber touching damp soil rots, houses on sills or earth-fast posts would have been more likely to collapse or be torn down over three centuries, so stone-plinth houses could be overrepresented among survivors even if they were a minority of those originally built. C names this survivorship bias. D is the most tempting choice because it is true that the data cover only the 1600s, but the guide's assertion is itself about the 1600s, so that limitation is irrelevant. A concerns construction details rather than how common each type was, and B is wrong because the counts and percentages agree (40 of 50 is 80%).
+Z: 維克斯特倫只記錄了現存的房屋。由於接觸潮濕土壤的木材會腐爛，以木地檻或埋入地中的柱子為基礎的房屋，在三百多年間更可能倒塌或被拆除；因此，即使石基座房屋在當初興建的房屋中只占少數，它們在現存房屋中仍可能比例偏高。C 點出了這種倖存者偏差。D 最誘人，因為數據確實只涵蓋 1600 年代，但導覽手冊的主張本身就是關於 1600 年代，所以這個限制無關。A 談的是建造細節，而不是各類型有多普遍；B 錯在數量與百分比彼此一致（50 棟中的 40 棟就是 80%）。
+T: 哈爾德維克谷地建於十七世紀、歷史悠久的農舍，以經久耐用的木構架受人讚賞，建築史學家亨里克．維克斯特倫為每一棟仍然屹立的這類農舍仔細建立了目錄。他記錄了每棟房屋的構架如何與地面接觸：架在高起的石基座上、架在直接鋪於土上的水平木地檻上，或是架在埋入地中的直立柱子上。與潮濕土壤接觸的木材出了名地容易腐爛，而石基座則能讓構架保持乾燥。一份地方文化遺產導覽手冊根據維克斯特倫的目錄主張，谷地十七世紀的工匠絕大多數偏好石基座，而非其他做法。
+TS: 哪個選項最能解釋為什麼表中的數據本身無法證實「1600 年代在哈爾德維克谷地興建的農舍大多建在石基座上」？
+TA: 現存房屋中只有 3 棟建在埋入地中的柱子上，數量太少，目錄無法顯示這類房屋是如何建造的。
+TB: 表中同時列出數量與百分比，這兩種數字可能導致關於這些房屋的相互矛盾的結論。
+TC: 表中只包括仍然屹立的房屋，而建在石基座上的房屋很可能比其他房屋更容易保存下來。
+TD: 表中所有房屋都建於 1600 年代，因此數據無法顯示谷地在之後幾個世紀如何建造農舍。
+L: Survivorship: what lasted is not a fair sample of what was built｜倖存者偏差：留存下來的不能代表當初建造的全部

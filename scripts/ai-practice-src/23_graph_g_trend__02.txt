@@ -1,0 +1,181 @@
+# Graphs & Tables — TRENDS & IMPLICATIONS in the data, set 2 (hypothetical practice scenarios; researcher names are fictional)
+
+@@ trd-011 sci B
+P: On a desert floor at midday, the ground can grow scorching enough to kill a foraging ant within minutes, yet the hottest hours also offer a reprieve, since lizards and other predators retreat into the shade. Ecologist Tavita Faleolo hypothesized that two ant species sharing a stretch of arid scrubland avoid direct competition for scarce seeds by foraging under different thermal conditions, a strategy known as temporal niche partitioning. She tallied the foraging trips made by colonies of the ochre harvester ant and of the silver desert ant, a species whose reflective hairs are thought to mitigate heat stress, at a range of ground temperatures. Her data appear to corroborate the idea that each species exploits a distinct thermal window.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Foraging Trips by Colonies of Two Desert Ant Species at Different Ground Temperatures","x":["20","25","30","35","40","45"],"xlab":"Ground surface temperature (°C)","ylab":"Foraging trips per colony per hour","ymin":0,"ymax":300,"step":50,"series":[{"name":"Ochre harvester ant","values":[120,190,250,210,110,30]},{"name":"Silver desert ant","values":[10,20,40,90,160,230]}]}
+A: Foraging by both species increased as ground temperature rose, but the silver desert ant's foraging increased more steeply than the ochre harvester ant's did.
+B: Ochre harvester ant foraging peaked at 30°C and then declined, whereas silver desert ant foraging rose at every temperature and surpassed it by 40°C.
+C: At every temperature above 30°C, silver desert ant colonies made more foraging trips per hour than ochre harvester ant colonies did.
+D: Ochre harvester ant foraging declined at every temperature above 25°C, while silver desert ant foraging rose at every temperature shown.
+E: B traces both lines correctly: the ochre harvester ant rises to its highest point at 30°C (250 trips) and then falls (210, 110, 30), while the silver desert ant climbs at every step (10 to 230) and overtakes the ochre ant at 40°C (160 vs 110). C is the most tempting choice because the silver ant does dominate at the hottest temperatures, but at 35°C it made only 90 trips compared with the ochre ant's 210, so it did not lead at "every temperature above 30°C." A is wrong because the ochre ant's foraging fell above 30°C, and D is wrong because the ochre ant's foraging rose from 190 to 250 between 25°C and 30°C.
+Z: B 正確描述了兩條線：赭色收穫蟻在 30°C 時達到最高點（250 次），之後下降（210、110、30）；銀色沙漠蟻則每一步都上升（從 10 到 230），並在 40°C 時超越赭色收穫蟻（160 對 110）。C 最誘人，因為銀色沙漠蟻在最高溫時確實占優勢，但在 35°C 時牠只有 90 次，赭色收穫蟻則有 210 次，所以並非「30°C 以上的每個溫度」都領先。A 錯在赭色收穫蟻的覓食在 30°C 以上下降；D 錯在赭色收穫蟻的覓食在 25°C 到 30°C 之間從 190 次升到 250 次。
+T: 正午的沙漠地面可能熱到在幾分鐘內就讓覓食的螞蟻喪命，但最熱的時段也提供了喘息的機會，因為蜥蜴和其他掠食者會退到陰涼處。生態學家塔維塔．法雷歐洛提出假說：在同一片乾旱灌叢中生活的兩種螞蟻，藉由在不同的溫度條件下覓食，來避免直接爭奪稀少的種子；這種策略稱為「時間生態區位分化」。她統計了赭色收穫蟻與銀色沙漠蟻（一種據信能以反光的體毛減輕熱壓力的物種）的蟻群在不同地面溫度下的覓食次數。她的數據似乎證實了兩個物種各自利用不同溫度區間的看法。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 兩個物種的覓食都隨地面溫度升高而增加，但銀色沙漠蟻的覓食增加得比赭色收穫蟻更陡。
+TB: 赭色收穫蟻的覓食在 30°C 時達到高峰後下降；銀色沙漠蟻的覓食則在每個溫度都上升，並在 40°C 時超越前者。
+TC: 在 30°C 以上的每一個溫度，銀色沙漠蟻蟻群每小時的覓食次數都多於赭色收穫蟻蟻群。
+TD: 赭色收穫蟻的覓食在 25°C 以上的每個溫度都下降，而銀色沙漠蟻的覓食在圖中每個溫度都上升。
+L: Find each line's peak, then locate the crossover｜先找出每條線的高峰，再找出交叉點
+
+@@ trd-012 soc C
+P: The gender earnings ratio, women's median hourly earnings expressed as a percentage of men's, is a common barometer of workplace equity. Labor economist Halina Wróbel compared the ratio across age groups in one country's wage surveys from 2000 and 2020. Some commentators had perceived a sweeping convergence over those decades, but Wróbel suspected that progress was concentrated among workers at the outset of their careers, while a persistent discrepancy lingered among older workers, whose earnings reflect the cumulative effect of decades of differences in promotions and interrupted employment. Wróbel concludes that the ratio's improvement over the two decades was far from uniform across the life course: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"bar","title":"Women's Median Hourly Earnings as a Percentage of Men's, by Age Group, 2000 and 2020","x":["18–24","25–34","35–44","45–54","55–64"],"xlab":"Age group (years)","ylab":"Women's earnings as a percentage of men's (%)","ymin":50,"ymax":100,"step":10,"series":[{"name":"2000","values":[90,83,76,72,70]},{"name":"2020","values":[98,89,80,74,71]}]}
+A: in both 2000 and 2020, women's earnings as a percentage of men's were highest among workers aged 18–24 and lowest among workers aged 55–64, the oldest group shown.
+B: the ratio rose in every age group, and by 2020 women aged 25–34 earned more than 90% of what men in that age group earned.
+C: the ratio rose by 8 percentage points among workers aged 18–24, from 90% to 98%, but by only 1 point among workers aged 55–64, from 70% to 71%.
+D: the ratio among workers aged 55–64 in 2020 (71%) was still lower than the ratio among workers aged 45–54 had been in 2000 (72%).
+E: Wróbel's point concerns the size of the improvement in different age groups, so the completion must compare changes between 2000 and 2020. C does exactly that: the youngest group gained 8 points (90% to 98%), while the oldest gained only 1 (70% to 71%). A is the most tempting choice because it is accurate, but it describes the age pattern within each year and says nothing about how much the ratio improved in each group. B is wrong because the 2020 ratio for ages 25–34 is 89%, not more than 90%, and D, though accurate, compares different groups in different years and does not show unequal improvement.
+Z: 沃柏爾的重點在於不同年齡組「改善幅度」的大小，所以完成句必須比較 2000 年到 2020 年之間的變化。C 正好做到這一點：最年輕的一組上升 8 個百分點（90% 到 98%），最年長的一組只上升 1 個百分點（70% 到 71%）。A 最誘人，因為它的內容正確，但它描述的是每一年內各年齡組的高低，完全沒提到各組改善了多少。B 錯在 2020 年 25–34 歲組的比率是 89%，並未超過 90%；D 雖然正確，但比較的是不同年份的不同年齡組，無法顯示改善幅度不均。
+T: 性別收入比（女性時薪中位數占男性的百分比）是衡量職場公平的常用指標。勞動經濟學家哈莉娜．沃柏爾比較了某國 2000 年與 2020 年工資調查中各年齡組的這項比率。有些評論者認為這幾十年間出現了全面的趨同，但沃柏爾懷疑，進步主要集中在職涯起步階段的勞工身上，而年長勞工之間持續存在的差距依然揮之不去，因為他們的收入反映了數十年來在升遷與就業中斷方面差異的累積效應。沃柏爾的結論是，這二十年間比率的改善在人生各階段之間遠非一致：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 在 2000 年和 2020 年，女性收入占男性收入的百分比都是在 18–24 歲勞工中最高，在圖中最年長的 55–64 歲勞工中最低。
+TB: 每個年齡組的比率都上升了，而且到 2020 年，25–34 歲女性的收入超過同年齡組男性的 90%。
+TC: 18–24 歲勞工的比率上升了 8 個百分點，從 90% 升到 98%；但 55–64 歲勞工的比率只上升 1 個百分點，從 70% 升到 71%。
+TD: 2020 年 55–64 歲勞工的比率（71%）仍低於 2000 年 45–54 歲勞工的比率（72%）。
+L: A claim about change needs a comparison across years, not within one year｜關於「變化」的主張需要跨年份比較，而非同一年內的比較
+
+@@ trd-013 sci D
+P: Many bacteria do not drift alone but cluster in biofilms, slimy communities encased in a matrix of sugars and proteins that they secrete. Biofilms are notoriously resilient: cells embedded in them can withstand antibiotic doses that would readily kill free-floating cells, a phenomenon that hampers the treatment of persistent infections. Microbiologist Kwabena Amponsah grew biofilms of five strains of one bacterial species and measured how many cells survived a 24-hour antibiotic exposure. He anticipated that thicker biofilms would generally bolster protection, but he cautioned that the matrix's chemical composition, not merely its bulk, might also be paramount, so a strain could deviate from the general trend.
+S: Which choice best describes the exception to the overall pattern shown in the table?
+F: {"type":"table","title":"Biofilm Thickness and Survival After a 24-Hour Antibiotic Exposure in Five Bacterial Strains","cols":["Strain","Biofilm thickness (micrometers)","Cells surviving antibiotic exposure (%)"],"rows":[["KT-1","12","3.1"],["KT-2","25","8.4"],["KT-3","41","19.7"],["KT-4","58","6.2"],["KT-5","73","34.5"]]}
+A: KT-1 had both the thinnest biofilm (12 micrometers) and the lowest survival rate (3.1%) of the five strains.
+B: KT-3's survival rate (19.7%) was more than twice KT-2's (8.4%), even though KT-3's biofilm was less than twice as thick as KT-2's.
+C: KT-2 had a thinner biofilm than KT-3 did but a higher rate of survival after antibiotic exposure.
+D: KT-4 had the second-thickest biofilm (58 micrometers) but a lower survival rate (6.2%) than either KT-2 or KT-3.
+E: Overall, survival rises with biofilm thickness, and KT-4 breaks that pattern: its biofilm is thicker than those of KT-2 and KT-3 (58 vs 25 and 41 micrometers), yet its survival rate, 6.2%, is lower than both of theirs (8.4% and 19.7%). B is the most tempting choice because it is accurate (19.7% exceeds 16.8%, twice 8.4%, while 41 is less than 50, twice 25) and points to a disproportion, but KT-3 still follows the overall pattern of thicker biofilm, higher survival, so it is not an exception. A is accurate but describes the extreme end of the pattern rather than an exception, and C misreads the table, since KT-2's survival rate (8.4%) is lower than KT-3's (19.7%).
+Z: 整體而言，存活率隨生物膜厚度增加而上升，而 KT-4 打破了這個模式：它的生物膜比 KT-2 和 KT-3 厚（58 對 25 和 41 微米），存活率卻只有 6.2%，比兩者都低（8.4% 和 19.7%）。B 最誘人，因為它是正確的（19.7% 超過 8.4% 的兩倍 16.8%，而 41 小於 25 的兩倍 50），也指出了不成比例的現象，但 KT-3 仍符合「生物膜越厚、存活率越高」的整體模式，所以不是例外。A 雖然正確，但描述的是模式的極端值而不是例外；C 讀錯了表格，因為 KT-2 的存活率（8.4%）低於 KT-3（19.7%）。
+T: 許多細菌並不單獨漂流，而是聚集成生物膜——包覆在它們自行分泌的醣類與蛋白質基質中的黏滑群落。生物膜以頑強著稱：嵌在其中的細胞能承受足以輕易殺死游離細胞的抗生素劑量，這種現象妨礙了頑固感染的治療。微生物學家夸本納．阿姆彭薩培養了同一種細菌五個菌株的生物膜，並測量在 24 小時抗生素處理後存活的細胞比例。他預期較厚的生物膜大致上會增強保護作用，但也提醒，基質的化學組成（而不只是它的厚度）可能同樣至關重要，所以某個菌株可能偏離整體趨勢。
+TS: 哪個選項最能描述表中整體模式的例外？
+TA: KT-1 在五個菌株中生物膜最薄（12 微米），存活率也最低（3.1%）。
+TB: KT-3 的存活率（19.7%）是 KT-2（8.4%）的兩倍以上，儘管 KT-3 的生物膜厚度不到 KT-2 的兩倍。
+TC: KT-2 的生物膜比 KT-3 薄，但抗生素處理後的存活率比較高。
+TD: KT-4 的生物膜厚度排名第二（58 微米），但存活率（6.2%）卻比 KT-2 和 KT-3 都低。
+L: An exception breaks the direction of the pattern; an extreme value does not｜例外是違反模式方向的資料，極端值不等於例外
+
+@@ trd-014 hum A
+P: For much of the twentieth century, translation was prevalent in opera houses outside major cities, where audiences often heard Italian, German, and French works sung in translation, since impresarios presumed that listeners would not tolerate hours of incomprehensible text. That changed with the advent of projected surtitles, brief translations displayed above the stage, which were first introduced in 1983. Musicologist Mireille Fontaine contends that surtitles, rather than any gradual shift in audiences' taste, enabled regional companies to embrace original-language performance, whereas the most prestigious metropolitan houses, with their cosmopolitan audiences and international casts, had begun abandoning translation decades earlier, long before surtitles became ubiquitous. She compiled the share of performances sung in the original language at two groups of opera houses from 1960 to 2010.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Opera Performances Sung in the Original Language at Two Groups of Opera Houses, 1960–2010","x":["1960","1970","1980","1990","2000","2010"],"xlab":"Year","ylab":"Performances sung in the original language (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Major metropolitan houses","values":[55,72,88,94,96,97]},{"name":"Regional houses","values":[12,15,24,58,84,93]}]}
+A: The major houses' share rose fastest between 1960 and 1980 and then leveled off, whereas the regional houses' share rose slowly until 1980 and then climbed steeply, nearly closing the gap by 2010.
+B: Both groups' shares rose in every decade shown, and the difference between the two groups was largest in 2010.
+C: The regional houses' share rose more between 1980 and 1990 than the major houses' share rose in any decade shown, so by 1990 regional houses performed a larger share of operas in the original language.
+D: The major houses' share was higher than the regional houses' share in every year shown, and the difference between the two groups shrank in every decade.
+E: A captures the shape of both lines: the major houses gained 17 and 16 points in the first two decades and only 6, 2, and 1 afterward, while the regional houses gained just 3 and 9 points before 1980 and then 34 and 26, ending only 4 points behind (93% vs 97%). D is the most tempting choice because its first half is true, but the difference grew before it shrank (43 points in 1960, 64 in 1980). B is wrong because the gap was smallest, not largest, in 2010, and C's first half is right (34 points) but its conclusion is false, since in 1990 the regional share (58%) was still well below the major houses' share (94%).
+Z: A 掌握了兩條線的形狀：大型都會歌劇院在前兩個十年分別上升 17 和 16 個百分點，之後只上升 6、2、1 個百分點；地區歌劇院在 1980 年以前只上升 3 和 9 個百分點，之後則上升 34 和 26 個百分點，最後只落後 4 個百分點（93% 對 97%）。D 最誘人，因為前半句正確，但兩者的差距是先擴大後縮小（1960 年 43 個百分點，1980 年 64 個百分點）。B 錯在 2010 年的差距最小而非最大；C 前半句正確（34 個百分點），但結論錯誤，因為 1990 年地區歌劇院的比例（58%）仍遠低於大型歌劇院（94%）。
+T: 二十世紀大部分時間，大城市以外的歌劇院普遍以譯文演唱，那裡的觀眾聽到的義大利、德國和法國作品往往是譯文版本，因為經紀人認定聽眾無法忍受好幾個小時聽不懂的歌詞。這種情形隨著投影字幕（顯示在舞台上方的簡短譯文）的出現而改變；投影字幕於 1983 年首度引進。音樂學家米蕾耶．楓丹主張，讓地區歌劇團得以採用原文演出的是投影字幕，而不是觀眾品味的逐漸轉變；至於最負盛名的都會歌劇院，由於擁有來自世界各地的觀眾和國際化的演出陣容，早在數十年前、遠在投影字幕普及之前，就開始捨棄譯文演唱。她彙整了 1960 年到 2010 年間兩類歌劇院以原文演唱的演出比例。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 大型歌劇院的比例在 1960 到 1980 年間上升最快，之後趨於平穩；而地區歌劇院的比例在 1980 年以前上升緩慢，之後急遽攀升，到 2010 年幾乎追平差距。
+TB: 兩類歌劇院的比例在圖中每個十年都上升，而且兩者的差距在 2010 年最大。
+TC: 地區歌劇院在 1980 到 1990 年間的上升幅度，大於大型歌劇院在任何一個十年的上升幅度，因此到 1990 年，地區歌劇院以原文演唱的比例更高。
+TD: 大型歌劇院的比例在圖中每一年都高於地區歌劇院，而且兩者的差距在每個十年都縮小。
+L: Compare when each line rises fastest, and track the gap decade by decade｜比較每條線何時上升最快，並逐一追蹤各十年的差距
+
+@@ trd-015 soc C
+P: Archaeologists have long debated how exotic artifacts such as glass beads and bronze ornaments reached communities far from the coast in one ancient region. Some speculate that inland villages traded directly with seafaring merchants; others advance the contention that coastal communities acted as intermediaries, acquiring imports first and only later passing them inland. Archaeologist Yasmin Tahiri reasoned that if the intermediary model is correct, imported grave goods should become prevalent at inland sites only after a discernible delay. She recorded the share of burials containing objects that originated overseas at a coastal cemetery and an inland cemetery across five successive periods, which she dated using radiocarbon analysis of charcoal from the graves.
+S: Based on the graph, which choice best describes what the data imply about the spread of imported goods?
+F: {"type":"bar","title":"Burials Containing Imported Grave Goods at Two Cemeteries, by Period","x":["Period I","Period II","Period III","Period IV","Period V"],"xlab":"Period (earliest to latest)","ylab":"Burials containing imported goods (%)","ymin":0,"ymax":50,"step":10,"series":[{"name":"Coastal cemetery","values":[4,18,35,38,40]},{"name":"Inland cemetery","values":[2,3,9,27,36]}]}
+A: Imported goods probably reached both communities at about the same time, since each cemetery already contained some burials with imported goods in Period I.
+B: Imported goods probably became steadily less common at the coast after Period III as more of them were passed on to inland communities.
+C: Imported goods probably reached the inland community later, since the inland share rose sharply only after the coastal share had largely leveled off.
+D: Imported goods probably became more common inland than on the coast by the final period, when the inland cemetery surpassed the coastal one.
+E: The coastal share climbs steeply from Period I to Period III (4% to 35%) and then changes little (38%, 40%), while the inland share stays low through Period III (2%, 3%, 9%) and then jumps to 27% and 36%. That lag is what C describes, and it fits Tahiri's intermediary model. A is the most tempting choice because both cemeteries do have some imports in Period I, but 2% versus 4% says little about timing; the far more telling pattern is how late the inland share took off. B is wrong because the coastal share kept rising slightly after Period III, and D is wrong because in Period V the inland share (36%) is still below the coastal share (40%).
+Z: 沿海墓地的比例從第一期到第三期急遽上升（4% 到 35%），之後變化很小（38%、40%）；內陸墓地的比例在第三期以前一直很低（2%、3%、9%），之後才跳升到 27% 和 36%。C 描述的正是這種落後現象，也符合塔希里的「中間人」模式。A 最誘人，因為兩座墓地在第一期確實都有一些進口物品，但 2% 對 4% 幾乎無法說明時間先後；更具說服力的模式是內陸比例很晚才起飛。B 錯在沿海比例在第三期之後仍小幅上升；D 錯在第五期內陸比例（36%）仍低於沿海（40%）。
+T: 考古學家長久以來爭論：在某個古代地區，玻璃珠和青銅飾品等外來器物是如何傳到遠離海岸的聚落。有些人推測內陸村落直接與航海商人交易；另一些人則主張沿海聚落扮演中間人，先取得進口物品，之後才轉傳到內陸。考古學家雅絲敏．塔希里推論，如果中間人模式正確，進口陪葬品在內陸遺址應該要經過一段明顯的延遲才變得普遍。她記錄了一座沿海墓地與一座內陸墓地在五個連續時期中含有源自海外物品的墓葬比例，並以墓中木炭的放射性碳分析來判定年代。
+TS: 根據圖表，哪個選項最能描述數據對於進口物品傳播情形的意涵？
+TA: 進口物品可能大約同時抵達兩個聚落，因為兩座墓地在第一期都已經有一些含進口物品的墓葬。
+TB: 第三期之後，隨著更多進口物品轉傳到內陸聚落，進口物品在沿海可能逐漸變得越來越少見。
+TC: 進口物品可能較晚才抵達內陸聚落，因為內陸比例要到沿海比例大致趨於平穩之後才急遽上升。
+TD: 到最後一期，進口物品在內陸可能比在沿海更普遍，因為內陸墓地的比例超越了沿海墓地。
+L: Look for a lag: when does each series take off?｜找出時間落差：每個數列何時開始起飛？
+
+@@ trd-016 sci B
+P: Leaves on the same tree can be strikingly divergent depending on where they grow. Sun leaves at the top of the crown are thick and replete with photosynthetic machinery, whereas shade leaves in the dim interior are thin and broad, investing less material per unit of area. Plant physiologist Hiroshi Takemura argues that this contrast reflects an inherent trade-off: the economical construction of shade leaves lets them thrive in faint light, but it leaves them unable to exploit intense light when it is abundant. He measured the photosynthesis rates of sun leaves and shade leaves from a single beech tree at six light levels. Takemura's measurements illustrate this trade-off: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"line","title":"Photosynthesis Rate of Sun and Shade Leaves from One Tree at Increasing Light Levels","x":["50","100","200","400","800","1,600"],"xlab":"Light intensity (micromoles of photons per square meter per second)","ylab":"Photosynthesis rate (micromoles of CO₂ per square meter per second)","ymin":0,"ymax":20,"step":4,"series":[{"name":"Sun leaves","values":[1,4,8,13,17,19]},{"name":"Shade leaves","values":[3,6,8,9,9,9]}]}
+A: the photosynthesis rate of sun leaves increased at every light level shown, rising from 1 micromole of CO₂ per square meter per second at the lowest light level to 19 at the highest.
+B: at light levels of 50 and 100 micromoles of photons, shade leaves photosynthesized faster than sun leaves did, but from 400 micromoles upward, shade leaves' rate stayed at 9 while sun leaves' rate rose from 13 to 19.
+C: both kinds of leaves photosynthesized at the same rate at a light level of 200 micromoles of photons, and both rates leveled off at light levels above 200.
+D: between light levels of 50 and 400 micromoles of photons, the photosynthesis rate of sun leaves rose by 12 units, twice as much as that of shade leaves rose.
+E: The trade-off has two sides: shade leaves should do better in faint light and worse in intense light. B supplies both: at 50 and 100 micromoles of photons, shade leaves outperform sun leaves (3 vs 1; 6 vs 4), and from 400 upward they stall at 9 while sun leaves keep climbing to 19. D is the most tempting choice because it is accurate (sun leaves rose from 1 to 13, shade leaves from 3 to 9) and shows sun leaves responding more strongly to added light, but it never shows the shade leaves' advantage in dim light. A is accurate but describes only sun leaves, and C's first half is right but its second half is wrong, since sun leaves' rate kept rising above 200.
+Z: 這個取捨有兩面：遮蔭葉應該在微弱光線下表現較好、在強光下表現較差。B 同時提供了這兩面：在 50 和 100 微莫耳光子時，遮蔭葉優於向陽葉（3 對 1；6 對 4）；而從 400 起，遮蔭葉停滯在 9，向陽葉則持續攀升到 19。D 最誘人，因為它是正確的（向陽葉從 1 升到 13，遮蔭葉從 3 升到 9），也顯示向陽葉對增加的光線反應更強，但它完全沒有呈現遮蔭葉在弱光下的優勢。A 雖正確，但只描述向陽葉；C 前半句正確，後半句錯誤，因為向陽葉的速率在 200 以上仍持續上升。
+T: 同一棵樹上的葉子，會因生長位置不同而截然不同。樹冠頂端的向陽葉又厚又充滿光合作用構造，而位於昏暗內部的遮蔭葉則又薄又寬，每單位面積投入的材料較少。植物生理學家竹村浩主張，這種對比反映了一種內在的取捨：遮蔭葉節省成本的構造讓它們能在微弱光線下茁壯，卻也讓它們在強光充足時無法善加利用。他測量了同一棵山毛櫸的向陽葉與遮蔭葉在六種光照強度下的光合作用速率。竹村的測量結果說明了這種取捨：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 向陽葉的光合作用速率在圖中每個光照強度都上升，從最低光照時的每平方公尺每秒 1 微莫耳二氧化碳，升到最高光照時的 19。
+TB: 在 50 和 100 微莫耳光子的光照強度下，遮蔭葉的光合作用比向陽葉快；但從 400 微莫耳起，遮蔭葉的速率停留在 9，向陽葉的速率則從 13 升到 19。
+TC: 在 200 微莫耳光子的光照強度下，兩種葉子的光合作用速率相同，而且在高於 200 的光照強度下，兩者的速率都趨於平穩。
+TD: 在 50 到 400 微莫耳光子的光照強度之間，向陽葉的光合作用速率上升了 12 個單位，是遮蔭葉上升幅度的兩倍。
+L: A trade-off needs both sides: an advantage in one condition and a disadvantage in the other｜取捨需要兩面：一種條件下的優勢與另一種條件下的劣勢
+
+@@ trd-017 soc D
+P: It has long been evident to economists that recessions do not afflict all workers equally. Labor economist Chiamaka Ezeani examined unemployment in the fictional country of Arvenia before, during, and after a severe downturn that began in 2008. She was especially interested in a hypothesis known as labor-market scarring, which holds that the detrimental effects of a recession on less-educated workers can linger for years, because prolonged joblessness degrades their skills and their professional networks and makes prospective employers wary of hiring them. Ezeani tracked the unemployment rates of three groups of workers, classified by their highest level of education, every two years from 2006 to 2016.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Unemployment Rate in Arvenia by Education Level, 2006–2016","x":["2006","2008","2010","2012","2014","2016"],"xlab":"Year","ylab":"Unemployment rate (%)","ymin":0,"ymax":16,"step":4,"series":[{"name":"No high school diploma","values":[7,9,15,14,12,10]},{"name":"High school diploma","values":[4.5,6,10,9,7,5.5]},{"name":"Bachelor's degree","values":[2,2.5,4.5,4,3,2]}]}
+A: All three groups' unemployment rates peaked in 2010, and by 2016 each group's rate had returned to its 2006 level.
+B: Between 2006 and 2010, the unemployment rate rose by about the same number of percentage points in all three groups.
+C: The gap between the unemployment rates of workers without a diploma and workers with a bachelor's degree was the same in 2016 as it had been in 2006.
+D: Unemployment rose in all three groups between 2006 and 2010, but by 2016 only workers with a bachelor's degree had returned to their 2006 rate.
+E: All three lines peak in 2010, but only the bachelor's-degree line comes all the way back (2% in 2006 and in 2016); workers with a high school diploma end at 5.5% rather than 4.5%, and those without a diploma at 10% rather than 7%, which is what D says. A is the most tempting choice because its first half is correct, but two of the three groups had not returned to their 2006 rates by 2016. B confuses absolute with relative change: each group's rate roughly doubled, but the increases in percentage points were very different (8, 5.5, and 2.5). C is wrong because the gap grew from 5 points (7% vs 2%) to 8 points (10% vs 2%).
+Z: 三條線都在 2010 年達到高峰，但只有學士學位那條線完全回到原點（2006 年與 2016 年都是 2%）；高中學歷勞工最後停在 5.5% 而非 4.5%，沒有高中文憑的勞工則停在 10% 而非 7%，這正是 D 所說的。A 最誘人，因為前半句正確，但到 2016 年，三組中有兩組沒有回到 2006 年的水準。B 混淆了絕對變化與相對變化：各組的失業率大約都翻倍，但以百分點計的增幅差異很大（8、5.5、2.5）。C 錯在差距從 5 個百分點（7% 對 2%）擴大到 8 個百分點（10% 對 2%）。
+T: 經濟學家早就明白，經濟衰退對所有勞工的打擊並不相同。勞動經濟學家奇亞瑪卡．艾澤阿尼研究了虛構國家阿爾維尼亞在 2008 年開始的一場嚴重衰退之前、期間和之後的失業情形。她特別關注一個稱為「勞動市場傷痕」的假說：該假說認為，經濟衰退對教育程度較低勞工的不利影響可能延續多年，因為長期失業會削弱他們的技能和人脈，也讓未來的雇主對僱用他們心存戒慎。艾澤阿尼從 2006 年到 2016 年每兩年追蹤一次三組勞工（依最高學歷分類）的失業率。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 三組的失業率都在 2010 年達到高峰，而且到 2016 年，每一組的失業率都回到了 2006 年的水準。
+TB: 在 2006 年到 2010 年之間，三組的失業率上升的百分點大致相同。
+TC: 2016 年沒有高中文憑的勞工與擁有學士學位的勞工之間的失業率差距，與 2006 年相同。
+TD: 三組的失業率在 2006 年到 2010 年之間都上升，但到 2016 年，只有擁有學士學位的勞工回到了 2006 年的失業率。
+L: Compare each line's endpoint with its own starting point｜比較每條線的終點與它自己的起點
+
+@@ trd-018 hum A
+P: For decades, nonprofit theaters have relied on subscribers, patrons who commit in advance to an entire season of productions, and many administrators regard falling subscription numbers as an ominous harbinger of shrinking audiences. Arts-management researcher Lars Engström is skeptical of that gloomy prognosis. Younger theatergoers, he observes, are reluctant to commit months ahead but remain avid consumers of live performance, preferring to choose individual productions spontaneously. Engström contends that audiences are not dwindling so much as changing the way they commit to a theater. To test this view, he compiled ticket sales at the Halvorsund Repertory Theater for five seasons spanning two decades, separating tickets sold to subscribers from single tickets.
+S: Based on the table, which choice best describes what the data imply about the theater's audience from 2005 to 2025?
+F: {"type":"table","title":"Tickets Sold at the Halvorsund Repertory Theater, by Type of Purchase, 2005–2025","cols":["Season","Tickets sold to subscribers (thousands)","Single tickets sold (thousands)","Total tickets sold (thousands)"],"rows":[["2005","84","26","110"],["2010","71","37","108"],["2015","58","51","109"],["2020","46","66","112"],["2025","39","72","111"]]}
+A: Falling subscription sales were offset by rising single-ticket sales, so total sales stayed between 108 and 112 thousand tickets in every season.
+B: Total ticket sales declined steadily over the period as subscribers abandoned the theater and were only partly replaced by single-ticket buyers.
+C: Single-ticket sales overtook subscription sales between 2010 and 2015, and the gap between the two kinds of sales then widened in every later season.
+D: Single-ticket sales grew fastest between 2020 and 2025, when they rose to 72 thousand, while subscription sales fell to 39 thousand.
+E: Subscription sales fell from 84,000 to 39,000 while single-ticket sales rose from 26,000 to 72,000, and the total barely moved (108,000 to 112,000), so the audience changed how it bought tickets rather than shrinking, as A says. C is the most tempting choice because single-ticket sales do overtake subscriptions, but in 2015 subscriptions (58,000) still exceeded single tickets (51,000); the crossover came between 2015 and 2020. B is wrong because total sales did not decline, and D is wrong because 2020–2025 saw the smallest gain in single-ticket sales (6,000), not the largest.
+Z: 預購套票的銷售從 84,000 張降到 39,000 張，單場票則從 26,000 張升到 72,000 張，而總數幾乎沒有變動（108,000 到 112,000 張），所以觀眾改變的是購票方式而非人數減少，正如 A 所說。C 最誘人，因為單場票確實超越了套票，但在 2015 年套票（58,000 張）仍多於單場票（51,000 張），交叉點出現在 2015 到 2020 年之間。B 錯在總銷售量並未下降；D 錯在 2020 到 2025 年是單場票增幅最小（6,000 張）而非最大的時期。
+T: 數十年來，非營利劇院一直依賴預購套票的觀眾——也就是事先承諾觀賞整季演出的觀眾——許多管理者把套票人數下降視為觀眾流失的不祥預兆。藝術管理研究者拉斯．恩斯壯對這種悲觀的預測抱持懷疑。他觀察到，年輕的觀眾不願意提前好幾個月做出承諾，但仍是熱衷的現場演出消費者，比較喜歡隨興挑選個別的演出。恩斯壯主張，觀眾與其說是在減少，不如說是改變了他們對劇院做出承諾的方式。為了檢驗這個看法，他彙整了哈佛松德劇團劇院橫跨二十年的五個演出季的售票數，並把賣給套票觀眾的票與單場票分開統計。
+TS: 根據表格，哪個選項最能描述數據對於 2005 年到 2025 年該劇院觀眾的意涵？
+TA: 下滑的套票銷售被上升的單場票銷售所抵銷，因此每個演出季的總售票數都維持在 10.8 萬到 11.2 萬張之間。
+TB: 在這段期間，隨著套票觀眾離開劇院、而單場票觀眾只填補了一部分，總售票數持續下降。
+TC: 單場票銷售在 2010 到 2015 年之間超越套票銷售，之後兩者的差距在每個演出季都擴大。
+TD: 單場票銷售在 2020 到 2025 年間成長最快，升到 7.2 萬張，而套票銷售則降到 3.9 萬張。
+L: Check the total column before concluding that an audience shrank｜在斷定觀眾減少之前，先看總數那一欄
+
+@@ trd-019 sci D
+P: Grazing animals face a perennial dilemma: every moment spent scanning the horizon for predators is a moment not spent eating. According to the "many eyes" hypothesis, animals in larger groups can afford to be less vigilant, since a predator is likely to be spotted by some companion. Behavioral ecologist Thandiwe Sithole predicted, however, that the benefit of each additional companion would diminish, because once a group is large enough to detect nearly every approaching predator, further members add little security. She also expected gazelles in dense bushland, where shrubs obstruct the view, to remain warier than those on open grassland. Sithole observed gazelles of one species feeding in groups of various sizes in both habitats.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"bar","title":"Time Individual Gazelles Spent Scanning for Predators, by Group Size and Habitat","x":["1","2–5","6–10","11–20","21–40"],"xlab":"Group size (number of gazelles)","ylab":"Time spent scanning (% of feeding time)","ymin":0,"ymax":60,"step":10,"series":[{"name":"Open grassland","values":[48,30,20,15,13]},{"name":"Bushland","values":[55,41,32,27,25]}]}
+A: Gazelles in bushland spent a greater share of their feeding time scanning than gazelles in open grassland did at every group size, and the difference between the habitats grew with every increase in group size.
+B: In both habitats, the time individual gazelles spent scanning fell by about the same amount with each increase in group size.
+C: In groups of 21–40, gazelles in both habitats spent less than a quarter of their feeding time scanning for predators.
+D: In both habitats, scanning time fell as group size increased, but most of the decline occurred between solitary gazelles and groups of 6–10, with relatively little change in larger groups.
+E: In open grassland, scanning drops 28 points between solitary gazelles and groups of 6–10 (48% to 20%) but only 7 more points in larger groups (to 13%); in bushland the drops are 23 points (55% to 32%) and then 7 (to 25%). That is the diminishing-returns pattern D describes. A is the most tempting choice because its first half is true, but the gap between habitats (7, 11, 12, 12, and 12 points) stops growing after groups of 6–10. B ignores the shrinking size of each drop, and C is wrong because bushland gazelles in groups of 21–40 scanned for 25% of their feeding time, exactly a quarter rather than less than a quarter.
+Z: 在開闊草原上，從獨自一隻到 6–10 隻的群體，警戒時間下降 28 個百分點（48% 到 20%），在更大的群體中只再降 7 個百分點（到 13%）；在灌木林中則是先降 23 個百分點（55% 到 32%），再降 7 個百分點（到 25%）。這就是 D 所描述的「報酬遞減」模式。A 最誘人，因為前半句正確，但兩種棲地之間的差距（7、11、12、12、12 個百分點）在 6–10 隻的群體之後就不再擴大。B 忽略了每一次降幅越來越小；C 錯在 21–40 隻群體中的灌木林瞪羚有 25% 的覓食時間在警戒，正好是四分之一，而非少於四分之一。
+T: 草食動物面臨一個長久存在的兩難：每花一刻掃視地平線提防掠食者，就少一刻用來進食。根據「多眼」假說，較大群體中的動物可以不必那麼警戒，因為掠食者很可能會被某個同伴發現。然而，行為生態學家坦迪薇．希托萊預測，每多一個同伴帶來的好處會遞減，因為一旦群體大到幾乎能察覺每一隻接近的掠食者，再多的成員也增加不了多少安全。她也預期，在灌木遮蔽視線的茂密灌木林中，瞪羚會比開闊草原上的瞪羚更加警覺。希托萊觀察了同一種瞪羚在兩種棲地中以不同規模群體進食的情形。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 在每一種群體規模下，灌木林中的瞪羚花在警戒上的覓食時間比例都高於開闊草原上的瞪羚，而且兩種棲地之間的差距隨群體規模每一次增加而擴大。
+TB: 在兩種棲地中，個別瞪羚的警戒時間隨群體規模每增加一級，下降的幅度大致相同。
+TC: 在 21–40 隻的群體中，兩種棲地的瞪羚花在警戒上的時間都少於覓食時間的四分之一。
+TD: 在兩種棲地中，警戒時間都隨群體規模增加而下降，但大部分的降幅出現在獨自一隻到 6–10 隻的群體之間，更大的群體則變化相對很小。
+L: Diminishing returns: compare early drops with later drops｜報酬遞減：比較前段降幅與後段降幅
+
+@@ trd-020 soc C
+P: The union wage premium is the amount by which unionized workers' pay exceeds that of comparable nonunion workers in the same industry. A prevalent assumption holds that as union membership in an industry shrinks, unions' bargaining power is undermined, so the premium they secure should diminish in tandem. Labor economist Rafael Ibarguren scrutinized this assumption using data from four industries in one country. He suspected that the relationship is more tenuous than commonly supposed, since in some industries a compact core of skilled union workers might retain potent influence even after membership falls. He compiled each industry's membership rate and wage premium for 1990 and 2020.
+S: Based on the table, which choice best describes what the data imply about the relationship between declining membership and the union wage premium?
+F: {"type":"table","title":"Union Membership and Union Wage Premium in Four Industries, 1990 and 2020","cols":["Industry","Union membership, 1990 (%)","Union membership, 2020 (%)","Wage premium, 1990 (%)","Wage premium, 2020 (%)"],"rows":[["Manufacturing","28","9","14","7"],["Construction","24","13","21","19"],["Transportation","31","18","16","15"],["Retail trade","9","4","8","2"]]}
+A: The industries in which membership fell by the most percentage points were also the industries in which the wage premium fell by the most percentage points.
+B: The wage premium fell in every industry, and by 2020 it had disappeared entirely in retail trade, the industry with the lowest membership.
+C: Although membership fell substantially in every industry, the premium in construction and in transportation changed by no more than 2 percentage points, so falling membership did not necessarily erode the premium.
+D: In 2020, the industry with the highest rate of union membership was also the industry with the largest union wage premium.
+E: Membership dropped sharply everywhere (by 11 to 19 points in three industries and from 9% to 4% in retail), yet the premium in construction slipped only from 21% to 19% and in transportation only from 16% to 15%; as C says, a shrinking membership did not always erode the premium. A is the most tempting choice because manufacturing had both the largest membership drop (19 points) and the largest premium drop (7 points), but the pattern does not hold across industries: transportation lost 13 points of membership and only 1 point of premium, while retail lost only 5 points of membership but 6 points of premium. B is wrong because a 2% premium has not disappeared, and D misreads the 2020 columns: transportation had the highest membership (18%), but construction had the largest premium (19%).
+Z: 各產業的工會會員率都大幅下降（其中三個產業下降 11 到 19 個百分點，零售業則從 9% 降到 4%），但營建業的薪資溢價只從 21% 降到 19%，運輸業只從 16% 降到 15%；正如 C 所說，會員減少不一定會侵蝕溢價。A 最誘人，因為製造業的會員率降幅最大（19 個百分點），溢價降幅也最大（7 個百分點），但這個模式並不適用於所有產業：運輸業會員率下降 13 個百分點，溢價只降 1 個百分點；零售業會員率只降 5 個百分點，溢價卻降了 6 個百分點。B 錯在 2% 的溢價並未消失；D 讀錯了 2020 年的欄位：會員率最高的是運輸業（18%），溢價最高的卻是營建業（19%）。
+T: 工會薪資溢價是指加入工會的勞工薪資高出同產業條件相當的非工會勞工的幅度。一種普遍的假設認為，當某產業的工會會員減少時，工會的談判力量就會被削弱，因此他們爭取到的溢價也應該隨之減少。勞動經濟學家拉斐爾．伊巴爾古倫以某國四個產業的數據仔細檢驗了這個假設。他懷疑兩者的關係比一般認為的更薄弱，因為在某些產業中，一小群技術純熟的工會勞工即使在會員減少後，仍可能保有強大的影響力。他彙整了各產業 1990 年與 2020 年的會員率和薪資溢價。
+TS: 根據表格，哪個選項最能描述數據對於「會員減少」與「工會薪資溢價」之間關係的意涵？
+TA: 會員率下降最多百分點的產業，同時也是薪資溢價下降最多百分點的產業。
+TB: 每個產業的薪資溢價都下降了，而且到 2020 年，會員率最低的零售業的溢價已完全消失。
+TC: 儘管每個產業的會員率都大幅下降，營建業和運輸業的溢價變化都不超過 2 個百分點，因此會員減少不一定會侵蝕溢價。
+TD: 在 2020 年，工會會員率最高的產業也是工會薪資溢價最高的產業。
+L: Test a proposed relationship industry by industry, not with one convenient case｜逐一檢驗每個產業，而不是只看一個方便的例子

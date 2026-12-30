@@ -1,0 +1,181 @@
+# Graphs & Tables — data that SUPPORT or WEAKEN a claim (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gs-051 sci C
+F: {"type":"table","title":"Possible Sources of Microbial Strains in New Sourdough Starters at Four Bakeries","cols":["Bakery","Starter strains also found in the flour (%)","Starter strains also found on the baker's hands (%)","Starter strains also found in the bakery air (%)"],"rows":[["Bakery 1","68","21","9"],["Bakery 2","74","14","6"],["Bakery 3","59","30","12"],["Bakery 4","71","18","7"]]}
+P: A sourdough starter—a fermenting paste of flour and water—teems with wild yeasts and bacteria, but the provenance of those microbes has long been ambiguous. Some bakers aver that their own hands, or the very air of a venerable bakery, impart a distinctive microbial signature. To ascertain where the organisms actually come from, microbiologist Yusuf Pellow had bakers at four bakeries each cultivate a new starter, then compared the strains that flourished in it with those he collected from the flour, from the baker's hands, and from the bakery air. Pellow concludes that at every bakery he studied, the flour was the predominant source of the starter's microbes.
+S: Which choice best describes data from the table that support Pellow's conclusion?
+A: At Bakery 3, 30% of the starter's strains were also found on the baker's hands, a higher percentage than at any other bakery.
+B: At each of the four bakeries, fewer than 20% of the starter's strains were also found on the baker's hands.
+C: At each bakery, a greater percentage of the starter's strains were found in the flour than on the baker's hands and in the air combined.
+D: At each of the four bakeries, more than 10% of the starter's strains were also found in the bakery air.
+E: Pellow concludes that flour was the main source at every bakery, so the support must show flour outweighing the other sources at all four. C does: flour exceeded hands plus air at Bakery 1 (68% vs. 30%), Bakery 2 (74% vs. 20%), Bakery 3 (59% vs. 42%), and Bakery 4 (71% vs. 25%). A is the most tempting distractor because it is accurate, but it highlights the hands' largest contribution at a single bakery and says nothing about the flour. B is false because Bakeries 1 and 3 exceeded 20% (21% and 30%), and D is false because only Bakery 3 exceeded 10% for air.
+Z: Pellow 的結論是每家麵包店的主要來源都是麵粉，因此支持的數據必須顯示四家店的麵粉都勝過其他來源。C 正是如此：麵粉都超過手部加空氣的總和——第 1 家（68% 對 30%）、第 2 家（74% 對 20%）、第 3 家（59% 對 42%）、第 4 家（71% 對 25%）。A 最容易誤選，因為數據正確，但它強調的是手部在單一麵包店最大的貢獻，完全沒提到麵粉。B 錯誤，因為第 1 與第 3 家超過 20%（21% 與 30%）；D 錯誤，因為只有第 3 家的空氣來源超過 10%。
+T: 酸種酵頭——一種由麵粉和水製成、正在發酵的糊狀物——充滿了野生酵母與細菌，但這些微生物的來源長久以來一直不明確。有些麵包師傅斷言，他們自己的雙手，或是歷史悠久的麵包店裡的空氣，會賦予酵頭獨特的微生物特徵。為了確定這些生物究竟從何而來，微生物學家尤素夫．佩洛請四家麵包店的師傅各自培養新的酵頭，再把在酵頭中大量繁殖的菌株，與他從麵粉、師傅雙手和店內空氣中採集的菌株加以比較。佩洛的結論是：在他研究的每一家麵包店，麵粉都是酵頭微生物的主要來源。
+TS: 哪個選項最能描述表格中支持佩洛結論的數據？
+TA: 在第 3 家麵包店，有 30% 的酵頭菌株也出現在師傅手上，比例高於其他任何一家。
+TB: 在四家麵包店中，每一家出現在師傅手上的酵頭菌株都不到 20%。
+TC: 在每一家麵包店，出現在麵粉中的酵頭菌株比例，都高於出現在師傅手上和空氣中的比例總和。
+TD: 在四家麵包店中，每一家出現在店內空氣中的酵頭菌株都超過 10%。
+L: "Predominant at every bakery" → flour beats the rest at all four｜「每家都是主要來源」→ 四家的麵粉都勝過其他來源
+
+@@ gs-052 sci D
+F: {"type":"line","title":"Average Winter Snowfall in Two Towns Near Lake Vessington, by Decade","x":["1970s","1980s","1990s","2000s","2010s"],"series":[{"name":"Brackwater (downwind of lake)","values":[210,225,248,270,291]},{"name":"Grestow (upwind of lake)","values":[140,138,135,137,132]}],"ymin":0,"ymax":300,"step":50,"ylab":"Average snowfall per winter (cm)","xlab":"Decade"}
+P: Each winter, cold air sweeping across the open water of Lake Vessington absorbs moisture and deposits it as snow on the towns downwind, a phenomenon known as lake-effect snow. Over recent decades, the lake's ice cover has dwindled, leaving more water exposed for longer. Meteorologist Corinne Halloway hypothesizes that this diminished ice cover has augmented lake-effect snowfall. To test the idea, she compared decade-by-decade averages for Brackwater, a town downwind of the lake, with those for Grestow, a town upwind of it that shares the region's climate but receives only meager lake moisture. Any increase attributable to the lake, she reasons, should be conspicuous downwind but negligible upwind.
+S: Which choice best describes data from the graph that support Halloway's hypothesis?
+A: In every decade shown, Brackwater received more snowfall, on average, than Grestow did.
+B: Average snowfall in Grestow increased steadily from the 1970s to the 2010s.
+C: Average snowfall in Brackwater was greater in the 1990s than it was in the 2000s.
+D: From the 1970s to the 2010s, average snowfall rose by about 80 cm in Brackwater while changing little in Grestow.
+E: Halloway predicts a clear increase downwind and almost none upwind. D matches that prediction: Brackwater rose from 210 to 291 cm (about 81 cm), while Grestow drifted from 140 to 132 cm. A is the most tempting distractor because it is accurate, but a downwind town might always get more snow than an upwind one; the hypothesis concerns change over time, not which town is snowier. B is false because Grestow's snowfall slightly declined, and C reverses the values (248 vs. 270 cm).
+Z: Halloway 預測下風處會明顯增加，上風處則幾乎不變。D 符合這個預測：布拉克沃特從 210 公分增加到 291 公分（約 81 公分），而格雷斯托只從 140 公分變為 132 公分。A 最容易誤選，因為它正確，但下風城鎮本來就可能一直比上風城鎮下更多雪；假說談的是隨時間的變化，而不是哪個城鎮雪比較多。B 錯誤，因為格雷斯托的降雪略為減少；C 把數值弄反了（248 公分對 270 公分）。
+T: 每年冬天，掠過韋辛頓湖開闊水面的冷空氣會吸收水氣，再以雪的形式落在下風處的城鎮，這種現象稱為湖效應降雪。近幾十年來，湖面的結冰範圍日漸縮小，使更多水面暴露更長的時間。氣象學家柯琳．哈洛威假設，結冰減少已經使湖效應降雪增加。為了驗證這個想法，她比較了位於湖泊下風處的布拉克沃特鎮，以及位於上風處的格雷斯托鎮每十年的平均值；格雷斯托與該地區氣候相同，但只得到很少的湖泊水氣。她推論，任何由湖泊造成的增加，在下風處應該很明顯，在上風處則微不足道。
+TS: 哪個選項最能描述圖表中支持哈洛威假設的數據？
+TA: 在圖中的每個十年，布拉克沃特的平均降雪量都多於格雷斯托。
+TB: 格雷斯托的平均降雪量從 1970 年代到 2010 年代穩定增加。
+TC: 布拉克沃特在 1990 年代的平均降雪量多於 2000 年代。
+TD: 從 1970 年代到 2010 年代，布拉克沃特的平均降雪量增加了約 80 公分，而格雷斯托幾乎沒有變化。
+L: Test vs. control: change downwind, no change upwind｜實驗組對照組：下風處有變化，上風處沒有
+
+@@ gs-053 soc B
+F: {"type":"table","title":"Enrollment in a Renewable-Energy Electricity Plan in Four Towns","cols":["Town","Enrollment format","Customers enrolled in renewable plan (%)","Customers who strongly prefer renewable energy (%)"],"rows":[["Ashby","Must request plan","9","41"],["Belcourt","Enrolled unless they opt out","82","39"],["Corran","Must request plan","12","44"],["Dunmere","Enrolled unless they opt out","78","43"]]}
+P: When a utility in the Dunholt region began offering a pricier plan powered entirely by renewable sources, a consultant asserted that enrollment would simply mirror customers' convictions: people who ardently favor clean energy would join, while those who were ambivalent would not, regardless of how the plan was presented. Economist Priya Sethuraman was dubious. She noted that in two towns, customers had to actively request the plan, whereas in two others they were enrolled automatically unless they opted out. Sethuraman also meticulously surveyed customers in all four towns to ascertain how many strongly preferred renewable energy, so that she could discern whether convictions differed appreciably from town to town.
+S: Which choice best describes data from the table that weaken the consultant's assertion?
+A: In each of the four towns, fewer than half of the customers surveyed said they strongly preferred renewable energy.
+B: Enrollment was 82% and 78% in the opt-out towns but only 9% and 12% in the other two, though stated preferences were similar in all four.
+C: A higher percentage of customers enrolled in the renewable plan in Corran than in Dunmere, where enrollment was automatic.
+D: In each of the four towns, the percentage of customers enrolled in the renewable plan exceeded the percentage who strongly preferred it.
+E: The consultant claims that enrollment reflects convictions, not presentation. B weakens this: convictions were nearly identical across towns (39%–44%), yet enrollment was roughly six to nine times higher where customers were enrolled automatically (82% and 78% vs. 9% and 12%). A is the most tempting distractor because it is accurate, but it describes convictions alone; it says nothing about whether enrollment tracked them. C reverses the table (12% vs. 78%), and D is false for the opt-in towns, where enrollment (9%, 12%) fell far below preference (41%, 44%).
+Z: 顧問主張報名人數反映的是信念，而非呈現方式。B 削弱了這個主張：各鎮的信念幾乎相同（39%–44%），但自動加入的城鎮報名率卻約為六到九倍（82% 與 78% 對 9% 與 12%）。A 最容易誤選，因為它正確，但它只描述信念本身，完全沒說報名率是否與信念一致。C 把表格看反了（12% 對 78%）；D 在需主動申請的城鎮並不成立，那裡的報名率（9%、12%）遠低於偏好比例（41%、44%）。
+T: 當鄧霍爾特地區的一家電力公司開始提供一種價格較高、完全以再生能源供電的方案時，一位顧問斷言，報名人數只會反映顧客的信念：熱切支持潔淨能源的人會加入，態度搖擺的人則不會，不論方案以什麼方式呈現。經濟學家普莉亞．塞圖拉曼對此存疑。她注意到，在兩個城鎮，顧客必須主動申請這個方案；而在另外兩個城鎮，除非顧客選擇退出，否則會被自動加入。塞圖拉曼也一絲不苟地調查了四個城鎮的顧客，以確定有多少人強烈偏好再生能源，好評估各鎮之間的信念是否有明顯差異。
+TS: 哪個選項最能描述表格中削弱該顧問主張的數據？
+TA: 在四個城鎮中，每一鎮受訪顧客中表示強烈偏好再生能源的都不到一半。
+TB: 選擇退出制城鎮的報名率為 82% 與 78%，另外兩鎮卻只有 9% 與 12%，儘管四鎮表達的偏好都差不多。
+TC: 科蘭鎮加入再生能源方案的顧客比例，高於採自動加入的鄧米爾鎮。
+TD: 在四個城鎮中，每一鎮加入再生能源方案的顧客比例都超過強烈偏好它的比例。
+L: Same convictions, very different enrollment → format matters｜信念相同、報名率差很多 → 呈現方式有影響
+
+@@ gs-054 hum A
+F: {"type":"bar","title":"Composition of Visitors to the Ellsworth Gallery of Fine Art on Paid and Free-Admission Days","x":["First-time visitors","Members","Returning nonmembers"],"series":[{"name":"Paid days","values":[24,46,30]},{"name":"Free-admission days","values":[57,15,28]}],"ymin":0,"ymax":60,"step":10,"ylab":"Share of visitors (%)","xlab":"Type of visitor"}
+P: Many art museums waive admission one day each month, but skeptics contend that such policies merely subsidize affluent regulars who would have come anyway, offering a discount to the very patrons who least need one. Hoping to elucidate who actually attends, researchers at the Ellsworth Gallery of Fine Art had visitors complete a cursory questionnaire at the entrance on both free days and paid days for an entire year. The gallery's director, Anouk Verhaegen, asserts that the free days do substantially broaden the museum's audience: rather than simply catering to devoted members, she argues, they draw a far larger proportion of people who have never set foot in the gallery before, a group that is otherwise conspicuously scarce.
+S: Which choice best describes data from the graph that support Verhaegen's assertion?
+A: First-time visitors made up 57% of attendees on free-admission days, compared with only 24% of attendees on paid days.
+B: On paid days, members made up a larger share of attendees than did either first-time visitors or returning nonmembers.
+C: Returning nonmembers made up a much larger share of attendees on free-admission days than on paid days.
+D: On free-admission days, members made up a larger share of attendees than first-time visitors did.
+E: Verhaegen claims that free days draw a much larger proportion of first-time visitors. A supports this directly: first-time visitors rose from 24% of attendees on paid days to 57% on free days. B is the most tempting distractor because it is accurate (46% vs. 24% and 30%), but it describes only paid days and so cannot show what free days accomplish. C misreads the bars (28% vs. 30%, a slight decrease), and D reverses the free-day values (15% vs. 57%).
+Z: Verhaegen 主張免費日吸引了比例高得多的首次參觀者。A 直接支持這一點：首次參觀者在付費日占 24%，在免費日則升到 57%。B 最容易誤選，因為它正確（46% 對 24% 與 30%），但它只描述付費日，無法顯示免費日帶來了什麼效果。C 看錯長條（28% 對 30%，略為下降）；D 把免費日的數值弄反了（15% 對 57%）。
+T: 許多美術館每月有一天免收門票，但懷疑者認為，這類政策只是補貼原本就會來的富裕常客，把折扣送給最不需要的那群贊助者。為了釐清實際上是誰來參觀，艾爾斯沃斯美術館的研究人員在整整一年中，請免費日與付費日的觀眾都在入口處填寫一份簡短問卷。館長安努克．費爾哈亨主張，免費日確實大幅擴大了美術館的觀眾群：她認為，免費日不只是迎合忠實會員，而是吸引了比例高得多、從未踏進美術館的人，而這群人在其他日子明顯稀少。
+TS: 哪個選項最能描述圖表中支持費爾哈亨主張的數據？
+TA: 首次參觀者在免費日占參觀人數的 57%，而在付費日只占 24%。
+TB: 在付費日，會員占參觀人數的比例高於首次參觀者，也高於回訪的非會員。
+TC: 回訪的非會員在免費日所占的參觀人數比例，遠高於付費日。
+TD: 在免費日，會員占參觀人數的比例高於首次參觀者。
+L: Compare first-timers across the two kinds of days｜比較兩種日子的首次參觀者比例
+
+@@ gs-055 soc B
+F: {"type":"line","title":"Rural and Urban Population of Varenna Province, 1860–1910","x":["1860","1870","1880","1890","1900","1910"],"series":[{"name":"Rural population","values":[410,432,451,455,402,351]},{"name":"Urban population","values":[62,70,79,88,146,205]}],"ymin":0,"ymax":500,"step":100,"ylab":"Population (thousands)","xlab":"Census year"}
+P: Until the late nineteenth century, the province of Varenna was overwhelmingly rural, and most of its inhabitants lived in sparse farming hamlets. In 1890, however, a railway linked the province's market towns to the coastal cities, and demographer Tobias Grevenbroek argues that this event was a watershed. Before the railway, he notes, the slow, arduous, and costly journey to the cities deterred many would-be migrants, so rural families simply grew larger. Drawing on meticulous census records, Grevenbroek contends that <u>the railway's arrival transformed a countryside that had been growing steadily into one that was steadily losing people</u>, as young workers flocked to lucrative factory jobs that had abruptly become accessible.
+S: Which choice most effectively uses data from the graph to support the underlined claim?
+A: The urban population of Varenna grew in every decade from 1860 to 1910, more than tripling over the period.
+B: The rural population rose from 410,000 in 1860 to 455,000 in 1890 and then fell to 351,000 by 1910.
+C: By 1910, the urban population of Varenna was larger than the rural population of the province.
+D: The rural population of Varenna declined in every decade from 1860 to 1910.
+E: The underlined claim describes a reversal in the rural population: steady growth before the 1890 railway, steady decline after it. B traces exactly that pattern: up from 410,000 to 455,000 by 1890, then down to 402,000 and 351,000. A is the most tempting distractor because it is accurate (62,000 to 205,000), but it concerns the cities, and urban growth by itself cannot show that the countryside switched from growing to shrinking. C is false (205,000 vs. 351,000), and D ignores the rural growth before 1890.
+Z: 畫線主張描述的是鄉村人口的逆轉：1890 年鐵路通車前穩定成長，之後穩定減少。B 正好描述這個模式：到 1890 年從 41 萬增加到 45.5 萬，之後降到 40.2 萬和 35.1 萬。A 最容易誤選，因為它正確（6.2 萬到 20.5 萬），但它談的是城市，單憑城市成長無法顯示鄉村從成長轉為縮減。C 錯誤（20.5 萬對 35.1 萬）；D 忽略了 1890 年之前的鄉村成長。
+T: 直到十九世紀末，瓦倫納省絕大部分仍是鄉村，多數居民住在零星分散的農村小聚落中。然而在 1890 年，一條鐵路把該省的市集城鎮與沿海城市連接起來，人口學家托比亞斯．赫雷文布魯克認為這件事是一個分水嶺。他指出，在鐵路通車之前，前往城市的路途緩慢、艱辛又昂貴，嚇阻了許多想遷徙的人，因此鄉村家庭只是規模越來越大。根據詳盡的人口普查紀錄，赫雷文布魯克主張，<u>鐵路的到來把原本穩定成長的鄉村，轉變為人口穩定流失的地方</u>，因為年輕勞工紛紛湧向突然變得容易到達、收入優渥的工廠工作。
+TS: 哪個選項最有效地運用圖表中的數據來支持畫線的主張？
+TA: 瓦倫納的城市人口在 1860 年到 1910 年間每十年都在成長，整段期間增加了三倍以上。
+TB: 鄉村人口從 1860 年的 41 萬增加到 1890 年的 45.5 萬，之後到 1910 年降到 35.1 萬。
+TC: 到了 1910 年，瓦倫納的城市人口多於該省的鄉村人口。
+TD: 瓦倫納的鄉村人口在 1860 年到 1910 年間每十年都在減少。
+L: Claim = rural growth THEN rural decline, pivoting at 1890｜主張＝鄉村先成長後減少，轉折點在 1890 年
+
+@@ gs-056 hum D
+F: {"type":"table","title":"Decoration on Pottery Fragments from the Kilns at Corvel Hill, by Period","cols":["Period","Fragments examined","Fragments with traditional geometric motifs (%)","Fragments with floral motifs copied from imported porcelain (%)"],"rows":[["1200–1250","840","88","4"],["1250–1300","910","71","19"],["1300–1350","1,120","42","51"],["1350–1400","960","23","70"]]}
+P: Imported porcelain, with its luminous glaze and intricate floral designs, was coveted by wealthy households along the coast of the medieval kingdom of Osrenne, but few could afford it. Archaeologist Delphine Carrouges has excavated the remains of kilns at Corvel Hill, where local potters made cheaper earthenware. Some scholars have conjectured that the potters abruptly abandoned their traditional geometric decoration once porcelain began arriving in quantity. Carrouges disputes that account. In her view, the potters' emulation of porcelain designs was a gradual, incremental process that spanned well over a century: in each successive half century, copies of the coveted floral motifs grew more prevalent, until they eventually eclipsed the older style.
+S: Which choice best describes data from the table that support Carrouges's view?
+A: More pottery fragments from the Corvel Hill kilns were examined from 1300–1350 than from any of the other three periods.
+B: In 1250–1300, fragments with copied floral motifs were more common than fragments with traditional geometric motifs.
+C: The percentage of fragments with traditional geometric motifs was about the same in 1300–1350 as in 1350–1400.
+D: The percentage of fragments with copied floral motifs rose in each successive period, from 4% in 1200–1250 to 70% in 1350–1400.
+E: Carrouges argues that floral copies became more common in every half century, gradually overtaking the geometric style. D shows exactly this steady climb: 4%, 19%, 51%, then 70%. A is the most tempting distractor because it is accurate (1,120 fragments), but the number of fragments examined says nothing about how decoration changed over time. B reverses the 1250–1300 values (19% vs. 71%), and C is false because geometric motifs fell from 42% to 23%.
+Z: Carrouges 主張花卉仿製圖案每半個世紀都更普遍，逐漸取代幾何風格。D 正好顯示這種穩定上升：4%、19%、51%，再到 70%。A 最容易誤選，因為它正確（1,120 片），但檢驗的碎片數量完全無法說明裝飾如何隨時間改變。B 把 1250–1300 年的數值弄反了（19% 對 71%）；C 錯誤，因為幾何圖案從 42% 降到 23%。
+T: 進口瓷器有著溫潤發亮的釉色與繁複的花卉圖案，深受中世紀奧斯雷恩王國沿海富裕家庭的喜愛，但買得起的人很少。考古學家黛爾芬．卡魯日發掘了科維爾丘的窯址遺跡，當地陶工在那裡製作較便宜的陶器。有些學者推測，瓷器開始大量輸入後，陶工就突然放棄了傳統的幾何裝飾。卡魯日不同意這種說法。她認為，陶工仿效瓷器設計是一個逐步、漸進、歷時超過一個世紀的過程：每過半個世紀，仿製這些令人嚮往的花卉圖案就更加普遍，直到最後取代了舊的風格。
+TS: 哪個選項最能描述表格中支持卡魯日看法的數據？
+TA: 在科維爾丘窯址檢驗的陶器碎片中，1300–1350 年的數量多於其他三個時期。
+TB: 在 1250–1300 年，帶有仿製花卉圖案的碎片比帶有傳統幾何圖案的碎片更常見。
+TC: 帶有傳統幾何圖案的碎片比例，在 1300–1350 年與 1350–1400 年大致相同。
+TD: 帶有仿製花卉圖案的碎片比例在每個時期都上升，從 1200–1250 年的 4% 增加到 1350–1400 年的 70%。
+L: "Gradual, every half century" → a steady rise across all periods｜「逐步、每半世紀」→ 各時期穩定上升
+
+@@ gs-057 sci C
+F: {"type":"line","title":"Average Height of Pine Seedlings Grown Under Dry Conditions, With and Without Mycorrhizal Fungi","x":["0","2","4","6","8","10"],"series":[{"name":"Inoculated with fungus","values":[5,8,11,17,24,31]},{"name":"Not inoculated","values":[5,8,11,14,17,20]}],"ymin":0,"ymax":35,"step":5,"ylab":"Average seedling height (cm)","xlab":"Weeks after planting"}
+P: Most plants form partnerships with mycorrhizal fungi, whose threadlike filaments penetrate the roots and extend through the soil, scavenging water and nutrients that the plant could not otherwise reach. Ecologist Marguerite Kabore grew seedlings of a drought-tolerant pine under arid conditions, inoculating half of them with spores of a mycorrhizal fungus, and assiduously measured their height every two weeks. She hypothesizes that the partnership is initially inert: because the fungus must first colonize the roots and construct an intricate underground network, it confers no discernible benefit for about a month, after which the inoculated seedlings should rapidly surpass their counterparts.
+S: Which choice best describes data from the graph that support Kabore's hypothesis?
+A: Both the inoculated and the uninoculated seedlings grew taller during every two-week interval from week 0 to week 10.
+B: At week 6, the uninoculated seedlings were taller, on average, than the inoculated seedlings were.
+C: The two groups had the same average height through week 4, after which the inoculated seedlings grew faster, reaching 31 cm by week 10 versus 20 cm.
+D: The inoculated seedlings were taller, on average, than the uninoculated seedlings at every time point measured.
+E: Kabore predicts no difference for about a month, then a rapid advantage for the inoculated seedlings. C matches both parts: the groups were identical at weeks 0, 2, and 4 (5, 8, and 11 cm), and the inoculated seedlings then pulled ahead, 31 cm to 20 cm by week 10. A is the most tempting distractor because it is accurate, but steady growth in both groups says nothing about when, or whether, the fungus helped. B reverses the week-6 values (14 vs. 17 cm), and D contradicts the identical heights through week 4.
+Z: Kabore 預測大約一個月內沒有差異，之後接種的幼苗會迅速領先。C 兩部分都符合：第 0、2、4 週兩組完全相同（5、8、11 公分），之後接種組逐漸拉開差距，到第 10 週為 31 公分對 20 公分。A 最容易誤選，因為它正確，但兩組都穩定成長，無法說明真菌何時、或是否發揮了作用。B 把第 6 週的數值弄反了（14 公分對 17 公分）；D 與前四週高度相同的事實矛盾。
+T: 大多數植物會與菌根真菌建立夥伴關係，真菌的絲狀菌絲會穿入根部並延伸到土壤中，搜尋植物原本無法取得的水分和養分。生態學家瑪格麗特．卡博雷在乾燥條件下種植一種耐旱松樹的幼苗，其中一半接種了菌根真菌的孢子，並每兩週勤奮地測量它們的高度。她假設，這種夥伴關係起初並不發揮作用：因為真菌必須先在根部定殖，並建立複雜的地下網絡，所以大約一個月內不會帶來明顯的好處，之後接種的幼苗應該會迅速超越對照組。
+TS: 哪個選項最能描述圖表中支持卡博雷假設的數據？
+TA: 從第 0 週到第 10 週，接種與未接種的幼苗在每個兩週期間都長高了。
+TB: 在第 6 週，未接種的幼苗平均比接種的幼苗高。
+TC: 兩組幼苗到第 4 週為止平均高度相同，之後接種組長得較快，到第 10 週達到 31 公分，未接種組則為 20 公分。
+TD: 在每個測量時間點，接種的幼苗平均都比未接種的幼苗高。
+L: Two-phase prediction: no gap at first, then a widening gap｜兩階段預測：起初沒有差距，之後差距擴大
+
+@@ gs-058 soc B
+F: {"type":"table","title":"Emigrants Departing Kestrelholm, as Recorded in Passenger Manifests","cols":["Year","Passengers recorded","Men aged 16–35 traveling alone (%)","Passengers traveling in family groups with children (%)","Passengers listing intended stay as permanent (%)"],"rows":[["1902","1,240","34","52","71"],["1905","1,610","31","55","74"],["1908","1,380","29","58","79"],["1911","1,520","27","60","82"]]}
+P: Between 1900 and 1914, thousands of emigrants sailed from the Baltic port of Kestrelholm to North America. Historian Leopold Mavridis has asserted that this migration consisted predominantly of itinerant young men: unencumbered by families, they ostensibly crossed the Atlantic to earn wages for a few seasons and then return home, making their sojourn abroad a transient one. Archivist Fenna Wybrandts scrutinized the port's passenger manifests, which recorded each traveler's age, companions, and intended length of stay, and found a markedly different picture.
+S: Which choice best describes data from the table that weaken Mavridis's assertion?
+A: More passengers were recorded departing Kestrelholm in 1905 than in any of the other years shown in the table.
+B: In each year shown, more than half of passengers traveled in family groups with children, and more than 70% listed their stay as permanent.
+C: The percentage of passengers who were men aged 16–35 traveling alone rose steadily from 1902 to 1911.
+D: In 1902, men aged 16–35 traveling alone made up a larger percentage of passengers than did those traveling in family groups.
+E: Mavridis claims the emigrants were mostly young men traveling alone who planned to return. B contradicts both parts: family groups with children were the majority every year (52%–60%), and at least 71% intended to stay permanently. A is the most tempting distractor because it is accurate (1,610 passengers), but the volume of departures reveals nothing about who the emigrants were or whether they meant to return. C is false because the share fell from 34% to 27%, and D reverses the 1902 values (34% vs. 52%).
+Z: Mavridis 主張移民大多是打算回鄉、獨自出行的年輕男性。B 兩部分都加以反駁：每一年攜帶孩子的家庭團體都占多數（52%–60%），而且至少 71% 打算永久定居。A 最容易誤選，因為它正確（1,610 名乘客），但出發人數完全無法說明移民是什麼人，或是否打算回來。C 錯誤，因為比例從 34% 降到 27%；D 把 1902 年的數值弄反了（34% 對 52%）。
+T: 1900 年到 1914 年間，數千名移民從波羅的海港口凱斯特霍姆搭船前往北美。歷史學家利奧波德．馬夫里迪斯斷言，這波移民主要是四處流動的年輕男性：他們沒有家庭牽絆，表面上橫渡大西洋只是為了賺幾季的工資，然後返鄉，因此在海外只是短暫停留。檔案管理員芬娜．韋布蘭茲仔細檢視了該港口的乘客名單——名單記錄了每位旅客的年齡、同行者和預定停留時間——結果發現了截然不同的景象。
+TS: 哪個選項最能描述表格中削弱馬夫里迪斯主張的數據？
+TA: 1905 年從凱斯特霍姆出發的乘客人數，多於表中其他任何一年。
+TB: 在表中每一年，都有超過一半的乘客攜帶孩子、以家庭團體出行，而且超過 70% 的乘客登記為永久定居。
+TC: 獨自出行的 16–35 歲男性占乘客的比例，從 1902 年到 1911 年穩定上升。
+TD: 在 1902 年，獨自出行的 16–35 歲男性占乘客的比例高於以家庭團體出行的乘客。
+L: Claim has two parts (lone young men + temporary); data refute both｜主張有兩部分（獨行年輕男性＋短暫停留）；數據兩者皆推翻
+
+@@ gs-059 soc A
+F: {"type":"bar","title":"Purchase Rates After Viewing a Product Page, by Average Star Rating and Number of Reviews","x":["4.0–4.2 stars","4.3–4.5 stars","4.6–4.8 stars","4.9–5.0 stars"],"series":[{"name":"Fewer than 50 reviews","values":[6.1,8.4,9.7,7.2]},{"name":"50 or more reviews","values":[7.0,9.1,10.8,11.5]}],"ymin":0,"ymax":12,"step":2,"ylab":"Shoppers who bought the product (%)","xlab":"Average star rating"}
+P: Online retailers tend to assume that the higher a product's star rating, the more it will sell. Marketing scholar Ji-ho Barlowe analyzed millions of visits to product pages and concluded that the relationship is more nuanced. When a product has only a handful of reviews, she contends, a nearly flawless rating can arouse shoppers' suspicion: wary of fabricated praise, they perceive the rating as dubious rather than compelling, and purchases decline. When a product has abundant reviews, however, a near-perfect rating seems credible and does not deter buyers at all.
+S: Which choice best describes data from the graph that support Barlowe's conclusion?
+A: For products with fewer than 50 reviews, the purchase rate fell from 9.7% to 7.2% at the highest rating level, but for those with 50 or more it rose from 10.8% to 11.5%.
+B: For products with fewer than 50 reviews and for those with 50 or more reviews, the lowest purchase rate shown occurred at the 4.0–4.2 rating level.
+C: For products with 50 or more reviews, the purchase rate was higher at the 4.6–4.8 rating level than at any other rating level shown.
+D: At every rating level, products with fewer than 50 reviews had higher purchase rates than products with 50 or more reviews.
+E: Barlowe's conclusion has two halves: near-perfect ratings hurt sales for products with few reviews but not for products with many. A supports both: moving from 4.6–4.8 to 4.9–5.0 stars, purchases dropped from 9.7% to 7.2% for products with fewer than 50 reviews but climbed from 10.8% to 11.5% for those with 50 or more. B is the most tempting distractor because it is accurate (6.1% and 7.0%), but it concerns the lowest ratings, not the near-perfect ones the conclusion is about. C is false because 11.5% at 4.9–5.0 is higher, and D reverses the bars at every level.
+Z: Barlowe 的結論有兩部分：近乎完美的評分會降低評論少的商品銷量，但不影響評論多的商品。A 兩部分都支持：從 4.6–4.8 星到 4.9–5.0 星，評論少於 50 則的商品購買率從 9.7% 降到 7.2%，而 50 則以上的商品則從 10.8% 升到 11.5%。B 最容易誤選，因為它正確（6.1% 與 7.0%），但它談的是最低評分，而不是結論所說的近乎滿分。C 錯誤，因為 4.9–5.0 星的 11.5% 更高；D 每個評分層級都把長條看反了。
+T: 網路零售商往往認為，商品的星級評分越高，賣得就越好。行銷學者智浩．巴洛分析了數百萬次商品頁面瀏覽，得出的結論是兩者的關係更加微妙。她認為，當一項商品只有寥寥幾則評論時，近乎完美的評分反而會引起購物者的懷疑：他們提防捏造的讚美，認為這個評分可疑而非有說服力，購買量因此下降。然而，當商品有大量評論時，近乎滿分的評分就顯得可信，完全不會讓買家卻步。
+TS: 哪個選項最能描述圖表中支持巴洛結論的數據？
+TA: 評論少於 50 則的商品，購買率在最高評分層級從 9.7% 降到 7.2%；但 50 則以上的商品則從 10.8% 升到 11.5%。
+TB: 不論評論少於 50 則或 50 則以上，圖中最低的購買率都出現在 4.0–4.2 星這個層級。
+TC: 評論 50 則以上的商品，購買率在 4.6–4.8 星的層級高於其他任何評分層級。
+TD: 在每個評分層級，評論少於 50 則的商品購買率都高於評論 50 則以上的商品。
+L: Focus on the top rating level and contrast the two review groups｜聚焦最高評分層級，對比兩種評論數量的商品
+
+@@ gs-060 hum D
+F: {"type":"table","title":"Woodcut Prints by Elias Hjortdahl, by Period","cols":["Period","Distinct designs produced","Average edition size (impressions per design)","Average color blocks per design"],"rows":[["1880–1884","42","210","3"],["1885–1889","37","150","5"],["1890–1894","23","85","8"],["1895–1899","14","40","12"]]}
+P: The Norwegian printmaker Elias Hjortdahl (1851–1912) first won acclaim for inexpensive color woodcuts of fjord landscapes, sold by the hundreds to tourists. Critics in his own day often disparaged these prints as commercial trinkets. Art historian Sunniva Tveiten argues that Hjortdahl's later career belies that reputation. As his fame grew, she contends, he deliberately sacrificed volume for ambition: rather than printing copious impressions of simple designs, he produced ever smaller editions of increasingly intricate prints, each requiring a greater number of separately carved color blocks.
+S: Which choice best describes data from the table that support Tveiten's argument?
+A: Hjortdahl produced more distinct designs in 1880–1884, 42 in all, than he did in any of the three later periods shown.
+B: Hjortdahl's designs used more color blocks, on average, in 1885–1889 than they did in 1890–1894.
+C: Hjortdahl's average edition size was larger in 1890–1894 than it had been in 1885–1889.
+D: From 1880–1884 to 1895–1899, Hjortdahl's average edition size fell from 210 to 40 while his average number of color blocks rose from 3 to 12.
+E: Tveiten argues that Hjortdahl printed smaller editions of more intricate prints, each needing more color blocks. D captures both trends: edition size dropped from 210 to 40 impressions, while color blocks per design rose from 3 to 12. A is the most tempting distractor because it is accurate, but the number of distinct designs is not what Tveiten describes; it says nothing about edition size or the complexity of each print. B reverses the color-block values (5 vs. 8), and C reverses the edition sizes (85 vs. 150).
+Z: Tveiten 主張 Hjortdahl 後來印製的版數更少、作品更繁複，每幅需要更多色版。D 同時呈現兩種趨勢：每版印數從 210 張降到 40 張，而每件設計的色版從 3 塊增加到 12 塊。A 最容易誤選，因為它正確，但不同設計的數量並不是 Tveiten 描述的內容，它無法說明版數大小或每幅版畫的複雜程度。B 把色版數值弄反了（5 對 8）；C 把版數弄反了（85 對 150）。
+T: 挪威版畫家埃利亞斯．約爾達爾（1851–1912）最初以價格低廉、描繪峽灣風景的彩色木刻版畫成名，這些作品成百上千地賣給觀光客。當時的評論家常貶低這些版畫只是商業小玩意。藝術史學家松妮娃．特維滕認為，約爾達爾後期的創作生涯與這種名聲並不相符。她認為，隨著名氣漸增，他刻意犧牲產量來追求藝術抱負：他不再大量印製簡單的設計，而是以越來越小的版數，製作越來越繁複的版畫，每幅都需要更多分別雕刻的色版。
+TS: 哪個選項最能描述表格中支持特維滕論點的數據？
+TA: 約爾達爾在 1880–1884 年製作了 42 件不同的設計，多於之後三個時期中的任何一個。
+TB: 約爾達爾的設計在 1885–1889 年平均使用的色版多於 1890–1894 年。
+TC: 約爾達爾在 1890–1894 年的平均版數大於 1885–1889 年。
+TD: 從 1880–1884 年到 1895–1899 年，約爾達爾的平均版數從 210 降到 40，而平均色版數從 3 增加到 12。
+L: Claim = smaller editions + more intricate prints｜主張＝版數變小＋版畫更繁複

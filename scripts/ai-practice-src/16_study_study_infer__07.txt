@@ -1,0 +1,171 @@
+# Studies & Arguments — what can be inferred from the study (materials, engineering, marine biology, education, developmental psychology, behavioral economics, musicology; hypothetical practice scenarios; researcher names are fictional)
+
+@@ si-061 sci B
+P: Surfaces engineered to be superhydrophobic—so water-repellent that droplets bead up and roll off—have long been lauded as a remedy for icing on aircraft wings and power lines, on the premise that water that cannot cling cannot freeze in place. Mechanical engineer Oliver Thistlewood scrutinized such coatings in a climate chamber. In dry, frigid air, droplets sprayed onto the coatings rolled away before freezing, just as proponents predict. But when the air was humid, frost condensed directly inside the coatings' microscopic texture; the ice that then formed was anchored in those crevices and adhered more tenaciously than ice on an ordinary smooth surface. These results suggest that ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: superhydrophobic coatings repel liquid droplets less effectively in humid air than they do in dry air.
+B: a coating's capacity to shed liquid water does not ensure that it will resist ice under all atmospheric conditions.
+C: smooth surfaces should replace textured coatings on aircraft wings and power lines regardless of the climate.
+D: frost forms more readily on ordinary smooth surfaces than on textured coatings whenever the air is humid.
+E: The coatings behaved as promised in dry air, shedding droplets before they froze, but in humid air frost formed directly inside their texture and the resulting ice clung harder than on a smooth surface. So shedding liquid water does not guarantee ice resistance in every condition (B). A is the most tempting distractor, but the text never says droplets stopped rolling off in humid air; the frost came from water vapor condensing in the texture, a different route to ice. C overextends one chamber study to every climate (in dry air the coatings worked), and D is unsupported because the text reports nothing about how readily frost forms on smooth surfaces.
+Z: 這些塗層在乾燥空氣中表現如預期，水滴在結冰前就滾落；但在潮濕空氣中，霜直接在紋理內部形成，結成的冰比在光滑表面上附著得更牢。所以「能甩掉液態水」並不保證在各種條件下都能防冰（B）。A 是最誘人的干擾項，但文中從未說潮濕空氣中水滴不再滾落；霜是水蒸氣在紋理中凝結而成，是另一條結冰途徑。C 把一個氣候艙研究推廣到所有氣候（乾燥空氣中塗層是有效的）；D 沒有根據，因為文中沒有報告霜在光滑表面上形成的難易程度。
+T: 經過設計而具有超疏水性的表面——斥水到水滴會凝成珠狀並滾落——長久以來被讚譽為解決飛機機翼與電線結冰問題的良方，其前提是：無法附著的水就無法在原處結冰。機械工程師奧利佛．西斯爾伍德在氣候艙中仔細檢驗了這類塗層。在乾燥嚴寒的空氣中，噴到塗層上的水滴在結冰前就滾走了，正如支持者所預測的。但在空氣潮濕時，霜直接在塗層的微觀紋理內部凝結；隨後形成的冰被牢牢固定在那些縫隙中，附著得比一般光滑表面上的冰更頑強。這些結果顯示 ______
+TA: 超疏水塗層在潮濕空氣中排斥液態水滴的效果，比在乾燥空氣中差。
+TB: 塗層能甩掉液態水，並不能確保它在所有大氣條件下都能抵抗結冰。
+TC: 不論氣候如何，飛機機翼與電線都應該以光滑表面取代有紋理的塗層。
+TD: 每當空氣潮濕時，霜在一般光滑表面上形成得比在有紋理的塗層上更容易。
+L: The promised property holds, but not the promised benefit under all conditions｜宣稱的特性成立，但宣稱的效益並非在所有條件下都成立
+
+@@ si-062 soc C
+P: Restaurant owners widely assume that tips function as a barometer of service: an egregious lapse should be punished with a meager tip, while attentive service is rewarded handsomely. Behavioral economist Ximena Zaragoza scrutinized this premise by surveying more than 2,000 diners at twenty restaurants immediately after they paid, asking them to rate the service they had received, and matching each rating to the tip left on the receipt. The correlation between ratings and tip percentages was positive but strikingly feeble: diners who rated their service as dismal tipped, on average, only about two percentage points less than those who rated it superb. Far more of the variation in tipping was associated with mundane factors such as party size and whether the diner paid by card or in cash.
+S: Based on the text, what can most reasonably be inferred from Zaragoza's study?
+A: Many diners in the study deliberately concealed their true opinion of the service when they completed the survey.
+B: Paying by card leads diners to believe that the service they received was better than it actually was.
+C: Owners who judge how well their servers perform by the size of tips are likely to be misled.
+D: The quality of service has no bearing on the size of the tips that diners leave at restaurants.
+E: Owners treat tips as a "barometer" of service, but Zaragoza found that tips rose only slightly with diners' own ratings of the service, while party size and payment method mattered far more. A tip therefore says little about how the diner judged the service, so owners who grade servers by tips are probably being misled (C). D is the most tempting distractor, but it overstates the result: the correlation was "positive," so service has a small effect, not "no bearing." B turns an association between payment method and tip size into a claim about how card payers perceive service, which was never measured, and A has no support, since the study gives no reason to doubt the diners' ratings.
+Z: 餐廳老闆把小費當成服務的「晴雨表」，但薩拉戈薩發現，小費只隨顧客自己對服務的評分略微增加，而用餐人數和付款方式的影響大得多。可見小費幾乎無法反映顧客如何評價服務，所以用小費來評斷服務生表現的老闆很可能被誤導（C）。D 是最誘人的干擾項，但它誇大了結果：兩者的相關是「正的」，服務品質有小小的影響，而不是「毫無關係」。B 把付款方式與小費多寡之間的關聯，變成刷卡顧客如何「感受」服務的說法，而研究從未測量這一點；A 毫無根據，研究並沒有給出懷疑顧客評分的理由。
+T: 餐廳老闆普遍認為，小費就像服務品質的晴雨表：嚴重的疏失應該換來微薄的小費，而周到的服務則會得到豐厚的回報。行為經濟學家希梅娜．薩拉戈薩仔細檢驗了這個前提：她在二十家餐廳調查了兩千多名剛付完帳的顧客，請他們為所得到的服務評分，再把每個評分與收據上留下的小費相互對照。評分與小費比例之間的相關是正的，但非常微弱：把服務評為糟糕透頂的顧客，平均只比評為極好的顧客少給大約兩個百分點的小費。小費高低的差異，有更大一部分與一些平凡的因素有關，例如用餐人數，以及顧客是刷卡還是付現金。
+TS: 根據本文，從薩拉戈薩的研究最能合理推論出什麼？
+TA: 研究中的許多顧客在填寫調查時，刻意隱瞞了自己對服務的真實看法。
+TB: 刷卡付款會讓顧客以為自己得到的服務比實際上更好。
+TC: 依據小費多寡來評斷服務生表現好壞的老闆，很可能會被誤導。
+TD: 服務品質與顧客在餐廳留下的小費多寡毫無關係。
+L: A weak correlation makes a poor gauge｜相關性微弱，就不是好的衡量指標
+
+@@ si-063 sci B
+P: Green sea turtles crop seagrass close to the seabed, and many marine ecologists have presumed that heavy grazing inevitably depletes these meadows. Marine biologist Astrid Westerholm, skeptical of this view, fenced off plots in a Caribbean meadow so that turtles could not reach them and compared them with adjacent grazed plots. After two years, the ungrazed plots had accumulated a dense canopy of senescent leaves smothered in a pervasive film of algae and silt; beneath it, new shoots emerged at less than half the rate seen in the grazed plots, where cropping kept the blades short and young. Because turtles in the grazed area were fairly sparse—the meadow was not overgrazed—Westerholm's findings suggest that ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: turtles conspicuously avoid grazing in parts of a meadow where old leaves have accumulated algae and silt.
+B: grazing of moderate intensity may help sustain a meadow's productivity rather than merely depleting it.
+C: seagrass meadows grow more productive the more heavily turtles graze them, with no discernible limit.
+D: algae and silt, rather than grazing turtles, pose the paramount threat to seagrass meadows throughout the Caribbean Sea.
+E: Where turtles were excluded, old leaves piled up and new growth slowed to less than half the rate in grazed plots, and the grazing there was light to moderate ("fairly sparse"). The reasonable conclusion is that moderate grazing can keep a meadow productive (B). C is the most tempting distractor because it extends the benefit of grazing, but the text deliberately notes that the plots were "not overgrazed," so nothing is known about heavy grazing; "no discernible limit" is an overreach. A describes turtle behavior the study did not examine (the turtles were fenced out), and D generalizes from one meadow to the entire Caribbean.
+Z: 在排除海龜的樣區中，老葉堆積，新芽生長速度不到被啃食樣區的一半；而被啃食的區域裡海龜「相當稀少」，屬於輕度到中度的啃食。合理的結論是：適度的啃食能維持草床的生產力（B）。C 是最誘人的干擾項，因為它把啃食的好處再往前推，但文中特意指出該處「並未過度啃食」，所以對重度啃食一無所知，「沒有明顯上限」是過度推論。A 描述的海龜行為研究並未檢驗（海龜被圍籬擋在外面）；D 則從一片草床推廣到整個加勒比海。
+T: 綠蠵龜會貼著海床啃食海草，許多海洋生態學家一直假定，大量啃食必然會耗盡這些海草床。海洋生物學家阿絲翠．韋斯特霍姆對此看法存疑，她在加勒比海的一片海草床上圍起數個樣區，讓海龜無法進入，並把它們與相鄰、有海龜啃食的樣區相比較。兩年後，未被啃食的樣區累積了一層濃密的老化葉片，上面覆滿一層無所不在的藻類與淤泥；在其下方，新芽冒出的速度不到被啃食樣區的一半——在那裡，啃食讓葉片保持短而年輕。由於被啃食區域的海龜相當稀少——這片草床並未被過度啃食——韋斯特霍姆的發現顯示 ______
+TA: 海龜明顯會避開草床中老葉已覆滿藻類與淤泥的部分。
+TB: 適度強度的啃食可能有助於維持草床的生產力，而不只是耗盡它。
+TC: 海龜啃食得越多，海草床就越有生產力，而且沒有明顯的上限。
+TD: 在整個加勒比海，藻類與淤泥而非啃食的海龜，才是海草床最大的威脅。
+L: Infer only within the range studied (moderate, not heavy, grazing)｜只在研究涵蓋的範圍內推論（適度而非重度啃食）
+
+@@ si-064 soc C
+P: Students commonly gauge how much they have learned from a lecture by how polished it seemed. Educational psychologist Renée Tolbert filmed one instructor delivering identical content in two ways: fluently, with confident eye contact and no notes, or haltingly, reading from notes with awkward, protracted pauses. Students who watched the fluent version were sanguine, predicting that they would score conspicuously higher on a later quiz, and they lauded the instructor as far more effective. Yet on the quiz itself, given a day later, the two groups' scores were virtually identical. Tolbert notes that the discrepancy was robust: it held for both easy and difficult material and for students across a wide range of prior grades.
+S: Based on the text, what can most reasonably be inferred about the students in Tolbert's study?
+A: Those who watched the halting version studied the material more diligently before the quiz to compensate for the poor lecture.
+B: Both groups learned little from the lecture, since neither version of the instructor's delivery was effective at conveying the content.
+C: Their estimates of how much they had learned seem to reflect the polish of the delivery more than their actual learning.
+D: Students learn more from instructors who read from notes than from instructors who speak without them, despite rating them lower.
+E: The fluent version led students to predict higher scores and to praise the instructor, yet actual quiz scores were the same in both groups. Their self-assessments therefore tracked the polish of the delivery, not their real learning (C). D is the most tempting distractor because it reverses the students' intuition, which feels like the study's "surprise," but the scores were "virtually identical," so neither style produced more learning. A invents extra studying that the text never mentions, and B cannot be inferred because the study has no baseline showing how much either group learned in absolute terms.
+Z: 流暢版讓學生預測自己會考得更好，也讓他們大力讚揚講師，但實際小考成績兩組相同。因此他們的自我評估反映的是講課的流暢程度，而不是真正學到多少（C）。D 是最誘人的干擾項，因為它把學生的直覺反過來，看起來像研究的「意外發現」，但成績「幾乎相同」，所以兩種風格都沒有讓人學到更多。A 憑空添加了文中沒有提到的額外讀書；B 無法推論，因為研究沒有任何基準可以顯示兩組實際學到多少。
+T: 學生通常以一堂課看起來有多精煉，來判斷自己從中學到了多少。教育心理學家芮妮．托爾伯特拍攝同一位講師以兩種方式講授完全相同的內容：一種流暢，有自信的眼神接觸、不看筆記；另一種結結巴巴，照著筆記唸，還有尷尬而冗長的停頓。看流暢版的學生很樂觀，預測自己在之後的小考會考得明顯更好，並盛讚講師教得有效得多。然而在一天後實際舉行的小考中，兩組的成績幾乎相同。托爾伯特指出，這種落差相當穩固：無論教材難易，也無論學生先前成績高低，都同樣存在。
+TS: 根據本文，關於托爾伯特研究中的學生，最能合理推論出什麼？
+TA: 看結巴版的學生在小考前更用功地研讀教材，以彌補講課的不足。
+TB: 兩組都沒從課堂學到多少，因為講師的兩種授課方式都無法有效傳達內容。
+TC: 他們對自己學到多少的估計，反映的似乎是授課的精煉程度，而非他們實際學到的東西。
+TD: 學生從照著筆記唸的講師身上學到的，比從不看筆記的講師身上學到的多，儘管他們給前者的評價較低。
+L: Confidence ≠ learning: same scores, different predictions｜自信不等於學習：成績相同，預測不同
+
+@@ si-065 sci C
+P: The leading edges of wind-turbine blades slice through the air at speeds exceeding 300 kilometers per hour, and their protective coatings gradually pit and flake. Engineers have long ascribed this erosion chiefly to windborne sand and grit, an intuitive culprit given how abrasive such particles are. Materials engineer Annelise Toivonen compared blades from turbines at arid inland sites, where gusts routinely carry sand, with blades from turbines on a rainy, sandless coastal headland. Contrary to her own expectation, the coastal blades were more severely eroded after the same number of years, and the extent of the damage across coastal sites tracked annual rainfall with remarkable fidelity. Laboratory tests corroborated that repeated raindrop impacts at such velocities can fatigue and fracture the coating. Toivonen therefore concludes that, at least for the turbines she examined, ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: sand and grit cause no erosion of blade coatings at any speed.
+B: coastal turbines spin faster than inland ones, so their blades wear out sooner.
+C: rain is a more important cause of coating erosion than airborne sand is.
+D: coatings designed to resist sand will also prevent erosion caused by rain.
+E: The sandless but rainy coastal blades eroded more than the sandy inland blades, damage rose with rainfall, and lab tests showed that raindrops striking at high speed can break the coating. Together these point to rain, more than sand, as the main cause of erosion at these sites (C). A is the most tempting distractor because the study does downgrade sand, but it goes much too far: the inland blades still eroded, and nothing shows that sand does no damage "at any speed." B invents a difference in rotor speed that the passage never reports, and D is unsupported, since the study did not test whether sand-resistant coatings hold up against rain.
+Z: 沒有沙卻多雨的沿海葉片，侵蝕程度比多沙的內陸葉片更嚴重；損壞程度隨降雨量增加；實驗室測試也顯示，高速撞擊的雨滴能使塗層破裂。這些證據合起來指向：在這些地點，雨水比沙粒更是侵蝕的主因（C）。A 是最誘人的干擾項，因為研究確實降低了沙粒的重要性，但它說得太過頭：內陸葉片仍然有侵蝕，沒有任何證據顯示沙粒「在任何速度下」都不造成損壞。B 捏造了文中從未提到的轉速差異；D 沒有根據，研究並未測試抗沙塗層是否也能抵擋雨水。
+T: 風力發電機葉片的前緣以超過每小時 300 公里的速度劃過空氣，其保護塗層會逐漸出現凹坑並剝落。工程師長久以來把這種侵蝕主要歸咎於風中夾帶的沙粒與碎屑——考慮到這些顆粒有多麼粗糙磨蝕，這是個直覺上的元凶。材料工程師安妮莉絲．托伊沃寧比較了兩類葉片：一類來自乾燥的內陸地點，那裡的陣風經常夾帶沙粒；另一類來自一處多雨、無沙的沿海岬角。出乎她自己的預料，在使用年數相同的情況下，沿海葉片的侵蝕更為嚴重，而且各沿海地點的損壞程度與年降雨量極為吻合。實驗室測試證實，雨滴在這樣的速度下反覆撞擊，能使塗層疲勞並破裂。因此托伊沃寧的結論是，至少就她所檢查的發電機而言，______
+TA: 沙粒與碎屑在任何速度下都不會侵蝕葉片塗層。
+TB: 沿海發電機轉得比內陸發電機快，所以葉片磨損得更快。
+TC: 雨水是比空氣中的沙粒更重要的塗層侵蝕原因。
+TD: 為抵抗沙粒而設計的塗層，也能防止雨水造成的侵蝕。
+L: Rule out the assumed cause, point to the one that tracks the damage｜排除假定的原因，指向與損壞程度同步變化的因素
+
+@@ si-066 soc B
+P: Many educators worry that rewarding children for reading will backfire: once the rewards cease, the argument goes, children who learned to read for payment will read even less than they would have otherwise, their intrinsic interest supplanted by an extrinsic one. Economist Lucía Vallejo paid some second-graders a small sum for each book they read over a semester, while a comparable group received nothing. During that semester, paid children read conspicuously more books, and they were notably diligent about logging each one. In the following semester, after payments ended, their reading diminished, but only to roughly the level of the unpaid group—not below it—and their reading-comprehension scores remained modestly higher.
+S: Based on the text, what can most reasonably be inferred from Vallejo's study?
+A: Paying children to read permanently raises the number of books they choose to read, even long after the payments have ended.
+B: The study provides no evidence that payment left children less inclined to read than they would otherwise have been.
+C: Unpaid children read more books in the second semester than in the first because they envied the rewards given to their peers.
+D: Rewards for reading are counterproductive, since the paid children's reading declined as soon as the payments were withdrawn.
+E: The worry is that rewarded children will read less than they "would have otherwise." The unpaid comparison group shows what "otherwise" looks like, and once payments stopped, paid children read about as much as that group—not less. So the study offers no sign of the feared harm (B). D is the most tempting distractor because paid children's reading did fall, but falling back to the comparison level is not falling below it, so the decline does not show that rewards were counterproductive. A contradicts the drop in reading after payments ended, and C invents a change in the unpaid group, and a motive for it, that the text never reports.
+Z: 擔憂的是：受獎勵的孩子會讀得比「原本會讀的」更少。未受獎勵的對照組正好呈現了「原本」的樣子；而停止付錢後，受獎勵的孩子讀的量大約與該組相同——並沒有更少。因此研究沒有顯示出所擔憂的傷害（B）。D 是最誘人的干擾項，因為受獎勵孩子的閱讀量確實下降了，但回落到對照組的水準並不等於低於它，所以這個下降不能證明獎勵適得其反。A 與停止付錢後閱讀量下降相矛盾；C 憑空捏造了對照組的變化及其動機，文中從未提及。
+T: 許多教育工作者擔心，獎勵孩子閱讀會適得其反：這種說法認為，一旦獎勵停止，為了報酬而學會閱讀的孩子讀的書會比原本更少，因為他們內在的興趣已被外在的興趣取代。經濟學家露西亞．瓦列霍在一個學期中，每當一些二年級學生讀完一本書就付給他們一小筆錢，而一個條件相當的組別則什麼也沒拿到。在那個學期，受獎勵的孩子讀的書明顯多得多，而且他們都很勤勉地登記每一本書。在接下來的學期，付款停止後，他們的閱讀量減少了，但只降到大約與未受獎勵組相同的水準——並沒有低於它——而且他們的閱讀理解成績仍略高一些。
+TS: 根據本文，從瓦列霍的研究最能合理推論出什麼？
+TA: 付錢讓孩子閱讀會永久提高他們選擇閱讀的書本數量，即使在停止付款很久之後也是如此。
+TB: 這項研究並沒有提供證據顯示，付錢讓孩子比原本更不想閱讀。
+TC: 未受獎勵的孩子第二學期讀的書比第一學期多，因為他們羨慕同儕得到的獎勵。
+TD: 閱讀獎勵會產生反效果，因為付款一撤除，受獎勵孩子的閱讀量就下降了。
+L: Compare with the control group, not with the peak｜與對照組比較，而不是與高峰比較
+
+@@ si-067 sci A
+P: Traffic engineers have traditionally presumed that rigid separation—curbs, signals, painted lanes—is paramount to keeping pedestrians safe. Civil engineer Ananya Tiwari scrutinized a town that removed all such features from its central street, leaving drivers and pedestrians to share a single level surface. Over the following three years, average vehicle speeds fell by a third and injury collisions declined, even though the volume of traffic did not diminish. Surveys revealed, paradoxically, that drivers now felt markedly less certain about who had the right of way, and less safe, than before. Tiwari is reticent about extrapolating to busy arterial roads, but taken together, her findings suggest that ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: drivers' uncertainty about the street may itself have prompted them to drive more cautiously.
+B: drivers who felt less safe chose alternate routes, thereby reducing traffic on the central street.
+C: curbs and traffic signals tend to increase collisions on every street where they are installed.
+D: pedestrians rather than drivers were to blame for most collisions before the street was redesigned.
+E: After the redesign, drivers felt less certain and less safe, yet they drove a third slower and caused fewer injury collisions. The most reasonable link is that the uncertainty itself made them cautious (A). B is the most tempting distractor because avoiding a street one feels unsafe on sounds natural, but the text states that traffic volume "did not diminish." C ignores Tiwari's own warning against extrapolating beyond this kind of street, and D assigns blame for earlier collisions, a matter the study never examined.
+Z: 改造後，駕駛人覺得較不確定、較不安全，卻把車速降低了三分之一，造成的傷亡事故也減少了。最合理的連結是：這種不確定感本身讓他們更謹慎（A）。B 是最誘人的干擾項，因為覺得不安全就改走別條路聽起來很自然，但文中明說車流量「並未減少」。C 忽視了蒂瓦里本人不願推廣到其他類型道路的審慎態度；D 追究改造前事故的責任歸屬，研究從未檢視這一點。
+T: 交通工程師傳統上一直假定，嚴格的分隔——路緣、號誌、標線車道——是保障行人安全的首要條件。土木工程師安南雅．蒂瓦里仔細研究了一個小鎮：該鎮把中央街道上所有這類設施都移除，讓駕駛人與行人共用一個平整的路面。在接下來的三年中，平均車速下降了三分之一，造成傷害的碰撞事故也減少了，儘管車流量並未減少。調查顯示了一個矛盾現象：駕駛人現在明顯比以前更不確定誰有優先通行權，也覺得比以前更不安全。蒂瓦里不願輕易把結果推廣到繁忙的幹道，但綜合來看，她的發現顯示 ______
+TA: 駕駛人對這條街道的不確定感，本身可能促使他們開得更謹慎。
+TB: 覺得較不安全的駕駛人改走其他路線，因而減少了中央街道上的車流。
+TC: 在任何設置路緣與交通號誌的街道上，這些設施都往往會增加碰撞事故。
+TD: 街道改造前，大部分碰撞事故應歸咎於行人而非駕駛人。
+L: Link the paradox: less certainty → more caution｜串起矛盾：較不確定 → 較謹慎
+
+@@ si-068 sci C
+P: Because a single adult oyster can filter dozens of liters of water a day, restoring oyster reefs is often lauded as a way to clear murky estuaries, with the tacit assumption that every added oyster yields a proportional improvement. Marine ecologist Grace Underwood, dubious about that assumption, monitored water clarity around twelve restored reefs of varying size in one estuary. Around the nine smallest reefs, clarity was no better than at comparable unrestored sites. Around the three largest, however, it improved conspicuously, and the improvement extended well beyond the reefs' edges. Underwood found no discernible difference in the oysters' individual filtering rates between small and large reefs.
+S: Which conclusion about oyster reef restoration is best supported by Underwood's results?
+A: Small restored reefs fail to clear the water because their oysters filter less water apiece than oysters on large reefs do.
+B: Oysters do not actually filter enough water to have any measurable effect on the clarity of an estuary's water.
+C: Restoration's effect on water clarity may depend on reaching a certain scale rather than rising steadily with each oyster added.
+D: Restoring many small reefs would clear an estuary as effectively as restoring a few large reefs with the same number of oysters.
+E: If every oyster added a proportional improvement, the nine smaller reefs should have shown some gain; instead, clarity improved only around the three largest. The benefit therefore appears only beyond some size, contrary to the proportional assumption (C). A is the most tempting distractor because it offers a tidy mechanism, but Underwood found no difference in individual filtering rates. B is contradicted by the clear water around the large reefs, and D runs against the results, which suggest that small reefs contribute little regardless of how many there are.
+Z: 如果每多一隻牡蠣就帶來等比例的改善，九座較小的礁體應該多少都有效果；結果只有三座最大的礁體周圍水質變清。因此效益似乎要超過某個規模才會出現，與「等比例」的假設相反（C）。A 是最誘人的干擾項，因為它提供了一個簡潔的機制，但安德伍德發現牡蠣個體的過濾速率沒有差異。B 與大礁體周圍水質變清相矛盾；D 與結果背道而馳——結果暗示小礁體不論數量多少，貢獻都很小。
+T: 由於一隻成年牡蠣一天可以過濾數十公升的水，復育牡蠣礁常被讚譽為讓混濁河口變清澈的方法，背後默認的假設是：每多一隻牡蠣就帶來等比例的改善。海洋生態學家葛蕾絲．安德伍德對這個假設存疑，她監測了同一個河口中十二座大小不一的復育礁體周圍的水質清澈度。在九座最小的礁體周圍，清澈度並不比條件相當的未復育地點好。然而在三座最大的礁體周圍，清澈度明顯改善，而且改善範圍遠遠延伸到礁體邊緣之外。安德伍德發現，小礁體與大礁體上的牡蠣個體過濾速率沒有明顯差異。
+TS: 安德伍德的結果最能支持下列哪一個關於牡蠣礁復育的結論？
+TA: 小型復育礁無法讓水變清，因為其上牡蠣的個體過濾量比大礁體上的牡蠣少。
+TB: 牡蠣實際上過濾的水量不足以對河口水質的清澈度產生任何可測量的影響。
+TC: 復育對水質清澈度的效果，可能取決於是否達到某個規模，而不是隨著每多一隻牡蠣而穩定提升。
+TD: 復育許多小礁體，與復育牡蠣總數相同的少數大礁體，讓河口變清的效果一樣好。
+L: Threshold effect, not proportional effect｜門檻效應，而非等比例效應
+
+@@ si-069 hum C
+P: Collectors and many performers prize eighteenth-century wooden flutes, insisting that their tone is warmer and richer than that of even meticulous modern replicas. Musicologist Mateo Valdés asked twenty professional flutists to listen to recordings of passages played on six originals and six replicas, without being told which was which. The listeners could not discern originals from replicas at better than chance, and their favorite recordings were as likely to come from replicas. When the same flutists later heard the identical recordings labeled, however, they were unanimous in rating the originals more highly, often lauding their "venerable warmth." Valdés concludes that the esteem in which the original flutes are held ______
+S: Which choice most logically completes the text?
+TS: 哪個選項最合邏輯地完成本文？
+A: is justified by tonal qualities that recordings fail to capture but that live listeners readily hear.
+B: is largely a product of the inferior craftsmanship of the replicas with which they are compared.
+C: may stem partly from listeners' knowledge of an instrument's age rather than from its sound alone.
+D: is likely to diminish once collectors learn that the replicas cost far less than the originals.
+E: Unlabeled, the flutists could not tell originals from replicas and liked both equally; labeled, the very same recordings earned the originals higher ratings. Since the sound did not change, knowing which flute was old must have shaped the judgments (C). A is the most tempting distractor because it seems to rescue the originals' reputation, but the flutists praised the originals' "warmth" when hearing the same recordings once labeled, so the recordings evidently do not hide what they valued. B contradicts the blind results, in which replicas fared just as well, and D predicts a future change based on prices the text never mentions.
+Z: 在沒有標示時，長笛家分不出原品與複製品，對兩者的喜愛也一樣；有標示時，同樣的錄音卻讓原品得到較高評價。既然聲音沒有改變，那麼影響判斷的必定是「知道哪支長笛比較古老」（C）。A 是最誘人的干擾項，因為它似乎替原品的名聲解套，但長笛家在聽到標示後的「同一批錄音」時就讚美原品的「溫暖」，可見錄音並沒有掩蓋他們所重視的特質。B 與盲聽結果相矛盾——複製品表現一樣好；D 根據文中從未提到的價格預測未來的變化。
+T: 收藏家與許多演奏家都十分珍視十八世紀的木製長笛，堅稱它們的音色比即使是製作嚴謹的現代複製品都更溫暖、更豐富。音樂學家馬特奧．巴爾德斯請二十位職業長笛演奏家聆聽以六支原品與六支複製品演奏樂段的錄音，事先不告訴他們哪支是哪支。聆聽者分辨原品與複製品的正確率並不比隨機猜測好，而他們最喜歡的錄音來自複製品的機率也一樣高。然而，當同一批長笛家後來聽到標示了樂器的同樣錄音時，他們一致給原品較高的評價，還常常讚美原品「古老可敬的溫暖」。巴爾德斯的結論是：原品長笛所受到的推崇 ______
+TA: 是有道理的，因為它們有錄音無法捕捉、但現場聽眾很容易聽出的音色特質。
+TB: 主要是因為與它們比較的複製品做工較差。
+TC: 可能有一部分源自聽眾知道樂器的年代，而不只是源自它的聲音。
+TD: 一旦收藏家得知複製品比原品便宜得多，很可能就會降低。
+L: Same sound, different label, different rating → the label matters｜聲音相同、標示不同、評價不同 → 標示才是關鍵
+
+@@ si-070 soc D
+P: Economists often regard people who voluntarily bind themselves—say, by accepting a penalty if they skip the gym—as astute about their own weaknesses, and they deem such commitment devices a robust cure for lethargy. Behavioral economist Hollis Yarrow offered members of a large gym a contract that charged a fee for each week in which they failed to visit at least twice. About a fifth of members signed. Signers had been conspicuously more diligent attendees than nonsigners before the offer, and afterward their attendance rose slightly. Yet a comparison group of members with similar prior attendance, who were never offered the contract, increased their attendance by almost exactly the same amount over the same period.
+S: Based on the text, what can most reasonably be inferred from Yarrow's study?
+A: Members who signed the contract were less astute about their own weaknesses than members who declined to sign it.
+B: Charging fees for missed visits lowers gym attendance among members who already exercise on a regular basis.
+C: The contract modestly increased attendance among the members who chose of their own accord to sign it.
+D: The slight rise in signers' attendance cannot be confidently attributed to the contract they signed.
+E: Signers' attendance rose slightly, but similar members who were never offered the contract rose by "almost exactly the same amount," so something other than the contract (a seasonal trend, say) can account for the rise (D). C is the most tempting distractor because it takes the before-and-after rise at face value, ignoring the comparison group that shows the same gain without any contract. A judges the signers' self-awareness, which the study did not measure, and B claims a decline that the data do not show.
+Z: 簽約者的出席率略有上升，但從未獲得合約、條件相似的會員也上升了「幾乎完全相同的幅度」，所以這個上升可以用合約以外的因素（例如季節趨勢）來解釋（D）。C 是最誘人的干擾項，因為它直接採信前後比較的上升，卻忽略了對照組在沒有合約的情況下也有相同的增幅。A 評斷簽約者的自知之明，研究並未測量；B 宣稱出席率下降，資料並未顯示。
+T: 經濟學家常認為，自願約束自己的人——例如接受「沒去健身房就要受罰」的人——對自己的弱點有敏銳的認識，並認為這類承諾機制是治療懶散的有效良方。行為經濟學家霍利斯．亞羅向一家大型健身房的會員提供一份合約：只要某一週去健身房少於兩次，就要支付一筆費用。約五分之一的會員簽了約。簽約者在合約提出之前就明顯比未簽約者更勤於出席，之後他們的出席率又略有上升。然而，一組先前出席率相近、從未獲得合約的會員，在同一期間出席率增加的幅度也幾乎完全相同。
+TS: 根據本文，從亞羅的研究最能合理推論出什麼？
+TA: 簽約的會員對自己弱點的認識，不如拒絕簽約的會員敏銳。
+TB: 對缺席收費會降低已經規律運動的會員去健身房的次數。
+TC: 合約小幅提高了那些自願簽約的會員的出席率。
+TD: 簽約者出席率的小幅上升，無法有把握地歸因於他們簽的合約。
+L: Same change in the comparison group → no evidence of an effect｜對照組有同樣的變化 → 沒有證據顯示有效果

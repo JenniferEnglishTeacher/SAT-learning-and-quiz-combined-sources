@@ -1,0 +1,181 @@
+# Graphs & Tables — use data from the table / graph to COMPLETE a statement or example (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gc-001 sci A
+F: {"type":"table","title":"Germination of Stored Desert-Shrub Seeds, by Storage Temperature","cols":["Storage temperature (°C)","Seeds germinating after 5 years of storage (%)","Seeds germinating after 20 years of storage (%)"],"rows":[["–20","94","88"],["4","91","61"],["15","83","27"],["25","72","9"]]}
+P: Seed banks safeguard the genetic diversity of plants susceptible to extinction by storing seeds for decades, but how long a seed remains viable depends heavily on conditions inside the vault. Botanist Halima Eze stored seeds of a drought-tolerant desert shrub, a species whose dormant seeds are notably resilient in the wild, at four temperatures and meticulously gauged what percentage would still sprout. Her results underscore a salient pattern that cold storage matters far more over long intervals than over brief ones: after five years, the disparity between the coldest and the warmest vaults was relatively modest, but _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: after twenty years, 88% of the seeds stored at –20°C germinated, compared with only 9% of those stored at 25°C.
+B: after five years, 72% of the seeds stored at 25°C germinated, compared with 94% of those stored at –20°C.
+C: after twenty years, seeds stored at 4°C germinated at a lower rate than did seeds stored at 15°C.
+D: after twenty years, fewer than half of the seeds stored at each of the four temperatures germinated.
+E: The blank must contrast with the "relatively modest" five-year gap, so it needs a twenty-year comparison of the coldest and warmest vaults showing a much larger gap. A does exactly that: 88% versus 9%, a 79-point gap compared with the 22-point gap (94% versus 72%) at five years. B is the most tempting distractor because its numbers are accurate, but they describe the five-year results—the very "modest" difference the sentence has already mentioned—so it cannot complete the contrast introduced by "but." C reverses the table (61% at 4°C versus 27% at 15°C), and D is false because 88% and 61% are both above half.
+Z: 空格必須與「五年後差距相對不大」形成對比，所以需要二十年後最冷與最暖兩組的比較，並顯示差距大得多。A 正是如此：88% 對 9%，差了 79 個百分點，而五年時只差 22 個百分點（94% 對 72%）。B 最容易誤選，因為數字正確，但它描述的是五年的結果——正是句子已經提到的「不大」的差距——因此無法接在 but 之後完成對比。C 把表格看反了（4°C 為 61%，15°C 為 27%）；D 錯誤，因為 88% 與 61% 都超過一半。
+T: 種子銀行把容易滅絕的植物種子保存數十年，以保護其遺傳多樣性；但種子能保持活力多久，很大程度取決於種子庫內的條件。植物學家哈莉瑪．埃澤把一種耐旱沙漠灌木的種子（這種植物的休眠種子在野外以強韌著稱）存放在四種溫度下，並一絲不苟地測量仍能發芽的比例。她的結果凸顯了一個顯著的模式：低溫儲存在長時間下的重要性遠大於短時間：五年後，最冷與最暖儲存庫之間的差距相對不大，但 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: 二十年後，存放在 –20°C 的種子有 88% 發芽，而存放在 25°C 的種子只有 9% 發芽。
+TB: 五年後，存放在 25°C 的種子有 72% 發芽，而存放在 –20°C 的種子有 94% 發芽。
+TC: 二十年後，存放在 4°C 的種子發芽率低於存放在 15°C 的種子。
+TD: 二十年後，四種溫度下的種子各自都只有不到一半發芽。
+L: Complete the contrast: "but" needs the 20-year gap, not the 5-year one｜完成對比：but 之後要放二十年的差距，而不是五年的
+
+@@ gc-002 sci B
+F: {"type":"bar","title":"Average Midafternoon Temperatures on Four Adjacent Warehouse Roofs in July","x":["Black asphalt","Gray gravel","White coating","Green (planted) roof"],"series":[{"name":"Roof surface","values":[71,58,39,33]},{"name":"Air 1 meter above roof","values":[36,35,33,31]}],"ymin":0,"ymax":80,"step":10,"ylab":"Temperature (°C)","xlab":"Roofing material"}
+P: In dense cities, dark roofs absorb copious solar energy and reradiate it as heat, exacerbating the so-called urban heat island and augmenting the demand for air-conditioning. Engineer Tomasz Oduya meticulously monitored four adjacent warehouses whose roofs differed only in material. Municipal officials frequently extol white "cool roof" coatings as the most effective way to mitigate the problem, and Oduya's measurements confirm that such coatings are a vast improvement over conventional asphalt. Nevertheless, his data complicate the officials' sweeping claim, since although the white coating lowered the roof's surface temperature dramatically, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: the white coating's surface averaged 39°C, roughly 32 degrees cooler than the black asphalt's surface at 71°C.
+B: the surface of the green (planted) roof averaged 33°C, which was cooler still than the white coating's 39°C.
+C: the air 1 meter above the white coating was warmer than the air 1 meter above the gray gravel.
+D: the surface of the gray gravel roof averaged 58°C, which was cooler than the surface of the green (planted) roof.
+E: The sentence must "complicate" the claim that white coatings are the most effective remedy, so the blank needs data showing that some other material did even better. B supplies that: the green roof's surface (33°C) was cooler than the white coating's (39°C). A is the most tempting distractor because its figures are correct, but it only repeats the improvement over asphalt that the passage has already granted; it supports the officials rather than complicating their claim. C reverses the air readings (33°C above the white coating versus 35°C above gravel), and D misreads the bars, since gravel (58°C) was far hotter than the green roof (33°C).
+Z: 這句話必須讓「白色塗層是最有效的對策」這個主張變得複雜，因此空格需要顯示另一種材料表現更好的數據。B 正好提供：綠屋頂表面（33°C）比白色塗層（39°C）更涼。A 最容易誤選，因為數字正確，但它只是重複文章已承認的「比柏油好得多」，反而支持官員的說法，沒有使其複雜化。C 把空氣溫度看反了（白色塗層上方 33°C，礫石上方 35°C）；D 看錯長條，礫石（58°C）遠比綠屋頂（33°C）熱。
+T: 在人口稠密的城市中，深色屋頂吸收大量太陽能並以熱的形式再輻射出去，加劇了所謂的都市熱島效應，也增加了對空調的需求。工程師托馬斯．歐杜亞一絲不苟地監測了四棟相鄰、屋頂只有材料不同的倉庫。市府官員常讚揚白色「涼屋頂」塗層是緩解這個問題最有效的方法，而歐杜亞的測量也證實這種塗層比傳統柏油大有改善。然而，他的數據讓官員這個概括性的主張變得複雜，因為雖然白色塗層大幅降低了屋頂的表面溫度，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 白色塗層的表面平均為 39°C，比黑色柏油表面的 71°C 低大約 32 度。
+TB: 綠（種植）屋頂的表面平均為 33°C，比白色塗層的 39°C 還要涼。
+TC: 白色塗層上方 1 公尺處的空氣，比灰色礫石上方 1 公尺處的空氣溫暖。
+TD: 灰色礫石屋頂的表面平均為 58°C，比綠（種植）屋頂的表面涼。
+L: "Complicate" the claim = show something beat the white coating｜讓主張「複雜化」＝顯示有材料勝過白色塗層
+
+@@ gc-003 soc C
+F: {"type":"table","title":"Origins of the 1,200 Most Frequent Nouns in a Port-Town Trading Dialect, by Domain","cols":["Domain of meaning","From Portuguese (%)","From Arabic (%)","Of local origin (%)"],"rows":[["Seafaring","46","12","42"],["Food","18","31","51"],["Kinship","3","4","93"],["Commerce","22","49","29"]]}
+P: For centuries, a coastal trading town hosted a myriad of merchants from many lands, and its vernacular absorbed abundant vocabulary from their languages. Linguist Paulo Reinholt transcribed hundreds of hours of conversation among market vendors there and painstakingly traced the provenance of the most frequent nouns. He contends that such borrowing is far from haphazard: speakers adopt foreign words most readily in domains tied to dealings with outsiders, yet they cling tenaciously to native words for intimate matters. In his data, for instance, words related to kinship were overwhelmingly of local origin, whereas _______
+S: Which choice most effectively uses data from the table to complete the example?
+A: words related to food were more often of local origin (51%) than of Portuguese origin (18%).
+B: words related to kinship were seldom of Portuguese origin (3%) or of Arabic origin (4%).
+C: words related to commerce were mostly of foreign origin, with 49% from Arabic and 22% from Portuguese.
+D: nearly half of the words related to seafaring (46%) were of Arabic origin.
+E: "Whereas" signals a contrast with kinship words, which were overwhelmingly local, and Reinholt's claim predicts that a domain tied to dealings with outsiders will show heavy borrowing. Commerce is exactly such a domain, and C reports that 71% of its words (49% Arabic plus 22% Portuguese) were foreign. B is tempting because it is accurate, but it merely restates the kinship half of the example instead of supplying the contrasting half. A emphasizes native words, which does not contrast with kinship, and D misreads the seafaring row: 46% of those words came from Portuguese, while only 12% came from Arabic.
+Z: Whereas 表示要和「親屬詞幾乎都是本地來源」形成對比，而雷因霍特的主張預測：與外人往來相關的領域會大量借詞。商業正是這種領域，C 指出商業詞有 71%（阿拉伯語 49% 加葡萄牙語 22%）是外來的。B 很誘人，因為內容正確，但它只是重述例子中「親屬」那一半，並沒有提供形成對比的另一半。A 強調本土詞，與親屬詞並不構成對比；D 看錯航海那一列：46% 來自葡萄牙語，來自阿拉伯語的只有 12%。
+T: 數百年來，一座沿海貿易城鎮接待來自許多地方的無數商人，當地的方言從他們的語言中吸收了大量詞彙。語言學家保羅．萊因霍特在當地記錄了數百小時市場攤販之間的對話，並煞費苦心地追溯最常用名詞的來源。他主張這種借用絕非雜亂無章：說話者在與外人往來相關的領域最容易採用外來詞，但對於私密的事物則頑強地保留本土詞。例如在他的資料中，與親屬相關的詞絕大多數是本地來源，而 _______
+TS: 哪個選項最有效地運用表格中的數據來完成這個例子？
+TA: 與食物相關的詞，本地來源（51%）多於葡萄牙語來源（18%）。
+TB: 與親屬相關的詞很少來自葡萄牙語（3%）或阿拉伯語（4%）。
+TC: 與商業相關的詞大多是外來的，其中 49% 來自阿拉伯語，22% 來自葡萄牙語。
+TD: 與航海相關的詞將近一半（46%）來自阿拉伯語。
+L: "Whereas" → the contrasting domain tied to outsiders｜whereas → 與外人相關、形成對比的領域
+
+@@ gc-004 soc D
+F: {"type":"line","title":"Participation in a Retirement Savings Plan at Two Branches of One Company","x":["Month 1","Month 3","Month 6","Month 9","Month 12"],"series":[{"name":"Automatic enrollment (employees could opt out)","values":[86,85,84,84,83]},{"name":"Voluntary sign-up (employees had to opt in)","values":[24,31,35,37,38]}],"ymin":0,"ymax":100,"step":20,"ylab":"Employees participating (%)","xlab":"Time since the plan was introduced"}
+P: Economists have long remarked on the inertia that leads people to accept whatever option is presented to them as the default, a propensity that is pervasive in financial decisions. Economist Leilani Barrow compared two branches of a manufacturing firm that introduced an identical retirement savings plan: at one branch, employees were enrolled automatically but could opt out; at the other, they had to sign up voluntarily. Some skeptics argue that the default effect is ephemeral, predicting that once employees have had time to scrutinize their options, participation at the two branches will converge. Barrow's data offer a dearth of support for this prediction, which seems untenable, since even after a full year, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: participation at the branch with voluntary sign-up had risen from 24% to 38%.
+B: participation at the branch with automatic enrollment had fallen steadily, from 86% to 38%.
+C: participation at the branch with voluntary sign-up had come to exceed participation at the branch with automatic enrollment.
+D: participation at the branch with automatic enrollment (83%) remained more than twice as high as participation at the branch with voluntary sign-up (38%).
+E: To show that the data offer "a dearth of support" for convergence, the blank must report that a large gap persisted at the end of the year. D does so: at Month 12, 83% versus 38%, more than double. A is the most tempting distractor: its numbers are right, but a rise in voluntary participation is movement toward convergence, so it would lend the skeptics some support instead of undercutting them. B misreads the automatic-enrollment line, which barely moved (86% to 83%); 38% belongs to the other line. C is false at every point on the graph.
+Z: 要說明數據「幾乎不支持」兩者會趨於一致，空格必須指出到年底仍存在很大的差距。D 正是如此：第 12 個月時 83% 對 38%，超過兩倍。A 最容易誤選：數字正確，但自願加入的參與率上升，正是朝「趨於一致」的方向移動，反而給懷疑者一些支持，而不是反駁他們。B 看錯自動加入那條線，它幾乎沒動（86% 到 83%）；38% 屬於另一條線。C 在圖上任何時間點都不成立。
+T: 經濟學家早就注意到一種惰性，使人們接受任何被設定為預設的選項；這種傾向在財務決策中十分普遍。經濟學家萊拉妮．巴羅比較了一家製造公司推出相同退休儲蓄計畫的兩個分部：在一個分部，員工被自動加入但可以選擇退出；在另一個分部，員工必須自願報名。有些懷疑者認為預設效應只是短暫的，並預測一旦員工有時間仔細審視自己的選擇，兩個分部的參與率就會趨於一致。巴羅的數據幾乎不支持這個看來站不住腳的預測，因為即使過了整整一年，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 採自願報名的分部，參與率已從 24% 上升到 38%。
+TB: 採自動加入的分部，參與率持續下降，從 86% 降到 38%。
+TC: 採自願報名的分部，參與率已超過採自動加入的分部。
+TD: 採自動加入的分部，參與率（83%）仍是採自願報名分部（38%）的兩倍以上。
+L: Refute convergence = show the gap still wide at Month 12｜反駁「趨於一致」＝顯示第 12 個月差距仍大
+
+@@ gc-005 soc B
+F: {"type":"table","title":"Animal Bones Identified in Three Occupation Layers at a Hilltop Settlement","cols":["Layer (approximate date)","Sheep and goat (%)","Cattle (%)","Wild deer (%)","Total bones identified"],"rows":[["Layer 3, deepest (1800 BCE)","22","9","69","412"],["Layer 2, middle (1500 BCE)","48","21","31","655"],["Layer 1, uppermost (1200 BCE)","61","33","6","890"]]}
+P: Archaeologist Dagny Moreau-Asante excavated three superimposed occupation layers at a hilltop settlement and tallied the animal bones discarded in each. Because deeper layers accumulated earlier, the sequence offers a rare chronicle of the community's diet across six centuries. From the shifting proportions of wild and domesticated species, she infers that the inhabitants gradually relinquished hunting in favor of herding as wild game dwindled. Crucially, she maintains that this transition was protracted, unfolding in discernible stages rather than abruptly, and she deems the evidence for a sudden upheaval tenuous. In the middle layer, for example, dated to around 1500 BCE, _______
+S: Which choice most effectively uses data from the table to complete the example?
+A: wild deer accounted for 69% of the identified bones, more than sheep, goat, and cattle combined.
+B: wild deer still made up nearly a third of the identified bones (31%), even though sheep and goat (48%) already outnumbered them.
+C: cattle made up a larger share of the identified bones than sheep and goat did.
+D: more bones were identified in total (655) than in the deepest layer (412).
+E: The example must illustrate a gradual, staged transition, so the middle layer should show a mixture: herding already dominant but hunting not yet abandoned. B captures that halfway state accurately (48% sheep and goat versus a still-substantial 31% wild deer). A is the most tempting distractor because 69% appears in the table, but that figure belongs to Layer 3, the deepest layer, not the middle one. C reverses the middle-layer figures (21% cattle versus 48% sheep and goat), and D, though accurate, concerns only how many bones were found, which says nothing about the pace of the dietary shift.
+Z: 這個例子必須說明轉變是漸進、分階段的，所以中間層應呈現混合狀態：畜牧已占優勢，但狩獵尚未放棄。B 準確呈現這種過渡狀態（綿羊與山羊 48%，野鹿仍有相當的 31%）。A 最容易誤選，因為 69% 確實出現在表中，但那是最深的第 3 層，而不是中間層。C 把中間層的數字顛倒了（牛 21%，綿羊與山羊 48%）；D 雖然正確，但只涉及找到多少骨頭，無法說明飲食轉變的速度。
+T: 考古學家達妮．莫羅－阿珊蒂在一處山頂聚落挖掘了三個上下疊置的居住層，並統計每一層丟棄的動物骨骼。由於較深的地層較早形成，這個序列罕見地記錄了該社群六個世紀以來的飲食。她從野生與馴養物種比例的變化推斷，隨著野生獵物逐漸減少，居民逐漸放棄狩獵，轉向畜牧。關鍵在於，她主張這個轉變歷時漫長，是以可辨識的階段發生的，而不是突然發生；她認為「劇變」的證據很薄弱。例如，在年代約為西元前 1500 年的中間層中，_______
+TS: 哪個選項最有效地運用表格中的數據來完成這個例子？
+TA: 野鹿占已辨識骨骼的 69%，比綿羊、山羊和牛加起來還多。
+TB: 野鹿仍占已辨識骨骼將近三分之一（31%），儘管綿羊與山羊（48%）已經比牠們多。
+TC: 牛在已辨識骨骼中所占比例大於綿羊與山羊。
+TD: 已辨識的骨骼總數（655）多於最深層（412）。
+L: "In stages" → the middle layer shows a mix｜「分階段」→ 中間層呈現混合狀態
+
+@@ gc-006 soc A
+F: {"type":"line","title":"Accuracy of Eyewitness Recall After Different Delays","x":["Immediately","After 1 day","After 1 week","After 1 month"],"series":[{"name":"Central details (what happened)","values":[92,88,83,79]},{"name":"Peripheral details (e.g., clothing, objects)","values":[78,54,37,30]}],"ymin":0,"ymax":100,"step":20,"ylab":"Details recalled correctly (%)","xlab":"Delay between viewing the event and questioning"}
+P: Courts often rely heavily on eyewitness testimony, yet memory is notoriously malleable and susceptible to distortion. Psychologist Ingrid Salazar-Pike showed volunteers a short video of a staged theft and then interrogated separate groups after delays of varying length, scoring their answers for accuracy. She contends that people retain the gist of an event far more durably than its incidental particulars, a distinction with profound implications for how investigators should weigh the testimony of witnesses who are interviewed weeks after a crime. For instance, the participants who were questioned one month after viewing the video _______
+S: Which choice most effectively uses data from the graph to complete the example?
+A: still recalled 79% of central details correctly but only 30% of peripheral details.
+B: recalled 92% of central details correctly but only 78% of peripheral details.
+C: recalled central details somewhat less accurately (79%) than did the participants questioned immediately (92%).
+D: recalled peripheral details more accurately than they recalled central details.
+E: The example must show that, at a one-month delay, memory for the gist (central details) holds up far better than memory for particulars (peripheral details). A does this with the correct one-month values, 79% versus 30%. B is the most tempting distractor because it draws the right kind of contrast, but its figures come from the "Immediately" point, not from the participants questioned after one month. C compares only central details over time and so never addresses the gist-versus-particulars distinction, and D reverses the two lines.
+Z: 這個例子必須顯示，在一個月後，對要旨（核心細節）的記憶遠比對枝節（周邊細節）的記憶牢固。A 用正確的一個月數值做到這一點：79% 對 30%。B 最容易誤選，因為它做的是正確類型的對比，但數字取自「立即」那一點，而不是一個月後受訪的參與者。C 只比較核心細節隨時間的變化，完全沒有談到要旨與枝節的區別；D 把兩條線顛倒了。
+T: 法院常常高度依賴目擊者證詞，然而記憶是出了名地容易被改變，也容易遭到扭曲。心理學家英格麗．薩拉薩爾－派克讓志願者觀看一段模擬竊案的短片，然後在不同長度的延遲之後分組訊問，並評分他們答案的準確度。她主張，人們對事件要旨的記憶遠比對附帶細節的記憶持久；這個區別對調查人員應如何衡量案發數週後才接受訪談的證人證詞，有深遠的意義。例如，在觀看影片一個月後才受訪的參與者 _______
+TS: 哪個選項最有效地運用圖表中的數據來完成這個例子？
+TA: 仍能正確回想 79% 的核心細節，但周邊細節只有 30%。
+TB: 能正確回想 92% 的核心細節，但周邊細節只有 78%。
+TC: 回想核心細節的準確度（79%）略低於立即受訪的參與者（92%）。
+TD: 回想周邊細節比回想核心細節更準確。
+L: Right contrast AND right time point (1 month)｜對比要對，時間點也要對（一個月）
+
+@@ gc-007 sci D
+F: {"type":"table","title":"Planets Detected Orbiting the Red Dwarf Star Kessler-1","cols":["Planet","Orbital period (days)","Radius (Earth = 1)","Estimated average surface temperature (°C)"],"rows":[["Kessler-1b","3.1","1.4","310"],["Kessler-1c","11.8","1.1","46"],["Kessler-1d","24.5","2.6","–12"],["Kessler-1e","52.0","0.9","–71"]]}
+P: Astronomer Yusuf Halloran is compiling a short list of planets that merit scrutiny by the next generation of space telescopes, which could detect signs of life in a planet's atmosphere. He applies two stringent, unequivocal criteria. First, a candidate must be temperate, with an estimated average surface temperature between the freezing and boiling points of water, since liquid water is deemed requisite for life as we know it. Second, it must probably be rocky, a conjecture that is tenable only for planets with a radius less than about 1.6 times that of Earth. Of the four planets orbiting the dim, sedate star Kessler-1, Halloran therefore regards only one as a viable candidate: _______
+S: Which choice most effectively uses data from the table to complete the statement?
+A: Kessler-1b, which, with a radius of 1.4 times that of Earth, is small enough to be rocky.
+B: Kessler-1e, which, with a radius of 0.9 times that of Earth, is the smallest planet in the system.
+C: Kessler-1d, which has the largest radius in the system and the second-longest orbital period.
+D: Kessler-1c, which has a radius of 1.1 times that of Earth and an estimated average surface temperature of 46°C.
+E: A viable candidate must pass both tests: a temperature between 0°C and 100°C and a radius below about 1.6 Earth radii. Only Kessler-1c qualifies (46°C; 1.1 Earth radii), so D is correct. A and B are the tempting traps: each cites a radius that genuinely satisfies the size criterion, but each ignores the temperature criterion. Kessler-1b, at 310°C, is far too hot, and Kessler-1e, at –71°C, is far too cold. C names a planet that fails both tests (2.6 Earth radii; –12°C).
+Z: 合格的候選者必須同時通過兩項標準：溫度介於 0°C 與 100°C 之間，半徑小於約 1.6 個地球半徑。只有 Kessler-1c 符合（46°C；1.1 倍地球半徑），所以答案是 D。A 和 B 是誘人的陷阱：兩者引用的半徑確實符合大小標準，卻都忽略了溫度標準——Kessler-1b 高達 310°C，太熱；Kessler-1e 低至 –71°C，太冷。C 所說的行星兩項都不合格（2.6 倍地球半徑；–12°C）。
+T: 天文學家尤素夫．哈洛蘭正在擬定一份短名單，列出值得下一代太空望遠鏡仔細觀測的行星；這些望遠鏡能偵測行星大氣中的生命跡象。他採用兩項嚴格而明確的標準。第一，候選者必須氣候溫和，估計平均表面溫度介於水的冰點與沸點之間，因為液態水被認為是我們所知生命的必要條件。第二，它很可能必須是岩石行星，而這個推測只對半徑小於地球約 1.6 倍的行星才站得住腳。在環繞黯淡而平靜的恆星 Kessler-1 的四顆行星中，哈洛蘭因此只認為一顆是可行的候選者：_______
+TS: 哪個選項最有效地運用表格中的數據來完成這段敘述？
+TA: Kessler-1b，半徑為地球的 1.4 倍，小到足以是岩石行星。
+TB: Kessler-1e，半徑為地球的 0.9 倍，是該系統中最小的行星。
+TC: Kessler-1d，半徑是該系統中最大的，公轉週期是第二長的。
+TD: Kessler-1c，半徑為地球的 1.1 倍，估計平均表面溫度為 46°C。
+L: Two criteria — the answer must satisfy both｜兩項標準——答案必須同時符合
+
+@@ gc-008 hum C
+F: {"type":"bar","title":"Works Performed by One City's Chamber Music Society, by Decade","x":["1820s","1830s","1840s","1850s","1860s"],"series":[{"name":"Works by living composers","values":[41,36,22,14,9]},{"name":"Works by deceased composers","values":[12,19,33,46,58]}],"ymin":0,"ymax":60,"step":10,"ylab":"Number of works performed","xlab":"Decade"}
+P: Music historian Ottilie Brandvold examined the surviving concert programs of a nineteenth-century chamber music society in a central European city. She argues that over a few decades, the society's repertoire underwent a profound and largely imperceptible reorientation: an institution founded to showcase the latest compositions gradually became something closer to a museum, devoted to venerating the masterworks of an illustrious past. The programs, though sparse for some years, suggest that by the middle of the century the balance had tipped decisively, and Brandvold identifies the 1840s as the pivotal decade, the first in which _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: works by living composers (41) far outnumbered works by deceased composers (12).
+B: works by deceased composers outnumbered works by living composers by more than 40.
+C: works by deceased composers (33) outnumbered works by living composers (22).
+D: the society performed fewer works in total than it would perform in the 1850s.
+E: The 1840s are described as "pivotal," the first decade in which the balance tipped toward the past, so the blank must report that works by deceased composers first outnumbered works by living ones. In the 1840s the bars show 33 versus 22, and in every earlier decade living composers led, so C is correct. A is the most tempting distractor because it states a real contrast, but 41 and 12 are the 1820s values, when the society still favored new music. B describes the 1860s (58 versus 9), not the 1840s, when the margin was only 11, and D is accurate (55 works versus 60) but irrelevant to which composers dominated.
+Z: 1840 年代被描述為「關鍵」——天平第一次倒向過去的十年，所以空格必須指出已故作曲家的作品第一次多於在世作曲家的作品。1840 年代長條是 33 對 22，而之前每個十年都是在世作曲家較多，所以 C 正確。A 最容易誤選，因為它陳述的是真實的對比，但 41 和 12 是 1820 年代的數值，當時協會仍偏好新音樂。B 描述的是 1860 年代（58 對 9），而 1840 年代的差距只有 11；D 正確（55 首對 60 首），但與哪類作曲家占優勢無關。
+T: 音樂史學家奧蒂莉．布蘭德沃爾德研究了中歐某城市一個十九世紀室內樂協會留存下來的音樂會節目單。她主張，在短短幾十年間，這個協會的曲目經歷了深刻而幾乎難以察覺的轉向：一個為展示最新作品而成立的機構，逐漸變得更像一座博物館，致力於崇敬輝煌過去的傑作。節目單雖然某些年份留存稀少，但顯示到了世紀中葉，天平已決定性地傾斜，而布蘭德沃爾德認為 1840 年代是關鍵的十年，也是第一個 _______ 的十年。
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 在世作曲家的作品（41）遠多於已故作曲家的作品（12）
+TB: 已故作曲家的作品比在世作曲家的作品多出 40 首以上
+TC: 已故作曲家的作品（33）多於在世作曲家的作品（22）
+TD: 協會演出的作品總數少於它在 1850 年代將演出的數量
+L: "The first in which" → find the crossover decade｜「第一個……的十年」→ 找出交叉的那一個十年
+
+@@ gc-009 sci A
+F: {"type":"line","title":"Average Duration of Winter Ice Cover on Two Lakes, by Decade","x":["1960s","1970s","1980s","1990s","2000s","2010s"],"series":[{"name":"Lake Arvik (elevation 1,850 m)","values":[168,166,165,161,158,154]},{"name":"Lake Tessmer (elevation 240 m)","values":[112,104,97,86,78,66]}],"ymin":40,"ymax":180,"step":20,"ylab":"Average days of ice cover per winter","xlab":"Decade"}
+P: The number of days a lake stays frozen each winter is a sensitive barometer of regional climate, and long-term records from many lakes reveal a pervasive, seemingly inexorable decline. Limnologist Ana Vukovic compared two lakes in the same mountain range: one in a high alpine basin, the other in a valley far below. She hypothesizes that warming has affected low-elevation lakes more acutely, because they hover closer to the freezing threshold, so that even negligible-seeming warming can drastically curtail their ice season and accelerate its demise. Her records bear out this hypothesis: from the 1960s to the 2010s, _______
+S: Which choice most effectively uses data from the graph to complete the text?
+A: Lake Tessmer lost 46 days of ice cover per winter, whereas Lake Arvik lost only 14.
+B: Lake Arvik had more days of ice cover per winter than Lake Tessmer did in every decade.
+C: both lakes lost ice cover at roughly the same rate, about 3 days per decade.
+D: Lake Arvik lost more days of ice cover per winter than Lake Tessmer did.
+E: The hypothesis predicts that the low-elevation lake lost more ice than the high-elevation one. The graph shows Lake Tessmer (240 m) falling from 112 to 66 days, a loss of 46, while Lake Arvik (1,850 m) fell only from 168 to 154, a loss of 14, so A is correct. B is the most tempting distractor because it is true, but it describes a difference in the amount of ice cover, which would be expected at any elevation, not a difference in how much each lake has changed. C misstates the trends (Lake Tessmer lost about 9 days per decade), and D reverses them.
+Z: 這個假說預測低海拔湖泊失去的冰期比高海拔湖泊多。圖中特斯默湖（240 公尺）從 112 天降到 66 天，少了 46 天；阿爾維克湖（1,850 公尺）只從 168 天降到 154 天，少了 14 天，所以 A 正確。B 最容易誤選，因為它是真的，但它描述的是冰期「多少」的差異——海拔不同本來就會如此——而不是兩湖「變化」幅度的差異。C 把趨勢說錯了（特斯默湖每十年約少 9 天），D 則把兩者顛倒。
+T: 湖泊每年冬天結冰的天數是區域氣候敏感的指標，許多湖泊的長期紀錄都顯示普遍且看似無法阻擋的減少。湖沼學家安娜．武科維奇比較了同一山脈中的兩座湖：一座位於高山盆地，另一座位於遠在下方的山谷。她提出假說：暖化對低海拔湖泊的影響更為劇烈，因為它們徘徊在更接近結冰門檻的溫度，以致即使是看似微不足道的暖化，也能大幅縮短其結冰季並加速其消失。她的紀錄證實了這個假說：從 1960 年代到 2010 年代，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成本文？
+TA: 特斯默湖每年冬天的結冰期少了 46 天，而阿爾維克湖只少了 14 天。
+TB: 每個十年，阿爾維克湖每年冬天的結冰天數都比特斯默湖多。
+TC: 兩座湖失去冰期的速度大致相同，約每十年 3 天。
+TD: 阿爾維克湖每年冬天失去的結冰天數比特斯默湖多。
+L: Compare the CHANGE, not the level｜比較「變化量」，而不是數值高低
+
+@@ gc-010 sci C
+F: {"type":"bar","title":"Lowest Pitch of Song Sparrow Songs at Three Sites, by Traffic Level","x":["Rural forest","Suburban park","City center"],"series":[{"name":"Weekday mornings (heavy traffic)","values":[2.1,2.6,3.2]},{"name":"Sunday mornings (light traffic)","values":[2.1,2.3,2.6]}],"ymin":0,"ymax":4,"step":0.5,"dec":1,"ylab":"Minimum song frequency (kHz)","xlab":"Recording site"}
+P: The low-pitched rumble of traffic can mask birdsong, impeding the birds' ability to attract mates and defend territories. Many researchers postulate that urban songbirds have undergone a permanent, inherited shift toward higher-pitched songs. Ecologist Rhiannon Okonjo proposes a more nuanced explanation: individual birds may adjust their pitch flexibly from moment to moment, raising it only when the din of traffic actually demands it. To scrutinize this idea, she recorded male song sparrows at three sites on both weekday and Sunday mornings. Corroborating her proposal, the recordings showed that in the city center, _______
+S: Which choice most effectively uses data from the graph to complete the statement?
+A: the minimum frequency of songs on weekday mornings (3.2 kHz) was higher than that of songs in the rural forest (2.1 kHz).
+B: the minimum frequency of songs did not change between weekday mornings and Sunday mornings.
+C: the minimum frequency of songs dropped from 3.2 kHz on weekday mornings to 2.6 kHz on Sunday mornings.
+D: the minimum frequency of songs on Sunday mornings (2.6 kHz) was lower than that of songs in the rural forest.
+E: Okonjo's proposal is that the same birds lower their pitch when traffic is light, so the supporting data must show a change within the city-center population between heavy- and light-traffic mornings. C reports exactly that drop, from 3.2 to 2.6 kHz. A is the most tempting distractor: it is accurate, but higher city pitch is what the rival explanation (a permanent, inherited shift) also predicts, so it cannot corroborate Okonjo's more specific claim. B describes the rural forest, not the city center, and D is false because 2.6 kHz is higher than the forest's 2.1 kHz.
+Z: 奧孔喬的看法是同一群鳥在車流少時會降低音高，所以支持的數據必須顯示市中心族群在車多與車少的早晨之間有變化。C 正好呈現這個下降：從 3.2 降到 2.6 千赫。A 最容易誤選：它是正確的，但城市鳥音高較高，也是對立解釋（永久、遺傳的轉變）所預測的結果，因此無法佐證奧孔喬更具體的主張。B 描述的是鄉村森林，而不是市中心；D 錯誤，因為 2.6 千赫高於森林的 2.1 千赫。
+T: 交通低沉的隆隆聲會掩蓋鳥鳴，妨礙鳥類吸引配偶和捍衛領域的能力。許多研究人員假設，都市鳴禽已經發生永久、可遺傳的轉變，鳴唱音高變得更高。生態學家莉安儂．奧孔喬提出一個更細膩的解釋：個別的鳥可能隨時靈活調整音高，只有在交通噪音真正需要時才提高。為了仔細檢驗這個想法，她在三個地點、分別於平日和星期日早晨錄下雄性歌帶鵐的鳴唱。錄音結果佐證了她的看法，顯示在市中心，_______
+TS: 哪個選項最有效地運用圖表中的數據來完成這段敘述？
+TA: 平日早晨鳴唱的最低頻率（3.2 千赫）高於鄉村森林的鳴唱（2.1 千赫）。
+TB: 鳴唱的最低頻率在平日早晨與星期日早晨之間沒有變化。
+TC: 鳴唱的最低頻率從平日早晨的 3.2 千赫降到星期日早晨的 2.6 千赫。
+TD: 星期日早晨鳴唱的最低頻率（2.6 千赫）低於鄉村森林的鳴唱。
+L: Flexible adjustment → same birds, different traffic｜靈活調整 → 同一群鳥、不同車流

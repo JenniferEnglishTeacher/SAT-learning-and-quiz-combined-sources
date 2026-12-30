@@ -1,0 +1,181 @@
+# Graphs & Tables — TRENDS & IMPLICATIONS in the data, set 3 (hypothetical practice scenarios; researcher names are fictional)
+
+@@ trd-021 sci A
+P: Bakers have long cultivated strains of yeast that thrive in dough, converting sugar into the carbon dioxide gas that makes bread rise. Intuitively, more sugar should mean more fuel and therefore more gas, but microbiologist Seo-yeon Hwang notes that the relationship is not so straightforward. Sugar is indispensable to fermentation, yet in very high concentrations it draws water out of yeast cells by osmosis, a stress that can inhibit their metabolism. A modest supply of sugar, on the other hand, may soon be exhausted. Hwang monitored the cumulative amount of carbon dioxide released by yeast cultures at three sugar concentrations over ten hours to discern how these opposing constraints shape fermentation.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Carbon Dioxide Released by Yeast Cultures at Three Sugar Concentrations","x":["0","2","4","6","8","10"],"xlab":"Time since start of fermentation (hours)","ylab":"Total carbon dioxide released (milliliters)","ymin":0,"ymax":60,"step":10,"series":[{"name":"5% sugar","values":[0,10,22,28,30,30]},{"name":"15% sugar","values":[0,12,26,39,50,57]},{"name":"35% sugar","values":[0,4,9,14,19,24]}]}
+A: The 5% culture's output had nearly leveled off by 6 hours, whereas the 15% culture kept releasing carbon dioxide through 10 hours, and the 35% culture had released the least carbon dioxide at every time after the start.
+B: The more sugar a culture contained, the more carbon dioxide it had released by the end of the 10 hours.
+C: All three cultures released carbon dioxide at a steady rate throughout the 10 hours, with the 15% culture releasing the most.
+D: The 5% culture released more carbon dioxide than the 15% culture did during the first 4 hours, but the 15% culture had overtaken it by 6 hours.
+E: A describes all three lines: the 5% culture adds only 2 milliliters after hour 6 (28 to 30, then 30), the 15% culture is still climbing at hour 10 (50 to 57), and the 35% culture trails the other two at every time point after 0 (for example, 24 vs 30 and 57 at 10 hours). B is the most tempting choice because it matches the intuition that more sugar means more gas, but the 35% culture released the least (24 milliliters), less even than the 5% culture (30). C is wrong because the 5% culture stopped releasing gas, and D misreads the lines, since the 15% culture was ahead of the 5% culture at every time after the start.
+Z: A 描述了三條線：5% 的培養液在第 6 小時之後只再增加 2 毫升（從 28 到 30，之後維持 30），15% 的培養液到第 10 小時仍在上升（50 到 57），35% 的培養液則在開始後的每個時間點都落後另外兩者（例如第 10 小時是 24 對 30 和 57）。B 最誘人，因為它符合「糖越多、氣體越多」的直覺，但 35% 的培養液釋放得最少（24 毫升），甚至少於 5% 的培養液（30 毫升）。C 錯在 5% 的培養液後來停止釋放氣體；D 讀錯了線，因為 15% 的培養液在開始後的每個時間點都領先 5% 的培養液。
+T: 麵包師傅長久以來培育在麵團中旺盛生長的酵母菌株，它們把糖轉化為讓麵包膨脹的二氧化碳。直覺上，糖越多就代表燃料越多、氣體也越多，但微生物學家黃書妍指出，兩者的關係並不那麼單純。糖是發酵不可或缺的，但濃度極高時，糖會透過滲透作用把水分從酵母細胞中抽出，這種壓力可能抑制酵母的代謝。另一方面，糖的供應量不多時，可能很快就會耗盡。黃書妍監測了三種糖濃度的酵母培養液在十小時內累計釋放的二氧化碳量，以辨明這些相互對立的限制如何影響發酵。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 5% 培養液的產氣量到第 6 小時已接近持平，而 15% 培養液到第 10 小時仍持續釋放二氧化碳；35% 培養液則在開始後的每個時間點，累計釋放的二氧化碳都最少。
+TB: 培養液含糖越多，到 10 小時結束時釋放的二氧化碳就越多。
+TC: 三種培養液在 10 小時內都以穩定的速率釋放二氧化碳，其中 15% 培養液釋放得最多。
+TD: 在前 4 小時，5% 培養液釋放的二氧化碳比 15% 培養液多，但到第 6 小時，15% 培養液已經超越它。
+L: Too little and too much can both limit an outcome: read every line｜太少與太多都可能限制結果：每一條線都要看
+
+@@ trd-022 soc C
+P: In many affluent countries, the retail price of a bag of coffee has climbed steadily, propelled by consumers' growing appetite for specialty roasts. Economist Mateus Figueiredo examined whether that surge has enriched the smallholder farmers in the fictional country of Valdora who grow the beans. He notes that most of the value in the coffee trade is garnered after the harvest, by the exporters, roasters, and retailers whose processing and branding make the product so lucrative, while growers capture only a marginal share and their earnings remain meager. Figueiredo argues that the rising premium consumers pay for coffee has largely bypassed the farmers who grow it: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"bar","title":"Price Paid to Coffee Growers and Retail Price of Coffee in Valdora, 2000–2020","x":["2000","2005","2010","2015","2020"],"xlab":"Year","ylab":"Price (dollars per kilogram)","ymin":0,"ymax":25,"step":5,"series":[{"name":"Price paid to growers","values":[2.5,2.8,3.2,3.0,3.1]},{"name":"Retail price","values":[9,12,15,18,22]}]}
+A: the retail price of coffee rose in every year shown, from $9 per kilogram in 2000 to $22 per kilogram in 2020.
+B: the price paid to growers rose in every year shown, from $2.50 per kilogram in 2000 to $3.10 per kilogram in 2020.
+C: between 2000 and 2020, the retail price rose by $13 per kilogram, while the price paid to growers rose by only $0.60 per kilogram.
+D: the price paid to growers was lower than the retail price in every year shown, and the gap between the two prices was smallest in 2010.
+E: Figueiredo's claim needs both halves: consumers paying much more and growers receiving little of the increase. C supplies both: the retail price rose by $13 ($9 to $22), but the growers' price rose by just $0.60 ($2.50 to $3.10). A is the most tempting choice because it is accurate and shows the rising premium, but it says nothing about what growers received, so it cannot show that the increase bypassed them. B is wrong because the growers' price dipped from $3.20 in 2010 to $3.00 in 2015, and D is wrong because the gap was smallest in 2000 ($6.50) and grew in every later year.
+Z: 菲蓋雷多的主張需要兩半：消費者付的錢多了很多，而種植者只分到其中一小部分。C 同時提供了這兩半：零售價上漲 13 美元（從 9 美元到 22 美元），種植者收購價卻只上漲 0.60 美元（從 2.50 美元到 3.10 美元）。A 最誘人，因為它正確，也呈現了不斷上升的溢價，但完全沒提到種植者拿到多少，所以無法說明漲價繞過了他們。B 錯在種植者收購價從 2010 年的 3.20 美元降到 2015 年的 3.00 美元；D 錯在差距最小的是 2000 年（6.50 美元），之後每一年都擴大。
+T: 在許多富裕國家，一包咖啡的零售價持續攀升，背後的推力是消費者對精品烘焙咖啡日益增加的喜好。經濟學家馬特烏斯．菲蓋雷多研究了這波漲勢是否讓虛構國家瓦爾多拉種植咖啡豆的小農致富。他指出，咖啡貿易中大部分的價值是在收成之後才被賺取的——由出口商、烘焙商和零售商取得，他們的加工與品牌經營讓這項產品利潤豐厚；種植者只分得微不足道的份額，收入依然微薄。菲蓋雷多主張，消費者為咖啡支付的溢價雖然不斷上升，卻大多繞過了種植咖啡的農民：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 咖啡零售價在圖中每一年都上升，從 2000 年每公斤 9 美元升到 2020 年每公斤 22 美元。
+TB: 種植者收購價在圖中每一年都上升，從 2000 年每公斤 2.50 美元升到 2020 年每公斤 3.10 美元。
+TC: 從 2000 年到 2020 年，零售價每公斤上漲 13 美元，而種植者收購價每公斤只上漲 0.60 美元。
+TD: 種植者收購價在圖中每一年都低於零售價，而且兩者的差距在 2010 年最小。
+L: A claim about who benefits needs both series｜關於「誰受益」的主張需要兩個數列
+
+@@ trd-023 sci B
+P: Some plants respond to drought by modifying how they grow, a capacity botanists call phenotypic plasticity. Plant ecologist Ingrid Haugland suspected that a native prairie bunchgrass owes its hardy reputation to such flexibility: when the surface soil dries out, the grass may allocate more of its resources to roots that delve deeper in search of moisture. An introduced turfgrass that flourishes in irrigated lawns, by contrast, might lack this innate capacity and thus be susceptible to prolonged dry spells. To test this idea, Haugland grew seedlings of both species under three watering regimes and measured how deep their roots extended after eight weeks.
+S: Which choice best describes the pattern shown in the graph?
+F: {"type":"bar","title":"Root Depth of Seedlings of Two Grass Species Under Three Watering Regimes","x":["Well watered","Moderate drought","Severe drought"],"xlab":"Watering regime","ylab":"Maximum root depth after eight weeks (centimeters)","ymin":0,"ymax":60,"step":10,"series":[{"name":"Native bunchgrass","values":[22,34,47]},{"name":"Introduced turfgrass","values":[25,26,21]}]}
+A: Under every watering regime, the native bunchgrass grew deeper roots than the introduced turfgrass did.
+B: As watering decreased, the bunchgrass's roots grew progressively deeper, while the turfgrass's roots changed little and were shallowest under severe drought.
+C: The difference in root depth between the two species was about the same under moderate drought as it was under severe drought.
+D: Under well-watered conditions the introduced turfgrass had deeper roots than the native bunchgrass, and this advantage grew steadily as conditions became drier.
+E: The bunchgrass bars climb from 22 to 34 to 47 centimeters as water becomes scarcer, while the turfgrass bars barely move (25, 26, 21) and are lowest under severe drought, exactly as B says. D is the most tempting choice because its first half is true (25 vs 22 centimeters when well watered), but the turfgrass's advantage vanished rather than grew: under drought the bunchgrass's roots were far deeper. A is wrong for the same reason, since the turfgrass's roots were deeper when well watered, and C is wrong because the difference grew from 8 centimeters (34 vs 26) to 26 centimeters (47 vs 21).
+Z: 本土叢生禾草的長條隨水分減少從 22 公分升到 34 公分、再升到 47 公分，引進的草坪草則幾乎沒變（25、26、21），而且在嚴重乾旱下最淺，正如 B 所說。D 最誘人，因為前半句正確（水分充足時 25 對 22 公分），但草坪草的優勢不是擴大而是消失了：乾旱時叢生禾草的根深得多。A 錯的原因相同，因為水分充足時草坪草的根比較深；C 錯在差距從 8 公分（34 對 26）擴大到 26 公分（47 對 21）。
+T: 有些植物會以改變生長方式來因應乾旱，植物學家把這種能力稱為「表型可塑性」。植物生態學家英格麗．豪格蘭懷疑，一種本土草原叢生禾草之所以以耐旱著稱，正是因為具有這種彈性：當表層土壤乾掉時，這種草可能會把更多資源分配給向更深處探尋水分的根。相較之下，在有灌溉的草坪上生長茂盛的引進草坪草，可能缺乏這種與生俱來的能力，因此容易受到長期乾旱的影響。為了檢驗這個想法，豪格蘭在三種澆水條件下培育兩個物種的幼苗，並測量它們八週後根系延伸的深度。
+TS: 哪個選項最能描述圖中呈現的模式？
+TA: 在每一種澆水條件下，本土叢生禾草的根都比引進的草坪草深。
+TB: 隨著澆水減少，叢生禾草的根越長越深，而草坪草的根變化很小，並且在嚴重乾旱下最淺。
+TC: 兩個物種的根深差距在中度乾旱和嚴重乾旱下大致相同。
+TD: 在水分充足的條件下，引進的草坪草的根比本土叢生禾草深，而且隨著條件越來越乾，這項優勢穩定擴大。
+L: Two series can respond in opposite ways to the same change｜兩個數列可能對同一變化做出相反的反應
+
+@@ trd-024 hum D
+P: Throughout much of the nineteenth century, there was no universal standard for the pitch to which orchestras tuned, and the frequency assigned to the note A varied in an arbitrary way from one city to the next. Some orchestras raised their tuning in pursuit of a more brilliant sound, a practice that singers decried because it strained their voices. Musicologist Benedikt Ziegler compiled tuning records from 40 European orchestras to ascertain how this discord was eventually resolved. He contends that the uniformity of concert pitch familiar today was not imposed abruptly by a single decree; rather, divergent local practices drifted toward one another over several decades.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Highest and Lowest Tuning Pitches Used by 40 European Orchestras, 1830s–1930s","x":["1830s","1850s","1870s","1890s","1910s","1930s"],"xlab":"Decade","ylab":"Pitch of the note A (hertz)","ymin":420,"ymax":460,"step":5,"series":[{"name":"Highest pitch","values":[452,455,454,448,444,442]},{"name":"Lowest pitch","values":[430,432,435,436,438,439]}]}
+A: Both the highest and the lowest pitches rose in every period shown, although the lowest pitch rose by more.
+B: The highest pitch fell in every period shown, from 452 hertz in the 1830s to 442 hertz in the 1930s.
+C: The difference between the highest and lowest pitches was greatest in the 1830s and then narrowed in every later period, reaching its smallest size in the 1930s.
+D: After the 1850s, the highest pitch fell while the lowest pitch kept rising, so the difference between them narrowed from 23 hertz to 3 hertz.
+E: In the 1850s the spread is widest (455 − 432 = 23 hertz); after that the top line falls (454, 448, 444, 442) and the bottom line rises (435, 436, 438, 439), squeezing the spread to 3 hertz (442 − 439) in the 1930s, as D says. C is the most tempting choice because the overall story is one of narrowing, but the spread actually widened slightly from the 1830s (22 hertz) to the 1850s (23 hertz). A is wrong because the highest pitch fell after the 1850s, and B is wrong because the highest pitch first rose, from 452 to 455 hertz.
+Z: 1850 年代的範圍最寬（455 − 432 = 23 赫茲）；之後上面那條線下降（454、448、444、442），下面那條線上升（435、436、438、439），使範圍在 1930 年代縮小到 3 赫茲（442 − 439），正如 D 所說。C 最誘人，因為整體走勢確實是縮小，但範圍從 1830 年代（22 赫茲）到 1850 年代（23 赫茲）其實略為擴大。A 錯在最高音高在 1850 年代之後下降；B 錯在最高音高一開始是上升的，從 452 赫茲升到 455 赫茲。
+T: 在十九世紀大部分時間裡，樂團調音所依據的音高並沒有統一的標準，A 音的頻率在各城市之間任意變化。有些樂團為了追求更明亮的聲音而調高音高，這種做法遭到歌手譴責，因為它讓他們的嗓子吃不消。音樂學家貝內迪克特．齊格勒彙整了 40 個歐洲樂團的調音紀錄，以查明這種不一致最後是如何解決的。他主張，今日熟悉的統一音高並不是由單一法令突然強制規定的；而是各地分歧的做法在數十年間逐漸彼此靠攏。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 最高音高與最低音高在圖中每個時期都上升，不過最低音高上升得更多。
+TB: 最高音高在圖中每個時期都下降，從 1830 年代的 452 赫茲降到 1930 年代的 442 赫茲。
+TC: 最高音高與最低音高之間的差距在 1830 年代最大，之後每個時期都縮小，並在 1930 年代縮到最小。
+TD: 1850 年代之後，最高音高下降而最低音高持續上升，因此兩者的差距從 23 赫茲縮小到 3 赫茲。
+L: Check where the gap is widest before saying it narrowed "throughout"｜先確認差距在哪裡最大，再說它「一路縮小」
+
+@@ trd-025 soc A
+P: Obsidian, a glassy volcanic rock that can be flaked into exceptionally sharp blades, was prized throughout the ancient world, yet it occurs at only a few volcanic sources. Archaeologist Elif Demirci studied how obsidian from a single quarry was dispersed among settlements in one region. She tested a model of "down-the-line" exchange, in which each community keeps part of what it receives and passes the remainder to its neighbors, so that the stone grows sparse with distance. The model also predicts that where obsidian was a scarcity, people would resharpen their blades repeatedly rather than discard them, leaving shorter artifacts behind. Demirci meticulously measured the obsidian tools at five sites at varying proximity to the quarry.
+S: Which choice best describes the pattern in the table?
+F: {"type":"table","title":"Obsidian Tools at Five Sites, by Distance from the Quarry","cols":["Site","Distance from quarry (kilometers)","Obsidian tools as a share of all stone tools (%)","Average length of obsidian blades (centimeters)"],"rows":[["Tepa Ridge","15","82","7.4"],["Corlo","60","47","5.9"],["Ixmal","140","19","4.6"],["Senna Flat","260","6","3.3"],["Oruv Point","410","2","2.8"]]}
+A: Obsidian's share of stone tools fell steeply within 140 kilometers of the quarry and far less beyond, while blade length declined at every successive site.
+B: Obsidian's share of stone tools and the average length of obsidian blades both fell most sharply between the two sites farthest from the quarry.
+C: Obsidian's share of stone tools fell at every site farther from the quarry, but the average length of obsidian blades was greater at Senna Flat than at Ixmal.
+D: Obsidian made up less than 10% of all stone tools only at Oruv Point, the site farthest from the quarry.
+E: Between Tepa Ridge (15 kilometers) and Ixmal (140 kilometers), obsidian's share plunges from 82% to 19%, a 63-point drop, but beyond Ixmal it falls only 17 more points (to 6% and then 2%), while blade length shrinks at every step (7.4, 5.9, 4.6, 3.3, 2.8 centimeters). That is what A says. C is the most tempting choice because its first half is correct, but blades at Senna Flat (3.3 centimeters) were shorter, not longer, than those at Ixmal (4.6). B is wrong because the last step shows the smallest declines in both columns (6% to 2%; 3.3 to 2.8 centimeters), and D is wrong because obsidian was also under 10% at Senna Flat (6%).
+Z: 從特帕嶺（15 公里）到伊克斯馬爾（140 公里），黑曜石的比例從 82% 驟降到 19%，下降 63 個百分點；但在伊克斯馬爾以外只再降 17 個百分點（到 6%，再到 2%），而刀片長度則每一步都縮短（7.4、5.9、4.6、3.3、2.8 公分）。這正是 A 所說的。C 最誘人，因為前半句正確，但森納平原的刀片（3.3 公分）比伊克斯馬爾（4.6 公分）短而不是長。B 錯在最後一步兩欄的降幅都是最小的（6% 到 2%；3.3 到 2.8 公分）；D 錯在森納平原的黑曜石比例（6%）也低於 10%。
+T: 黑曜石是一種玻璃質火山岩，可以剝製成極為鋒利的刀片，在整個古代世界都備受珍視，但它只出產於少數幾個火山產地。考古學家艾莉芙．德米爾吉研究了單一採石場的黑曜石如何分散到某地區的各個聚落。她檢驗了一種「逐站傳遞」的交換模式：每個聚落保留收到的一部分，再把剩下的傳給鄰近聚落，因此距離越遠，這種石材就越稀少。這個模式也預測，在黑曜石稀缺的地方，人們會反覆重新磨利刀片而不是丟棄，因此留下的器物會比較短。德米爾吉仔細測量了距離採石場遠近不一的五個遺址中的黑曜石工具。
+TS: 哪個選項最能描述表中的模式？
+TA: 在距採石場 140 公里以內，黑曜石占石器的比例急遽下降，更遠處則降得少得多；而刀片長度在每一個依序更遠的遺址都縮短。
+TB: 黑曜石占石器的比例與黑曜石刀片的平均長度，都是在離採石場最遠的兩個遺址之間下降最劇烈。
+TC: 黑曜石占石器的比例在每一個離採石場更遠的遺址都下降，但森納平原黑曜石刀片的平均長度比伊克斯馬爾長。
+TD: 只有在離採石場最遠的奧魯夫角，黑曜石占所有石器的比例才低於 10%。
+L: Same direction, different steepness: compare the size of each drop｜方向相同、陡度不同：比較每一段降幅的大小
+
+@@ trd-026 sci C
+P: Male reed warblers court females with a repertoire of distinct song types, which young birds acquire by emulating older males. In some songbird species, learning ceases after a bird's first breeding season or two, whereas in others it continues throughout adulthood. Behavioral ecologist Rowan Verhoeven compared two populations of one warbler species: one on a small, isolated island, where potential tutors are sparse, and one on the mainland, where males are prolific singers living at high densities. He recorded the average number of song types sung by males of different ages in each population, conjecturing that the island birds' learning might be curtailed by the dearth of models to imitate.
+S: Which choice best describes the trend shown in the graph?
+F: {"type":"line","title":"Average Song Repertoire of Male Reed Warblers in Two Populations, by Age","x":["1","2","3","4","5","6"],"xlab":"Age of male (years)","ylab":"Distinct song types (average number)","ymin":0,"ymax":60,"step":10,"series":[{"name":"Island population","values":[18,26,28,29,29,29]},{"name":"Mainland population","values":[20,31,39,46,51,54]}]}
+A: In both populations, repertoire size grew rapidly in the first years of life and then stopped growing after age 4.
+B: Mainland males had larger repertoires than island males at every age, and the difference between the two populations stayed roughly constant after age 2.
+C: Island males' repertoires stopped growing at 29 song types by age 4, whereas mainland males' repertoires kept growing through age 6, so the gap between the populations widened with age.
+D: Between ages 1 and 2, island males added more song types to their repertoires than mainland males did.
+E: The island line flattens at 29 song types from age 4 onward, while the mainland line keeps rising (46, 51, 54), so the gap grows from 2 song types at age 1 to 25 at age 6; that is C. A is the most tempting choice because it is true of the island birds, but mainland males were still adding song types at ages 5 and 6. B is wrong because the difference keeps widening after age 2 (5, 11, 17, 22, and 25 song types), and D is wrong because island males added 8 song types between ages 1 and 2 (18 to 26), fewer than mainland males' 11 (20 to 31).
+Z: 島嶼族群的線從 4 歲起停在 29 種鳴唱類型，而大陸族群的線持續上升（46、51、54），因此差距從 1 歲時的 2 種擴大到 6 歲時的 25 種；這就是 C。A 最誘人，因為它對島嶼族群成立，但大陸雄鳥在 5 歲和 6 歲時仍在增加鳴唱類型。B 錯在差距在 2 歲之後持續擴大（5、11、17、22、25 種）；D 錯在島嶼雄鳥在 1 歲到 2 歲之間增加 8 種（18 到 26），少於大陸雄鳥的 11 種（20 到 31）。
+T: 雄性葦鶯以一套由不同鳴唱類型組成的曲目向雌鳥求偶，幼鳥則藉由模仿年長的雄鳥來學會這些鳴唱。在某些鳴禽物種中，學習會在鳥兒的頭一兩個繁殖季後停止，而在其他物種中則會持續整個成年期。行為生態學家羅文．費爾霍芬比較了同一種鶯的兩個族群：一個在偏遠的小島上，那裡可以當老師的鳥很稀少；另一個在大陸上，那裡的雄鳥高密度地生活，而且鳴唱豐富。他記錄了兩個族群中不同年齡雄鳥平均唱出的鳴唱類型數，並推測島上的鳥可能因為缺乏可模仿的對象而學習受限。
+TS: 哪個選項最能描述圖中呈現的趨勢？
+TA: 在兩個族群中，曲目數量都在生命最初幾年快速增加，之後在 4 歲以後停止增加。
+TB: 大陸雄鳥在每個年齡的曲目都比島嶼雄鳥多，而且兩個族群的差距在 2 歲之後大致維持不變。
+TC: 島嶼雄鳥的曲目到 4 歲時就停在 29 種鳴唱類型，而大陸雄鳥的曲目持續增加到 6 歲，因此兩個族群的差距隨年齡擴大。
+TD: 在 1 歲到 2 歲之間，島嶼雄鳥增加的鳴唱類型比大陸雄鳥多。
+L: One line plateaus, the other keeps rising: the gap widens｜一條線持平、另一條持續上升：差距擴大
+
+@@ trd-027 soc B
+P: Economists often depict the labor market using two measures: the unemployment rate and the job vacancy rate, the share of positions that employers are seeking to fill. The two usually move in opposite directions, and after the vacancy rate in one country surged to unprecedented heights during the recovery from a sharp downturn, many forecasters were skeptical that it could fall back without precipitating a wave of layoffs. Economist Paola Ruggiero disputed that contention, arguing that a so-called soft landing was feasible because employers might scale back their hiring plans rather than dismiss existing workers. She tracked both rates in that country from 2019 to 2024.
+S: Based on the graph, which choice best describes what the data imply about the period from 2022 to 2024?
+F: {"type":"line","title":"Unemployment Rate and Job Vacancy Rate in One Country, 2019–2024","x":["2019","2020","2021","2022","2023","2024"],"xlab":"Year","ylab":"Rate (%)","ymin":0,"ymax":10,"step":2,"series":[{"name":"Unemployment rate","values":[4.2,8.6,6.1,4.0,3.8,4.4]},{"name":"Job vacancy rate","values":[4.5,2.9,5.6,7.1,6.0,4.8]}]}
+A: The drop in the job vacancy rate between 2022 and 2024 was accompanied by a rise in the unemployment rate of roughly equal size.
+B: The vacancy rate fell substantially, from 7.1% to 4.8%, while the unemployment rate rose only slightly, from 4.0% to 4.4%, suggesting that cooling demand for workers did not produce a large rise in unemployment.
+C: The vacancy rate and the unemployment rate both fell between 2022 and 2023, just as they had both risen between 2019 and 2020.
+D: The unemployment rate in 2024 was higher than it had been in 2019, indicating that the labor market had weakened more by 2024 than it had in 2020.
+E: From 2022 to 2024 the vacancy rate dropped 2.3 points (7.1% to 4.8%), but unemployment edged up only 0.4 points (4.0% to 4.4%), far below the 8.6% reached in 2020; this is the soft landing B describes. C is the most tempting choice because its first half is true (unemployment 4.0% to 3.8%, vacancies 7.1% to 6.0%), but between 2019 and 2020 the two rates moved in opposite directions, unemployment rising to 8.6% and vacancies falling to 2.9%. A is wrong because the rise in unemployment was much smaller than the drop in vacancies, and D's first half is true (4.4% vs 4.2%) but its conclusion is not, since unemployment in 2020 was nearly twice as high.
+Z: 從 2022 年到 2024 年，職缺率下降 2.3 個百分點（7.1% 到 4.8%），失業率卻只微升 0.4 個百分點（4.0% 到 4.4%），遠低於 2020 年的 8.6%；這就是 B 所描述的「軟著陸」。C 最誘人，因為前半句正確（失業率 4.0% 到 3.8%，職缺率 7.1% 到 6.0%），但在 2019 到 2020 年間兩者的走向相反：失業率升到 8.6%，職缺率降到 2.9%。A 錯在失業率的上升遠小於職缺率的下降；D 前半句正確（4.4% 對 4.2%），結論卻錯誤，因為 2020 年的失業率幾乎是兩倍高。
+T: 經濟學家常以兩項指標來描繪勞動市場：失業率和職缺率（雇主正在招募人手的職位所占的比例）。兩者通常朝相反方向變動；某國在一次急遽衰退後的復甦期間，職缺率飆升到前所未有的高點，許多預測者懷疑它能否在不引發一波裁員的情況下回落。經濟學家寶拉．魯傑羅反駁這個論點，主張所謂的「軟著陸」是可行的，因為雇主可能會縮減招募計畫，而不是解僱現有員工。她追蹤了該國 2019 年到 2024 年的這兩項比率。
+TS: 根據圖表，哪個選項最能描述數據對於 2022 年到 2024 年這段期間的意涵？
+TA: 2022 年到 2024 年間職缺率的下降，伴隨著幅度大致相同的失業率上升。
+TB: 職缺率大幅下降，從 7.1% 降到 4.8%，而失業率只小幅上升，從 4.0% 升到 4.4%，顯示對勞工需求的降溫並未造成失業率大幅上升。
+TC: 職缺率和失業率在 2022 到 2023 年間都下降，就像它們在 2019 到 2020 年間都上升一樣。
+TD: 2024 年的失業率高於 2019 年，顯示到 2024 年勞動市場疲弱的程度超過 2020 年。
+L: Compare the sizes of two simultaneous changes｜比較同一期間兩項變化的大小
+
+@@ trd-028 hum C
+P: Live accompaniment was once a staple of ballet and modern dance, but the expense of hiring musicians has led many companies to perform to recorded scores instead. Dance historian Adaeze Chukwuemeka argues that this shift has been anything but homogeneous. For small and midsize companies with meager budgets, an orchestra can consume a prohibitive share of production costs, so recordings have become ubiquitous on their stages; affluent companies, by contrast, can still allocate funds to live musicians, a luxury that further bolsters their prestige. Chukwuemeka contends that live accompaniment is increasingly becoming the preserve of the wealthiest companies: ______
+S: Which choice most effectively uses data from the graph to complete the statement?
+F: {"type":"bar","title":"Dance Performances with Live Music, by Company Budget, 2000 and 2020","x":["Under $1 million","$1–5 million","$5–20 million","Over $20 million"],"xlab":"Company's annual budget","ylab":"Performances with live music (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"2000","values":[22,41,70,96]},{"name":"2020","values":[9,18,52,94]}]}
+A: in 2000, companies with budgets over $20 million used live music in 96% of their performances, more than four times the share for companies with budgets under $1 million (22%).
+B: from 2000 to 2020, the share of performances with live music fell in every budget category, even among the largest companies, from 96% to 94%.
+C: between 2000 and 2020, the share fell by 23 percentage points among companies with budgets of $1–5 million but by only 2 points among companies with budgets over $20 million.
+D: in 2020, companies with budgets of $5–20 million still used live music in more than half of their performances (52%).
+E: "Increasingly" calls for a change over time that separates the wealthiest companies from the rest. C shows that contrast: companies with budgets of $1–5 million fell from 41% to 18% (23 points), while those with budgets over $20 million barely changed (96% to 94%). A is the most tempting choice because it is accurate and shows that the largest companies used live music most, but it describes only 2000, so it cannot show that live music is becoming more concentrated among them. B is accurate but stresses that even the largest companies cut back, which does not highlight their growing advantage, and D is accurate but concerns only one midsize category in one year.
+Z: 「越來越」需要一個隨時間變化、把最富有的舞團與其他舞團區分開來的現象。C 呈現了這種對比：預算 100 萬到 500 萬美元的舞團從 41% 降到 18%（23 個百分點），預算超過 2,000 萬美元的舞團則幾乎沒變（96% 到 94%）。A 最誘人，因為它正確，也顯示最大的舞團最常使用現場音樂，但它只描述 2000 年，無法說明現場音樂正越來越集中在這些舞團。B 雖然正確，但強調的是連最大的舞團也減少了，並未凸顯它們日益擴大的優勢；D 雖然正確，但只涉及某一年的一個中型預算類別。
+T: 現場伴奏曾經是芭蕾舞和現代舞的基本配備，但聘請樂手的費用使許多舞團改用錄音配樂演出。舞蹈史學家阿達埃澤．丘庫埃梅卡主張，這種轉變絕非各處一致。對預算微薄的中小型舞團來說，樂團可能吃掉高得令人卻步的製作成本，因此錄音配樂在它們的舞台上已無所不在；相較之下，富裕的舞團仍能撥出經費聘請現場樂手，這種奢侈更進一步提升了它們的聲望。丘庫埃梅卡主張，現場伴奏正越來越成為最富有舞團的專利：______
+TS: 哪個選項最有效地運用圖中數據來完成這段敘述？
+TA: 在 2000 年，預算超過 2,000 萬美元的舞團有 96% 的演出使用現場音樂，是預算不到 100 萬美元舞團比例（22%）的四倍以上。
+TB: 從 2000 年到 2020 年，每個預算類別使用現場音樂的演出比例都下降，連最大的舞團也從 96% 降到 94%。
+TC: 從 2000 年到 2020 年，預算 100 萬到 500 萬美元的舞團比例下降了 23 個百分點，預算超過 2,000 萬美元的舞團則只下降 2 個百分點。
+TD: 在 2020 年，預算 500 萬到 2,000 萬美元的舞團仍有超過一半（52%）的演出使用現場音樂。
+L: "Increasingly" requires change over time, not a single year｜「越來越」需要隨時間的變化，而不是單一年份
+
+@@ trd-029 sci A
+P: Bean plants harbor rhizobia, soil bacteria that inhabit swellings on their roots called nodules and convert nitrogen from the air into a form the plants can use. The partnership is advantageous but costly, since the plant must allocate a substantial share of the sugars it produces to sustaining its bacterial partners. Microbiologist Arjun Subramaniam hypothesized that plants pursue a prudent strategy, curtailing their reliance on rhizobia when nitrogen is abundant in the soil in the form of nitrate. To test this conjecture, he grew bean plants in soils containing five levels of nitrate and, after six weeks, counted their nodules, estimated the nitrogen they had fixed, and measured their dry mass.
+S: Based on the table, which choice best describes what the data imply about bean plants' reliance on rhizobia as soil nitrate increases?
+F: {"type":"table","title":"Root Nodules, Nitrogen Fixation, and Growth of Bean Plants at Five Soil Nitrate Levels","cols":["Soil nitrate (milligrams per kilogram)","Nodules per plant","Nitrogen fixed per plant (milligrams)","Plant dry mass (grams)"],"rows":[["0","64","38","4.1"],["10","58","33","4.6"],["25","41","21","5.0"],["50","17","7","5.3"],["100","4","1","5.4"]]}
+A: As nitrate increased, plants formed fewer nodules and fixed less nitrogen, yet their dry mass rose, implying that they increasingly drew nitrogen from the soil.
+B: As nitrate increased, plants fixed less nitrogen and consequently grew less, implying that soil nitrate could not fully substitute for the nitrogen that rhizobia supplied to the plants.
+C: Plants' reliance on rhizobia dropped most sharply between 0 and 10 milligrams of nitrate per kilogram of soil, where the number of nodules fell the most.
+D: Plants' dry mass rose by the largest amount between 50 and 100 milligrams of nitrate per kilogram, the range in which nodules nearly disappeared.
+E: Nodules (64 down to 4) and nitrogen fixed (38 down to 1 milligram) fall steadily as nitrate rises, yet dry mass climbs from 4.1 to 5.4 grams, so the plants were evidently replacing fixed nitrogen with nitrate from the soil, as A says. B is the most tempting choice because its first half is true, but the plants grew more, not less, as fixation declined. C is wrong because the smallest drop in nodules (6, from 64 to 58) occurred between 0 and 10 milligrams; the largest (24, from 41 to 17) occurred between 25 and 50. D is wrong because dry mass rose least (0.1 gram) between 50 and 100 milligrams.
+Z: 隨著硝酸鹽增加，根瘤數（從 64 降到 4）和固氮量（從 38 毫克降到 1 毫克）都穩定下降，但乾重卻從 4.1 公克升到 5.4 公克，可見植物顯然是用土壤中的硝酸鹽取代了固定的氮，正如 A 所說。B 最誘人，因為前半句正確，但隨著固氮量減少，植物長得更多而不是更少。C 錯在根瘤數降幅最小的一段（6 個，從 64 到 58）正是 0 到 10 毫克之間；降幅最大的一段（24 個，從 41 到 17）在 25 到 50 毫克之間。D 錯在乾重在 50 到 100 毫克之間增加得最少（0.1 公克）。
+T: 豆科植物體內住著根瘤菌——這種土壤細菌棲息在植物根部稱為「根瘤」的膨大處，並把空氣中的氮轉化為植物可以利用的形式。這種合作關係有利但代價高昂，因為植物必須把自己製造的糖分撥出相當大的比例來供養這些細菌夥伴。微生物學家阿瓊．蘇布拉馬尼安提出假說：植物會採取審慎的策略，當土壤中以硝酸鹽形式存在的氮很充足時，就減少對根瘤菌的依賴。為了檢驗這個推測，他把豆科植物種在含有五種硝酸鹽濃度的土壤中，六週後計算它們的根瘤數、估算它們固定的氮量，並測量它們的乾重。
+TS: 根據表格，哪個選項最能描述數據對於「土壤硝酸鹽增加時，豆科植物對根瘤菌的依賴」的意涵？
+TA: 隨著硝酸鹽增加，植物形成的根瘤變少、固定的氮也變少，但乾重卻上升，這意味著它們越來越多地從土壤中取得氮。
+TB: 隨著硝酸鹽增加，植物固定的氮變少，因此長得也較少，這意味著土壤中的硝酸鹽無法完全取代根瘤菌提供給植物的氮。
+TC: 植物對根瘤菌的依賴在每公斤土壤 0 到 10 毫克硝酸鹽之間下降最劇烈，根瘤數也在這一段下降最多。
+TD: 植物乾重在每公斤 50 到 100 毫克硝酸鹽之間增加最多，而根瘤也正是在這個範圍內幾乎消失。
+L: Read the outcome column before inferring a cost｜在推論代價之前，先看結果那一欄
+
+@@ trd-030 soc D
+P: For years, online selling seemed viable mainly for large retailers, which could afford the warehouses, software, and delivery networks it required. Economist Marisol Arriaga notes that these costs were a formidable impediment for small shops, whose online operations often remained nascent, and that many shopkeepers regarded e-commerce as a lucrative market from which they were effectively excluded. She suspected that the advent of inexpensive online marketplace platforms, which handle payments and shipping for a fee, might allow small retailers to circumvent that barrier. Arriaga examined the share of sales made online by retailers of four sizes in one country in 2015, 2019, and 2023.
+S: Which choice best describes the trend shown in the table?
+F: {"type":"table","title":"Share of Retail Sales Made Online, by Retailer Size, 2015, 2019, and 2023","cols":["Retailer size (number of employees)","Sales made online, 2015 (%)","Sales made online, 2019 (%)","Sales made online, 2023 (%)"],"rows":[["1–9","3","5","16"],["10–49","5","8","19"],["50–249","9","13","21"],["250 or more","14","19","24"]]}
+A: The online share rose for retailers of every size, and the gap between the smallest and largest retailers widened in each period shown.
+B: Between 2019 and 2023, retailers with 250 or more employees increased their online share by more percentage points than retailers in any smaller size category did.
+C: By 2023, retailers with 1–9 employees made a larger share of their sales online than retailers with 250 or more employees did.
+D: The gap between the smallest and largest retailers widened from 2015 to 2019 but narrowed to 8 percentage points by 2023, as smaller retailers' share grew faster.
+E: The gap between retailers with 1–9 employees and those with 250 or more grew from 11 points in 2015 (3% vs 14%) to 14 points in 2019 (5% vs 19%), then shrank to 8 points in 2023 (16% vs 24%), because from 2019 to 2023 the smaller retailers gained more (11, 11, and 8 points) than the largest ones (5 points); that is D. A is the most tempting choice because its first half is true, but the gap narrowed after 2019. B reverses the 2019–2023 pattern, and C is wrong because 16% is still below 24%.
+Z: 員工 1–9 人的零售商與 250 人以上的零售商之間的差距，從 2015 年的 11 個百分點（3% 對 14%）擴大到 2019 年的 14 個百分點（5% 對 19%），再縮小到 2023 年的 8 個百分點（16% 對 24%），因為 2019 到 2023 年間較小的零售商增加得較多（11、11、8 個百分點），最大的零售商只增加 5 個百分點；這就是 D。A 最誘人，因為前半句正確，但差距在 2019 年後縮小了。B 把 2019–2023 年的模式說反了；C 錯在 16% 仍低於 24%。
+T: 多年來，網路銷售似乎主要只對大型零售商可行，因為它們負擔得起網路銷售所需的倉庫、軟體和配送網絡。經濟學家瑪麗索．阿里亞加指出，這些成本對小商店來說是難以克服的障礙，它們的網路業務往往仍在萌芽階段；許多店主認為電子商務是一個有利可圖、自己卻實際上被排除在外的市場。她推測，收取費用代為處理付款與運送的平價網路市集平台問世，可能讓小型零售商得以繞過這道障礙。阿里亞加研究了某國四種規模的零售商在 2015、2019 和 2023 年網路銷售所占的比例。
+TS: 哪個選項最能描述表中呈現的趨勢？
+TA: 各種規模零售商的網路銷售比例都上升了，而且最小與最大零售商之間的差距在每個時期都擴大。
+TB: 在 2019 年到 2023 年間，員工 250 人以上的零售商網路銷售比例增加的百分點，多於任何較小規模類別的零售商。
+TC: 到 2023 年，員工 1–9 人的零售商網路銷售所占的比例高於員工 250 人以上的零售商。
+TD: 最小與最大零售商之間的差距從 2015 年到 2019 年擴大，但到 2023 年縮小到 8 個百分點，因為較小零售商的比例成長得較快。
+L: Track the gap period by period, not just from first to last｜逐期追蹤差距，而不只是比較頭尾

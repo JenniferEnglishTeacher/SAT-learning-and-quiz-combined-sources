@@ -1,0 +1,251 @@
+# Studies & Arguments — two papers: how one views the other (physics, astronomy, chemistry, economics; hypothetical practice scenarios; researcher names are fictional)
+
+@@ pv-011 sci C
+P: <b>Text 1</b>
+Observing a single transit of the exoplanet Kestrel-9b across its host star, astronomer Dagny Falkenberg and colleagues detected a conspicuous dip in starlight at the precise wavelengths that water vapor absorbs. They contend that the planet's atmosphere must be humid—an unprecedented finding for a world of such modest size.
+
+<b>Text 2</b>
+Astrophysicist Femi Ekwueme cautions that cool, dark starspots, which are ubiquitous on small red stars, absorb light at those very wavelengths. When a planet happens to cross an unspotted part of the stellar disk, the star's uneven brightness can masquerade as atmospheric water. A credible detection, Ekwueme argues, requires transits observed over many months, as spots wax and wane.
+S: Based on the texts, how would Ekwueme (Text 2) most likely view the conclusion drawn by Falkenberg and colleagues in Text 1?
+A: As implausible, because planets as small as Kestrel-9b are generally unable to retain atmospheres that contain water vapor
+B: As well supported, because starspots would have masked rather than mimicked the signal that the team detected
+C: As premature, because the signal the team attributes to the planet might instead originate in the star itself
+D: As mistaken, because the dip the team observed was produced by a starspot rather than by the planet's atmosphere
+E: Ekwueme explains that starspots absorb light at the same wavelengths as water vapor and that a single transit can therefore "masquerade as atmospheric water"; he calls for many transits before a detection is credible. So he would see the conclusion as premature: the signal could come from the star (C). D is the most tempting distractor, but it is too strong—Ekwueme says spots can mimic the signal, not that this particular dip was caused by a spot. A invents a claim about small planets that Text 2 never makes, and B reverses his point that spots can imitate the signal.
+Z: 埃奎梅說明，星斑吸收的光波長與水蒸氣相同，因此單次凌星的訊號可能「偽裝成大氣中的水」；他主張必須觀測許多次凌星，偵測結果才可信。所以他會認為該結論言之過早：訊號可能來自恆星本身（C）。D 是最誘人的干擾項，但說得太滿——埃奎梅只說星斑「可能」模仿這種訊號，並沒有斷定這次的亮度下降就是星斑造成的。A 捏造了文本二從未提出的「小行星無法保有大氣」說法；B 則與他「星斑能模仿訊號」的論點相反。
+T: 文本一
+天文學家達格妮．法爾肯貝格與同事觀測系外行星「紅隼 9b」從其母恆星前方通過的一次凌星，在水蒸氣吸收的特定波長上偵測到星光明顯下降。他們主張這顆行星的大氣必定潮濕——對於如此小的星球而言，這是前所未有的發現。
+
+文本二
+天體物理學家費米．埃奎梅提醒，小型紅色恆星上普遍存在的低溫暗星斑，正好也吸收這些波長的光。當行星剛好經過恆星盤面上沒有星斑的部分時，恆星亮度的不均勻就可能偽裝成大氣中的水。埃奎梅主張，可信的偵測需要在數個月內觀測多次凌星，因為星斑會增減消長。
+TS: 根據兩篇文本，埃奎梅（文本二）最可能如何看待法爾肯貝格與同事在文本一中得出的結論？
+TA: 認為不太可能成立，因為像紅隼 9b 這麼小的行星，通常無法保有含水蒸氣的大氣
+TB: 認為證據充分，因為星斑只會遮蔽、而不會模仿該團隊偵測到的訊號
+TC: 認為言之過早，因為該團隊歸因於行星的訊號，可能其實來自恆星本身
+TD: 認為是錯誤的，因為該團隊觀測到的亮度下降是星斑、而非行星大氣造成的
+L: Alternative source of the same signal → conclusion premature｜同一訊號另有來源 → 結論言之過早
+
+@@ pv-012 sci C
+P: <b>Text 1</b>
+Platinum is a superb but exorbitant catalyst for splitting water into hydrogen and oxygen. Chemist Dorian Escobar reports that an inexpensive catalyst made of iron and nickel sulfides matched platinum's efficiency in his meticulous laboratory trials, each lasting two hours. He touts the material as a robust, viable replacement for platinum in industrial electrolyzers.
+
+<b>Text 2</b>
+Electrochemist Farida Elmasry notes that many promising catalysts deteriorate insidiously: their surfaces slowly dissolve or rearrange, and their efficiency wanes over hundreds of hours. In her own trials, several iron-based materials that rivaled platinum on the first day lost half their activity within a month of continuous operation. Industrial electrolyzers, she observes, must run reliably for years.
+S: Based on the texts, how would Elmasry (Text 2) most likely regard Escobar's claim in Text 1 that his catalyst is a viable replacement for platinum?
+A: As unfounded, because catalysts made from iron and nickel cannot match platinum's efficiency even in short trials
+B: As reasonable, because her own trials showed that iron-based materials keep their activity during continuous operation
+C: As unsubstantiated, because trials lasting only two hours cannot show whether the material's efficiency would endure
+D: As exaggerated, because his catalyst will lose half of its activity within a month of continuous operation
+E: Elmasry's point is that catalysts can look excellent at first and then degrade over hundreds of hours, while industrial machines must run for years. Two-hour trials therefore cannot establish that Escobar's material is a practical replacement (C). D is the most tempting distractor, but Elmasry tested other iron-based materials, not Escobar's; she has no basis for predicting exactly how his catalyst will behave. A contradicts Text 2, which says such materials did rival platinum at first, and B reverses her finding.
+Z: 埃爾馬斯里的重點是：催化劑一開始可能表現極佳，之後卻在數百小時內逐漸劣化，而工業設備必須運轉好幾年。因此，每次只有兩小時的試驗，無法證明埃斯科巴的材料是實用的替代品（C）。D 是最誘人的干擾項，但她測試的是「其他」鐵基材料，而非埃斯科巴的催化劑，無從斷言他的催化劑會怎樣。A 與文本二矛盾——文中說這類材料起初確實能與鉑匹敵；B 則與她的發現相反。
+T: 文本一
+鉑是把水分解成氫與氧的絕佳催化劑，但價格高昂。化學家多里安．埃斯科巴報告，一種由鐵與鎳硫化物製成的廉價催化劑，在他每次為時兩小時的嚴謹實驗室試驗中，效率與鉑相當。他大力宣傳這種材料是工業電解槽中鉑的穩健而可行的替代品。
+
+文本二
+電化學家法里達．埃爾馬斯里指出，許多前景看好的催化劑會不知不覺地劣化：它們的表面會慢慢溶解或重新排列，效率在數百小時內逐漸衰退。在她自己的試驗中，好幾種第一天能與鉑匹敵的鐵基材料，在連續運轉一個月內就喪失了一半的活性。她指出，工業電解槽必須可靠地運轉好幾年。
+TS: 根據兩篇文本，埃爾馬斯里（文本二）最可能如何看待埃斯科巴在文本一中聲稱他的催化劑是鉑的可行替代品？
+TA: 認為毫無根據，因為鐵與鎳製成的催化劑即使在短期試驗中也無法達到鉑的效率
+TB: 認為合理，因為她自己的試驗顯示鐵基材料在連續運轉時能保持活性
+TC: 認為缺乏證據支持，因為只持續兩小時的試驗無法顯示該材料的效率能否持久
+TD: 認為誇大其詞，因為他的催化劑在連續運轉一個月內就會喪失一半的活性
+L: Short-term test cannot establish long-term viability｜短期試驗無法證明長期可行
+
+@@ pv-013 sci A
+P: <b>Text 1</b>
+The claim that hot water can freeze faster than cold, known as the Mpemba effect, has long elicited skepticism. Physicist Henrik Dahlgren meticulously placed cups of water at 35°C and 70°C in a freezer and recorded when a thermometer at the bottom of each cup first read 0°C. The hotter samples reached that mark sooner in most trials, which he deems compelling evidence that corroborates the effect.
+
+<b>Text 2</b>
+Physicist Fiona Eastwood notes that reaching 0°C is not the same as freezing: water often supercools, remaining liquid well below that point, and the degree of supercooling is erratic from one sample to the next. Moreover, warm water sets up convection currents that make temperatures uneven within a cup, so a single thermometer's reading may be spurious, reflecting merely its position.
+S: Based on the texts, how would Eastwood (Text 2) most likely view Dahlgren's method in Text 1?
+A: As inadequate, since it neither confirms that the water froze nor reliably captures the temperature of the whole cup
+B: As sound but limited, since it compared only two starting temperatures rather than a wide range of them
+C: As flawed, since an ordinary freezer cannot cool water to a temperature below 0°C
+D: As biased, since the hotter samples lost water to evaporation during cooling, a factor that Dahlgren failed to measure
+E: Eastwood raises two problems, each aimed at Dahlgren's measurement: water can stay liquid below 0°C (so reaching 0°C does not show freezing), and convection makes temperature uneven (so one thermometer may not represent the cup). A combines both. D is tempting because evaporation is a familiar explanation offered for the effect, but Eastwood never mentions it. B treats the method as sound, which her objections deny, and C contradicts her point that water does cool below 0°C.
+Z: 伊斯特伍德針對達爾格倫的量測方式提出兩個問題：水可以在 0°C 以下仍保持液態（所以到達 0°C 不代表結冰），而且對流使杯中溫度不均（所以單一溫度計未必能代表整杯水）。A 涵蓋這兩點。D 很誘人，因為蒸發是常被用來解釋此效應的說法，但伊斯特伍德完全沒有提到。B 認為方法本身健全，與她的反對意見相反；C 則與她「水確實會冷卻到 0°C 以下」的說法矛盾。
+T: 文本一
+「熱水可能比冷水結冰得更快」的說法稱為姆潘巴效應，長久以來一直引起懷疑。物理學家亨里克．達爾格倫一絲不苟地把 35°C 與 70°C 的水杯放進冷凍庫，記錄每個杯底的溫度計第一次顯示 0°C 的時間。在大多數試驗中，較熱的樣本較早到達這個刻度，他認為這是證實該效應極具說服力的證據。
+
+文本二
+物理學家費歐娜．伊斯特伍德指出，到達 0°C 並不等於結冰：水經常會過冷，在遠低於該溫度時仍保持液態，而且過冷的程度在樣本之間變化得毫無規律。此外，溫水會產生對流，使杯中各處溫度不均，因此單一溫度計的讀數可能並不可靠，只反映了它所在的位置。
+TS: 根據兩篇文本，伊斯特伍德（文本二）最可能如何看待達爾格倫在文本一中的方法？
+TA: 認為不足以回答問題，因為它既不能確認水已結冰，也無法可靠地反映整杯水的溫度
+TB: 認為健全但有限，因為它只比較了兩種起始溫度，而非廣泛的溫度範圍
+TC: 認為有缺陷，因為一般冷凍庫無法把水冷卻到 0°C 以下
+TD: 認為有偏差，因為較熱的樣本在冷卻過程中因蒸發而失去水分，而達爾格倫沒有測量這個因素
+L: Measure doesn't capture what it claims to capture｜量測無法反映它聲稱量到的東西
+
+@@ pv-014 soc C
+P: <b>Text 1</b>
+When a city museum replaced its fixed $20 admission with "pay what you want," economist Inés Duarte tracked the results for six months. Attendance more than doubled, and because average payments, though lower, hovered near $12, total revenue rose 30 percent. Duarte infers that voluntary pricing is a robust and lucrative strategy for cultural institutions generally.
+
+<b>Text 2</b>
+Economist Tobias Fitzwilliam examined eleven attractions that adopted pay-what-you-want pricing and followed each for three years. Nearly all enjoyed an initial surge in revenue, which he ascribes partly to novelty amplified by effusive media coverage. That novelty proved ephemeral: by the third year, average payments had dwindled at most sites, and revenue at eight of them had sunk below its previous level.
+S: Based on the texts, how would Fitzwilliam (Text 2) most likely respond to Duarte's inference in Text 1?
+A: By rejecting her data outright, since attendance at a museum is unlikely to more than double after a mere change in pricing
+B: By endorsing her inference, since his data show that revenue rose at nearly all of the sites he studied
+C: By noting that her result matches the early surge he observed but that six months is too short for her broad conclusion
+D: By arguing that voluntary pricing raises revenue at museums but tends to reduce it at other kinds of attractions
+E: Fitzwilliam's sites also showed an initial revenue surge, so Duarte's six-month result matches what he saw early on; but over three years revenue fell at most sites. He would therefore accept her data while doubting her general claim, because her window covers only the novelty period (C). B is the most tempting distractor: it seizes on the "initial surge" but ignores the later decline that undercuts her inference. A rejects data that Fitzwilliam's findings make perfectly believable, and D invents a museum-versus-other-attractions distinction that Text 2 never draws.
+Z: 費茲威廉研究的景點同樣在初期出現營收激增，所以杜阿爾特六個月的結果和他看到的早期情況相符；但三年下來，多數景點的營收都下降了。因此他會接受她的數據，卻質疑她的普遍性結論，因為她的觀察期只涵蓋了新鮮感階段（C）。B 是最誘人的干擾項：它只抓住「初期激增」，卻忽略了推翻她推論的後續下滑。A 否定了費茲威廉的發現反而使其完全可信的數據；D 捏造了文本二從未提到的「博物館與其他景點」之分。
+T: 文本一
+某市立博物館把固定 20 美元的門票改成「隨意付費」後，經濟學家伊內斯．杜阿爾特追蹤了六個月的結果。參觀人數增加超過一倍，而且平均付費雖然較低，卻維持在 12 美元左右，因此總營收增加了 30%。杜阿爾特推論，自由定價對文化機構普遍而言是穩健且有利可圖的策略。
+
+文本二
+經濟學家托比亞斯．費茲威廉研究了十一個採用隨意付費定價的景點，並對每一個追蹤三年。幾乎所有景點一開始營收都激增，他認為這部分要歸功於被媒體熱烈報導放大的新鮮感。這種新鮮感只是曇花一現：到了第三年，多數景點的平均付費已經縮水，其中八個的營收甚至跌到改制前的水準以下。
+TS: 根據兩篇文本，費茲威廉（文本二）最可能如何回應杜阿爾特在文本一中的推論？
+TA: 斷然否定她的數據，因為博物館只是改變定價，參觀人數不太可能增加超過一倍
+TB: 贊同她的推論，因為他的數據顯示，他研究的景點幾乎全都營收增加
+TC: 指出她的結果與他觀察到的初期激增相符，但六個月太短，撐不起她廣泛的結論
+TD: 主張自由定價會提高博物館的營收，卻往往會降低其他類型景點的營收
+L: Same early result, but short window → overgeneralized｜早期結果相同，但觀察期太短 → 過度概化
+
+@@ pv-015 sci B
+P: <b>Text 1</b>
+Radar signals bounced off the floors of permanently shadowed craters near the Moon's south pole return with a distinctive polarization that planetary scientist Rosalind Dunleavy deems a salient signature of buried ice, which scatters radio waves in a characteristic way. Because sunlight never reaches these perpetually frigid floors, she argues, ice delivered by ancient impacts could have lain there, inert, for eons.
+
+<b>Text 2</b>
+Planetary geologist Kwabena Fosu mapped the same radar signature across the Moon and found it not only in shadowed craters but also, conspicuously, on the rough, boulder-strewn rims of young craters in full sunlight, where any ice would swiftly vaporize. Jagged, rocky surfaces, which are ubiquitous on young terrain, scatter radio waves in much the same way, he notes.
+S: Based on the texts, how would Fosu (Text 2) most likely assess Dunleavy's interpretation of the radar signal in Text 1?
+A: As refuted, because his mapping demonstrates that the shadowed craters contain no ice at all
+B: As inconclusive, because the signal she cites also appears where ice cannot survive and can arise from rough terrain
+C: As plausible, because the signal he mapped is strongest in places that never receive any sunlight
+D: As incomplete, because the ice in the shadowed craters was more likely delivered by ancient volcanic gases than by impacts
+E: Fosu finds the same signature on sunlit crater rims, where ice cannot last, and notes that rough rock scatters radio waves the same way. The signal therefore does not uniquely indicate ice, so Dunleavy's reading is unproven (B). A is the most tempting distractor, but it goes too far: showing that rock can produce the signal does not show that the shadowed craters lack ice. C invents a claim about signal strength, and D introduces a volcanic source never mentioned in Text 2.
+Z: 福蘇在陽光照射的坑緣——冰不可能留存的地方——也發現同樣的雷達特徵，並指出粗糙岩石散射無線電波的方式相同。因此這個訊號並不專屬於冰，鄧利維的解讀尚未得到證實（B）。A 是最誘人的干擾項，但說過頭了：證明岩石也能產生此訊號，並不等於證明陰影坑裡沒有冰。C 捏造了訊號強度的說法；D 引入文本二完全沒提到的火山來源。
+T: 文本一
+從月球南極附近永久陰影坑底部反射回來的雷達訊號，帶有一種獨特的偏振，行星科學家羅莎琳．鄧利維認為這是埋藏冰層的顯著特徵，因為冰會以特有的方式散射無線電波。她主張，由於陽光從未照到這些終年嚴寒的坑底，遠古撞擊帶來的冰可能已在那裡靜止不動地留存了無數歲月。
+
+文本二
+行星地質學家夸貝納．福蘇繪製了整個月球上同樣的雷達特徵分布，發現它不只出現在陰影坑中，也明顯出現在完全受陽光照射、布滿巨石的年輕撞擊坑粗糙坑緣上——那裡任何冰都會迅速汽化。他指出，參差不齊的岩石表面在年輕地形上隨處可見，而它們散射無線電波的方式大致相同。
+TS: 根據兩篇文本，福蘇（文本二）最可能如何評價鄧利維在文本一中對雷達訊號的解讀？
+TA: 認為已被駁倒，因為他的測繪證明陰影坑中完全沒有冰
+TB: 認為尚無定論，因為她引用的訊號也出現在冰無法存在的地方，而且可能由粗糙地形產生
+TC: 認為合理，因為他測繪到的訊號在從未照到陽光的地方最強
+TD: 認為不完整，因為陰影坑中的冰比較可能是遠古火山氣體、而非撞擊帶來的
+L: Signal not unique to the proposed cause → inconclusive (not refuted)｜訊號並非所稱原因獨有 → 尚無定論（而非被推翻）
+
+@@ pv-016 sci D
+P: <b>Text 1</b>
+Older refrigerants lingered in the atmosphere for decades, trapping heat. Atmospheric chemist Leticia Domínguez measured how quickly a newer refrigerant reacts with hydroxyl radicals, the atmosphere's chief cleansing agents, and found that it breaks down within about two weeks. She concludes that the compound is benign, posing negligible environmental risk.
+
+<b>Text 2</b>
+Environmental chemist Arjun Desai does not dispute the compound's brevity in the air. He notes, however, that its breakdown yields trifluoroacetic acid, an extraordinarily durable substance that rain washes into lakes and wetlands. Because no natural process readily degrades this acid, its accumulation is inexorable; Desai has documented its concentrations climbing steadily in remote alpine lakes downwind of populous regions.
+S: Based on the texts, how would Desai (Text 2) most likely respond to Domínguez's conclusion in Text 1?
+A: By questioning the accuracy of her laboratory measurement of how quickly the refrigerant reacts with hydroxyl radicals
+B: By arguing that, despite its brief lifetime, the refrigerant traps even more heat while airborne than older refrigerants did
+C: By agreeing with it, since the refrigerant itself disappears from the atmosphere within a matter of weeks
+D: By accepting her finding about the compound's brief lifetime but objecting that her conclusion ignores a durable breakdown product
+E: Desai explicitly "does not dispute the compound's brevity in the air," but he shows that its breakdown product persists and accumulates in lakes. He would therefore grant her measurement while rejecting her conclusion of negligible risk (D). C is the most tempting distractor because Desai accepts the short lifetime, yet he plainly does not accept the conclusion she draws from it. A contradicts his stated acceptance of her measurement, and B raises a heat-trapping comparison that Text 2 never makes.
+Z: 德賽明白表示「不質疑該化合物在空氣中停留時間短」，但他指出其分解產物會持續存在並在湖泊中累積。因此他會承認她的量測，卻否定她「風險可忽略」的結論（D）。C 是最誘人的干擾項，因為德賽確實接受壽命短這一點，但他顯然不接受她由此得出的結論。A 與他明言接受她的量測相矛盾；B 提出文本二從未做過的「吸熱程度」比較。
+T: 文本一
+舊型冷媒會在大氣中停留數十年，吸收熱能。大氣化學家萊蒂西亞．多明格斯測量了一種新型冷媒與氫氧自由基——大氣中主要的「清潔劑」——反應的速度，發現它約兩週內就會分解。她的結論是：這種化合物是無害的，對環境的風險微不足道。
+
+文本二
+環境化學家阿爾瓊．德賽並不質疑這種化合物在空氣中停留的時間很短。然而他指出，它分解後會產生三氟乙酸，一種極為穩定的物質，會被雨水沖進湖泊與濕地。由於沒有任何自然過程能輕易分解這種酸，它會無可阻擋地累積；德賽已記錄到，在人口稠密地區下風處的偏遠高山湖泊中，它的濃度持續穩定上升。
+TS: 根據兩篇文本，德賽（文本二）最可能如何回應多明格斯在文本一中的結論？
+TA: 質疑她在實驗室中測量冷媒與氫氧自由基反應速度的準確性
+TB: 主張儘管這種冷媒壽命短，它在空氣中時吸收的熱甚至比舊型冷媒更多
+TC: 表示同意，因為這種冷媒本身在幾週之內就會從大氣中消失
+TD: 接受她關於該化合物壽命短的發現，但反對她的結論忽略了一種持久的分解產物
+L: Grants the finding, rejects the conclusion (missing consequence)｜承認發現，否定結論（遺漏後果）
+
+@@ pv-017 soc A
+P: <b>Text 1</b>
+Economist Daniela Esparza compared employees at a software firm who opted to work from home with colleagues who chose to remain in the office. Over a year, the remote workers completed a conspicuous 12 percent more assigned tasks per week. Esparza deems the discrepancy compelling evidence that remote work boosts productivity and urges other firms to adopt it widely.
+
+<b>Text 2</b>
+Economist Felix Drummond studied a firm that assigned employees to remote or office work by lottery, so that employees' predilections played no role in who went home. He found a meager productivity gain of only 3 percent, and it was confined to routine data-entry work; on tasks requiring collaboration, remote employees were marginally less productive than their office-based peers.
+S: Based on the texts, how would Drummond (Text 2) most likely view Esparza's conclusion in Text 1?
+A: As probably overstated, since in her study the employees likely to thrive at home were the ones who chose to work there
+B: As essentially correct, since his own study likewise found that employees working remotely were more productive overall
+C: As misguided, since the remote employees in his study were less productive than their office-based colleagues on every single type of task
+D: As irrelevant to his research, since software firms seldom assign their employees routine data-entry work
+E: Drummond's lottery removed self-selection and produced a much smaller gain limited to routine tasks. That pattern implies that much of Esparza's 12 percent gap reflects who chose to stay home—people likely to do well there—so her broad claim is overstated (A). B is the most tempting distractor: Drummond did find a small gain, but only on routine work, and he found a slight loss on collaborative tasks, so he would not call her sweeping conclusion "essentially correct." C overstates his results ("every type of task"), and D invents a claim about software firms.
+Z: 德拉蒙德用抽籤分派，排除了自我選擇，結果只得到小得多、且僅限於例行工作的提升。這表示艾斯帕薩 12% 的差距，很大部分反映的是「誰選擇在家工作」——也就是那些預期在家能表現好的人——所以她的廣泛結論被誇大了（A）。B 是最誘人的干擾項：德拉蒙德確實發現了小幅提升，但只限例行工作，而在協作任務上反而略為落後，因此他不會說她的全面性結論「基本正確」。C 誇大了他的結果（「每一類任務」）；D 捏造了關於軟體公司的說法。
+T: 文本一
+經濟學家丹妮拉．艾斯帕薩比較了某軟體公司中選擇在家工作的員工，與選擇留在辦公室的同事。一年下來，遠距工作者每週完成的指派任務明顯多出 12%。艾斯帕薩認為這個差距是遠距工作能提升生產力的有力證據，並呼籲其他公司廣泛採行。
+
+文本二
+經濟學家費利克斯．德拉蒙德研究了一家以抽籤方式分派員工遠距或進辦公室工作的公司，因此員工的個人偏好完全不影響誰回家工作。他發現生產力只微幅提升了 3%，而且僅限於例行的資料輸入工作；在需要協作的任務上，遠距員工反而略微落後於在辦公室工作的同事。
+TS: 根據兩篇文本，德拉蒙德（文本二）最可能如何看待艾斯帕薩在文本一中的結論？
+TA: 認為可能被誇大了，因為在她的研究中，可能在家表現出色的員工，正是選擇在家工作的人
+TB: 認為基本正確，因為他自己的研究同樣發現遠距員工整體而言生產力較高
+TC: 認為方向錯誤，因為在他的研究中，遠距員工在每一種任務上的生產力都低於在辦公室工作的同事
+TD: 認為與他的研究無關，因為軟體公司很少指派員工做例行的資料輸入工作
+L: Self-selection inflates the effect; random assignment shrinks it｜自我選擇放大效果；隨機分派後效果縮小
+
+@@ pv-018 sci A
+P: <b>Text 1</b>
+Shake a jar of mixed nuts and the largest ones migrate to the top—the so-called Brazil-nut effect. Physicist Svea Ekdahl meticulously filmed glass beads in a vibrating container and attributes the effect to convection: grains ascend in the center and descend in thin layers along the walls, layers too narrow for large particles to enter, so the large ones become stranded at the surface.
+
+<b>Text 2</b>
+Physicist Joris Duyvesteyn repeated such experiments after pumping the air out of the container. In a vacuum, large particles of differing densities rose at nearly identical rates. With air present, however, their speed varied conspicuously with density, and some light particles even sank. He infers that air percolating among the grains can substantially amplify or impede the effect.
+S: Based on the texts, how would Duyvesteyn (Text 2) most likely regard Ekdahl's explanation in Text 1?
+A: As incomplete, because it neglects a factor that can alter how large particles move when air surrounds the grains
+B: As mistaken, because convection does not actually occur in containers of vibrating grains
+C: As fully confirmed, because large particles rose at nearly identical rates in his vacuum experiments
+D: As narrow, because it applies only to glass beads and not to the particles of other materials, such as nuts or grains
+E: Duyvesteyn does not challenge convection; he shows that with air present, particle density changes how fast large particles rise and can even make some sink, so air "can substantially amplify or impede the effect." An account based on convection alone therefore leaves out an important factor (A). C is the most tempting distractor: his vacuum results are consistent with Ekdahl, but his results with air show that her explanation does not tell the whole story. B overstates his position, and D invents a claim about materials.
+Z: 杜伊夫斯泰恩並沒有否定對流；他指出，有空氣存在時，顆粒的密度會改變大顆粒上升的速度，甚至讓一些顆粒下沉，所以空氣「能大幅增強或阻礙此效應」。因此，只以對流解釋，遺漏了一個重要因素（A）。C 是最誘人的干擾項：他的真空結果的確與艾克達爾的說法相符，但有空氣時的結果顯示她的解釋並不完整。B 誇大了他的立場；D 捏造了關於材質的說法。
+T: 文本一
+搖一搖一罐綜合堅果，最大的堅果會移到最上層——這就是所謂的「巴西堅果效應」。物理學家斯薇雅．艾克達爾仔細拍攝了振動容器中的玻璃珠，並把這個效應歸因於對流：顆粒從中央上升，再沿著容器壁以薄層下降，而這些薄層窄到大顆粒無法進入，因此大顆粒就被困在表面。
+
+文本二
+物理學家約里斯．杜伊夫斯泰恩把容器內的空氣抽掉後，重做了這類實驗。在真空中，不同密度的大顆粒以幾乎相同的速度上升。然而有空氣存在時，它們的速度會隨密度顯著變化，有些較輕的顆粒甚至下沉。他推論，在顆粒間滲流的空氣能大幅增強或阻礙這個效應。
+TS: 根據兩篇文本，杜伊夫斯泰恩（文本二）最可能如何看待艾克達爾在文本一中的解釋？
+TA: 認為不完整，因為它忽略了一個在顆粒周圍有空氣時會改變大顆粒移動方式的因素
+TB: 認為是錯的，因為振動顆粒的容器中實際上不會發生對流
+TC: 認為已完全證實，因為在他的真空實驗中，大顆粒以幾乎相同的速度上升
+TD: 認為範圍太窄，因為它只適用於玻璃珠，而不適用於堅果或穀粒等其他材質的顆粒
+L: Consistent in one condition, but an omitted factor matters → incomplete｜在某條件下相符，但遺漏重要因素 → 不完整
+
+@@ pv-019 hum B
+P: <b>Text 1</b>
+Historian of science Odile Fournier argues that the elaborate lunar maps drawn by seventeenth-century observers owed more to expectation than to eyesight. The crude lenses of the era, she contends, produced images so blurred and fringed with color that observers must have embellished the indistinct shapes they glimpsed, filling them in with the mountains and seas they presumed to exist.
+
+<b>Text 2</b>
+Samuel Dorsey, a historian who studies scientific instruments, ground lenses using only the materials and techniques documented in seventeenth-century workshop manuals. Through the resulting telescopes, he and several volunteers could discern many of the craters and ridges depicted on the period's maps, although the finest details on some maps remained imperceptible.
+S: Based on the texts, how would Dorsey (Text 2) most likely respond to Fournier's argument in Text 1?
+A: By endorsing it, since the finest details on some of the maps could not be seen through his reconstructed telescopes
+B: By arguing that she underrates the period's lenses, while allowing that some details on the maps may be embellished
+C: By dismissing it entirely, since his volunteers were able to confirm every feature shown on the period's maps
+D: By contending that seventeenth-century mapmakers relied on written descriptions rather than on their own telescopes
+E: Dorsey's reconstructed lenses revealed many of the mapped craters and ridges, which undercuts Fournier's claim that the lenses were too crude to show such features. Yet the finest details on some maps stayed invisible, which leaves room for some embellishment. His response would thus be a partial rebuttal (B). A is the most tempting distractor because it uses that leftover detail, but it ignores the main result, which contradicts Fournier. C overstates his findings ("every feature"), and D invents a claim about written sources.
+Z: 多爾西復原的鏡片能看見地圖上許多撞擊坑與山脊，這削弱了富尼耶「鏡片粗糙到看不出這些地形」的主張。但部分地圖上最細微的細節仍看不見，這又為「某些細節經過潤飾」留下了空間。因此他的回應是部分反駁（B）。A 是最誘人的干擾項，因為它利用了那些看不見的細節，卻忽略了與富尼耶相矛盾的主要結果。C 誇大了他的發現（「每一個地形」）；D 捏造了關於文字資料的說法。
+T: 文本一
+科學史家奧迪爾．富尼耶主張，十七世紀觀測者繪製的精細月面圖，與其說來自眼睛所見，不如說來自預期。她認為，那個時代粗糙的鏡片產生的影像模糊又帶著彩色鑲邊，觀測者必定潤飾了他們瞥見的模糊形狀，用他們認定存在的山脈與海洋填補進去。
+
+文本二
+專門研究科學儀器的歷史學家山繆．多爾西，只用十七世紀工坊手冊中記載的材料與技術研磨鏡片。透過這樣製成的望遠鏡，他和幾位志工能辨認出那個時期地圖上描繪的許多撞擊坑與山脊，不過有些地圖上最細微的細節仍然無法看見。
+TS: 根據兩篇文本，多爾西（文本二）最可能如何回應富尼耶在文本一中的論點？
+TA: 表示贊同，因為透過他復原的望遠鏡，看不到某些地圖上最細微的細節
+TB: 主張她低估了那個時期的鏡片，同時承認地圖上的某些細節可能經過潤飾
+TC: 完全否定它，因為他的志工能證實那個時期地圖上所畫的每一個地形
+TD: 主張十七世紀的地圖繪製者依賴的是文字描述，而非他們自己的望遠鏡
+L: Reconstruction rebuts the main claim but leaves a residue｜復原實驗反駁主要論點，但留有餘地
+
+@@ pv-020 soc B
+P: <b>Text 1</b>
+In a drought-prone region where livelihoods are precarious, economist Ernesto Fajardo compared villages whose farmers had bought weather-index insurance, which pays out automatically when rainfall drops below a threshold, with villages whose farmers had not. Insured farmers planted more lucrative but drought-sensitive crops. Fajardo concludes that such insurance emboldens farmers to abandon overly prudent habits and take profitable risks.
+
+<b>Text 2</b>
+In a meticulous follow-up, economist Nadia Fiorentino offered the same insurance free of charge to farmers selected by lottery. Insured farmers shifted toward riskier crops only in villages where the insurer had made a payout the previous year; elsewhere, their planting was indistinguishable from that of their uninsured neighbors. Many farmers, she reports, placed only tenuous trust in an unfamiliar company and were skeptical that it would honor its pledges.
+S: Based on the texts, how would Fiorentino (Text 2) most likely regard Fajardo's conclusion in Text 1?
+A: As unfounded, since her study showed that insurance had no effect on farmers' choice of crops in any village
+B: As plausible but in need of qualification, since in her study insurance changed planting only where farmers had reason to trust it
+C: As confirmed by her study, since insured farmers in all of her villages planted riskier and more lucrative crops
+D: As flawed, since the farmers who chose to buy insurance in his study were probably poorer than the farmers who did not
+E: Fiorentino's lottery-based study did find that insurance led farmers toward riskier crops—but only in villages where a recent payout gave them reason to believe the insurer would pay. So she would accept Fajardo's idea that insurance can embolden farmers, while limiting it to cases of trust (B). A is tempting because many of her insured farmers did not change, but "no effect … in any village" contradicts her result in villages with a prior payout. C overstates her findings, and D asserts a specific difference in wealth that neither text mentions.
+Z: 菲奧倫蒂諾以抽籤分配的研究確實發現，保險會讓農民轉向風險較高的作物——但只發生在前一年獲得理賠、因而有理由相信保險公司會付款的村莊。所以她會接受法哈多「保險能讓農民更敢冒險」的看法，但會把它限定在有信任的情況（B）。A 很誘人，因為她研究中許多投保農民並未改變作法，但「在任何村莊都沒有影響」與她在曾理賠村莊的結果矛盾。C 誇大了她的發現；D 斷言兩篇文本都沒提到的貧富差異。
+T: 文本一
+在某個易旱、生計岌岌可危的地區，經濟學家埃內斯托．法哈多比較了農民購買氣象指數保險（降雨低於門檻時會自動理賠）的村莊，與農民沒有購買的村莊。投保的農民種植了利潤較高、但對乾旱較敏感的作物。法哈多的結論是：這種保險會讓農民拋開過度謹慎的習慣，敢於承擔有利可圖的風險。
+
+文本二
+在一項嚴謹的後續研究中，經濟學家娜迪亞．菲奧倫蒂諾以抽籤選出農民，免費提供同樣的保險。投保農民只在保險公司前一年曾理賠過的村莊轉向風險較高的作物；在其他地方，他們的種植方式與未投保的鄰居毫無差別。她報告說，許多農民對陌生的公司只有薄弱的信任，懷疑它是否會兌現承諾。
+TS: 根據兩篇文本，菲奧倫蒂諾（文本二）最可能如何看待法哈多在文本一中的結論？
+TA: 認為毫無根據，因為她的研究顯示，保險在任何村莊都不影響農民對作物的選擇
+TB: 認為有道理但需要加上限定，因為在她的研究中，保險只在農民有理由信任它的地方改變了種植方式
+TC: 認為已被她的研究證實，因為她所有村莊裡的投保農民都種植了風險較高、利潤較高的作物
+TD: 認為有缺陷，因為他研究中選擇購買保險的農民，很可能比沒有購買的農民更窮
+L: Effect holds only under a condition → plausible but needs qualification｜效果只在特定條件下成立 → 有道理但需限定

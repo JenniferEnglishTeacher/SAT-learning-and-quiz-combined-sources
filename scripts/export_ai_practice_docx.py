@@ -24,6 +24,9 @@ SUB = {
     "method": "Scientific methodology - logic and loopholes",
     "support": "Finding that supports a claim", "weaken": "Finding that weakens a claim",
     "quote_lit": "Quotation from a literary work", "quote_source": "Quotation or survey response from a source",
+    "paper_view": "Two papers - how one views the other", "study_infer": "What can be inferred from the study",
+    "g_complete": "Use data to complete a statement", "g_support": "Data that support or weaken a claim",
+    "g_trend": "Trends and implications in the data", "g_limit": "What the data can and cannot show",
 }
 
 

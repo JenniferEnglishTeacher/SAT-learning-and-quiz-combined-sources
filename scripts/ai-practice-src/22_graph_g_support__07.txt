@@ -1,0 +1,181 @@
+# Graphs & Tables — data that SUPPORT or WEAKEN a claim (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gs-061 sci A
+F: {"type":"table","title":"Parasitoid Wasp Landings on Four Types of Cabbage Plants in a Greenhouse Trial","cols":["Plant treatment","Emits feeding-induced volatiles","Caterpillars visible to wasps","Wasp landings per hour"],"rows":[["Undamaged; no caterpillars","No","No","0.4"],["Undamaged; caterpillars sealed in a clear box on a leaf","No","Yes","0.7"],["Leaves torn and treated with caterpillar saliva; no caterpillars","Yes","No","5.8"],["Damaged by feeding caterpillars; caterpillars present","Yes","Yes","6.3"]]}
+P: Many parasitoid wasps lay their eggs inside living caterpillars, and how these diminutive insects find their hosts amid the verdant clutter of a field has long mystified entomologists. Because a caterpillar resting on a leaf is often inconspicuous, entomologist Marisol Ebbesen hypothesizes that the wasp she studies does not rely primarily on sight; instead, she posits, it homes in on the copious volatile chemicals that a cabbage plant emits when its leaves are chewed. To test this conjecture, Ebbesen prepared four kinds of cabbage plants in a greenhouse—some releasing feeding-induced volatiles, some bearing caterpillars that wasps could see but not smell—and meticulously tallied how often wasps landed on each.
+S: Which choice best describes data from the table that support Ebbesen's hypothesis?
+A: Plants that emitted feeding-induced volatiles but had no visible caterpillars received far more wasp landings per hour (5.8) than did plants with visible caterpillars but no such volatiles (0.7).
+B: Plants damaged by feeding caterpillars, with the caterpillars still present, received more wasp landings per hour (6.3) than did plants of any other type.
+C: Undamaged plants with caterpillars sealed in a clear box received more wasp landings per hour (0.7) than did undamaged plants with no caterpillars at all (0.4).
+D: Plants with visible caterpillars but no feeding-induced volatiles received more wasp landings per hour than did any of the plants that emitted such volatiles.
+E: To show that wasps rely on smell rather than sight, the data must separate the two cues. A does so: plants with volatiles but no visible caterpillars drew 5.8 landings per hour, whereas plants with visible caterpillars but no volatiles drew only 0.7, so the chemical cue alone was far more attractive than the visual cue alone. B is the most tempting distractor because 6.3 is indeed the highest figure, but those plants offered both cues at once, so they cannot show which cue the wasps primarily use. C is accurate but shows only that sight had a tiny effect, which does nothing to establish that volatiles matter more, and D reverses the table (0.7 is lower than both 5.8 and 6.3).
+Z: 要證明黃蜂靠的是氣味而不是視覺，數據必須把兩種線索分開。A 正是如此：有揮發物但看不到毛蟲的植株每小時有 5.8 次降落，而看得到毛蟲卻沒有揮發物的植株只有 0.7 次，可見單靠化學線索遠比單靠視覺線索更有吸引力。B 最容易誤選，因為 6.3 確實是最高數值，但這些植株同時提供兩種線索，無法顯示黃蜂主要依靠哪一種。C 數字正確，但只顯示視覺的影響極小，並不能證明揮發物更重要；D 把表格看反了（0.7 低於 5.8 和 6.3）。
+T: 許多寄生蜂把卵產在活的毛蟲體內，而這些微小的昆蟲如何在田野一片翠綠的雜亂中找到宿主，長久以來令昆蟲學家困惑。由於停在葉子上的毛蟲往往不顯眼，昆蟲學家瑪麗索．埃貝森假設她研究的這種黃蜂主要並不依賴視覺；她認為，黃蜂是循著甘藍葉片被啃食時所釋放的大量揮發性化學物質找到目標。為了檢驗這個推測，埃貝森在溫室中準備了四種甘藍植株——有些會釋放啃食誘發的揮發物，有些則帶有黃蜂看得見卻聞不到的毛蟲——並一絲不苟地統計黃蜂降落在每種植株上的頻率。
+TS: 哪個選項最能描述表格中支持埃貝森假設的數據？
+TA: 會釋放啃食誘發揮發物但看不到毛蟲的植株，每小時黃蜂降落次數（5.8）遠多於看得到毛蟲卻沒有這類揮發物的植株（0.7）。
+TB: 被毛蟲啃食且毛蟲仍在其上的植株，每小時黃蜂降落次數（6.3）多於其他任何類型的植株。
+TC: 毛蟲被封在透明盒中的未受損植株，每小時黃蜂降落次數（0.7）多於完全沒有毛蟲的未受損植株（0.4）。
+TD: 看得到毛蟲但沒有啃食誘發揮發物的植株，每小時黃蜂降落次數多於任何會釋放這類揮發物的植株。
+L: Isolate the cue: smell-only vs. sight-only plants｜把線索分開：只有氣味 vs. 只有視覺的植株
+
+@@ gs-062 sci D
+F: {"type":"line","title":"Earthquakes Beneath Mount Ardvel in the Six Weeks Before Its 2019 Eruption","x":["6 weeks before","5 weeks before","4 weeks before","3 weeks before","2 weeks before","1 week before"],"series":[{"name":"Deep earthquakes (more than 5 km below surface)","values":[30,34,26,15,8,4]},{"name":"Shallow earthquakes (less than 5 km below surface)","values":[3,5,9,18,27,36]}],"ymin":0,"ymax":40,"step":10,"ylab":"Average earthquakes per day (number)","xlab":"Time before the eruption"}
+P: Forecasting volcanic eruptions remains an arduous endeavor, since the subterranean movements of magma cannot be observed directly. Volcanologist Kenji Kallestad examined the seismic record of Mount Ardvel, a volcano that erupted in 2019 after lying dormant for decades. Kallestad contends that the swarm of earthquakes preceding the eruption was far from haphazard; rather, it was symptomatic of a column of magma ascending toward the surface and fracturing rock as it rose. If he is correct, seismic activity should have migrated upward over time: as the eruption approached, earthquakes deep beneath the volcano should have dwindled while those near the surface became increasingly frequent.
+S: Which choice best describes data from the graph that support Kallestad's claim?
+A: The average daily number of deep earthquakes peaked five weeks before the eruption, when it reached 34.
+B: In each week shown, the average daily number of deep earthquakes exceeded the average daily number of shallow earthquakes.
+C: The combined average daily number of deep and shallow earthquakes rose in every week leading up to the eruption.
+D: Between six weeks and one week before the eruption, the average daily number of deep earthquakes fell from 30 to 4, while that of shallow earthquakes rose from 3 to 36.
+E: Kallestad's claim predicts an upward migration of seismic activity: deep earthquakes declining while shallow ones increase. D reports exactly that pattern across the whole period, with deep earthquakes falling from 30 to 4 per day and shallow ones rising from 3 to 36. A is the most tempting distractor because 34 is the true peak of the deep series, but a single high point five weeks out says nothing about activity shifting toward the surface. B is false from three weeks before onward (for example, 15 deep versus 18 shallow), and C is false because the combined totals (33, 39, 35, 33, 35, 40) fell after the fifth week before the eruption.
+Z: 卡勒斯塔的主張預測地震活動會向上遷移：深層地震減少，淺層地震增加。D 正好描述了整段期間的這個模式：深層地震從每天 30 次降到 4 次，淺層地震從 3 次升到 36 次。A 最容易誤選，因為 34 確實是深層數列的最高點，但噴發前五週的單一高點並不能說明活動往地表移動。B 從噴發前三週起就不成立（例如深層 15 次對淺層 18 次）；C 錯誤，因為合計數（33、39、35、33、35、40）在噴發前第五週之後曾下降。
+T: 預測火山噴發仍是一項艱鉅的工作，因為岩漿在地底的移動無法直接觀察。火山學家健二．卡勒斯塔研究了阿德維爾山的地震紀錄，這座火山在沉寂數十年後於 2019 年噴發。卡勒斯塔主張，噴發前的群發地震絕非雜亂無章；相反地，它是一柱岩漿向地表上升、沿途壓裂岩石的徵兆。如果他是對的，地震活動應該會隨時間向上遷移：隨著噴發逼近，火山深處的地震應該逐漸減少，而靠近地表的地震則愈來愈頻繁。
+TS: 哪個選項最能描述圖表中支持卡勒斯塔主張的數據？
+TA: 深層地震的每日平均次數在噴發前五週達到高峰，為 34 次。
+TB: 在圖中每一週，深層地震的每日平均次數都超過淺層地震的每日平均次數。
+TC: 深層與淺層地震合計的每日平均次數在噴發前的每一週都上升。
+TD: 從噴發前六週到前一週，深層地震的每日平均次數從 30 次降到 4 次，而淺層地震則從 3 次升到 36 次。
+L: Claim = upward shift → deep down AND shallow up｜主張＝向上移動 → 深層減少且淺層增加
+
+@@ gs-063 soc C
+F: {"type":"bar","title":"Average Time Spent Reading Identical Online Articles, by Headline Type and Topic","x":["Health","Politics","Technology","Sports"],"series":[{"name":"Declarative headline","values":[74,88,65,52]},{"name":"Question headline","values":[61,79,78,47]}],"ymin":0,"ymax":100,"step":20,"ylab":"Average time spent reading (seconds)","xlab":"Article topic"}
+P: Editors at digital outlets frequently debate whether headlines phrased as questions ("Is Your Phone Ruining Your Sleep?") entice readers or alienate them. Media scholar Adaeze Kaminski contends that savvy readers have grown skeptical of such headlines, deeming them a ruse to generate clicks; as a result, she hypothesizes, a question headline diminishes the time readers devote to an article, irrespective of the article's subject. To scrutinize this hypothesis, Kaminski's team ran a large online study in which identical articles on four topics were randomly paired with either a declarative headline or a question headline, and the team recorded how long each reader lingered on the page.
+S: Which choice best describes data from the graph that would most directly weaken Kaminski's hypothesis?
+A: For health articles, readers spent less time on average with a question headline (61 seconds) than with a declarative headline (74 seconds).
+B: Regardless of headline type, readers spent more time on average on politics articles than on sports articles.
+C: For technology articles, readers spent more time on average with a question headline (78 seconds) than with a declarative headline (65 seconds).
+D: For sports articles, readers spent more time on average with a question headline than with a declarative headline.
+E: Kaminski predicts that question headlines reduce reading time for every topic ("irrespective of the article's subject"), so the strongest challenge is a topic for which question headlines increased reading time. C supplies it: technology readers spent 78 seconds with question headlines versus 65 with declarative ones. A is the most tempting distractor because its numbers are correct, but a shorter reading time with question headlines is what Kaminski predicts, so it supports rather than weakens her hypothesis. B is accurate (88 and 79 seconds versus 52 and 47) but compares topics, not headline types, and D misreads the sports bars (47 seconds versus 52).
+Z: 卡明斯基預測問句標題會縮短每一種主題的閱讀時間（「不論文章主題為何」），因此最有力的反駁是：某個主題的問句標題反而增加了閱讀時間。C 正好提供：科技文章的讀者看問句標題時花了 78 秒，看陳述句標題時只花 65 秒。A 最容易誤選，因為數字正確，但問句標題讓閱讀時間變短正是卡明斯基的預測，因此是支持而非削弱她的假設。B 數字正確（88 和 79 秒對 52 和 47 秒），但比較的是主題而不是標題類型；D 看錯運動類的長條（47 秒對 52 秒）。
+T: 數位媒體的編輯常常爭論，以問句形式下的標題（「你的手機正在毀掉你的睡眠嗎？」）究竟會吸引讀者還是讓讀者疏遠。媒體學者阿達澤．卡明斯基主張，精明的讀者已對這類標題心存懷疑，視之為騙取點擊的伎倆；因此她假設，不論文章主題為何，問句標題都會減少讀者花在文章上的時間。為了仔細檢驗這個假設，卡明斯基的團隊進行了一項大型線上研究，把四種主題的相同文章隨機搭配陳述句標題或問句標題，並記錄每位讀者在頁面上停留多久。
+TS: 哪個選項最能描述圖表中最直接削弱卡明斯基假設的數據？
+TA: 健康類文章中，讀者看問句標題時的平均閱讀時間（61 秒）少於看陳述句標題時（74 秒）。
+TB: 不論標題類型為何，讀者花在政治類文章上的平均時間都多於運動類文章。
+TC: 科技類文章中，讀者看問句標題時的平均閱讀時間（78 秒）多於看陳述句標題時（65 秒）。
+TD: 運動類文章中，讀者看問句標題時的平均閱讀時間多於看陳述句標題時。
+L: "Irrespective of subject" → one counterexample topic weakens it｜「不論主題」→ 一個反例主題就能削弱
+
+@@ gs-064 sci B
+F: {"type":"table","title":"Soreness and Strength Gains of 80 Recreational Athletes During a 12-Week Program, by Recovery Method","cols":["Recovery method after each session","Average soreness 24 hours after a session (0–10 scale)","Increase in maximum leg press after 12 weeks (%)"],"rows":[["Cold-water immersion","2.8","9"],["Active recovery (light cycling)","4.1","17"],["Passive rest","4.6","16"],["Compression garments","3.9","15"]]}
+P: Plunging into an ice bath after strenuous exercise has become ubiquitous among athletes, who laud the practice for alleviating soreness. Sports scientist Linnea Valkonen suspected, however, that this soothing effect comes at a cost: by curtailing the inflammation that follows training, cold water might also inhibit the processes through which muscles grow stronger. Valkonen assigned 80 recreational athletes to one of four recovery methods during a twelve-week strength program, gauging strength by the percentage increase in each athlete's maximum leg press. Her results corroborated her suspicion, since <u>athletes who used cold-water immersion gained less strength over the program than did those who used active recovery</u>.
+S: Which choice most effectively uses data from the table to support the underlined claim?
+A: Athletes who used cold-water immersion reported less soreness 24 hours after a session (2.8) than did athletes who used active recovery (4.1).
+B: Athletes who used cold-water immersion increased their maximum leg press by 9%, whereas athletes who used active recovery increased theirs by 17%.
+C: Athletes who used passive rest increased their maximum leg press by more than did athletes who used active recovery.
+D: Athletes who wore compression garments reported more soreness 24 hours after a session than did athletes who used any other method.
+E: The underlined claim compares strength gains, which the passage defines as the percentage increase in maximum leg press, between cold-water immersion and active recovery. B gives exactly those two figures: 9% versus 17%. A is the most tempting distractor because its numbers are accurate and involve the same two groups, but they measure soreness, not strength, so they confirm the ice bath's benefit rather than its cost. C is false (16% for passive rest versus 17% for active recovery), and D is false because compression garments (3.9) produced less soreness than active recovery (4.1) and passive rest (4.6).
+Z: 畫線主張比較的是冷水浸泡與主動恢復兩組的肌力增長，而文中把肌力定義為腿推最大重量增加的百分比。B 正好提供這兩個數字：9% 對 17%。A 最容易誤選，因為數字正確且涉及同樣的兩組，但它衡量的是痠痛而非肌力，反而證實了冰浴的好處，而非代價。C 錯誤（被動休息 16%，主動恢復 17%）；D 錯誤，因為壓縮衣（3.9）的痠痛程度低於主動恢復（4.1）和被動休息（4.6）。
+T: 在激烈運動後跳進冰浴已在運動員之間無所不在，他們稱讚這種做法能減輕痠痛。然而，運動科學家林內亞．瓦爾科寧懷疑這種舒緩效果是有代價的：冷水在抑制訓練後發炎反應的同時，也可能抑制肌肉藉以變強的過程。瓦爾科寧在一項為期十二週的肌力訓練計畫中，把 80 名業餘運動員分配到四種恢復方式之一，並以每位運動員腿推最大重量增加的百分比來衡量肌力。她的結果證實了她的懷疑，因為<u>使用冷水浸泡的運動員在計畫期間增加的肌力，少於使用主動恢復的運動員</u>。
+TS: 哪個選項最有效地運用表格中的數據來支持畫線的主張？
+TA: 使用冷水浸泡的運動員在訓練後 24 小時回報的痠痛程度（2.8）低於使用主動恢復的運動員（4.1）。
+TB: 使用冷水浸泡的運動員腿推最大重量增加了 9%，而使用主動恢復的運動員則增加了 17%。
+TC: 使用被動休息的運動員腿推最大重量增加的幅度，大於使用主動恢復的運動員。
+TD: 穿壓縮衣的運動員在訓練後 24 小時回報的痠痛程度，高於使用其他任何方式的運動員。
+L: Claim is about strength (leg-press %), not soreness｜主張談的是肌力（腿推 %），不是痠痛
+
+@@ gs-065 hum C
+F: {"type":"table","title":"Sugar Prices and the Use of Sugar in Recipes from Cookbooks Published in One Country, 1820s–1900s","cols":["Decade","Average retail price of sugar (pence per pound)","Dessert recipes calling for sugar (%)","Savory recipes calling for sugar (%)"],"rows":[["1820s","11","92","4"],["1850s","7","94","9"],["1880s","4","95","21"],["1900s","3","93","34"]]}
+P: Food historians have long noted that sugar, once a costly luxury, became a quotidian staple during the nineteenth century as production surged and prices plummeted. Culinary historian Farida Brightwater argues that this shift did more than make desserts commonplace: once sugar was inexpensive, she maintains, cooks began to sprinkle it into savory fare—stews, sauces, and pickled vegetables—where it would previously have been an extravagant indulgence. To substantiate her argument, Brightwater painstakingly catalogued thousands of recipes in cookbooks published in one northern European country, noting which recipes called for sugar, and she compared those tallies with records of the price of sugar in each period.
+S: Which choice best describes data from the table that support Brightwater's argument?
+A: In each decade shown, more than 90% of the dessert recipes in the cookbooks called for sugar.
+B: As the price of sugar fell, the percentage of dessert recipes calling for sugar rose in every decade shown.
+C: As the price of sugar fell from 11 to 3 pence per pound, the percentage of savory recipes calling for sugar rose from 4% to 34%.
+D: The percentage of savory recipes calling for sugar was greater in the 1880s than in any other decade shown.
+E: Brightwater argues that cheaper sugar spread into savory cooking, so the supporting data must link a falling price to a rising use of sugar in savory recipes. C does: as the price dropped from 11 to 3 pence, savory recipes calling for sugar climbed from 4% to 34%. A is the most tempting distractor because it is accurate, but desserts used sugar heavily in every decade, regardless of price, so A says nothing about the spread into savory dishes that her argument concerns. B is false because the dessert figure slipped from 95% to 93% in the 1900s, and D is false because the savory figure was highest in the 1900s (34%), not the 1880s (21%).
+Z: 布萊特沃特主張糖變便宜後擴散到鹹食烹飪中，因此支持的數據必須把糖價下跌與鹹食食譜用糖增加連結起來。C 正是如此：糖價從 11 便士降到 3 便士，使用糖的鹹食食譜從 4% 升到 34%。A 最容易誤選，因為內容正確，但甜點在每個年代、不論價格高低都大量用糖，因此 A 完全無法說明她的論點所關注的「擴散到鹹食」。B 錯誤，因為甜點的比例在 1900 年代從 95% 降到 93%；D 錯誤，因為鹹食比例最高的是 1900 年代（34%），不是 1880 年代（21%）。
+T: 食物史學者早就指出，在十九世紀，隨著產量激增、價格暴跌，糖從昂貴的奢侈品變成了日常必需品。飲食史學家法麗達．布萊特沃特認為，這個轉變不只是讓甜點變得普遍：她主張，一旦糖變得便宜，廚師們就開始把糖撒進鹹的菜餚——燉菜、醬汁和醃漬蔬菜——而在過去，這樣做會是一種奢侈的放縱。為了證實她的論點，布萊特沃特煞費苦心地將一個北歐國家出版的食譜書中數千道食譜編目，記錄哪些食譜需要用糖，並把這些統計與各時期的糖價紀錄加以比較。
+TS: 哪個選項最能描述表格中支持布萊特沃特論點的數據？
+TA: 在表中每個年代，食譜書中都有超過 90% 的甜點食譜需要用糖。
+TB: 隨著糖價下跌，需要用糖的甜點食譜比例在表中每個年代都上升。
+TC: 隨著糖價從每磅 11 便士降到 3 便士，需要用糖的鹹食食譜比例從 4% 升到 34%。
+TD: 需要用糖的鹹食食譜比例在 1880 年代高於表中其他任何年代。
+L: Argument is about SAVORY recipes, linked to falling price｜論點談的是「鹹食」食譜，並與糖價下跌相連
+
+@@ gs-066 hum A
+F: {"type":"bar","title":"Brick Surface Lost from Test Panels on a 19th-Century Warehouse After 8 Years, by Mortar Used","x":["Original lime mortar (unrepaired)","Repointed with lime mortar","Repointed with lime-cement blend","Repointed with cement mortar"],"series":[{"name":"North-facing (shaded) panels","values":[1.2,1.4,2.6,4.8]},{"name":"South-facing (sunny) panels","values":[0.8,0.9,1.7,3.1]}],"ymin":0,"ymax":6,"step":1,"ylab":"Depth of brick surface lost (mm)","xlab":"Mortar in the joints"}
+P: Many historic brick buildings were laid with soft lime mortar, and when that mortar crumbles, masons often repoint the joints with harder modern cement, a choice that may seem prudent because cement is so durable. Conservation architect Bastian Wennerholm deems the practice detrimental. Because cement is far less porous than the brick around it, he argues, moisture that would otherwise evaporate through the joints is sequestered in the brick itself, where repeated freezing exacerbates the strain and causes its face to flake away. Cement repointing, Wennerholm claims, thus hastens the decay it is meant to prevent, on a shaded wall and a sunny one alike. To test his claim, he meticulously monitored test panels on the north and south walls of a nineteenth-century warehouse.
+S: Which choice best describes data from the graph that support Wennerholm's claim?
+A: On both north- and south-facing panels, brick repointed with cement mortar lost more of its surface (4.8 mm and 3.1 mm) than brick repointed with lime mortar (1.4 mm and 0.9 mm).
+B: For each type of mortar, brick on north-facing panels lost more of its surface than did brick on south-facing panels.
+C: On south-facing panels, brick repointed with a lime-cement blend lost more of its surface than did brick on north-facing panels repointed with cement mortar.
+D: On both north- and south-facing panels, brick repointed with lime mortar lost less of its surface than did brick with its original, unrepaired mortar.
+E: Wennerholm claims that cement repointing speeds brick decay compared with the traditional alternative, on shaded and sunny walls alike. A supports this on both sides of the building: cement-repointed brick lost 4.8 mm (north) and 3.1 mm (south), versus 1.4 mm and 0.9 mm for lime-repointed brick. B is the most tempting distractor because it is accurate for every mortar type, but it compares the two walls rather than the two mortars, so it does not bear on whether cement is to blame. C misreads the bars (1.7 mm versus 4.8 mm), and D reverses the data, since lime-repointed brick lost slightly more than unrepaired brick (1.4 versus 1.2 mm; 0.9 versus 0.8 mm).
+Z: 文納霍姆主張，不論牆面背陰或向陽，用水泥重新勾縫都會比傳統做法加速磚的劣化。A 在建築的兩面都支持這一點：水泥勾縫的磚損失 4.8 毫米（北面）和 3.1 毫米（南面），石灰勾縫的磚則只有 1.4 毫米和 0.9 毫米。B 最容易誤選，因為對每種灰漿都正確，但它比較的是兩面牆，而不是兩種灰漿，與水泥是否為禍首無關。C 看錯長條（1.7 毫米對 4.8 毫米）；D 把數據看反了，石灰勾縫的磚損失其實略多於未修補的磚（1.4 對 1.2 毫米；0.9 對 0.8 毫米）。
+T: 許多歷史磚造建築是用軟質的石灰灰漿砌成的；當灰漿碎裂時，泥水匠常用較硬的現代水泥重新勾縫，由於水泥非常耐久，這個選擇看似審慎。保存建築師巴斯蒂安．文納霍姆卻認為這種做法有害。他主張，由於水泥的孔隙遠比周圍的磚少，原本可以從灰縫蒸發的水分會被封存在磚本身，而反覆結凍會加劇其中的應力，使磚面剝落。因此，文納霍姆宣稱，水泥勾縫反而加速了它原本要防止的劣化，不論牆面背陰或向陽皆然。為了檢驗他的主張，他一絲不苟地監測了一棟十九世紀倉庫南北兩面牆上的測試牆板。
+TS: 哪個選項最能描述圖表中支持文納霍姆主張的數據？
+TA: 在北面和南面的牆板上，用水泥灰漿重新勾縫的磚，表面損失（4.8 毫米和 3.1 毫米）都多於用石灰灰漿重新勾縫的磚（1.4 毫米和 0.9 毫米）。
+TB: 每一種灰漿下，北面牆板的磚表面損失都多於南面牆板的磚。
+TC: 在南面牆板上，用石灰水泥混合灰漿勾縫的磚，表面損失多於北面牆板上用水泥灰漿勾縫的磚。
+TD: 在北面和南面的牆板上，用石灰灰漿重新勾縫的磚，表面損失都少於保留原有、未修補灰漿的磚。
+L: Compare the mortars (cement vs. lime) on BOTH walls｜在「兩面」牆上比較灰漿（水泥 vs. 石灰）
+
+@@ gs-067 sci D
+F: {"type":"line","title":"Sediment Carried by Streams Draining Two Adjacent Watersheds Before and After a Wildfire","x":["Year before fire","Year 1 after fire","Year 2 after fire","Year 3 after fire","Year 4 after fire","Year 5 after fire"],"series":[{"name":"Burned watershed","values":[1.1,6.4,4.2,2.3,1.4,1.2]},{"name":"Unburned neighboring watershed","values":[1.0,1.2,1.1,1.0,1.2,1.1]}],"ymin":0,"ymax":7,"step":1,"ylab":"Sediment yield (tonnes per hectare per year)","xlab":"Year"}
+P: After a wildfire, slopes stripped of vegetation are highly susceptible to erosion, and torrential rains can flush copious sediment into streams. Geologist Priya Ostergaard contends, however, that in the granite highlands she studies, such erosion is transient rather than enduring: as shrubs and grasses rejuvenate the charred slopes, their roots bind the soil once more, so that within a few years sediment loss should subside nearly to the level found in comparable unburned terrain. To evaluate her claim, Ostergaard meticulously gauged the sediment carried by streams draining two adjacent watersheds, one of which later burned, over six consecutive years.
+S: Which choice best describes data from the graph that support Ostergaard's claim?
+A: In every year shown, the sediment yield of the unburned watershed remained between 1.0 and 1.2 tonnes per hectare.
+B: The sediment yield of the burned watershed was greater in the second year after the fire than in the first year after the fire.
+C: Even in the year before the fire, the burned watershed had a slightly greater sediment yield than the unburned watershed had.
+D: The burned watershed's sediment yield jumped from 1.1 to 6.4 tonnes per hectare after the fire but fell to 1.4 by the fourth year, near the unburned watershed's 1.2.
+E: Ostergaard claims the fire's effect is transient: erosion spikes but then subsides within a few years to nearly the level of unburned terrain. D captures both parts, showing a jump from 1.1 to 6.4 tonnes per hectare followed by a decline to 1.4 by the fourth year, close to the unburned watershed's 1.2. A is the most tempting distractor because it accurately describes the steady unburned watershed, but by itself it says nothing about how the burned watershed changed. C is also accurate (1.1 versus 1.0) but concerns conditions before the fire, and B misreads the line, since the yield fell from 6.4 in year 1 to 4.2 in year 2.
+Z: 奧斯特加德主張火災的影響是短暫的：侵蝕會急遽增加，但幾年內就會回落到接近未燒區域的水準。D 涵蓋了這兩部分：從 1.1 跳升到每公頃 6.4 公噸，接著在第四年降到 1.4，接近未燒集水區的 1.2。A 最容易誤選，因為它正確描述了穩定的未燒集水區，但單憑這點無法說明燒過的集水區如何變化。C 也正確（1.1 對 1.0），但談的是火災前的情況；B 看錯折線，沉積物量從第 1 年的 6.4 降到第 2 年的 4.2。
+T: 野火過後，失去植被的坡面極易受到侵蝕，滂沱大雨會把大量沉積物沖入溪流。然而，地質學家普莉亞．奧斯特加德主張，在她研究的花崗岩高地，這種侵蝕是短暫而非持久的：隨著灌木和草類讓焦黑的坡面恢復生機，它們的根會再次固定土壤，因此在幾年之內，沉積物流失應會減緩到接近同類未燒地區的水準。為了評估她的主張，奧斯特加德一絲不苟地測量了兩個相鄰集水區（其中一個後來遭到焚燒）的溪流連續六年所攜帶的沉積物。
+TS: 哪個選項最能描述圖表中支持奧斯特加德主張的數據？
+TA: 在圖中每一年，未燒集水區的沉積物量都維持在每公頃 1.0 到 1.2 公噸之間。
+TB: 燒過的集水區在火災後第二年的沉積物量大於第一年。
+TC: 即使在火災前一年，後來燒過的集水區沉積物量就已略高於未燒集水區。
+TD: 燒過的集水區沉積物量在火災後從每公頃 1.1 公噸跳升到 6.4 公噸，但到第四年降到 1.4，接近未燒集水區的 1.2。
+L: "Transient" = spike, then return near the unburned level｜「短暫」＝先激增，再回到接近未燒區的水準
+
+@@ gs-068 soc C
+F: {"type":"table","title":"New Library Cards Issued in Larkhaven, by Age of Cardholder, Before and After Three New Branches Opened","cols":["Age group","Year before branches opened","Year after branches opened"],"rows":[["Under 13","410","520"],["13–19","380","450"],["20–64","1,150","1,390"],["65 and older","290","860"]]}
+P: When the city of Larkhaven opened three new library branches in 2023, each equipped with a makerspace offering 3-D printers and a recording studio, the number of residents applying for library cards surged. Sociologist Desmond Iwasaki asserts that this burgeoning interest was driven predominantly by teenagers, whom he deems the group most susceptible to the allure of such novel technology. Some librarians are skeptical, remarking that older patrons have become ubiquitous in the new branches' quiet reading rooms. To ascertain which account is more tenable, Iwasaki compiled the number of new cards issued to residents of each age group in the year before and the year after the branches opened.
+S: Which choice best describes data from the table that would most directly weaken Iwasaki's assertion?
+A: In both years, residents aged 20–64 were issued more new library cards than were residents of any other age group.
+B: The number of new library cards issued rose in every age group from the year before to the year after the branches opened.
+C: New cards issued to residents aged 65 and older rose by 570, whereas new cards issued to residents aged 13–19 rose by only 70.
+D: New cards issued to residents under 13 rose by more than did new cards issued to residents aged 20–64.
+E: Iwasaki asserts that teenagers drove most of the increase, so the strongest challenge would show that teenagers contributed little of it while another group contributed much more. C does: cards for residents 65 and older rose by 570 (290 to 860), but cards for 13- to 19-year-olds rose by only 70 (380 to 450), a small fraction of the total rise of 990. A is the most tempting distractor because it is accurate, but it concerns the number of cards in each year, not which group accounts for the increase. B is also accurate but is perfectly consistent with Iwasaki's assertion, and D is false: the under-13 group rose by 110, less than the 240 added by the 20–64 group.
+Z: 岩崎主張新增的辦證人數主要來自青少年，因此最有力的反駁是：青少年貢獻很少，而另一個族群貢獻多得多。C 正是如此：65 歲以上居民的新辦證數增加了 570 張（290 到 860），而 13 到 19 歲居民只增加了 70 張（380 到 450），只占總增量 990 張的一小部分。A 最容易誤選，因為內容正確，但它談的是各年度的辦證數量，而不是哪個族群造成了增加。B 也正確，但完全與岩崎的主張相容；D 錯誤：13 歲以下增加了 110 張，少於 20–64 歲增加的 240 張。
+T: 拉克黑文市在 2023 年開設了三間新的圖書館分館，每間都設有配備 3D 印表機和錄音室的創客空間，之後申請借書證的居民人數激增。社會學家戴斯蒙．岩崎斷言，這股迅速增長的興趣主要是由青少年帶動，他認為青少年是最容易受到這類新奇科技吸引的族群。一些圖書館員對此存疑，他們指出，年長的讀者在新分館安靜的閱覽室裡已隨處可見。為了確定哪一種說法比較站得住腳，岩崎統計了分館開幕前一年與後一年各年齡層居民新辦的借書證數量。
+TS: 哪個選項最能描述表格中最直接削弱岩崎斷言的數據？
+TA: 在這兩年中，20 到 64 歲的居民新辦的借書證都比其他任何年齡層多。
+TB: 從分館開幕前一年到後一年，每個年齡層新辦的借書證數量都增加了。
+TC: 65 歲以上居民的新辦借書證增加了 570 張，而 13 到 19 歲居民只增加了 70 張。
+TD: 13 歲以下居民新辦借書證的增加量，多於 20 到 64 歲居民的增加量。
+L: Who drove the INCREASE? Compare changes, not totals｜誰造成「增加」？比較變化量，而非總數
+
+@@ gs-069 sci A
+F: {"type":"bar","title":"Ground Beetles Captured in Wheat Plots Receiving Four Treatments","x":["Untreated","Herbicide-treated","Hand-weeded (no herbicide)","Herbicide-treated, then mulched with straw"],"series":[{"name":"Ground beetles","values":[24,7,8,21]}],"ymin":0,"ymax":30,"step":5,"ylab":"Beetles captured (number per trap per week)","xlab":"Plot treatment"}
+P: Ground beetles are voracious predators of crop pests, so farmers have reason for concern that the beetles dwindle in fields sprayed with herbicide. Many observers presume that the chemical is simply toxic to the insects. Entomologist Elif Brannagan hypothesizes instead that the herbicide's detrimental effect is indirect: by eradicating weeds, it strips away the dense ground cover that shelters beetles from predators and keeps them from becoming desiccated. If she is right, removing weeds by any means should depress beetle numbers, and restoring cover should bring the beetles back even where herbicide was used. To test her hypothesis, Brannagan established wheat plots receiving four treatments and set traps in each.
+S: Which choice best describes data from the graph that support Brannagan's hypothesis?
+A: Herbicide-treated plots mulched with straw had nearly as many beetles per trap (21) as untreated plots (24), whereas hand-weeded plots had only 8.
+B: Untreated plots had more beetles per trap (24) than did plots that received any of the other three treatments.
+C: Hand-weeded plots had fewer beetles per trap than did herbicide-treated plots that were not mulched with straw.
+D: Every type of plot treated with herbicide had fewer than 10 beetles per trap per week.
+E: The passage spells out two predictions: removing weeds without herbicide should still reduce beetles, and restoring cover over herbicide-treated soil should bring them back. A confirms both, since straw-mulched herbicide plots had 21 beetles (close to the untreated 24) while hand-weeded plots had just 8. B is the most tempting distractor because it is accurate, but showing that untreated plots had the most beetles is equally consistent with the rival view that the chemical is toxic, so it does not favor Brannagan's explanation. C misreads the bars (8 hand-weeded versus 7 herbicide-treated), and D is false because the mulched herbicide plots had 21 beetles.
+Z: 文章明確提出兩個預測：不用除草劑而移除雜草，甲蟲仍應減少；在施過除草劑的土壤上恢復覆蓋，甲蟲應會回來。A 同時證實了兩者：鋪稻草的除草劑樣區有 21 隻（接近未處理樣區的 24 隻），而人工除草樣區只有 8 隻。B 最容易誤選，因為內容正確，但未處理樣區甲蟲最多，這一點同樣符合「化學物質有毒」的對立說法，因此無法支持布蘭納根的解釋。C 看錯長條（人工除草 8 隻對除草劑 7 隻）；D 錯誤，因為鋪稻草的除草劑樣區有 21 隻。
+T: 步行蟲是作物害蟲的貪婪捕食者，因此農民有理由擔心這些甲蟲在噴灑除草劑的田地裡逐漸減少。許多觀察者推測，這種化學物質對昆蟲本身就有毒。昆蟲學家艾莉芙．布蘭納根則假設，除草劑的有害影響是間接的：它根除雜草，從而剝除了濃密的地面覆蓋，而這些覆蓋原本能保護甲蟲免受捕食者侵害，並使牠們不致乾死。如果她是對的，那麼不論用什麼方法除去雜草，甲蟲數量都應該下降；而恢復覆蓋後，即使在使用過除草劑的地方，甲蟲也應該會回來。為了檢驗她的假設，布蘭納根設置了接受四種處理的小麥樣區，並在每一區設置陷阱。
+TS: 哪個選項最能描述圖表中支持布蘭納根假設的數據？
+TA: 施用除草劑後鋪上稻草的樣區，每個陷阱捕獲的甲蟲數（21）幾乎與未處理樣區（24）一樣多，而人工除草的樣區只有 8 隻。
+TB: 未處理樣區每個陷阱捕獲的甲蟲數（24）多於其他三種處理的樣區。
+TC: 人工除草樣區每個陷阱捕獲的甲蟲數，少於沒有鋪稻草的除草劑樣區。
+TD: 每一種施用除草劑的樣區，每個陷阱每週捕獲的甲蟲都少於 10 隻。
+L: Cover, not chemical: mulch restores, hand-weeding still hurts｜是覆蓋而非化學物質：鋪草能恢復，人工除草仍有害
+
+@@ gs-070 hum B
+F: {"type":"table","title":"Track and Solo Lengths in Performances by the Hollis Ward Quintet, 1946–1965, by Format","cols":["Format","Years","Average track length (minutes)","Average length of longest solo per track (minutes)"],"rows":[["78-rpm studio single","1946–1951","3.0","0.9"],["10-inch studio LP","1951–1955","4.8","1.8"],["12-inch studio LP","1955–1965","7.4","3.3"],["Concert tape made by fans","1946–1951","8.1","3.6"]]}
+P: When the long-playing record (LP) supplanted the 78-rpm disc around 1950, jazz recordings lengthened dramatically, and critics have often inferred that the new format engendered a new aesthetic, emboldening musicians to improvise expansive solos they had never attempted before. Music historian Joaquín Metzler disputes this inference in the case of the Hollis Ward Quintet. He contends that the ensemble's terse studio solos of the late 1940s were an artifact of the 78's roughly three-minute limit, which forced the players to truncate their ideas, rather than a reflection of their predilections, and that long solos had been a staple of the group's concerts all along. Metzler compared the quintet's studio releases with concert tapes made by aficionados.
+S: Which choice best describes data from the table that support Metzler's claim?
+A: The quintet's average track length on 12-inch studio LPs (7.4 minutes) was more than twice its average track length on 78-rpm singles (3.0 minutes).
+B: On concert tapes from 1946–1951, the quintet's longest solos averaged 3.6 minutes, compared with only 0.9 minutes on its 78-rpm singles from the same years.
+C: The quintet's longest solos were longer on average on its 10-inch studio LPs than on its 12-inch studio LPs.
+D: In every format shown, the longest solo accounted for more than half of the average track length.
+E: Metzler claims that the quintet already played long solos before the LP era, and that only the 78's time limit kept them short in the studio. B supports this directly: in the same years (1946–1951), the longest solos averaged 3.6 minutes in concert but only 0.9 minutes on 78-rpm singles. A is the most tempting distractor because its figures are accurate, but longer LP tracks are precisely what the critics' rival explanation also predicts; A cannot show that long solos predated the new format. C reverses the table (1.8 versus 3.3 minutes), and D is false because the longest solo filled less than a third of a 78-rpm track (0.9 of 3.0 minutes).
+Z: 梅茨勒主張，這個五重奏在 LP 時代之前就已經演奏長篇獨奏，只是 78 轉唱片的時間限制讓錄音室裡的獨奏變短。B 直接支持這一點：在相同年份（1946–1951），現場演出的最長獨奏平均 3.6 分鐘，而 78 轉單曲上只有 0.9 分鐘。A 最容易誤選，因為數字正確，但 LP 曲目變長正是評論家的對立解釋同樣會預測的結果；A 無法證明長篇獨奏早於新格式出現。C 把表格看反了（1.8 對 3.3 分鐘）；D 錯誤，因為在 78 轉曲目中，最長獨奏還不到三分之一（3.0 分鐘中的 0.9 分鐘）。
+T: 大約在 1950 年，長時間播放唱片（LP）取代了 78 轉唱片，爵士樂錄音因此大幅變長，評論家常據此推論，新格式催生了新的美學，讓樂手敢於即興演奏他們以前從未嘗試過的長篇獨奏。音樂史學家華金．梅茨勒就霍利斯．沃德五重奏的情況對這個推論提出異議。他主張，這個樂團在 1940 年代後期錄音室裡精簡的獨奏，是 78 轉唱片大約三分鐘的長度限制所造成的結果——這個限制迫使樂手截短他們的樂思——而不是反映他們的偏好；而且長篇獨奏一直都是該團音樂會的固定內容。梅茨勒比較了這個五重奏的錄音室作品與樂迷錄下的音樂會錄音帶。
+TS: 哪個選項最能描述表格中支持梅茨勒主張的數據？
+TA: 這個五重奏在 12 吋錄音室 LP 上的平均曲目長度（7.4 分鐘）是 78 轉單曲平均曲目長度（3.0 分鐘）的兩倍以上。
+TB: 在 1946–1951 年的音樂會錄音帶中，這個五重奏的最長獨奏平均 3.6 分鐘，而同時期的 78 轉單曲上只有 0.9 分鐘。
+TC: 這個五重奏在 10 吋錄音室 LP 上的最長獨奏平均長度，比在 12 吋錄音室 LP 上更長。
+TD: 在表中每一種格式裡，最長獨奏都占平均曲目長度的一半以上。
+L: Same years, concert vs. studio → long solos predate the LP｜同一時期的現場 vs. 錄音室 → 長獨奏早於 LP

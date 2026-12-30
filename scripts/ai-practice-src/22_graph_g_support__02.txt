@@ -1,0 +1,181 @@
+# Graphs & Tables — data that SUPPORT or WEAKEN a claim (hypothetical practice scenarios; researcher names, places and data are fictional)
+
+@@ gs-011 sci B
+F: {"type":"table","title":"Lichens on Oak Trees at Four Distances from a Highway Through the Corvin Forest","cols":["Distance from highway (m)","Nitrogen-sensitive lichen species per tree","Nitrogen-tolerant lichen species per tree","Total lichen cover on bark (%)"],"rows":[["25","0.4","5.1","38"],["100","1.3","4.2","35"],["400","3.6","2.4","33"],["1,600","5.8","1.1","36"]]}
+P: Lichens, composite organisms formed by fungi and algae, absorb nutrients directly from the air and are therefore exquisitely sensitive to atmospheric pollution. Vehicle exhaust, ubiquitous along busy roads, is laden with nitrogen compounds, which accumulate on the bark of nearby trees. Ecologist Henrike Ballantyne meticulously surveyed oak trees at four distances from a busy highway that bisects the Corvin Forest. She contends that this nitrogen is neither uniformly harmful nor uniformly benign: it nourishes certain hardy species while proving toxic to others, so that near the road, nitrogen-tolerant lichens proliferate and gradually supplant the sensitive species that predominate in pristine woodland.
+S: Which choice best describes data from the table that support Ballantyne's claim?
+A: Total lichen cover on bark was greatest at 25 meters from the highway, where it reached 38%.
+B: As distance from the highway increased, the number of nitrogen-sensitive species per tree rose while the number of nitrogen-tolerant species per tree fell.
+C: Nitrogen-tolerant species outnumbered nitrogen-sensitive species on trees at every distance from the highway.
+D: Trees 400 meters from the highway had an average of 3.6 nitrogen-tolerant lichen species.
+E: Ballantyne claims that near the road, tolerant lichens replace sensitive ones, so the two groups should move in opposite directions with distance. B describes exactly that: sensitive species rise from 0.4 to 5.8 per tree while tolerant species fall from 5.1 to 1.1 as distance grows from 25 to 1,600 meters. A is the most tempting distractor because it is accurate, but total cover hardly varies (33%–38%) and, more important, it does not reveal which kinds of lichens make up that cover. C is false at 400 and 1,600 meters, and D misreads the table: 3.6 is the number of sensitive species at 400 meters, not tolerant ones.
+Z: 巴蘭坦主張在道路附近，耐氮地衣會取代敏感地衣，所以兩類地衣應隨距離朝相反方向變化。B 正是如此：距離從 25 公尺增加到 1,600 公尺時，敏感物種從每棵樹 0.4 種增加到 5.8 種，耐氮物種則從 5.1 種減少到 1.1 種。A 最容易誤選，因為它正確，但總覆蓋率幾乎沒有變化（33%–38%），更重要的是，它無法顯示覆蓋的是哪一類地衣。C 在 400 公尺與 1,600 公尺處都不成立；D 看錯表格：3.6 是 400 公尺處敏感物種的數目，不是耐氮物種。
+T: 地衣是由真菌和藻類組成的複合生物，直接從空氣中吸收養分，因此對大氣污染極為敏感。在繁忙道路旁無所不在的汽車廢氣充滿氮化合物，會累積在附近樹木的樹皮上。生態學家亨麗克．巴蘭坦一絲不苟地調查了一條穿過科爾文森林的繁忙公路兩旁、位於四種距離的橡樹。她主張這些氮既非一律有害，也非一律無害：它滋養某些強健的物種，卻對其他物種有毒，因此在道路附近，耐氮的地衣大量繁衍，並逐漸取代在原始林地中占優勢的敏感物種。
+TS: 哪個選項最能描述表格中支持巴蘭坦主張的數據？
+TA: 樹皮上的地衣總覆蓋率在距公路 25 公尺處最高，達 38%。
+TB: 隨著與公路的距離增加，每棵樹上的氮敏感物種數目增加，而耐氮物種數目減少。
+TC: 在與公路的每一種距離上，樹上的耐氮物種都多於氮敏感物種。
+TD: 距公路 400 公尺的樹上，平均有 3.6 種耐氮地衣。
+L: "Supplant" = composition shifts, not total cover｜「取代」＝組成改變，而不是總覆蓋率
+
+@@ gs-012 soc D
+F: {"type":"line","title":"Reported Mind-Wandering During a 50-Minute Recorded Lecture, With and Without Brief Quizzes","x":["Minutes 0–10","Minutes 10–20","Minutes 20–30","Minutes 30–40","Minutes 40–50"],"series":[{"name":"Lecture with a quiz every 10 minutes","values":[12,14,15,15,16]},{"name":"Lecture without quizzes","values":[13,24,35,44,51]}],"ymin":0,"ymax":60,"step":10,"ylab":"Probes at which students reported mind-wandering (%)","xlab":"Portion of the lecture"}
+P: Even attentive students find their thoughts drifting during long lectures, and such lapses tend to become conspicuously more frequent as a session wears on. Cognitive psychologist Aurelio Penhallow deems this seemingly inexorable deterioration far from inevitable. He hypothesizes that interspersing brief, ungraded quizzes throughout a lecture compels students to remain engaged and thereby thwarts the cumulative drift of attention that would otherwise accrue. To scrutinize this idea, he had two groups of undergraduates watch the same 50-minute recorded lecture on medieval architecture; for one group, the video paused every ten minutes for a short quiz. At random moments, a tone prompted students to report candidly whether their minds had been wandering.
+S: Which choice best describes data from the graph that support Penhallow's hypothesis?
+A: During the first ten minutes, students in the two groups reported mind-wandering at similar rates (12% and 13%).
+B: In the lecture with quizzes, reported mind-wandering declined steadily over the 50 minutes.
+C: In the lecture without quizzes, students reported mind-wandering at 35% of probes during minutes 40–50.
+D: In the lecture without quizzes, reported mind-wandering rose from 13% to 51% of probes, whereas in the lecture with quizzes it remained between 12% and 16%.
+E: Penhallow hypothesizes that quizzes prevent the buildup of mind-wandering over a lecture, so the supporting data must show mind-wandering climbing without quizzes but staying low with them. D does so: 13% to 51% without quizzes versus a narrow range of 12%–16% with them. A is the most tempting distractor because it is accurate, but at the start of the lecture no quiz had yet been given, so the similar rates reveal nothing about the quizzes' effect. B is false (the rate edged up from 12% to 16%), and C misreads the graph: 35% is the value for minutes 20–30, not minutes 40–50 (51%).
+Z: 潘哈洛的假說是：小測驗能防止分心在一堂課中逐漸累積，所以支持的數據必須顯示沒有測驗時分心比例攀升，有測驗時則保持在低點。D 正是如此：沒有測驗時從 13% 升到 51%，有測驗時則一直在 12%–16% 的小範圍內。A 最容易誤選，因為它正確，但在課程一開始還沒有進行任何測驗，所以兩組相近的比例無法說明測驗的效果。B 錯誤（比例從 12% 略升到 16%）；C 看錯圖表：35% 是第 20–30 分鐘的數值，第 40–50 分鐘是 51%。
+T: 即使是專心的學生，在冗長的課堂中也會發現自己的思緒飄走，而且這種失神往往會隨著課程進行而明顯變得更頻繁。認知心理學家奧雷利歐．潘哈洛認為，這種看似無法阻擋的惡化絕非無可避免。他提出假說：在課程中穿插簡短、不計分的小測驗，能迫使學生保持投入，從而阻止原本會不斷累積的注意力漂移。為了仔細檢驗這個想法，他讓兩組大學生觀看同一段 50 分鐘的中世紀建築錄影課程；其中一組的影片每十分鐘暫停一次，進行簡短測驗。在隨機的時刻，會有提示音請學生坦白回報自己剛才是否在分心。
+TS: 哪個選項最能描述圖表中支持潘哈洛假說的數據？
+TA: 在最初十分鐘，兩組學生回報分心的比例相近（12% 與 13%）。
+TB: 在有測驗的課程中，回報分心的比例在 50 分鐘內穩定下降。
+TC: 在沒有測驗的課程中，學生在第 40–50 分鐘回報分心的比例為 35%。
+TD: 在沒有測驗的課程中，回報分心的比例從 13% 升到 51%，而在有測驗的課程中則一直維持在 12% 到 16% 之間。
+L: "Thwarts the buildup" → one line climbs, the other stays flat｜「阻止累積」→ 一條線攀升，另一條持平
+
+@@ gs-013 soc A
+F: {"type":"table","title":"Vehicles Entering Three Downtown Districts of Marrowby, Before and After a Congestion Charge in the Quayside District","cols":["District","Vehicle entries per weekday, year before (thousands)","Vehicle entries per weekday, year after (thousands)","Change (%)"],"rows":[["Quayside (charge applied)","182","151","–17"],["Tolland (no charge)","175","146","–17"],["Esk (no charge)","143","120","–16"]]}
+P: In an effort to alleviate chronic gridlock, the city of Marrowby began levying a fee on private vehicles entering its Quayside District on weekdays. A year later, Deputy Mayor Odile Corrigan extolled the charge as a resounding success, attributing the conspicuous decline in traffic entering the district entirely to the fee. Transport economist Guillermo Ulloa was more circumspect. He pointed out that the same year had brought a precipitous rise in fuel prices across the region, which might have deterred driving everywhere, and that a new commuter rail line had opened as well. To scrutinize her claim, he therefore meticulously compiled comparable data on two nearby districts where no fee was imposed.
+S: Which choice best describes data from the table that weaken Corrigan's conclusion?
+A: Vehicle entries fell by about the same percentage in the Tolland and Esk Districts, which had no charge, as in the Quayside District.
+B: Vehicle entries into the Quayside District fell from 182,000 to 151,000 per weekday.
+C: The Quayside District had more vehicle entries per weekday than either of the other districts, both before and after the charge was introduced.
+D: Vehicle entries rose in at least one of the districts that had no charge.
+E: Corrigan attributes Quayside's decline entirely to the fee, so the conclusion is weakened if traffic fell just as much where there was no fee. A shows that: Tolland (–17%) and Esk (–16%) declined about as much as Quayside (–17%), suggesting that a regionwide factor, such as fuel prices, could account for the drop. B is the most tempting distractor because it is accurate, but it simply restates the decline that Corrigan cites, so it does not undercut her explanation of it. C is true but concerns the districts' relative size, and D is false, since entries fell in every district.
+Z: 柯瑞根把碼頭區的車流下降完全歸功於收費，因此如果沒有收費的地方車流也下降同樣多，她的結論就被削弱。A 正好顯示這一點：托蘭區（–17%）與艾斯克區（–16%）的降幅與碼頭區（–17%）差不多，暗示可能是燃料價格等全區性因素造成了下降。B 最容易誤選，因為它正確，但只是重述柯瑞根所引用的下降，並未動搖她對下降原因的解釋。C 正確，但談的是各區的規模；D 錯誤，因為每一區的車流都下降了。
+T: 為了緩解長期的交通堵塞，馬羅比市開始對平日駛入碼頭區的私人車輛徵收費用。一年後，副市長奧蒂樂．柯瑞根稱讚這項收費大獲成功，並把駛入該區的車流明顯下降完全歸功於收費。運輸經濟學家吉列爾莫．烏略亞則較為審慎。他指出，同一年整個地區的燃料價格急遽上漲，可能使各地的人都減少開車，而且還有一條新的通勤鐵路通車。為了仔細檢驗她的說法，他一絲不苟地彙整了附近兩個沒有收費的區的可比較數據。
+TS: 哪個選項最能描述表格中削弱柯瑞根結論的數據？
+TA: 沒有收費的托蘭區與艾斯克區，車輛駛入量下降的百分比與碼頭區差不多。
+TB: 駛入碼頭區的車輛從每個平日 182,000 輛降到 151,000 輛。
+TC: 不論在收費實施之前或之後，碼頭區每個平日的車輛駛入量都比其他兩區多。
+TD: 至少有一個沒有收費的區，車輛駛入量是增加的。
+L: Weaken a cause: the effect also appears without the cause｜削弱因果：沒有原因的地方也出現同樣結果
+
+@@ gs-014 hum C
+F: {"type":"bar","title":"Average Shot Length in 160 Feature Films, by Genre and Director's Background","x":["Action","Comedy","Drama","Horror"],"series":[{"name":"Directors who began in music videos","values":[2.6,3.9,4.8,3.4]},{"name":"Directors from other backgrounds","values":[3.8,5.6,7.1,5.2]}],"ymin":0,"ymax":8,"step":1,"ylab":"Average shot length (seconds)","xlab":"Film genre"}
+P: Average shot length—the mean duration of the uninterrupted takes between cuts—offers film scholars a quantifiable gauge of a film's editing tempo. Film scholar Nadira Holmquist has painstakingly examined 160 feature films released over two decades, half of them directed by filmmakers who honed their craft making music videos, a medium renowned for its frenetic cutting. She argues that these directors carry their predilection for rapid editing into feature films, and that this proclivity is not confined to fast-paced genres such as action: it is pervasive, manifesting even in genres that conventionally favor languid, protracted takes.
+S: Which choice best describes data from the graph that support Holmquist's argument?
+A: Among films by directors who began in music videos, action films had the shortest average shot length, at 2.6 seconds.
+B: Among films by directors from other backgrounds, dramas had the longest average shot length, at 7.1 seconds.
+C: In each of the four genres, films by directors who began in music videos had a shorter average shot length than films by directors from other backgrounds.
+D: Comedies by directors who began in music videos had a longer average shot length than dramas by directors from other backgrounds.
+E: Holmquist argues that music-video directors cut faster than other directors not only in action films but across genres, including slow-paced ones. C supports this by showing a shorter average shot length for music-video directors in every genre: 2.6 vs. 3.8, 3.9 vs. 5.6, 4.8 vs. 7.1, and 3.4 vs. 5.2 seconds. A is the most tempting distractor because it is accurate, but it compares genres within one group of directors and so says nothing about how music-video directors differ from others. B is accurate but likewise involves only one group, and D is false (3.9 seconds vs. 7.1 seconds).
+Z: 霍姆奎斯特主張，出身音樂錄影帶的導演剪接得比其他導演快，不只在動作片如此，而是遍及各類型，包括節奏緩慢的類型。C 顯示在每一種類型中，音樂錄影帶出身導演的平均鏡頭長度都較短：2.6 對 3.8、3.9 對 5.6、4.8 對 7.1、3.4 對 5.2 秒，因此支持她的論點。A 最容易誤選，因為它正確，但它是在同一組導演之內比較不同類型，無法說明音樂錄影帶出身的導演與其他導演有何不同。B 同樣正確但只涉及一組導演；D 錯誤（3.9 秒對 7.1 秒）。
+T: 平均鏡頭長度——兩次剪接之間不間斷鏡頭的平均時長——為電影學者提供了衡量一部電影剪接節奏的可量化指標。電影學者娜迪拉．霍姆奎斯特煞費苦心地研究了二十年間上映的 160 部劇情長片，其中一半的導演是在以瘋狂快剪聞名的音樂錄影帶領域磨練出技藝的。她主張，這些導演把自己對快速剪接的偏好帶進了劇情長片，而且這種傾向並不限於動作片等快節奏的類型：它無所不在，甚至出現在傳統上偏好悠緩、冗長鏡頭的類型中。
+TS: 哪個選項最能描述圖表中支持霍姆奎斯特論點的數據？
+TA: 在音樂錄影帶出身導演的電影中，動作片的平均鏡頭長度最短，為 2.6 秒。
+TB: 在其他背景導演的電影中，劇情片的平均鏡頭長度最長，為 7.1 秒。
+TC: 在四種類型中，音樂錄影帶出身導演的電影，平均鏡頭長度都比其他背景導演的電影短。
+TD: 音樂錄影帶出身導演的喜劇片，平均鏡頭長度比其他背景導演的劇情片長。
+L: "Pervasive" → the gap holds in every genre｜「無所不在」→ 每種類型都有差距
+
+@@ gs-015 soc B
+F: {"type":"line","title":"Steamships and Winter Trade at the Port of Mirabad, 1850–1890","x":["1850","1860","1870","1880","1890"],"series":[{"name":"Steamships as a share of arriving vessels (%)","values":[2,9,27,51,74]},{"name":"Share of annual cargo arriving October–March (%)","values":[18,21,29,38,46]}],"ymin":0,"ymax":80,"step":20,"ylab":"Percent (%)","xlab":"Year"}
+P: For centuries, sailing ships trading with the port of Mirabad depended on the monsoon winds, which made the crossing feasible only in certain months and rendered the voyage perilous during the stormy season from October to March. Commerce at the port was therefore intensely seasonal, with warehouses glutted in summer and conspicuously empty for much of the year. Economic historian Fintan Iskander, who painstakingly reconstructed the port's shipping registers, contends that the advent of steam navigation, which freed vessels from their dependence on favorable winds, gradually mitigated this seasonality, spreading the port's trade more evenly across the calendar as steamships came to dominate its harbor.
+S: Which choice best describes data from the graph that support Iskander's claim?
+A: Steamships made up more than half of the vessels arriving at Mirabad in both 1880 and 1890.
+B: As the share of arriving vessels that were steamships rose from 2% in 1850 to 74% in 1890, the share of annual cargo arriving from October to March rose from 18% to 46%.
+C: The share of annual cargo arriving from October to March remained below 50% in every year shown.
+D: The share of annual cargo arriving from October to March rose more between 1850 and 1860 than between 1870 and 1880.
+E: Iskander claims that as steamships came to dominate, trade became less concentrated in the fair-weather months, so the stormy-season share of cargo should rise along with the steamship share. B shows both lines climbing together: steamships from 2% to 74% and October–March cargo from 18% to 46%, approaching an even split. A is the most tempting distractor because it is accurate, but it describes only the rise of steam, not any change in the timing of trade. C is true but merely notes that some seasonality remained, which does not show it diminishing, and D is false (a rise of 3 points vs. 9 points).
+Z: 伊斯坎德主張，隨著蒸汽船逐漸占優勢，貿易不再那麼集中於天候良好的月份，因此暴風季的貨運比例應與蒸汽船比例一同上升。B 顯示兩條線一起攀升：蒸汽船從 2% 升到 74%，十月至三月的貨運從 18% 升到 46%，逐漸接近平均分配。A 最容易誤選，因為它正確，但只描述蒸汽船的興起，沒有談到貿易時間分布的任何變化。C 雖然正確，但只說明仍有一些季節性，並不能顯示季節性在減弱；D 錯誤（前段只上升 3 個百分點，後段上升 9 個百分點）。
+T: 數百年來，與米拉巴德港往來的帆船都依賴季風，季風使航行只有在某些月份才可行，並使十月到三月的暴風季航程危機四伏。因此該港的商業季節性極強：夏天倉庫爆滿，一年中大部分時候卻明顯空蕩。經濟史學家芬坦．伊斯坎德煞費苦心地重建了該港的船舶登記簿，他主張，蒸汽航行的出現讓船隻擺脫對順風的依賴，隨著蒸汽船逐漸主宰港口，這種季節性也逐漸緩和，港口的貿易更平均地分布在一年之中。
+TS: 哪個選項最能描述圖表中支持伊斯坎德主張的數據？
+TA: 在 1880 年與 1890 年，蒸汽船都占抵達米拉巴德港船隻的一半以上。
+TB: 隨著蒸汽船占抵港船隻的比例從 1850 年的 2% 升到 1890 年的 74%，十月至三月抵港的貨運占全年的比例也從 18% 升到 46%。
+TC: 在圖中的每一年，十月至三月抵港的貨運占全年的比例都低於 50%。
+TD: 十月至三月抵港貨運比例在 1850 至 1860 年間的增幅，大於 1870 至 1880 年間的增幅。
+L: Claim links two trends → both lines must move together｜主張連結兩個趨勢 → 兩條線必須同步變化
+
+@@ gs-016 sci D
+F: {"type":"table","title":"Seed Caching and Brain Measurements in Wild Chickadees from the Tarrow Hills","cols":["Month","Seeds cached per bird per day","Hippocampus volume (% of total brain volume)","Whole-brain mass (g)"],"rows":[["August","4","3.1","0.62"],["October","85","3.8","0.63"],["December","22","3.5","0.62"],["February","2","3.0","0.61"],["May","0","3.0","0.62"]]}
+P: Chickadees that hide seeds in autumn must later painstakingly retrieve thousands of scattered morsels, a prodigious feat of spatial memory that relies on the hippocampus, a brain region crucial for navigation. To ascertain whether this region changes over the year, neuroscientist Ottavia Dabrowski meticulously measured the brains of wild chickadees from the Tarrow Hills at different times of year while colleagues recorded how many seeds similar birds were caching. She contends that the region is remarkably mutable: <u>rather than remaining fixed in size, the hippocampus expands and contracts in step with the seasonal ebb and flow of caching</u>, a flexibility that may spare the birds the considerable metabolic cost of sustaining an enlarged hippocampus year-round.
+S: Which choice most effectively uses data from the table to support the underlined claim?
+A: Whole-brain mass remained between 0.61 and 0.63 grams in every month in the table.
+B: Chickadees cached more seeds per bird per day in December (22) than in August (4).
+C: Hippocampus volume was greatest in December, after caching had already begun to decline.
+D: Hippocampus volume rose from 3.1% of total brain volume in August to 3.8% in October, when caching peaked, and then fell to 3.0% by February.
+E: The underlined claim is that the hippocampus grows and shrinks as caching rises and falls. D supports this directly: hippocampus volume peaks at 3.8% in October, when birds cached the most seeds (85 per day), after rising from 3.1% in August and before falling back to 3.0% by February. A is the most tempting distractor because it is accurate and suggests the change is not simply a matter of the whole brain growing, but on its own it says nothing about the hippocampus. B is accurate but describes caching only, and C misreads the table: the hippocampus was largest in October (3.8%), not December (3.5%).
+Z: 畫線的主張是：海馬迴會隨著藏食行為的增減而變大縮小。D 直接支持這一點：海馬迴體積在鳥類藏食最多的十月（每天 85 顆）達到 3.8% 的高峰，之前從八月的 3.1% 上升，之後到二月又降回 3.0%。A 最容易誤選，因為它正確，而且暗示變化不只是整個大腦變大，但單憑這一點完全沒有談到海馬迴。B 正確但只描述藏食行為；C 看錯表格：海馬迴在十月（3.8%）最大，而非十二月（3.5%）。
+T: 秋天藏種子的山雀之後必須煞費苦心地找回數千顆分散的小食物，這是一項驚人的空間記憶壯舉，仰賴的是海馬迴——對導航至關重要的腦區。為了確定這個腦區是否會隨一年中的時間而變化，神經科學家奧塔薇雅．達布羅夫斯基一絲不苟地在一年中不同時期測量塔羅丘陵野生山雀的大腦，同時由同事記錄同類鳥兒藏了多少種子。她主張這個腦區的可變性非常驚人：<u>海馬迴的大小並非固定不變，而是隨著藏食行為的季節性起落而擴張與收縮</u>；這種彈性也許能讓鳥類免於全年維持一個較大海馬迴所需的可觀代謝成本。
+TS: 哪個選項最有效地運用表格中的數據來支持畫線的主張？
+TA: 在表中的每個月份，全腦質量都維持在 0.61 到 0.63 公克之間。
+TB: 山雀在十二月每隻每天藏的種子（22 顆）比八月（4 顆）多。
+TC: 海馬迴體積在十二月最大，當時藏食行為已開始減少。
+TD: 海馬迴體積從八月占全腦的 3.1% 上升到藏食高峰的十月的 3.8%，然後到二月降到 3.0%。
+L: "In step with" → the hippocampus line must track caching｜「同步」→ 海馬迴的變化必須跟著藏食走
+
+@@ gs-017 hum B
+F: {"type":"line","title":"Residents of Velmora Province Able to Speak Orrish, by Age Group, 1995–2020","x":["1995","2000","2005","2010","2015","2020"],"series":[{"name":"Residents aged 5–19","values":[31,24,19,26,34,41]},{"name":"Residents aged 60 and older","values":[88,86,85,84,82,81]}],"ymin":0,"ymax":100,"step":20,"ylab":"Residents able to speak Orrish (%)","xlab":"Year of census"}
+P: For much of the twentieth century, children in the coastal province of Velmora were discouraged from speaking Orrish, the region's ancestral language, and by the 1990s many linguists deemed the language moribund. In 2005, however, the provincial government founded a network of immersion schools in which every subject is taught in Orrish. Sociolinguist Kaveh Thorsby, who has meticulously analyzed census records, contends that the schools have done more than stem the language's attrition among the young: they have reversed it, rekindling an affinity for Orrish among a generation that had seemed poised to abandon it, though he concedes that the language's long-term prospects remain tenuous.
+S: Which choice best describes data from the graph that support Thorsby's claim?
+A: The percentage of residents aged 60 and older who could speak Orrish declined slightly, from 88% in 1995 to 81% in 2020.
+B: The percentage of residents aged 5–19 who could speak Orrish fell from 31% in 1995 to 19% in 2005 but then rose to 41% by 2020.
+C: In every year shown, a greater percentage of residents aged 60 and older than of residents aged 5–19 could speak Orrish.
+D: The percentage of residents aged 5–19 who could speak Orrish was higher in 2010 than in 2020.
+E: Thorsby claims that after the immersion schools opened in 2005, the decline of Orrish among the young did not merely stop but turned into growth. B supports this: the share of 5–19-year-olds speaking Orrish fell from 31% to 19% before 2005 and then climbed to 41% by 2020, surpassing its 1995 level. C is the most tempting distractor because it is true, but a persistent gap between generations is expected for any endangered language and says nothing about a reversal among the young. A is accurate but concerns older residents, whom the schools did not serve, and D is false (26% in 2010 vs. 41% in 2020).
+Z: 索斯比主張，2005 年沉浸式學校成立後，年輕人中奧里什語的衰退不只是停止，而是轉為成長。B 支持這一點：5 到 19 歲會說奧里什語的比例在 2005 年之前從 31% 降到 19%，之後到 2020 年攀升到 41%，超過 1995 年的水準。C 最容易誤選，因為它是真的，但世代間持續存在差距，是任何瀕危語言都會有的現象，無法說明年輕人中出現了逆轉。A 正確，但談的是年長居民，而學校並不是為他們設立的；D 錯誤（2010 年 26%，2020 年 41%）。
+T: 二十世紀的大部分時間裡，沿海的維爾莫拉省的孩子都被勸阻說奧里什語——該地區祖先傳下來的語言——到了 1990 年代，許多語言學家認為這種語言已奄奄一息。然而在 2005 年，省政府設立了一系列沉浸式學校，所有科目都用奧里什語教授。社會語言學家卡維．索斯比一絲不苟地分析了人口普查紀錄，他主張這些學校不只遏止了這種語言在年輕人中的流失，更扭轉了流失，在一個似乎即將放棄它的世代中重新燃起了對奧里什語的親近感；不過他也承認，這種語言的長期前景仍然脆弱。
+TS: 哪個選項最能描述圖表中支持索斯比主張的數據？
+TA: 60 歲以上會說奧里什語的居民比例略為下降，從 1995 年的 88% 降到 2020 年的 81%。
+TB: 5 到 19 歲會說奧里什語的居民比例，從 1995 年的 31% 降到 2005 年的 19%，之後到 2020 年上升到 41%。
+TC: 在圖中的每一年，60 歲以上會說奧里什語的居民比例都高於 5 到 19 歲的居民。
+TD: 5 到 19 歲會說奧里什語的居民比例，2010 年高於 2020 年。
+L: "Reversed" = decline, then rise, in the young group｜「扭轉」＝年輕組先降後升
+
+@@ gs-018 sci A
+F: {"type":"bar","title":"Average Annual Retreat of Four Glaciers in the Ravensholt Range Over the Past 30 Years","x":["Glacier 1 (ends on land)","Glacier 2 (ends on land)","Glacier 3 (ends in a lake)","Glacier 4 (ends in a lake)"],"series":[{"name":"Average retreat per year","values":[12,15,48,55]}],"ymin":0,"ymax":60,"step":10,"ylab":"Average retreat (meters per year)","xlab":"Glacier"}
+P: Over the past three decades, four glaciers in the Ravensholt Range have all conspicuously receded, and the summer air around each one has warmed by a nearly identical amount, about 1.1°C. Glaciologist Elspeth Sundqvist attributes the glaciers' retreat predominantly to this atmospheric warming. Her colleague Joaquín Thistlewood deems that explanation incomplete. He notes that two of the glaciers terminate in meltwater lakes, where relatively warm water can erode the ice from below and cause enormous slabs to break away, a mechanism that operates largely independently of air temperature and that, he conjectures, could drastically accelerate a glacier's demise and exacerbate its retreat. To scrutinize this possibility, Thistlewood meticulously surveyed the position of each glacier's front over thirty years.
+S: Which choice best describes data from the graph that weaken Sundqvist's explanation?
+A: Each of the two glaciers that end in lakes retreated at least three times as fast as either glacier that ends on land.
+B: Glacier 2 retreated faster than Glacier 1 did.
+C: Each of the four glaciers retreated by an average of at least 10 meters per year.
+D: Glacier 3 retreated faster than Glacier 4 did.
+E: Because all four glaciers experienced about the same atmospheric warming, Sundqvist's explanation predicts roughly similar retreat rates. A weakens it by showing a huge difference tied to where each glacier ends: the lake-ending glaciers retreated 48 and 55 meters per year, at least three times the 12 and 15 meters per year of the land-ending glaciers (3 × 15 = 45), so something other than air warming must account for much of their retreat. C is the most tempting distractor because it is true, but retreat by every glacier is just what atmospheric warming would produce, so it is consistent with Sundqvist. B is accurate but reflects only a small difference between two land-ending glaciers, and D reverses the bars (48 vs. 55).
+Z: 因為四條冰川經歷的大氣暖化程度大致相同，桑德奎斯特的解釋預測它們的後退速度應該相近。A 顯示後退速度因冰川末端位置而有巨大差異，從而削弱了她的解釋：末端在湖中的冰川每年後退 48 和 55 公尺，至少是末端在陸地的冰川（每年 12 和 15 公尺）的三倍（3 × 15 = 45），所以它們的後退有很大一部分必定另有原因。C 最容易誤選，因為它是真的，但每條冰川都後退，正是大氣暖化會造成的結果，與桑德奎斯特的說法一致。B 正確，但只反映兩條陸地冰川之間的小差異；D 把長條看反了（48 對 55）。
+T: 過去三十年來，拉文斯霍特山脈的四條冰川全都明顯後退，而且每條冰川周圍的夏季氣溫都上升了幾乎相同的幅度，約 1.1°C。冰川學家艾絲佩絲．桑德奎斯特把冰川的後退主要歸因於這種大氣暖化。她的同事華金．席斯伍德則認為這個解釋並不完整。他指出，其中兩條冰川的末端位於融水湖中，相對溫暖的湖水會從下方侵蝕冰體，使巨大的冰塊斷裂脫落；這種機制大致與氣溫無關，而他推測，它可能大幅加速冰川的消亡、加劇其後退。為了仔細檢驗這個可能性，席斯伍德一絲不苟地測量了三十年來每條冰川前緣的位置。
+TS: 哪個選項最能描述圖表中削弱桑德奎斯特解釋的數據？
+TA: 兩條末端在湖中的冰川，後退速度都至少是任一條末端在陸地的冰川的三倍。
+TB: 2 號冰川後退得比 1 號冰川快。
+TC: 四條冰川每一條平均每年都後退至少 10 公尺。
+TD: 3 號冰川後退得比 4 號冰川快。
+L: Same warming, very different retreat → warming isn't the main cause｜暖化相同、後退差異大 → 暖化不是主因
+
+@@ gs-019 soc C
+F: {"type":"table","title":"Pottery Fragments Recovered from Four Excavated Houses at Varissa","cols":["House","Floor area (m²)","Pottery fragments recovered","Fragments from imported vessels (%)"],"rows":[["House 1","210","1,340","31"],["House 2","165","980","24"],["House 3","90","1,510","9"],["House 4","60","720","5"]]}
+P: Archaeologist Rosalind Kariuki excavated four houses at Varissa, a Bronze Age harbor town whose inhabitants obtained painted tableware from distant workshops across the sea. Because such vessels were costly to transport, she posits that they were coveted as emblems of prestige, flaunted conspicuously by the town's affluent families while humbler households made do with plainer local wares. Lacking any written records of who was wealthy, Kariuki uses the floor area of each dwelling as a proxy for its occupants' affluence, a common, if admittedly imperfect, expedient in archaeology. She then painstakingly sorted every pottery fragment recovered from each house into local and imported wares.
+S: Which choice best describes data from the table that support Kariuki's claim?
+A: House 3 yielded more pottery fragments (1,510) than any other house.
+B: Fragments from imported vessels made up less than a third of the pottery recovered from every house.
+C: The two largest houses (210 and 165 square meters) had the highest percentages of fragments from imported vessels (31% and 24%), and the two smallest houses had the lowest (9% and 5%).
+D: House 4 had a higher percentage of fragments from imported vessels than House 3 did.
+E: Kariuki claims that wealthier households, identified by larger floor areas, used more imported tableware, so the share of imported fragments should be greatest in the largest houses. C confirms that: the two largest houses had 31% and 24% imported fragments, while the two smallest had only 9% and 5%. A is the most tempting distractor because it is accurate, but the sheer number of fragments a house yielded says nothing about whether its occupants favored imports, and House 3 is in fact one of the smaller houses. B is true but does not relate imports to house size, and D reverses the table (5% for House 4 vs. 9% for House 3).
+Z: 卡里烏基主張較富裕的家庭（以較大的樓地板面積判定）使用較多進口餐具，所以最大的房子進口碎片的比例應該最高。C 證實了這一點：最大的兩棟房子進口碎片分別占 31% 與 24%，最小的兩棟只有 9% 與 5%。A 最容易誤選，因為它正確，但一棟房子出土的碎片數量多寡，無法說明居住者是否偏好進口器物，而且 3 號房其實是較小的房子之一。B 雖然正確，但沒有把進口比例與房子大小連結起來；D 把表格看反了（4 號房 5%，3 號房 9%）。
+T: 考古學家羅莎琳．卡里烏基在青銅時代的港口城鎮瓦里薩挖掘了四棟房子；當地居民會從海外遙遠的作坊取得彩繪餐具。由於這類器皿運送成本高昂，她主張它們被視為威望的象徵而受人垂涎，城裡富裕的家庭會招搖地炫耀這些器皿，較貧寒的家庭則只能將就使用較樸素的本地器物。由於缺乏任何關於誰較富有的文字紀錄，卡里烏基以每棟住宅的樓地板面積作為居住者財富的替代指標——這是考古學中常見、但不可否認並不完美的權宜做法。接著她煞費苦心地把每棟房子出土的每一片陶器碎片分成本地器物與進口器物。
+TS: 哪個選項最能描述表格中支持卡里烏基主張的數據？
+TA: 3 號房出土的陶器碎片（1,510 片）比其他任何一棟房子都多。
+TB: 在每一棟房子出土的陶器中，進口器皿的碎片都不到三分之一。
+TC: 最大的兩棟房子（210 與 165 平方公尺）進口器皿碎片的比例最高（31% 與 24%），最小的兩棟則最低（9% 與 5%）。
+TD: 4 號房進口器皿碎片的比例高於 3 號房。
+L: Link the proxy (house size) to the imports %｜把替代指標（房屋大小）與進口比例連結起來
+
+@@ gs-020 sci D
+F: {"type":"table","title":"Leaves of Genetically Identical Pellaria umbrosa Seedlings Grown Under Three Light Levels","cols":["Light level","Light received (% of full sunlight)","Average leaf thickness (mm)","Average area per leaf (cm²)","Leaves per plant"],"rows":[["Full sun","100","0.42","18","64"],["Partial shade","35","0.31","27","52"],["Deep shade","8","0.22","39","31"]]}
+P: Plants cannot relocate to sunnier spots, but many can modify the leaves they produce. Botanist Hamid Tsegaye grew genetically identical seedlings of the understory shrub Pellaria umbrosa under three light levels and meticulously measured their foliage. He contends that the resulting variation is far from arbitrary: when light is scarce, a plant economizes by spreading its finite supply of leaf tissue into broader, thinner leaves, maximizing the surface that intercepts the meager sunlight, whereas a plant in bright sun can afford thick, compact leaves that resist desiccation and deter voracious herbivores. Such plasticity, Tsegaye argues, allows a single genotype to thrive in conspicuously different habitats.
+S: Which choice best describes data from the table that support Tsegaye's claim?
+A: Seedlings grown in deep shade received only 8% of full sunlight.
+B: Seedlings grown in full sun produced 64 leaves per plant, more than twice as many as seedlings grown in deep shade (31).
+C: Seedlings grown in partial shade produced thicker leaves than seedlings grown in full sun did.
+D: As light decreased from full sun to deep shade, the seedlings' leaves became progressively thinner (from 0.42 to 0.22 mm) and larger (from 18 to 39 cm²).
+E: Tsegaye claims that in dim light the plant makes broader, thinner leaves, and in bright light thicker, more compact ones. D supports both halves of that claim: thickness falls from 0.42 to 0.31 to 0.22 mm and leaf area rises from 18 to 27 to 39 cm² as light declines. B is the most tempting distractor because it is accurate and involves leaves, but the claim concerns the shape of each leaf, not how many leaves a plant produces. A is accurate but merely describes the experimental conditions, and C reverses the table (0.31 mm in partial shade vs. 0.42 mm in full sun).
+Z: 策加耶主張植物在光線微弱時會長出較寬、較薄的葉子，在強光下則長出較厚、較小巧的葉子。D 同時支持這兩部分：隨著光線減少，葉片厚度從 0.42 降到 0.31 再到 0.22 公釐，葉面積則從 18 增加到 27 再到 39 平方公分。B 最容易誤選，因為它正確而且與葉子有關，但主張談的是每片葉子的形狀，而不是一株植物長出多少葉子。A 正確，但只是描述實驗條件；C 把表格看反了（部分遮蔭 0.31 公釐，全日照 0.42 公釐）。
+T: 植物無法搬到陽光較充足的地方，但許多植物能改變它們長出的葉子。植物學家哈米德．策加耶在三種光照程度下培育基因相同的林下灌木「蔭生佩拉利亞」幼苗，並一絲不苟地測量它們的葉片。他主張，由此產生的差異絕非隨意的：光線稀少時，植物會節約資源，把有限的葉片組織攤開成較寬、較薄的葉子，盡量擴大截取微弱陽光的表面；而在強光下的植物則負擔得起又厚又小巧的葉子，這種葉子能抵抗乾燥，並嚇阻貪吃的草食動物。策加耶認為，這種可塑性讓單一基因型能在截然不同的棲地中茁壯生長。
+TS: 哪個選項最能描述表格中支持策加耶主張的數據？
+TA: 生長在深度遮蔭下的幼苗只接收到全日照的 8%。
+TB: 生長在全日照下的幼苗每株長出 64 片葉子，是深度遮蔭幼苗（31 片）的兩倍多。
+TC: 生長在部分遮蔭下的幼苗，葉子比全日照幼苗的葉子厚。
+TD: 隨著光線從全日照減少到深度遮蔭，幼苗的葉子越來越薄（從 0.42 降到 0.22 公釐），也越來越大（從 18 增加到 39 平方公分）。
+L: Claim is about leaf shape, not leaf count｜主張談葉形，不是葉數

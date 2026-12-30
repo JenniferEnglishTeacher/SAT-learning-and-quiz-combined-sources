@@ -1,0 +1,251 @@
+# Studies & Arguments — two papers: how one author views the other's argument, example, method or conclusion (hypothetical practice scenarios; researcher names are fictional)
+
+@@ pv-001 sci D
+P: <b>Text 1</b>
+Why do so many songbirds sing most intensely at dawn? Ornithologist Liesel Ahlgren favors an acoustic explanation. Measuring how far recorded songs carried at different hours in a temperate woodland, she found that the cool, still air of early morning degraded song far less than the turbulent air of midday, so a song broadcast at dawn reaches conspicuously more listeners.
+
+<b>Text 2</b>
+Behavioral ecologist Mateo Cifuentes surveyed birds in a lowland rainforest where, his own measurements show, the air at dusk is as calm as the air at dawn and transmits song equally well. Yet the birds there sang almost exclusively at dawn, and their singing was most fervent during the brief periods when females were fertile. Favorable acoustics, he infers, may abet the dawn chorus but cannot be its principal impetus.
+S: Based on the texts, how would Cifuentes (Text 2) most likely view the explanation favored by Ahlgren in Text 1?
+A: As refuted, because his measurements show that song carries no farther at dawn than at midday in any habitat
+B: As correct for temperate woodlands but irrelevant to tropical species, which sing chiefly at dusk
+C: As well supported, because the birds he studied also sang most when transmission conditions were best
+D: As insufficient on its own, because the dawn peak persisted where dawn offered no acoustic advantage over dusk
+E: Cifuentes found a habitat where dawn and dusk transmit song equally well, yet the birds still sang mostly at dawn. If acoustics were the whole story, dusk singing should have been just as common, so he concludes that acoustics "may abet" the chorus but cannot be its main cause—D. A is the most tempting because it sounds like Text 2's skepticism, but Cifuentes compared dawn with dusk, not with midday, measured only his rainforest, and explicitly allows that acoustics may help; "refuted … in any habitat" is far too strong. B misstates his finding (the birds sang at dawn, not dusk), and C contradicts it (conditions were equally good at dusk, when the birds were nearly silent).
+Z: 西富恩特斯找到一個黎明與黃昏傳聲效果相同的棲地，但那裡的鳥仍幾乎只在黎明鳴唱。如果聲學條件是全部原因，黃昏鳴唱應該同樣常見；因此他認為聲學條件「或許有助於」晨間合唱，卻不可能是主要原因——D。A 最誘人，因為它聽起來像文本二的懷疑態度；但西富恩特斯比較的是黎明與黃昏，不是正午，他只測量了自己的雨林，而且明白承認聲學條件可能有幫助，「在任何棲地都被駁倒」說得太過頭。B 誤述他的發現（鳥是在黎明唱，不是黃昏）；C 與他的發現相矛盾（黃昏條件一樣好，鳥卻幾乎不唱）。
+T: 文本一
+為什麼許多鳴禽在黎明時唱得最起勁？鳥類學家莉瑟爾．阿爾格倫傾向用聲學來解釋。她在一片溫帶林地測量錄製的鳴聲在一天中不同時刻能傳多遠，發現清晨涼爽、靜止的空氣使鳴聲衰減的程度，遠低於正午紊亂的空氣，因此在黎明發出的歌聲，能明顯傳到更多聽者耳中。
+
+文本二
+行為生態學家馬特奧．西富恩特斯調查了一片低地雨林中的鳥類；他自己的測量顯示，那裡黃昏的空氣和黎明一樣平靜，傳送鳴聲的效果也一樣好。然而那裡的鳥幾乎只在黎明鳴唱，而且在雌鳥可受孕的短暫期間唱得最熱烈。他推斷，有利的聲學條件或許有助於晨間合唱，卻不可能是它的主要推動力。
+TS: 根據兩篇文本，西富恩特斯（文本二）最可能如何看待阿爾格倫在文本一中所支持的解釋？
+TA: 認為已被駁倒，因為他的測量顯示，在任何棲地，鳴聲在黎明都不比在正午傳得更遠
+TB: 認為對溫帶林地是正確的，但與主要在黃昏鳴唱的熱帶鳥種無關
+TC: 認為有充分根據，因為他研究的鳥也是在傳聲條件最好的時候唱得最多
+TD: 認為單憑它並不足夠，因為在黎明比黃昏沒有聲學優勢的地方，黎明高峰依然存在
+L: Same effect where the proposed cause is absent → cause is not sufficient｜所稱原因不存在時結果照樣出現 → 該原因不足以解釋
+
+@@ pv-002 sci C
+P: <b>Text 1</b>
+Great tits in noisy cities sing at higher pitches than those in quiet forests. In meticulous playback trials, biologist Folasade Bello played recordings of traffic noise to urban males and found that they promptly raised the minimum pitch of their songs, lowering it again once the noise ceased. Urban birds, she concludes, owe their distinctive songs to on-the-spot adjustment: each male modulates his pitch to circumvent the low-frequency rumble of traffic.
+
+<b>Text 2</b>
+Ingrid Bjornstad and colleagues collected great tit nestlings from city and forest nests and raised them in identical quiet aviaries. As adults, the city-hatched birds still sang conspicuously higher songs than the forest-hatched birds did, even though neither group had heard traffic since hatching. The researchers surmise that the urban pitch reflects song learned in the nest or an innate predisposition, not merely momentary adjustment.
+S: Based on the texts, how would Bjornstad and colleagues (Text 2) most likely respond to Bello's conclusion in Text 1?
+A: By rejecting the claim that great tits are capable of altering the pitch of their songs in response to noise
+B: By arguing that Bello's recordings were too quiet to reproduce the noise levels found on actual city streets
+C: By allowing that males may raise their pitch amid noise while denying that this alone explains city birds' higher songs
+D: By predicting that forest great tits would raise their pitch even higher than city birds if exposed to traffic noise
+E: Bjornstad's city-hatched birds sang higher than forest-hatched birds even in quiet aviaries, so something other than on-the-spot adjustment—early learning or inheritance—must contribute; the phrase "not merely momentary adjustment" shows the team does not deny that adjustment happens. That is C. A is the most tempting, but it is too strong: nothing in Text 2 contradicts Bello's playback result that males can shift pitch, and "not merely" concedes it. B criticizes a detail Text 2 never mentions, and D makes a prediction about forest birds that Text 2 neither makes nor supports.
+Z: 比約恩斯塔德團隊的城市出生鳥即使在安靜的鳥舍中，唱得仍比森林出生的鳥高，所以一定有「當場調整」以外的因素——早期學習或遺傳——在起作用；而「不只是一時的調整」這個說法顯示，研究團隊並不否認調整確實會發生。答案是 C。A 最誘人，但說得太強：文本二沒有任何內容推翻貝羅的回放結果（雄鳥能改變音高），「不只是」本身就是讓步。B 批評的是文本二從未提及的細節；D 對森林鳥做了文本二既沒提出也無法支持的預測。
+T: 文本一
+吵雜城市裡的大山雀，鳴唱的音高比安靜森林裡的同類高。在縝密的回放試驗中，生物學家弗拉薩德．貝羅對城市雄鳥播放交通噪音錄音，發現牠們立刻提高歌聲的最低音高，噪音一停又降回來。她的結論是：城市鳥類獨特的歌聲來自當場調整——每隻雄鳥都會調節音高，以避開交通的低頻轟鳴。
+
+文本二
+英格麗．比約恩斯塔德與同事從城市和森林的巢中取出大山雀雛鳥，在相同的安靜鳥舍中飼養。成年後，城市出生的鳥唱的歌仍明顯比森林出生的鳥高，儘管兩組自孵化以來都沒聽過交通噪音。研究人員推測，城市鳥的高音反映的是在巢中學到的歌聲或遺傳的傾向，而不只是一時的調整。
+TS: 根據兩篇文本，比約恩斯塔德與同事（文本二）最可能如何回應貝羅在文本一中的結論？
+TA: 否定大山雀能因應噪音而改變歌聲音高的說法
+TB: 主張貝羅的錄音音量太小，無法重現真實城市街道上的噪音程度
+TC: 承認雄鳥在噪音中可能會提高音高，但否認單憑這一點就能解釋城市鳥較高的歌聲
+TD: 預測森林大山雀若接觸交通噪音，音高會提得比城市鳥還高
+L: Concede the mechanism exists, deny it is the whole explanation｜承認機制存在，但否認它是完整解釋
+
+@@ pv-003 soc D
+P: <b>Text 1</b>
+Linguist Ama Boateng traced the spread of "skrim," a colloquial term meaning "excellent," in one city. Searching an archive of public social media posts, she found the word absent until 2016, after which its frequency soared. Because the word's ascent coincided with the platform's growing ubiquity among local teenagers, she contends that social media disseminated "skrim" into the city's vernacular.
+
+<b>Text 2</b>
+Rodrigo Cabrera scrutinized transcripts of a call-in radio program for teenage listeners in the same city. He found "skrim" used casually by callers as early as 2009—years before it surfaced in Boateng's archive—and without any hint that the word was novel. Written posts, he cautions, document when a word becomes acceptable to type, a threshold that informal speech may cross long before—so the archive's silence is a tenuous basis for dating a word's emergence.
+S: Based on the texts, how would Cabrera (Text 2) most likely assess the method Boateng used in Text 1?
+A: As sound, because the posts she searched were written by the same teenagers who called the radio program
+B: As flawed, because radio transcripts are a more complete record of written usage than social media posts are
+C: As appropriate for dating the word's origin but not for explaining why the word became popular
+D: As apt to confuse when the word first appeared in writing with when it entered speech
+E: Cabrera shows that "skrim" was spoken casually by 2009, long before it appeared in Boateng's archive, and he warns that posts reveal when a word is acceptable to type, a threshold speech "may cross long before." Boateng's method—dating the word by its first appearance in posts—therefore risks mistaking written uptake for spoken adoption (D). C is the most tempting, but it reverses Cabrera's point: he does not accept her archive as a guide to the word's origin; the origin date is precisely what he disputes. A asserts an overlap of authors that neither text mentions, and B misdescribes the radio transcripts, which record speech, not writing.
+Z: 卡布雷拉證明「skrim」早在 2009 年就在口語中隨意使用，遠早於它出現在博阿滕的資料庫中；他也提醒，貼文只反映一個詞何時被認為「可以打出來」，而口語「可能早就跨過」這道門檻。博阿滕以貼文中的首次出現來為這個詞定年，因此有把「書面採用」誤當成「口語採用」的風險（D）。C 最誘人，但它把卡布雷拉的論點弄反了：他並不接受用她的資料庫判斷這個詞的起源，起源時間正是他所質疑的。A 斷言兩邊作者相同，兩篇文本都沒提到；B 錯誤描述了廣播文字稿——它記錄的是口語，不是書寫。
+T: 文本一
+語言學家阿瑪．博阿滕追蹤了「skrim」這個意為「極好」的口語詞在某座城市的傳播。她搜尋一個公開社群媒體貼文的資料庫，發現這個詞在 2016 年以前從未出現，之後頻率暴增。由於這個詞的崛起恰與該平台在當地青少年間日益普及同時發生，她主張是社群媒體把「skrim」傳播進這座城市的日常用語。
+
+文本二
+羅德里戈．卡布雷拉仔細檢視了同一城市一個以青少年聽眾為對象的廣播叩應節目的文字稿。他發現早在 2009 年——比它出現在博阿滕的資料庫早了好幾年——叩應者就隨口使用「skrim」，而且完全看不出這個詞是新的。他提醒，書面貼文記錄的是一個詞何時被認為可以打出來，而非正式的口語可能早就跨過了這道門檻——所以資料庫中沒有這個詞，並不足以據此判定它出現的時間。
+TS: 根據兩篇文本，卡布雷拉（文本二）最可能如何評價博阿滕在文本一中使用的方法？
+TA: 認為可靠，因為她搜尋的貼文是由打電話到廣播節目的同一批青少年所寫
+TB: 認為有缺陷，因為廣播文字稿比社群媒體貼文更完整地記錄了書面用法
+TC: 認為適合用來判定這個詞的起源，但不適合解釋這個詞為何流行起來
+TD: 認為容易把這個詞首次出現在書面中的時間，和它進入口語的時間混為一談
+L: The record measures a later stage than the claim needs｜所用紀錄量到的是比主張所需更晚的階段
+
+@@ pv-004 sci D
+P: <b>Text 1</b>
+When a colony of rock ants must relocate, scouts inspect candidate nest cavities and recruit nestmates to the ones they favor. Entomologist Tunde Ayodele found that a colony moves once the number of ants gathered at one site surpasses a threshold, or quorum. Because this mechanism lets a colony choose well without any ant comparing alternatives, he infers that individual scouts never weigh one site against another; the collective decision, he maintains, emerges solely from a tally of visits.
+
+<b>Text 2</b>
+In meticulous observations of individually marked scouts, Min-jun Baek found that roughly a quarter of them visited two or more cavities, and those that had seen a superior site were conspicuously slower to recruit nestmates to an inferior one. Quorum sensing remains indispensable, Baek grants, but some ants evidently do make comparisons.
+S: Based on the texts, how would Baek (Text 2) most likely respond to Ayodele's inference about individual scouts?
+A: By rejecting the idea that a quorum threshold plays any role in a colony's choice of a new nest
+B: By agreeing that scouts never compare sites, since most of the scouts Baek tracked visited only one cavity
+C: By arguing that colonies relying on a quorum threshold tend to settle in inferior nest sites
+D: By accepting the importance of the quorum mechanism while disputing that no scout compares alternatives
+E: Baek calls quorum sensing "indispensable" but found that scouts who had seen a better site were slower to recruit to a worse one—evidence that "some ants evidently do make comparisons." That accepts Ayodele's mechanism while rejecting his inference that scouts "never" compare sites (D). B is the most tempting: it is true that about three-quarters of the scouts visited only one cavity, but Ayodele's claim is universal ("never"), and the quarter that compared sites is enough to falsify it. A contradicts Baek's concession, and C makes a claim about nest quality that neither text supports.
+Z: 白民俊稱群體門檻機制「不可或缺」，卻發現看過較好巢址的偵察蟻，招募同伴前往較差巢址時明顯較慢——證明「有些螞蟻顯然會比較」。這等於接受阿約德萊的機制，同時否定他「偵察蟻從不比較」的推論（D）。B 最誘人：大約四分之三的偵察蟻確實只去過一個巢穴，但阿約德萊的主張是全稱的（「從不」），會比較的那四分之一就足以推翻它。A 與白民俊的讓步矛盾；C 對巢址品質的說法，兩篇文本都不支持。
+T: 文本一
+當一窩岩蟻必須遷巢時，偵察蟻會檢查候選的巢穴空洞，並招募同伴前往牠們中意的地點。昆蟲學家通德．阿約德萊發現，一旦聚集在某個地點的螞蟻數量超過某個門檻，也就是「法定數量」，整窩就會搬遷。由於這個機制讓蟻群不需任何一隻螞蟻比較各個選項就能做出好選擇，他推論個別偵察蟻從不拿一個地點和另一個比較；他主張，集體決定完全是由造訪次數的累計而產生。
+
+文本二
+白民俊仔細觀察個別標記的偵察蟻，發現其中大約四分之一造訪過兩個以上的空洞，而那些看過較好地點的偵察蟻，招募同伴前往較差地點時明顯較慢。白民俊承認，群體門檻感知仍然不可或缺，但有些螞蟻顯然確實會做比較。
+TS: 根據兩篇文本，白民俊（文本二）最可能如何回應阿約德萊對個別偵察蟻的推論？
+TA: 否定法定數量門檻在蟻群選擇新巢時有任何作用
+TB: 同意偵察蟻從不比較地點，因為白民俊追蹤的偵察蟻大多只造訪過一個空洞
+TC: 主張依賴法定數量門檻的蟻群往往會定居在較差的巢址
+TD: 接受法定數量機制的重要性，但質疑「沒有任何偵察蟻會比較選項」的說法
+L: A universal "never" is falsified by a subset｜全稱的「從不」被一部分反例推翻
+
+@@ pv-005 sci C
+P: <b>Text 1</b>
+Snowshoe hares molt from brown to white each autumn, a change cued by day length rather than by snowfall. As winters warm and snow arrives later, ecologist Inês Coelho notes, white hares increasingly crouch on bare brown ground, where they are glaringly conspicuous. Her analysis of survival records from a sparsely wooded northern region showed that such "mismatched" hares died at higher rates, and she warns that the mismatch will precipitate steep declines throughout the species' range.
+
+<b>Text 2</b>
+Paolo Bianchi fitted radio collars to hares across a mosaic of habitats. Mismatched hares in open terrain suffered markedly elevated mortality, but in dense conifer thickets their survival was indistinguishable from that of well-camouflaged hares—presumably because thick cover concealed them from predators regardless of coat color.
+S: Based on the texts, how would Bianchi (Text 2) most likely regard Coelho's warning in Text 1?
+A: As unfounded, because his data show that coat color has no bearing on hares' survival
+B: As understated, because mismatched hares in his study died at higher rates than Coelho reported
+C: As overly broad, since mismatch may cost hares little where dense cover hides them
+D: As misguided, because hares' molts are actually cued by snowfall rather than by day length
+E: Bianchi confirms Coelho's finding in open terrain but shows that in dense thickets mismatched hares survived as well as camouflaged ones. Her warning of declines "throughout the species' range" therefore extrapolates from a sparsely wooded region to habitats where the cost may be negligible (C). A is the most tempting because Text 2 does report "indistinguishable" survival, but only in thickets; in open terrain Bianchi found "markedly elevated mortality," so he cannot think coat color is irrelevant. B compares death rates the texts never quantify, and D contradicts the shared premise that molting is cued by day length.
+Z: 比安奇在開闊地帶證實了科埃略的發現，但他也顯示，在茂密的灌叢中，毛色不符的野兔存活率和偽裝良好的野兔一樣。因此，她警告「整個分布範圍」都會急劇減少，是把一個林木稀疏地區的結果推廣到代價可能微不足道的棲地（C）。A 最誘人，因為文本二確實說存活率「無法區分」，但那只限於灌叢；在開闊地帶比安奇發現「死亡率明顯升高」，所以他不可能認為毛色無關緊要。B 比較了文本從未量化的死亡率；D 與兩篇共同的前提（換毛由日照長度觸發）相矛盾。
+T: 文本一
+雪鞋兔每年秋天會從棕色換毛成白色，這個變化是由日照長度而非降雪所觸發。生態學家伊內絲．科埃略指出，隨著冬季變暖、降雪來得更晚，白色的野兔越來越常蹲伏在裸露的棕色地面上，在那裡顯得格外醒目。她分析北方一個林木稀疏地區的存活紀錄，發現這些「毛色不符」的野兔死亡率較高，並警告這種不符將使該物種在整個分布範圍內急劇減少。
+
+文本二
+保羅．比安奇為分布在各種棲地交錯區域的野兔戴上無線電項圈。在開闊地帶，毛色不符的野兔死亡率明顯升高；但在茂密的針葉灌叢中，牠們的存活率與偽裝良好的野兔無法區分——推測是因為濃密的遮蔽讓掠食者看不到牠們，不論毛色為何。
+TS: 根據兩篇文本，比安奇（文本二）最可能如何看待科埃略在文本一中的警告？
+TA: 認為毫無根據，因為他的資料顯示毛色與野兔存活毫無關係
+TB: 認為說得太輕，因為在他的研究中，毛色不符的野兔死亡率比科埃略所報告的更高
+TC: 認為涵蓋範圍過廣，因為在濃密遮蔽能藏住野兔的地方，毛色不符的代價可能很小
+TD: 認為方向錯誤，因為野兔換毛其實是由降雪而非日照長度觸發
+L: Overgeneralization: effect holds only under some conditions｜過度推論：效應只在某些條件下成立
+
+@@ pv-006 soc B
+P: <b>Text 1</b>
+Comparing the grammars of 200 languages, linguist Kwesi Appiah found that languages with many speakers tend to have simpler word structure—fewer case endings and verb inflections—than languages with few speakers. He attributes the pattern to adult learners: languages that spread widely acquire many nonnative speakers, who, he argues, erode intricate inflections that children master effortlessly but adults find onerous.
+
+<b>Text 2</b>
+Delia Calloway is skeptical of such comparisons. Many of the largest languages in such samples belong to a few families of languages, such as Indo-European, whose members inherited much of their structure from shared ancestors. Treating related languages as independent cases, she contends, can confound the analysis and inflate an apparent correlation. When she reanalyzed a comparable sample counting each family only once, the link between speaker numbers and simpler word structure became negligible.
+S: Based on the texts, how would Calloway (Text 2) most likely view the pattern Appiah reports in Text 1?
+A: As genuine but better explained by children's errors than by the influence of adult learners
+B: As possibly spurious, an artifact of counting closely related languages as separate pieces of evidence
+C: As confirmed by her reanalysis, which found the same link after each family was counted only once
+D: As limited to Indo-European, the only family whose large languages tend to have simple word structure
+E: Calloway argues that related languages inherit their structure together, so counting them separately can "inflate an apparent correlation," and when she counted each family once the link "became negligible." She would thus suspect that Appiah's pattern is an artifact of his sampling, not a real tendency (B). A is tempting to readers who notice that Calloway does not discuss Appiah's adult-learner mechanism, but she questions whether there is a pattern to explain at all, not which explanation is better. C reverses her result, and D draws a conclusion about Indo-European that she never states; she names it only as an example of a large family.
+Z: 卡洛威主張，有親緣關係的語言會一起繼承結構，把它們分開計算可能「誇大表面上的相關性」；當她每個語系只算一次時，這個關聯「變得微不足道」。因此她會懷疑阿皮亞的模式只是取樣方式造成的假象，而非真正的傾向（B）。A 會吸引注意到卡洛威沒有討論「成人學習者」機制的讀者，但她質疑的是到底有沒有需要解釋的模式，而不是哪個解釋比較好。C 把她的結果說反了；D 對印歐語系下了她從未說過的結論——她只是拿它當大型語系的例子。
+T: 文本一
+語言學家奎西．阿皮亞比較了兩百種語言的文法，發現使用人數多的語言，詞的結構往往比使用人數少的語言簡單——格的詞尾和動詞屈折變化較少。他把這個模式歸因於成人學習者：廣泛傳播的語言會吸收許多非母語使用者，他認為這些人會磨蝕掉那些兒童輕鬆就能掌握、成人卻覺得繁重的複雜屈折變化。
+
+文本二
+迪莉亞．卡洛威對這類比較抱持懷疑。這類樣本中許多最大的語言屬於少數幾個語系，例如印歐語系，其成員的結構大多繼承自共同的祖先。她主張，把有親緣關係的語言當作獨立的個案，可能混淆分析並誇大表面上的相關性。當她重新分析一個相當的樣本、每個語系只計算一次時，使用人數與較簡單詞結構之間的關聯變得微不足道。
+TS: 根據兩篇文本，卡洛威（文本二）最可能如何看待阿皮亞在文本一中所報告的模式？
+TA: 認為確實存在，但用兒童的錯誤來解釋比用成人學習者的影響更好
+TB: 認為可能是假象，是把親緣相近的語言當成各自獨立的證據所造成的
+TC: 認為已被她的重新分析證實——每個語系只算一次後，她發現了同樣的關聯
+TD: 認為只限於印歐語系，因為只有這個語系的大型語言傾向有簡單的詞結構
+L: Non-independent data inflate a correlation｜資料彼此不獨立而誇大了相關性
+
+@@ pv-007 sci C
+P: <b>Text 1</b>
+In each breeding season, male humpback whales in a population sing a shared song that gradually changes. Marine biologist Lucía Cárdenas recorded populations across an ocean basin and found that a new song type, first detected off eastern Australia, appeared in successively more easterly populations over the next two years. She interprets this as cultural transmission—whales emulating their neighbors—but concedes that the pattern alone cannot preclude the possibility that each population independently converged on similar songs.
+
+<b>Text 2</b>
+Henrik Bergström placed hydrophones along migratory corridors where whales from adjacent populations come into close proximity. He recorded males from an eastern population singing hybrid songs that blended their own song with the newcomers' song during the weeks the two groups mingled—shortly before the eastern population adopted the new song wholesale.
+S: Based on the texts, how would Bergström (Text 2) most likely regard Cárdenas's interpretation in Text 1?
+A: As contradicted, because the hybrid songs show that the eastern population composed its new song independently
+B: As unnecessary, because the spread of the song could be explained by a single population migrating across the basin
+C: As strengthened by his recordings, which document a plausible route of transmission that her data could not reveal
+D: As premature, because no population he studied ever replaced its existing song with an entirely new one
+E: Cárdenas admits that her basin-wide pattern cannot by itself rule out independent convergence. Bergström catches the moment of contact: eastern males blend the newcomers' song into their own while the groups mingle, and then adopt it. That is direct evidence of learning from neighbors, filling the very gap Cárdenas acknowledged (C). A is the most tempting because "hybrid" might suggest invention, but a song that blends in the newcomers' song presupposes hearing it—the opposite of independence. B proposes a migration Text 2 never describes, and D contradicts the statement that the population "adopted the new song wholesale."
+Z: 卡德納斯承認，她觀察到的全海盆模式本身無法排除「各族群各自趨同」的可能。貝里斯特倫則捕捉到接觸的那一刻：兩群混在一起時，東部雄鯨把新來者的歌融入自己的歌，隨後全面採用。這是向鄰近族群學習的直接證據，正好補上卡德納斯承認的缺口（C）。A 最誘人，因為「混合」可能讓人聯想到自創，但融合新來者的歌，前提就是聽過它——恰與「各自獨立」相反。B 提出文本二從未描述的遷徙；D 與「全面採用了新歌」的說法相矛盾。
+T: 文本一
+每個繁殖季，同一族群的雄座頭鯨會唱一首共享的歌，而這首歌會逐漸改變。海洋生物學家露西亞．卡德納斯錄下整個海盆各族群的歌聲，發現一種首先在澳洲東部外海偵測到的新歌型，在接下來兩年裡依序出現在越來越東邊的族群中。她將此解讀為文化傳遞——鯨魚模仿鄰近族群——但也承認，單憑這個模式無法排除每個族群各自獨立趨同出相似歌曲的可能。
+
+文本二
+亨里克．貝里斯特倫在相鄰族群鯨魚會彼此靠近的遷徙路線上放置水下麥克風。他錄到一個東部族群的雄鯨在兩群混在一起的那幾週，唱著把自己的歌與新來者的歌融合在一起的混合歌——不久之後，這個東部族群就全面採用了新歌。
+TS: 根據兩篇文本，貝里斯特倫（文本二）最可能如何看待卡德納斯在文本一中的解讀？
+TA: 認為被推翻了，因為混合歌顯示東部族群是獨立創作出新歌的
+TB: 認為沒有必要，因為歌曲的傳播可以用單一族群橫越海盆遷徙來解釋
+TC: 認為因他的錄音而得到加強，因為這些錄音記錄了她的資料無法揭示的一條合理傳遞途徑
+TD: 認為言之過早，因為他研究的族群中沒有任何一個曾以全新的歌取代原有的歌
+L: New evidence fills a gap the first author conceded｜新證據補上第一位作者自己承認的缺口
+
+@@ pv-008 sci B
+P: <b>Text 1</b>
+Using sixty camera traps spaced along game trails, ecologist Annika Baumann meticulously mapped where leopards roam in a mixed landscape of forest and farmland. Detections were conspicuously scarce within three kilometers of villages, and she concluded that leopards are wary of human settlement, ceding its proximity entirely to people.
+
+<b>Text 2</b>
+Joaquín Barrientos fitted GPS collars to leopards in a comparable landscape. The collared cats frequently ventured close to villages, but they did so almost exclusively at night and well away from established trails—routes they traveled freely in remote areas. The leopards, he infers, avoid people rather than places: near settlements they simply adopt furtive habits, slipping, elusive, through gullies and fields where they are unlikely to encounter anyone.
+S: Based on the texts, how would Barrientos (Text 2) most likely evaluate Baumann's conclusion in Text 1?
+A: As accurate, because the leopards he tracked spent most of their time far from any village
+B: As probably mistaken, because cameras placed along trails would miss leopards that approach villages by other routes
+C: As plausible, because camera traps record leopards' nighttime movements more reliably than GPS collars do
+D: As overly cautious, because the leopards near villages in his study were active by day as well as by night
+E: Barrientos found that leopards do come near villages but avoid trails there. Since Baumann's cameras were placed only "along game trails," her scarce detections near villages could reflect where the cameras were rather than where the leopards were, so her conclusion that leopards cede the area "entirely" is likely wrong (B). A is the most tempting because it echoes the idea of avoidance, but Text 2 never reports how much time the cats spent far from villages, and it stresses that they "frequently ventured close." C invents a comparison of the two methods, and D contradicts Text 2's statement that the visits were "almost exclusively at night."
+Z: 巴里恩托斯發現花豹確實會接近村莊，只是在那裡避開小徑。由於鮑曼的相機只裝在「獸徑沿線」，她在村莊附近很少拍到花豹，可能反映的是相機的位置，而不是花豹的位置；因此她「完全」讓出該區的結論很可能是錯的（B）。A 最誘人，因為它呼應了「迴避」的概念，但文本二從未提到花豹在遠離村莊處待了多少時間，反而強調牠們「經常靠近」。C 捏造了兩種方法的比較；D 與文本二「幾乎只在夜間」接近的說法相矛盾。
+T: 文本一
+生態學家安妮卡．鮑曼一絲不苟地沿著獸徑架設了六十台自動相機，繪製花豹在森林與農地交錯的地景中活動的範圍。在村莊三公里範圍內，偵測次數明顯稀少，她因此斷定花豹對人類聚落心存戒備，把聚落附近完全讓給人類。
+
+文本二
+華金．巴里恩托斯在一處類似的地景中為花豹戴上 GPS 項圈。戴項圈的花豹經常冒險接近村莊，但幾乎只在夜間，而且遠離既有的小徑——而在偏遠地區，牠們可以自由地沿這些路線行走。他推斷，花豹迴避的是人，而不是地方：在聚落附近，牠們只是改採偷偷摸摸的習性，行蹤難覓地穿行於不太可能遇到任何人的溝壑和田地之間。
+TS: 根據兩篇文本，巴里恩托斯（文本二）最可能如何評價鮑曼在文本一中的結論？
+TA: 認為正確，因為他追蹤的花豹大部分時間都待在遠離任何村莊的地方
+TB: 認為很可能有誤，因為架設在小徑沿線的相機，會漏掉經由其他路線接近村莊的花豹
+TC: 認為合理，因為自動相機記錄花豹夜間活動比 GPS 項圈更可靠
+TD: 認為過於保守，因為在他的研究中，村莊附近的花豹白天和夜間都會活動
+L: Sampling location biases the result｜取樣位置造成結果偏差
+
+@@ pv-009 hum C
+P: <b>Text 1</b>
+An anonymous Middle English devotional poem survives in a single manuscript. Philologist Elise Brandauer notes that its distinctive spellings—such as "qw" for "wh," as in "qwat" for "what"—were prevalent among scribes working in Norfolk in the late fourteenth century. Hence, she asserts, the poem was composed in Norfolk around 1380, and its imagery should be interpreted in light of that region's religious culture.
+
+<b>Text 2</b>
+Medieval copyists, Femi Akinyemi observes, seldom reproduced their exemplars letter for letter; they routinely respelled a text in the conventions of their own dialect, sometimes overlaying several strata of regional forms in successive copies. A manuscript's spelling, Akinyemi argues, is thus cogent testimony about its last scribe but only tenuous evidence about where or when the work itself originated.
+S: Based on the texts, how would Akinyemi (Text 2) most likely view Brandauer's assertion about the poem in Text 1?
+A: As persuasive, because spellings such as "qw" occur only in manuscripts copied in Norfolk
+B: As unfounded, because the manuscript itself was most likely copied far from Norfolk
+C: As conflating evidence about the manuscript's scribe with evidence about where and when the poem was written
+D: As reasonable about the poem's date but not its place, since spelling changed faster over time than across regions
+E: Brandauer moves from the manuscript's spellings to the date and place of the poem's composition. Akinyemi argues that spelling is "cogent testimony about its last scribe" but only "tenuous evidence" about the work's origin, because copyists respelled texts in their own dialect. He would therefore see her as treating evidence about the copy as evidence about the composition (C). B is the most tempting since Akinyemi is skeptical, but by his own account the Norfolk spellings would likely locate the scribe in Norfolk, so he has no reason to place the copying elsewhere. A asserts an exclusivity neither text claims, and D invents a contrast between date and place that Akinyemi never draws—he doubts both.
+Z: 布蘭道爾從手抄本的拼字推到這首詩的創作時間與地點。阿金耶米則主張，拼字是「關於最後一位抄寫者的有力證詞」，對作品的起源卻只是「薄弱的證據」，因為抄寫者會用自己的方言重新拼寫文本。所以他會認為她把關於抄本的證據當成了關於創作的證據（C）。B 最誘人，因為阿金耶米抱持懷疑；但依他的說法，諾福克式拼字很可能正好指出抄寫者在諾福克，他沒有理由把抄寫地點放到別處。A 斷言了兩篇都沒說過的「唯一性」；D 捏造了時間與地點的對比，阿金耶米從未這樣區分——兩者他都懷疑。
+T: 文本一
+一首作者不詳的中古英語宗教詩只存於一份手抄本中。語文學家艾莉絲．布蘭道爾指出，它獨特的拼字——例如以「qw」代替「wh」，把「what」寫成「qwat」——在十四世紀晚期諾福克的抄寫員之間十分普遍。她因此斷言，這首詩是約 1380 年在諾福克創作的，詩中的意象應該從該地區的宗教文化來詮釋。
+
+文本二
+菲米．阿金耶米觀察到，中世紀的抄寫者很少逐字照抄底本；他們經常按照自己方言的慣例重新拼寫文本，有時在一次次的轉抄中疊加好幾層不同地區的拼法。阿金耶米主張，因此一份手抄本的拼字是關於其最後一位抄寫者的有力證詞，但對於作品本身起源於何地、何時，只是薄弱的證據。
+TS: 根據兩篇文本，阿金耶米（文本二）最可能如何看待布蘭道爾在文本一中對這首詩的斷言？
+TA: 認為具說服力，因為「qw」這類拼字只出現在諾福克抄寫的手抄本中
+TB: 認為毫無根據，因為這份手抄本本身很可能是在遠離諾福克的地方抄寫的
+TC: 認為把關於手抄本抄寫者的證據，和關於這首詩寫於何地何時的證據混為一談
+TD: 認為對詩的年代判斷合理，但對地點判斷不合理，因為拼字隨時間改變的速度比隨地區改變更快
+L: Evidence about the copy ≠ evidence about the original｜關於抄本的證據 ≠ 關於原作的證據
+
+@@ pv-010 sci A
+P: <b>Text 1</b>
+In a series of trials, Siobhán Carmody and colleagues hid food under one of two cups and pointed at the baited cup. Pet dogs proved far more adept, choosing correctly much more often than did wolves living in wildlife sanctuaries. Because dogs, unlike wolves, descend from a lineage shaped by millennia of cohabitation with people, the researchers concluded that domestication endowed dogs with an innate, inherited sensitivity to human gestures.
+
+<b>Text 2</b>
+Chidi Anozie tested wolves that had been nurtured by human caretakers from the age of ten days and handled daily thereafter. These wolves followed pointing as accurately as typical pet dogs did, whereas dogs raised in kennels with meager human contact performed poorly. Anozie contends that early, sustained exposure to people is a crucial prerequisite for the skill.
+S: Based on the texts, how would Anozie (Text 2) most likely regard the conclusion drawn by Carmody and colleagues in Text 1?
+A: As unwarranted, because their comparison did not separate the animals' ancestry from their experience with people
+B: As correct, because the kennel-raised dogs in Text 2 still outperformed the hand-reared wolves
+C: As unwarranted, because the pet dogs in Text 1 may have located the food by its scent rather than by the gesture
+D: As limited, because wolves can follow pointing only after years of training, which domestic dogs do not need
+E: In Text 1, pet dogs (raised among people) were compared with sanctuary wolves (not raised among people), so ancestry and upbringing differed together. Anozie's results pull them apart: hand-reared wolves matched pet dogs, while kennel-raised dogs did poorly, which suggests the difference in Text 1 may come from experience rather than an inherited trait (A). C is the most tempting because it also calls the conclusion unwarranted, but it rests on a scent explanation that Text 2 never raises; Anozie's objection concerns rearing. B contradicts Text 2 (the kennel dogs "performed poorly"), and D misstates it—the wolves were hand-reared from ten days old, not trained for years.
+Z: 文本一比較的是寵物狗（在人群中長大）與保護區的狼（不在人群中長大），所以「血統」和「成長經驗」同時不同。阿諾齊的結果把兩者拆開：人工養大的狼表現和寵物狗一樣好，而在狗舍長大的狗表現很差，顯示文本一中的差異可能來自經驗，而非遺傳特質（A）。C 最誘人，因為它同樣說結論沒有根據，但它依據的是文本二從未提出的「氣味」解釋；阿諾齊的質疑在於飼養方式。B 與文本二矛盾（狗舍的狗「表現很差」）；D 誤述文本二——那些狼是從十日齡起由人養大，不是經過多年訓練。
+T: 文本一
+在一系列試驗中，希沃恩．卡莫迪與同事把食物藏在兩個杯子之一的下面，並用手指向有食物的杯子。寵物狗的表現熟練得多，選對的次數遠多於住在野生動物保護區的狼。由於狗不同於狼，牠們源自一個經過數千年與人類共同生活所塑造的譜系，研究人員斷定，馴化賦予了狗一種天生、可遺傳的對人類手勢的敏感度。
+
+文本二
+奇迪．阿諾齊測試了一批從十日齡起就由人類照顧者悉心養育、之後每天都有人照料的狼。這些狼跟隨手指方向的準確度和一般寵物狗一樣，而在狗舍中長大、很少與人接觸的狗則表現很差。阿諾齊主張，早期且持續地接觸人類，是具備這項能力的關鍵先決條件。
+TS: 根據兩篇文本，阿諾齊（文本二）最可能如何看待卡莫迪與同事在文本一中得出的結論？
+TA: 認為沒有根據，因為他們的比較沒有把動物的血統與牠們和人相處的經驗區分開來
+TB: 認為正確，因為文本二中在狗舍長大的狗，表現仍勝過人工養大的狼
+TC: 認為沒有根據，因為文本一中的寵物狗可能是靠氣味而非手勢找到食物
+TD: 認為有局限，因為狼必須經過多年訓練才能跟隨手指方向，而家犬不需要
+L: Confound: ancestry and rearing varied together｜混淆變因：血統與飼養經驗同時改變

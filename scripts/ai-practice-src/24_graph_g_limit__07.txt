@@ -1,0 +1,181 @@
+# Graphs & Tables — WHAT THE DATA CAN AND CANNOT SHOW (hypothetical practice scenarios; researcher names are fictional)
+
+@@ lim-061 hum A
+P: Because the account books of the seventeenth-century workshop of Maerten Coppelaer perished in a fire, scholars must reconstruct the prolific studio's eclectic output from the paintings themselves. Art historian Hélène Valcourt has compiled a meticulous catalogue of every extant painting now attributed to the workshop, sorted by subject. Portraits dominate her tally, and several scholars have inferred from such figures that portraiture accounted for the bulk of what the workshop produced, relegating its landscapes, still lifes, and religious scenes to the periphery. Valcourt does not dispute the attributions themselves, but she regards that inference as dubious.
+S: Which choice best explains why the data in the table cannot by themselves establish that most of the paintings the workshop produced were portraits?
+F: {"type":"table","title":"Extant Paintings Attributed to the Workshop of Maerten Coppelaer, by Subject","cols":["Subject","Number of extant paintings","Share of all extant paintings (%)"],"rows":[["Portraits","87","58"],["Religious scenes","27","18"],["Still lifes","21","14"],["Landscapes","15","10"]]}
+A: The table includes only paintings that still exist, and paintings of some subjects may have been more likely than others to survive.
+B: The table gives each subject's share of the extant paintings as well as its number of paintings, and these two measures rank the subjects in different orders.
+C: Landscapes make up only 10% of the extant paintings, a share too small to show whether the workshop produced any landscapes at all.
+D: The table does not distinguish paintings completed by Coppelaer himself from those completed by his assistants, so it cannot show which subject the workshop painted most often.
+E: The scholars' inference jumps from what survives today to what the workshop originally produced. A names that gap: the table counts only extant paintings, and if portraits were more often kept (for example, by the sitters' families) while other subjects were more often lost or thrown away, portraits would make up a larger share of the survivors (58%) than of the original output. D is the most tempting choice because attribution is a real scholarly concern, but the claim is about the workshop's output as a whole, so it does not matter whether the master or an assistant painted a given work. B is false because the shares simply restate the counts (87, 27, 21, 15 → 58%, 18%, 14%, 10%) and rank the subjects in the same order, and C is false because 15 extant landscapes show that the workshop did paint landscapes.
+Z: 學者的推論從「今天留存下來的作品」跳到「工作室當初製作的作品」。A 點出了這個落差：表中只計算現存的畫作，如果肖像畫比較常被保存下來（例如由畫中人的家族珍藏），而其他題材比較常遺失或被丟棄，那麼肖像畫在倖存作品中的比例（58%）就會高於它在原本產量中的比例。D 最誘人，因為作品歸屬確實是學界關心的問題，但這個主張談的是整個工作室的產量，所以某幅畫是大師本人或助手所畫並不重要。B 錯在比例只是把數量換個方式表示（87、27、21、15 → 58%、18%、14%、10%），排名順序完全相同；C 錯在現存的 15 幅風景畫就證明工作室確實畫過風景畫。
+T: 由於十七世紀馬爾滕．科珀拉爾工作室的帳簿毀於一場大火，學者只能從畫作本身重建這個多產畫室包羅萬象的產量。藝術史學家艾蓮．瓦爾庫爾編纂了一份詳盡的目錄，收錄目前歸屬於該工作室的每一幅現存畫作，並依題材分類。肖像畫在她的統計中占了絕大多數，於是有幾位學者據此推論，肖像畫占了該工作室產量的大宗，而風景畫、靜物畫與宗教場景只是邊緣的副業。瓦爾庫爾並不質疑這些作品歸屬本身，但她認為這個推論令人存疑。
+TS: 哪個選項最能解釋，為什麼表中的數據本身無法證明該工作室所製作的畫作大多是肖像畫？
+TA: 表中只包含仍然存在的畫作，而某些題材的畫作可能比其他題材更有機會留存下來。
+TB: 表中同時列出每種題材占現存畫作的比例及其畫作數量，而這兩種衡量方式對各題材的排名順序不同。
+TC: 風景畫只占現存畫作的 10%，這個比例太小，無法顯示該工作室是否畫過任何風景畫。
+TD: 表中沒有區分科珀拉爾本人完成的畫作與助手完成的畫作，因此無法顯示該工作室最常畫哪一種題材。
+L: Survivorship: what survives is not necessarily what was made｜倖存者偏差：留存下來的不一定等於當初製作的
+
+@@ lim-062 sci C
+P: Plyometric training, which consists of explosive jumps and bounds, is touted by many coaches as a way to augment an athlete's leaping ability, and its most fervent proponents promise gains that are both robust and cumulative. To test that assertion rigorously, sports scientist Kenji Takahara randomly assigned 40 recreational volleyball players either to supplement their usual routine with three brief plyometric sessions a week or to continue their usual routine alone, and he measured each player's vertical jump every two weeks for six weeks. Takahara found that the program yielded a conspicuous benefit, but he cautions coaches against overstating what his brief trial can reveal about longer programs.
+S: Which choice is NOT supported by the data in the graph?
+F: {"type":"line","title":"Average Vertical Jump of Volleyball Players With and Without Plyometric Training","x":["0","2","4","6"],"xlab":"Weeks since start of program","ylab":"Average vertical jump (cm)","ymin":36,"ymax":48,"step":2,"series":[{"name":"Plyometric sessions added","values":[40,43,45,46]},{"name":"Usual routine only","values":[41,41,42,41]}]}
+A: At the start of the program, the two groups' average vertical jumps were similar: 40 cm for the plyometric group and 41 cm for the other group.
+B: The plyometric group's average vertical jump increased at each measurement shown, but each two-week gain was smaller than the one before it.
+C: Had the program run another six weeks, the plyometric group's average jump would have risen about as much as it did in the first six weeks.
+D: At week 6, the plyometric group's average vertical jump was 46 cm, whereas the other group's was 41 cm, the same as at the start.
+E: C is the one statement that goes beyond the data. The graph stops at week 6, so it says nothing about what a longer program would do; if anything, the shrinking gains (3 cm, then 2 cm, then 1 cm) hint that improvement was leveling off, so predicting another six weeks of equal gains is an extrapolation the figure cannot support. B is the most tempting choice because it makes a detailed claim that must be calculated, but it is accurate: 40 → 43 → 45 → 46 is a rise at each step, with gains of 3, 2, and 1 cm. A and D simply read values from the graph correctly.
+Z: C 是唯一超出數據範圍的敘述。圖只到第 6 週，完全無法說明更長的訓練計畫會有什麼結果；而且增幅逐漸縮小（3 公分、2 公分、1 公分），反而暗示進步正在趨緩，所以預測再六週會有相同的進步，是圖表無法支持的外推。B 最誘人，因為它提出需要計算的細節，但它是正確的：40 → 43 → 45 → 46 每一步都上升，增幅分別是 3、2、1 公分。A 和 D 只是正確讀出圖中的數值。
+T: 增強式訓練由爆發性的跳躍與彈跳動作組成，許多教練推崇它是提升運動員彈跳能力的方法，而它最熱烈的支持者更保證，進步既紮實又會不斷累積。為了嚴謹地檢驗這個說法，運動科學家高原健二把 40 名業餘排球選手隨機分成兩組：一組在平常的訓練之外每週加做三次簡短的增強式訓練，另一組只維持平常的訓練；他每兩週測量一次每位選手的垂直跳高度，為期六週。高原發現這個訓練計畫帶來了明顯的好處，但他提醒教練，不要誇大他這個短期試驗對較長訓練計畫所能揭示的內容。
+TS: 哪個選項「無法」得到圖中數據的支持？
+TA: 訓練計畫開始時，兩組的平均垂直跳高度相近：增強式訓練組為 40 公分，另一組為 41 公分。
+TB: 增強式訓練組的平均垂直跳高度在圖中每次測量時都增加，但每兩週的增幅都比前一次小。
+TC: 如果訓練計畫再延續六週，增強式訓練組的平均跳躍高度會增加與前六週大約相同的幅度。
+TD: 在第 6 週時，增強式訓練組的平均垂直跳高度為 46 公分，而另一組為 41 公分，與開始時相同。
+L: Extrapolation: the graph ends at week 6, and so does the evidence｜外推：圖表停在第 6 週，證據也停在那裡
+
+@@ lim-063 soc B
+P: In 2018 a farm agency in the Corrin Valley began offering cost-share payments to growers who plant cover crops, such as rye or clover, between cash-crop seasons to curb soil erosion and replenish depleted nutrients. Agency officials now laud Marsh County as the valley's most enthusiastic adopter, asserting that a larger proportion of its farmers have embraced the practice than in any neighboring county. Agricultural economist Astrid Thorvaldsen, who is evaluating the program, has compiled the agency's records for four counties, but she warns that those records, though scrupulously kept, cannot substantiate the officials' assertion.
+S: Which choice identifies a limitation of the data in the table for evaluating the officials' assertion?
+F: {"type":"table","title":"Farms Planting Cover Crops in Four Counties of the Corrin Valley, 2018 and 2023","cols":["County","Farms planting cover crops, 2018","Farms planting cover crops, 2023"],"rows":[["Marsh","210","540"],["Elden","95","260"],["Corley","60","150"],["Pratt","40","115"]]}
+A: The table gives figures for only 2018 and 2023, so it cannot show whether the number of farms planting cover crops in Marsh County rose in every year between them.
+B: The table gives the number of farms planting cover crops but not each county's total number of farms, so it cannot show the proportion of farms planting them.
+C: The table does not show how many acres each farm devoted to cover crops, so it cannot show whether more farms planted cover crops in Marsh County than in Pratt County.
+D: Every county more than doubled its number of farms planting cover crops between 2018 and 2023, so the table cannot reveal any difference between Marsh County and the other counties.
+E: The officials' assertion concerns a proportion ("a larger proportion of its farmers"), but the table gives only raw counts. If Marsh County simply has many more farms than its neighbors, its 540 adopters could be a smaller share of its farms than Pratt County's 115, so B identifies the limitation. A is the most tempting choice because it names a real gap in the data, but year-to-year changes in Marsh County have nothing to do with whether its share of adopting farms exceeds other counties' shares. C is wrong in its second half: the table does show that more farms planted cover crops in Marsh County (540) than in Pratt County (115). D's first half is true (each county's count rose by a factor of more than two), but the counts still differ sharply from county to county.
+Z: 官員的主張談的是「比例」（較高比例的農民採用），但表中只有原始數量。如果馬許郡的農場本來就比鄰近各郡多很多，它的 540 個採用農場占全郡農場的比例，可能反而低於普拉特郡的 115 個，所以 B 指出了限制。A 最誘人，因為它點出數據確實缺少的部分，但馬許郡每年的變化與「它的採用比例是否高於其他郡」無關。C 的後半句錯：表中確實顯示馬許郡種植覆蓋作物的農場（540）多於普拉特郡（115）。D 前半句正確（每個郡的數量都增加為兩倍以上），但各郡的數量之間仍有明顯差異。
+T: 2018 年，柯林谷的一個農業機構開始向在經濟作物季節之間種植覆蓋作物（例如黑麥或苜蓿）的農民提供成本分攤補助，以遏止土壤侵蝕並補充流失的養分。該機構的官員如今讚揚馬許郡是谷中最熱衷採用這種做法的郡，聲稱該郡採用這種做法的農民比例高於任何鄰近的郡。正在評估這項計畫的農業經濟學家阿絲特麗．托瓦爾森彙整了該機構四個郡的紀錄，但她提醒，這些紀錄雖然記載得一絲不苟，卻無法證實官員的說法。
+TS: 哪個選項指出了表中數據在評估官員說法時的一項限制？
+TA: 表中只有 2018 年和 2023 年的數字，因此無法顯示馬許郡種植覆蓋作物的農場數量在這兩年之間是否每年都增加。
+TB: 表中列出種植覆蓋作物的農場數量，卻沒有列出各郡的農場總數，因此無法顯示種植覆蓋作物的農場所占的比例。
+TC: 表中沒有顯示每座農場投入多少英畝種植覆蓋作物，因此無法顯示馬許郡種植覆蓋作物的農場是否比普拉特郡多。
+TD: 從 2018 年到 2023 年，每個郡種植覆蓋作物的農場數量都增加為兩倍以上，因此表中無法呈現馬許郡與其他郡之間的任何差異。
+L: A claim about proportions needs denominators, not just counts｜關於比例的主張需要分母，而不只是數量
+
+@@ lim-064 hum D
+P: Whether foreign-language films should be released with subtitles or dubbed into the local language is a perennial and often contentious dispute among film distributors, and it has acquired fresh urgency as streaming services vie for international audiences. Film scholar Lucia Esposito surveyed 2,400 adults in one country, asking respondents which of the two formats they preferred. Esposito concludes that the country's younger adults actually watch foreign-language films with subtitles far more often than its older adults do, a finding she believes should galvanize distributors to reconsider their reliance on dubbing, long the ubiquitous approach in that country. She is adamant that the gap between age groups is too conspicuous to dismiss.
+S: Which additional information would be most useful in evaluating Esposito's conclusion?
+F: {"type":"bar","title":"Preferred Format for Foreign-Language Films, by Age Group","x":["18–29","30–44","45–59","60 and older"],"xlab":"Respondent age (years)","ylab":"Respondents (%)","ymin":0,"ymax":80,"step":20,"series":[{"name":"Prefer subtitles","values":[68,55,41,37]},{"name":"Prefer dubbing","values":[24,36,50,54]}]}
+A: The percentage of respondents in each age group who said they had no preference between subtitles and dubbing
+B: The percentage of respondents in each age group who said they had seen a foreign-language film in a cinema during the past year
+C: Survey responses showing whether respondents in each age group also preferred subtitles for foreign-language television series
+D: Viewing records showing how often adults in each age group actually chose subtitled rather than dubbed versions of foreign-language films
+E: Esposito's survey measured what people said they prefer, but her conclusion is about what they actually do ("actually watch … far more often"). Stated preferences and real behavior can diverge (a viewer may prefer subtitles but usually watch dubbed versions with family, for instance), so D, records of actual viewing choices by age, would test the conclusion directly. C is the most tempting choice because it adds more data about preferences by age, but it is still self-reported preference, and about television rather than films. A adds nothing (the "no preference" shares are just what remains of each group, roughly 8%–9%), and B concerns whether people saw foreign films in cinemas at all, not which format they chose.
+Z: 艾斯波西托的調查衡量的是受訪者「說」自己偏好什麼，但她的結論談的是他們「實際上」做什麼（「實際上……更常觀看」）。陳述的偏好與實際行為可能不一致（例如觀眾可能偏好字幕，卻常和家人一起看配音版），所以 D——依年齡分組的實際觀看紀錄——能直接檢驗這個結論。C 最誘人，因為它依年齡增加了更多關於偏好的數據，但那仍是自我陳述的偏好，而且談的是電視劇而非電影。A 沒有幫助（「沒有偏好」的比例只是各組剩下的部分，約 8%–9%）；B 關心的是受訪者是否在電影院看過外語片，而不是他們選擇哪種形式。
+T: 外語電影應該加上字幕發行，還是配音成當地語言，一直是電影發行商之間長年且經常引發激辯的爭論；隨著串流平台競相爭取國際觀眾，這個問題變得更加迫切。電影學者露西亞．艾斯波西托調查了某國 2,400 名成人，詢問他們偏好這兩種形式中的哪一種。艾斯波西托的結論是：該國年輕成人實際上觀看字幕版外語電影的頻率遠高於年長成人；她認為這項發現應激勵發行商重新考慮他們對配音的依賴——在該國，配音長久以來一直是無所不在的做法。她堅稱，各年齡組之間的差距太過明顯，不容忽視。
+TS: 哪一項額外資訊對評估艾斯波西托的結論最有幫助？
+TA: 各年齡組中表示對字幕和配音沒有偏好的受訪者百分比
+TB: 各年齡組中表示過去一年曾在電影院看過外語電影的受訪者百分比
+TC: 顯示各年齡組受訪者是否也偏好為外語電視劇加上字幕的調查回答
+TD: 顯示各年齡組成人實際上多常選擇外語電影的字幕版而非配音版的觀看紀錄
+L: Self-report: a stated preference is not observed behavior｜自我陳述：說出來的偏好不等於觀察到的行為
+
+@@ lim-065 sci A
+P: Automated code-review tools scan software for common errors before it is released, and their vendors claim that the tools substantially diminish the number of defects that reach users, though independent evidence has been sporadic and inconclusive. Computer scientist Arman Petrosyan tracked one software team at a midsize firm that adopted such a tool on April 1, recording the number of defects users reported per 1,000 lines of newly released code in each month from January through June. The abrupt drop that followed the adoption persuaded Petrosyan that the tool was responsible, but a skeptical colleague contends that the data alone do not substantiate so confident an attribution.
+S: Which additional information would be most useful in evaluating Petrosyan's conclusion?
+F: {"type":"line","title":"Defects Reported per 1,000 Lines of Released Code for One Software Team, January–June (Review Tool Adopted April 1)","x":["Jan","Feb","Mar","Apr","May","Jun"],"xlab":"Month","ylab":"Defects reported (per 1,000 lines of code)","ymin":2,"ymax":5,"step":0.5,"series":[{"name":"Defects reported","values":[4.7,4.6,4.6,3.8,3.2,3.0]}]}
+A: Defect rates over the same months for similar teams at the firm that did not adopt the tool
+B: Defect rates for Petrosyan's team in each month of the preceding July through December
+C: The total number of lines of code that the team released in each month from January through June
+D: The results of a survey in which members of the team rated how helpful they found the tool
+E: The graph shows a before-and-after change in one team, but without a comparison group it cannot rule out that something else changed in April, such as a firm-wide policy, a new hiring wave, or simpler projects. Rates for similar teams that did not adopt the tool over the same months (A) would show whether the drop was specific to the team that used it. B is the most tempting choice because more baseline data sound useful, but January through March already supply a stable baseline (4.7, 4.6, 4.6); what is missing is a control over the same period, not more past months. A comparison group would also reveal any seasonal dip, since similar teams would experience the same time of year. C adds nothing, because the defect counts are already expressed per 1,000 lines, and D measures opinions rather than defects.
+Z: 圖中呈現的是一個團隊的前後變化，但沒有對照組，就無法排除四月時還有其他因素改變，例如全公司的新政策、一批新進人員或比較簡單的專案。同一段期間內未採用該工具的類似團隊的數據（A），可以顯示缺陷率下降是否只發生在使用工具的團隊。B 最誘人，因為更多基準期數據聽起來很有用，但一月到三月已經提供了穩定的基準（4.7、4.6、4.6）；缺少的是同一期間的對照，而不是更多過去的月份。而且對照組也能顯示是否有季節性的下降，因為類似的團隊同樣經歷一年中的同一時段。C 沒有幫助，因為缺陷數已經以每 1,000 行程式碼計算；D 衡量的是意見，而不是缺陷。
+T: 自動化程式碼審查工具會在軟體發布前掃描常見錯誤，其廠商聲稱這些工具能大幅減少到達使用者手中的缺陷數量，不過獨立的證據一直零星而無定論。電腦科學家阿爾曼．彼得羅相追蹤了一家中型公司的一個軟體團隊；該團隊在 4 月 1 日採用了這樣的工具，他記錄了一月到六月每個月使用者回報的缺陷數（以每 1,000 行新發布的程式碼計）。採用工具後缺陷數驟然下降，使彼得羅相相信這是工具的功勞，但一位持懷疑態度的同事主張，光憑這些數據，無法證實如此肯定的歸因。
+TS: 哪一項額外資訊對評估彼得羅相的結論最有幫助？
+TA: 同一段期間，該公司未採用該工具的類似團隊的缺陷率
+TB: 彼得羅相所追蹤的團隊在前一年七月到十二月每個月的缺陷率
+TC: 該團隊從一月到六月每個月發布的程式碼總行數
+TD: 團隊成員評價該工具有多大幫助的問卷調查結果
+L: Before-and-after needs a control group over the same period｜前後比較需要同一期間的對照組
+
+@@ lim-066 soc C
+P: Mobile payment apps, which let users pay for purchases with a smartphone, have become nearly ubiquitous in the country's cities, and policymakers are now debating whether merchants should still be obliged to accept cash. Proponents of rescinding that requirement cite a recent survey by sociologist Aminata Ndiaye, who recruited 2,430 adults through an online research panel and asked them, on a website, how often they use such apps. Because 63% of respondents aged 65 and older reported weekly use, proponents argue that most older adults in the country would suffer only negligible inconvenience from cashless stores. Ndiaye herself, however, regards that argument as tenuous and has cautioned against such dubious inferences from her data.
+S: Which choice identifies a limitation of the survey data for evaluating the proponents' argument?
+F: {"type":"table","title":"Use of Mobile Payment Apps Among Survey Respondents, by Age Group","cols":["Age group (years)","Number of respondents","Respondents using mobile payment apps at least weekly (%)"],"rows":[["18–34","820","91"],["35–49","760","86"],["50–64","540","74"],["65 and older","310","63"]]}
+A: Fewer respondents were aged 65 and older (310) than were in any other age group, so the data cannot show whether older respondents used the apps less often than younger respondents did.
+B: The survey asked only about weekly use, so the data cannot show whether any respondents aged 65 and older use mobile payment apps at all.
+C: Because respondents were recruited and surveyed online, those aged 65 and older may be more comfortable with digital technology than older adults in the country generally are.
+D: The table reports percentages of respondents rather than numbers of users, so the data cannot show how many respondents aged 65 and older use the apps weekly.
+E: The proponents generalize from the survey to "most older adults in the country," but everyone in the sample was reached through an online panel and answered on a website. Older adults who never go online, and who are probably the least likely to use payment apps, could not have taken part, so the 63% figure may overstate use in the wider population; C identifies this. A is the most tempting choice because the oldest group is the smallest, but 310 respondents is still a substantial group, and the table plainly shows lower use among them (63% vs 91%), so the data can show that difference. B is wrong because weekly users are necessarily users, and D is wrong because the number can be calculated from the table (63% of 310, roughly 195 people).
+Z: 支持者把調查結果推論到「全國大多數年長者」，但樣本中的每個人都是透過網路樣本庫招募、並在網站上作答的。從不上網的年長者——很可能也是最不會使用支付程式的人——根本無法參與，所以 63% 這個數字可能高估了整體人口的使用率；C 指出了這一點。A 最誘人，因為最年長組的人數最少，但 310 名受訪者仍是相當大的一群人，而且表中清楚顯示他們的使用率較低（63% 對 91%），所以數據可以呈現這個差異。B 錯在每週使用者必然是使用者；D 錯在人數可以從表中算出（310 的 63%，約 195 人）。
+T: 行動支付程式讓使用者用智慧型手機付款，在該國各城市幾乎已無所不在；決策者正在辯論是否仍應要求商家接受現金。主張廢除這項規定的人引用了社會學家阿米娜塔．恩迪亞耶最近的一項調查：她透過一個網路研究樣本庫招募了 2,430 名成人，並在網站上詢問他們使用這類程式的頻率。由於 65 歲以上的受訪者中有 63% 表示每週都會使用，支持者便主張，該國大多數年長者因無現金商店而受到的不便微乎其微。然而，恩迪亞耶本人認為這個論點站不住腳，並提醒大家不要從她的數據做出這類可疑的推論。
+TS: 哪個選項指出了調查數據在評估支持者論點時的一項限制？
+TA: 65 歲以上的受訪者（310 人）比其他任何年齡組都少，因此數據無法顯示年長受訪者使用這類程式的頻率是否低於年輕受訪者。
+TB: 調查只詢問每週的使用情形，因此數據無法顯示 65 歲以上的受訪者是否有人使用行動支付程式。
+TC: 由於受訪者是在網路上招募並作答的，其中 65 歲以上的受訪者可能比全國一般年長者更熟悉數位科技。
+TD: 表中呈現的是受訪者的百分比而非使用者人數，因此數據無法顯示 65 歲以上的受訪者中有多少人每週使用這類程式。
+L: An online-only sample cannot represent people who are offline｜只在網路上取樣，無法代表不上網的人
+
+@@ lim-067 hum B
+P: Because few nineteenth-century readers left records of what they read, book historians must often rely on indirect and sometimes ambiguous evidence to gauge a novel's popularity. Priya Mukherjee scoured publishers' catalogues to compile an exhaustive tally of the editions of five novels that appeared in one country between 1840 and 1860. <i>The Lantern Keeper</i>, an unpretentious tale of a lighthouse family, went through more editions than any of its rivals, including several novels that critics of the time extolled far more lavishly and that literary connoisseurs still revere. Mukherjee concludes that <i>The Lantern Keeper</i> reached more readers than any of the other four novels did, an assertion that would undermine conventional accounts of the period's literary tastes.
+S: Which additional information would be most useful in evaluating Mukherjee's conclusion?
+F: {"type":"bar","title":"Editions of Five Novels Published in One Country, 1840–1860","x":["The Lantern Keeper","Harrowgate","A Winter Tenancy","The Glassblower's Daughter","Mercy Lane"],"xlab":"Novel","ylab":"Number of editions","ymin":0,"ymax":16,"step":4,"series":[{"name":"Editions published","values":[14,9,11,6,8]}]}
+A: The number of different publishers that issued editions of each novel between 1840 and 1860
+B: The number of copies printed in each edition of each novel between 1840 and 1860
+C: The number of novels that each of the five authors published between 1840 and 1860
+D: The number of editions of each novel that were published in the decades after 1860
+E: Mukherjee uses the number of editions as a stand-in for the number of readers, but editions can differ enormously in size: fourteen small printings could contain fewer copies than eleven large ones. Knowing how many copies each edition contained (B) would show whether <i>The Lantern Keeper</i>'s lead in editions (14 vs 11 for its nearest rival) is also a lead in copies. D is the most tempting choice because it supplies more data of the same kind, but it still counts editions rather than copies, and it concerns years after the period in question. A likewise counts something other than copies, and C concerns the authors' other books, not readership of these five.
+Z: 慕克吉把「版次數量」當作「讀者人數」的替代指標，但每一版的印量可能差異極大：十四次小量印刷的總冊數，可能還比不上十一次大量印刷。知道每一版印了多少冊（B），才能判斷《守燈人》在版次上的領先（14 版對最接近的對手 11 版）是否也代表印量上的領先。D 最誘人，因為它提供更多同類數據，但它計算的仍是版次而非冊數，而且是所討論時期之後的年份。A 同樣計算的不是冊數；C 談的是作者的其他著作，而不是這五本小說的讀者數。
+T: 由於很少有十九世紀的讀者留下閱讀紀錄，書籍史學家常常必須依靠間接、有時意義模糊的證據來衡量一部小說受歡迎的程度。普莉亞．慕克吉仔細搜尋出版商的書目，詳盡地統計了 1840 年到 1860 年間某國出版的五部小說各自的版次。《守燈人》是一部講述燈塔家庭的樸實故事，它的版次比所有對手都多，其中包括幾部當時評論家讚譽有加、至今仍受文學鑑賞家推崇的小說。慕克吉的結論是：《守燈人》的讀者比其他四部小說都多——這個說法將會動搖對那個時期文學品味的傳統論述。
+TS: 哪一項額外資訊對評估慕克吉的結論最有幫助？
+TA: 1840 年到 1860 年間，發行每部小說各版的出版商數量
+TB: 1840 年到 1860 年間，每部小說每一版的印刷冊數
+TC: 1840 年到 1860 年間，五位作者各自出版的小說數量
+TD: 1860 年之後的數十年間，每部小說出版的版次數量
+L: Proxy measure: editions are not copies, and copies are not readers｜替代指標：版次不等於冊數，冊數也不等於讀者
+
+@@ lim-068 soc C
+P: Educators have increasingly debated whether documentary films can foster young people's understanding of current affairs, a question that has grown more contentious as such films have become ubiquitous on streaming platforms. Media researcher Rosa Huaman asked 600 high school students how many hours per week they typically spend watching documentaries and then administered a 40-question test of current-events knowledge. Students who reported watching more documentaries tended to score higher, and Huaman concludes that watching documentaries enhances students' knowledge of current events. Some of her colleagues, though they find the pattern intriguing, consider the conclusion tentative at best and have urged her to corroborate it before publicizing it.
+S: Which additional information would be most useful in evaluating Huaman's conclusion?
+F: {"type":"bar","title":"Average Score on a Current-Events Test, by Weekly Hours Spent Watching Documentaries","x":["0","1–2","3–4","5 or more"],"xlab":"Documentary viewing (hours per week)","ylab":"Average test score (out of 40 points)","ymin":0,"ymax":40,"step":10,"series":[{"name":"Average score","values":[21,25,29,34]}]}
+A: The titles of the documentaries that students in each viewing group reported watching most often
+B: The number of students who reported each amount of weekly documentary viewing
+C: Whether students who watched more documentaries also differed from other students in how often they read or discussed the news outside school
+D: The percentage of students in each viewing group who said that they enjoy watching documentaries
+E: The graph shows an association (scores climb from 21 to 34 as viewing rises), but Huaman draws a causal conclusion. Students who watch many documentaries may also read the news more or discuss it at home, and that habit, rather than the films, could produce the higher scores. C asks exactly about such a confounding difference. B is the most tempting choice because group sizes affect how reliable each average is, but even large groups would leave the causal question untouched: the scores could still rise for reasons other than viewing. A and D describe the viewing itself and do not help separate the effect of documentaries from other differences among students.
+Z: 圖中呈現的是相關性（觀看時數越多，分數從 21 分升到 34 分），但瓦曼得出的是因果結論。常看紀錄片的學生可能也比較常看新聞或在家討論時事，而造成高分的可能是這種習慣，而不是紀錄片本身。C 正是在詢問這類干擾因素的差異。B 最誘人，因為各組人數會影響平均值的可靠性，但即使每組人數都很多，因果問題仍然沒有解決：分數仍可能因為觀看以外的原因而上升。A 和 D 只描述觀看內容本身，無助於把紀錄片的效果與學生之間的其他差異區分開來。
+T: 教育工作者越來越常辯論紀錄片能否增進年輕人對時事的理解；隨著這類影片在串流平台上無所不在，這個問題也越來越具爭議。媒體研究者羅莎．瓦曼詢問 600 名高中生每週通常花多少小時看紀錄片，接著讓他們做一份 40 題的時事知識測驗。自稱看較多紀錄片的學生往往得分較高，瓦曼因此得出結論：觀看紀錄片能增進學生的時事知識。不過，她的一些同事雖然覺得這個模式耐人尋味，卻認為這個結論充其量只是初步的，並敦促她在公開發表之前先加以佐證。
+TS: 哪一項額外資訊對評估瓦曼的結論最有幫助？
+TA: 各觀看組的學生表示最常觀看的紀錄片片名
+TB: 表示每週觀看各種時數紀錄片的學生人數
+TC: 觀看較多紀錄片的學生，在校外閱讀或討論新聞的頻率上是否也與其他學生不同
+TD: 各觀看組中表示喜歡看紀錄片的學生百分比
+L: Correlation is not causation: look for a confounding habit｜相關不等於因果：找出干擾的習慣因素
+
+@@ lim-069 sci D
+P: Sorghum, a cereal prized for its resilience in hot, arid climates, is a dietary staple for millions of people, and breeders continually strive to develop more robust and productive varieties. Agronomist Haruto Yoshimura planted a new variety, Kestrel-4, alongside the widely grown standard variety on matched plots at four farms in one region during the 2023 growing season. Kestrel-4 outyielded the standard variety at three of the four farms, a modest but conspicuous advantage. Citing these results, a seed company has emphatically proclaimed that Kestrel-4 will consistently produce larger harvests than the standard variety in the region year after year, an assertion that Yoshimura considers dubious.
+S: Which choice best explains why the data in the graph cannot by themselves establish the seed company's assertion?
+F: {"type":"bar","title":"Grain Yields of Two Sorghum Varieties on Matched Plots at Four Farms, 2023","x":["Alder Farm","Brook Farm","Tamsin Farm","Wexley Farm"],"xlab":"Farm","ylab":"Grain yield (tonnes per hectare)","ymin":0,"ymax":5,"step":1,"series":[{"name":"Kestrel-4","values":[3.8,4.1,3.5,4.4]},{"name":"Standard variety","values":[3.4,3.9,3.6,4.0]}]}
+A: At Tamsin Farm the standard variety yielded 3.6 tonnes per hectare and Kestrel-4 yielded only 3.5, so the data show that Kestrel-4 does not outyield the standard variety.
+B: Yields are given in tonnes per hectare rather than in total tonnes harvested, so the data cannot show which variety produced more grain at each farm.
+C: Kestrel-4's yields varied more from farm to farm than the standard variety's did, so the data cannot show which variety yielded more on average across the four farms.
+D: The data come from a single growing season, so they cannot show whether Kestrel-4's advantage would persist in years with different weather.
+E: The company's claim is about every year ("consistently … year after year"), but the trial covered only the 2023 season. A variety that wins in one season's weather may lose in a drier, wetter, or cooler year, so D identifies why the data fall short. A is the most tempting choice because it cites an accurate exception (3.5 vs 3.6 at Tamsin Farm), but one close loss does not show that Kestrel-4 "does not outyield" the standard variety; it won at the other three farms. B is wrong because the plots were matched, so yield per hectare is the fair comparison. C's first half is true (a spread of 3.5–4.4 vs 3.4–4.0), but the averages can still be compared directly from the graph.
+Z: 種子公司的主張涵蓋每一年（「年復一年……持續」），但試驗只涵蓋 2023 年一季。在某一季天氣下勝出的品種，到了較乾、較濕或較冷的年份可能會落敗，所以 D 指出了數據不足之處。A 最誘人，因為它引用了一個正確的例外（塔姆辛農場 3.5 對 3.6），但一次些微落敗並不能證明 Kestrel-4「並未」比標準品種高產；它在其他三座農場都勝出。B 錯在試驗田是配對的，所以每公頃產量正是公平的比較方式。C 前半句正確（3.5–4.4 對 3.4–4.0 的差距），但仍可直接從圖中比較平均產量。
+T: 高粱是一種因能適應炎熱乾旱氣候而備受重視的穀物，是數百萬人的主食，育種者也不斷努力培育更強健、產量更高的品種。農學家吉村陽翔在 2023 年生長季，於同一地區四座農場的配對試驗田中，把新品種 Kestrel-4 與廣泛種植的標準品種並排種植。Kestrel-4 在四座農場中的三座產量高於標準品種，這是一個不大但明顯的優勢。一家種子公司援引這些結果，大力宣稱 Kestrel-4 在該地區年復一年都會持續比標準品種收成更多——吉村認為這個說法令人存疑。
+TS: 哪個選項最能解釋，為什麼圖中的數據本身無法證明種子公司的說法？
+TA: 在塔姆辛農場，標準品種每公頃產量為 3.6 公噸，而 Kestrel-4 只有 3.5 公噸，因此數據顯示 Kestrel-4 的產量並未高於標準品種。
+TB: 產量是以每公頃公噸數而非收成總公噸數表示，因此數據無法顯示在各農場哪個品種生產較多穀物。
+TC: Kestrel-4 在各農場間的產量差異比標準品種大，因此數據無法顯示在四座農場中哪個品種的平均產量較高。
+TD: 數據只來自單一生長季，因此無法顯示在天氣不同的年份中，Kestrel-4 的優勢是否仍會持續。
+L: One season cannot establish "year after year"｜一季的數據無法證明「年復一年」
+
+@@ lim-070 hum A
+P: When the Corrandale Museum of Art proposed posting high-resolution images of its entire collection online in 2014, some trustees objected, fearing that images allowing anyone to scrutinize every brushstroke from home would deter people from visiting the galleries. Museum researcher Marco Castellani later compiled annual figures for both online image views and in-person visits from 2012 through 2017. The trustees' apprehension, he notes, proved unfounded. Yet he is equally wary of enthusiastic colleagues who now tout the online collection as a boon to attendance, arguing that the figures, though encouraging, are compatible with several divergent interpretations.
+S: Which choice is NOT supported by the data in the graph?
+F: {"type":"line","title":"Online Image Views and In-Person Visits at the Corrandale Museum of Art, 2012–2017 (Online Collection Launched in 2014)","x":["2012","2013","2014","2015","2016","2017"],"xlab":"Year","ylab":"Online views or in-person visits (thousands)","ymin":0,"ymax":600,"step":100,"series":[{"name":"Online image views","values":[0,0,180,310,420,500]},{"name":"In-person visits","values":[210,215,225,240,250,262]}]}
+A: Launching the online collection caused the growth in in-person visits from 2014 to 2017.
+B: In each year after the online collection was launched, in-person visits exceeded the 2013 total of 215 thousand.
+C: Online image views rose in every year from 2014 to 2017, reaching 500 thousand in 2017.
+D: In-person visits did not decline in any year after the online collection was launched.
+E: A makes a causal claim the graph cannot back: in-person visits were already rising before the launch (210 to 215 thousand from 2012 to 2013), and with no comparison museum or other control, the later growth could reflect that existing trend or other factors such as new exhibitions or tourism. B is the most tempting choice because it compares post-launch years with a pre-launch year, which can feel like a claim about the launch's effect, but it only reports figures: 225, 240, 250, and 262 thousand all exceed 215 thousand. C and D are likewise accurate descriptions of the two lines.
+Z: A 提出了圖表無法支持的因果主張：參觀人次在線上典藏推出之前就已經在上升（2012 到 2013 年從 21 萬升到 21.5 萬），而且沒有對照的博物館或其他對照組，之後的成長可能只是延續既有趨勢，或來自新展覽、觀光等其他因素。B 最誘人，因為它把推出後的年份與推出前的年份相比，感覺像在說推出的效果，但它只是陳述數據：22.5 萬、24 萬、25 萬和 26.2 萬都超過 21.5 萬。C 和 D 也都正確描述了兩條線。
+T: 2014 年，柯倫戴爾美術館提議把全部館藏的高解析度圖像放上網路時，一些董事表示反對，擔心這些讓任何人在家就能細看每一道筆觸的圖像，會使人們不再親自到展廳參觀。博物館研究者馬可．卡斯特拉尼後來彙整了 2012 年到 2017 年每年的線上圖像瀏覽次數與實地參觀人次。他指出，董事們的憂慮後來證明是沒有根據的。然而，他同樣對那些如今熱烈宣揚線上典藏有助提升參觀人數的同事保持戒心，他認為這些數字雖然令人鼓舞，卻可以有幾種截然不同的解讀。
+TS: 哪個選項「無法」得到圖中數據的支持？
+TA: 推出線上典藏造成了 2014 年到 2017 年實地參觀人次的成長。
+TB: 線上典藏推出之後的每一年，實地參觀人次都超過 2013 年的 21.5 萬人次。
+TC: 線上圖像瀏覽次數從 2014 年到 2017 年每年都上升，在 2017 年達到 50 萬次。
+TD: 線上典藏推出之後，實地參觀人次沒有任何一年下降。
+L: "Followed by" is not "caused by"｜「接著發生」不等於「因此發生」

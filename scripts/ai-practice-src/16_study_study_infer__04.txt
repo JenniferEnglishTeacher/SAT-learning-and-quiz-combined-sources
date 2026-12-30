@@ -1,0 +1,171 @@
+# Studies & Arguments — what can be inferred from a study whose result is surprising or challenges earlier work (hypothetical practice scenarios; researcher names are fictional)
+
+@@ si-031 sci D
+P: Pitcher plants supplement the meager nutrients of their boggy habitats by trapping insects in leaves shaped like water-filled jugs. Ecologists have generally presumed that carnivory in such species is an immutable trait, expressed regardless of circumstance. Botanist Chipo Lungu studied a pitcher-plant population in a bog adjacent to farmland, where fertilizer runoff has saturated the soil with nitrogen. Plants there produced conspicuously fewer pitchers and more flat, non-trapping leaves than plants in a pristine bog nearby. When Lungu added nitrogen to plots in the pristine bog, the plants there underwent the same shift within two seasons, suggesting that ______
+S: Which choice most logically completes the text?
+A: pitcher plants near farmland capture fewer insects because insects tend to avoid areas treated with fertilizer.
+B: nitrogen-rich runoff impairs the overall growth and survival of pitcher plants in bogs adjacent to farmland.
+C: the pitchers of these plants serve chiefly to store water rather than to capture insect prey.
+D: the plants curtail their investment in trapping prey when nitrogen is readily available from the soil.
+E: The shift toward flat leaves appeared both in the farmland bog and in the pristine bog once Lungu added nitrogen there, so soil nitrogen itself triggers it: when the soil supplies nitrogen, the plants make fewer traps (D). This also undercuts the presumption that carnivory is fixed. A is the most tempting distractor because it offers another explanation for the farmland bog, but the experimental plots in the pristine bog had no farmland nearby and still showed the same change. B goes beyond the evidence—growth and survival were never measured—and C contradicts the passage's description of pitchers as insect traps.
+Z: 改長扁平葉的現象，既出現在農地旁的沼澤，也出現在倫古添加氮肥後的原始沼澤，可見觸發它的正是土壤中的氮：當土壤能提供氮時，植株就少做陷阱（D）。這也推翻了「食蟲性是固定性狀」的假定。A 是最誘人的干擾項，因為它為農地旁的沼澤提供了另一種解釋，但原始沼澤裡的實驗樣區附近並沒有農地，卻出現同樣的變化。B 超出證據——研究從未測量生長與存活；C 與文中把瓶子草的瓶狀葉描述為捕蟲陷阱的說法矛盾。
+T: 瓶子草靠著形如盛水罐子的葉片捕捉昆蟲，以補充其沼澤棲地中貧乏的養分。生態學家一般假定，這類物種的食蟲性是不可改變的性狀，不論環境如何都會表現出來。植物學家奇波．倫古研究了一處緊鄰農地的沼澤中的瓶子草族群，那裡的肥料逕流使土壤充滿了氮。與附近一處未受污染的沼澤中的植株相比，那裡的植株長出的瓶狀葉明顯較少，而扁平、不捕蟲的葉片較多。當倫古在原始沼澤的樣區中添加氮時，那裡的植株在兩季之內也出現了同樣的轉變，這顯示 ______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 農地附近的瓶子草捕到的昆蟲較少，因為昆蟲往往會避開施過肥的地區。
+TB: 富含氮的逕流會損害緊鄰農地的沼澤中瓶子草的整體生長與存活。
+TC: 這些植物的瓶狀葉主要用來儲水，而不是用來捕捉昆蟲獵物。
+TD: 當土壤中容易取得氮時，這些植物會減少在捕捉獵物上的投資。
+L: Experimental manipulation isolates the cause｜實驗操弄鎖定原因
+
+@@ si-032 sci A
+P: Bakers commonly presume that the microbes that leaven a sourdough starter—a fermenting mix of flour and water—come almost entirely from the flour. To scrutinize this venerable presumption, microbiologist Piotr Kaminski sent identical bags from a single batch of flour to fifteen bakers in different cities and swabbed each baker's hands before the bakers began. After a month, the starters had diverged conspicuously from one another. Moreover, the bacteria in each starter more closely matched those swabbed from that baker's own hands than those from any other baker's hands, whereas the bakeries' air harbored microbial communities that bore scant resemblance to the starters.
+S: Based on the text, what can most reasonably be inferred from Kaminski's study?
+A: The common assumption overlooks a source that can help account for differences among starters.
+B: The flour that the bakers used contributed no microbes of any kind to the starters they made.
+C: The bakers' hands acquired their bacteria from the starters rather than supplying bacteria to them.
+D: Starters made by different bakers in the same city would contain virtually identical microbes.
+E: All fifteen bakers used flour from one batch, yet their starters diverged, and each starter resembled the microbes on its own baker's hands—so the bakers' hands are a plausible source that the flour-only assumption ignores (A). B is the most tempting distractor, but it overreaches: identical flour could still have supplied the microbes the starters shared, and the study shows only that flour cannot explain their differences. C is ruled out because the hands were swabbed before the starters existed, and D is unsupported—if anything, the study points to differences among individual bakers, not cities.
+Z: 十五位烘焙師用的都是同一批麵粉，酵種卻各不相同，而且每份酵種都與自己那位烘焙師手上的微生物相似——可見烘焙師的手是「只來自麵粉」這個假定所忽略的可能來源（A）。B 是最誘人的干擾項，但說過頭了：相同的麵粉仍可能提供各酵種共有的微生物，研究只顯示麵粉無法解釋酵種之間的差異。C 被排除，因為採樣手部是在酵種製作之前；D 沒有根據——研究反而指出差異來自個別烘焙師，而非城市。
+T: 烘焙師普遍認為，讓酸麵種（麵粉與水發酵而成的混合物）發酵膨脹的微生物，幾乎全部來自麵粉。為了檢驗這個由來已久的假定，微生物學家彼得．卡明斯基把同一批麵粉分裝成一模一樣的袋子，寄給十五位位於不同城市的烘焙師，並在他們開始製作之前採集每個人手上的樣本。一個月後，各份酵種彼此之間明顯分歧。此外，每份酵種中的細菌，與該烘焙師自己手上採得的細菌，比與其他任何烘焙師手上的細菌更相近；而烘焙坊空氣中的微生物群落，則與酵種幾乎毫無相似之處。
+TS: 根據本文，從卡明斯基的研究最能合理推論出什麼？
+TA: 一般的假定忽略了一個有助於解釋各酵種差異的來源。
+TB: 烘焙師所用的麵粉沒有為他們製作的酵種提供任何種類的微生物。
+TC: 烘焙師手上的細菌是從酵種獲得的，而不是由手提供細菌給酵種。
+TD: 同一城市中不同烘焙師製作的酵種，所含的微生物幾乎完全相同。
+L: Same flour, different starters → another source｜麵粉相同、酵種不同 → 另有來源
+
+@@ si-033 soc C
+P: The notion that city dwellers are less helpful to strangers than small-town residents is venerable; sociologists have attributed it to the relentless stimulation of urban life, which supposedly makes people callous to others' needs. Sociologist Njeri Kariuki tested this notion with "lost letters"—stamped, addressed envelopes left on sidewalks—in sixty neighborhoods ranging from villages to metropolitan districts, tallying how many finders dutifully mailed them. Return rates bore no discernible relationship to the size of the municipality. They varied conspicuously, however, with residential turnover: neighborhoods where residents seldom moved returned far more letters, and stable districts of large cities outperformed transient neighborhoods in small towns. These findings suggest that ______
+S: Which choice most logically completes the text?
+A: residents of large cities are, in general, more helpful to strangers than are residents of small towns.
+B: the lost-letter technique is too imprecise to measure helpfulness in neighborhoods of different sizes.
+C: the unhelpfulness ascribed to city life may actually reflect how transient a neighborhood's residents are.
+D: residential turnover is considerably higher in large cities than it is in villages and small towns.
+E: Helpfulness tracked residential stability, not city size: stable big-city districts beat transient small-town neighborhoods. So whatever unhelpfulness people associate with cities is better explained by turnover (C). D is the most tempting distractor because, if true, it would explain why the stereotype arose; but the passage gives no data comparing turnover in cities and towns, so D cannot be inferred. A contradicts the finding that return rates bore "no discernible relationship" to municipal size, and B is unwarranted, since the method revealed a clear, systematic pattern.
+Z: 樂於助人的程度與居住穩定度相關，而與城市大小無關：大城市中穩定的街區勝過小鎮裡流動性高的社區。所以人們聯想到城市的冷漠，用人口流動來解釋更恰當（C）。D 是最誘人的干擾項，因為如果它成立，就能解釋這種刻板印象的由來；但文中沒有任何比較城市與小鎮流動率的數據，所以推論不出 D。A 與「回寄率和城鎮大小看不出任何關係」的發現矛盾；B 沒有根據，因為這個方法揭示了清楚而有系統的模式。
+T: 「城市居民比小鎮居民更不願意幫助陌生人」是個由來已久的看法；社會學家把它歸因於都市生活無休無止的刺激，據說這會讓人對他人的需要麻木不仁。社會學家恩潔莉．卡留基用「遺失信件」——貼好郵票、寫好地址、留在人行道上的信封——在從村莊到大都會區的六十個社區檢驗這個看法，統計有多少拾獲者盡責地把信寄出。回寄率與城鎮大小之間看不出任何關係。不過，回寄率會隨住戶流動率而明顯不同：居民很少搬家的社區寄回的信多得多，而大城市中穩定的街區，表現也勝過小鎮中居民來來去去的社區。這些發現顯示 ______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 一般而言，大城市居民比小鎮居民更願意幫助陌生人。
+TB: 遺失信件法太不精確，無法衡量不同大小社區中的助人程度。
+TC: 被歸咎於城市生活的冷漠，實際上可能反映的是一個社區居民的流動程度。
+TD: 大城市的住戶流動率比村莊和小鎮高得多。
+L: The real variable is turnover, not size｜真正的變因是流動率，而非規模
+
+@@ si-034 sci A
+P: It is often presumed that animals sharing identical genes and an identical environment will behave identically, so that any idiosyncrasy must stem from differences in heredity or surroundings. Geneticist Daudi Kibet raised forty genetically identical mice together in one large, labyrinthine enclosure for three months, tracking each mouse's movements with implanted microchips. The mice's patterns of exploration, initially homogeneous, diverged progressively, and the divergence was tenacious: the most intrepid explorers early on continued to roam most widely. At the end of the study, the most exploratory mice had also generated the most new neurons in the hippocampus, a brain region crucial for memory.
+S: Based on the text, which conclusion is best supported by Kibet's study?
+A: Individual differences can emerge even among animals whose genes and shared surroundings are the same.
+B: Exploring a complex environment causes the hippocampus of a mouse to generate new neurons.
+C: Genes exert no meaningful influence at all on how widely an individual mouse explores its surroundings.
+D: The mice in Kibet's study were less genetically uniform than the researchers had assumed.
+E: Mice with the same genes, raised together in the same enclosure, nonetheless developed lasting differences in exploration and in brain development—contradicting the presumption that individuality requires genetic or environmental differences (A). B is the most tempting distractor, but the study shows only that exploration and neuron growth went together; it cannot tell whether exploring produced the neurons, the neurons encouraged exploring, or something else drove both. C overreaches, since genes were held constant rather than tested, and D contradicts the passage's description of the mice as genetically identical.
+Z: 基因相同、在同一個圍欄中一起長大的小鼠，仍然發展出持久的探索差異與大腦發育差異——這與「個體差異必定來自基因或環境差異」的假定相矛盾（A）。B 是最誘人的干擾項，但研究只顯示探索與新神經元生成同時出現，無法判斷是探索造成神經元增生、是神經元促使探索，還是另有因素同時驅動兩者。C 說過頭了，因為基因是被固定的，而非被檢驗的變因；D 與文中「基因完全相同」的描述矛盾。
+T: 人們常假定，基因相同、環境也相同的動物，行為也會一模一樣；因此任何個體特異之處，都必定源自遺傳或環境的不同。遺傳學家道迪．基貝特把四十隻基因完全相同的小鼠一起養在一個寬敞、迷宮般的圍欄裡三個月，並用植入的微晶片追蹤每隻小鼠的活動。這些小鼠的探索模式起初十分一致，後來逐漸分歧，而且這種分歧相當頑固：早期最勇於探索的小鼠，之後也持續漫遊得最廣。研究結束時，最愛探索的小鼠，其海馬迴——對記憶至關重要的腦區——生成的新神經元也最多。
+TS: 根據本文，哪個結論最能得到基貝特研究的支持？
+TA: 即使是基因與共同環境都相同的動物，也可能出現個體差異。
+TB: 探索複雜的環境會使小鼠的海馬迴生成新的神經元。
+TC: 基因對個別小鼠探索周遭環境的範圍完全沒有任何有意義的影響。
+TD: 基貝特研究中的小鼠，在基因上並不像研究人員所假定的那樣一致。
+L: Correlation ≠ causation; constant genes ≠ no genetic role｜相關 ≠ 因果；固定基因 ≠ 基因無作用
+
+@@ si-035 sci B
+P: Since plants photosynthesize only in light, growers have long reasoned that perpetually illuminating greenhouse crops should maximize growth. Yet tomato plants grown under continuous light frequently develop mottled, yellowing leaves and grow less than plants given a normal day-night cycle—an anomalous outcome that some scientists ascribed to the absence of darkness itself, which they presumed plants require to repair their photosynthetic machinery. Horticulturist Vesna Kostić grew tomatoes under continuous light, keeping some at a constant temperature and subjecting others to a daily cycle of warmer and cooler periods. The cycled plants exhibited negligible leaf damage and grew as vigorously as plants given ordinary nights, suggesting that ______
+S: Which choice most logically completes the text?
+A: tomato plants are able to photosynthesize in darkness as long as the temperature around them fluctuates.
+B: the injury stems less from the absence of darkness than from the absence of a daily environmental rhythm.
+C: temperature has a greater effect than light does on the growth of tomato plants under all greenhouse conditions.
+D: tomato plants under continuous light at a constant temperature photosynthesized less than plants given normal nights.
+E: Kostić's cycled plants never experienced darkness, yet they escaped injury once their temperature rose and fell each day. So darkness itself is not what the plants need; some daily cycle in their surroundings is (B). D is the most tempting distractor because it sounds like a natural explanation for the poorer growth, but the passage reports leaf damage and growth, not measurements of photosynthesis. A misreads the study, in which the plants were never in darkness, and C turns one experiment into a sweeping claim about "all greenhouse conditions."
+Z: 科斯蒂奇那些溫度有週期變化的植株從未經歷黑暗，但只要溫度每天升降，就不會受損。所以植株需要的不是黑暗本身，而是環境中某種每日的週期（B）。D 是最誘人的干擾項，因為它聽起來是生長較差的自然解釋，但文中報告的是葉片損傷與生長情形，並沒有測量光合作用。A 誤讀了研究——植株根本沒有處在黑暗中；C 把一次實驗擴大成關於「所有溫室條件」的籠統主張。
+T: 由於植物只在有光時進行光合作用，種植者長久以來認為，讓溫室作物永遠處於照明之下，應能使生長達到最大。然而，在連續光照下生長的番茄植株，葉片常出現斑駁發黃的現象，而且長得比有正常晝夜循環的植株差——一些科學家把這個反常的結果歸因於缺乏黑暗本身，他們假定植物需要黑暗來修復光合作用的機制。園藝學家薇絲娜．科斯蒂奇在連續光照下種植番茄，讓其中一些維持恆溫，另一些則經歷每日一冷一暖的週期。有溫度週期的植株，葉片損傷微乎其微，而且長得和有正常夜晚的植株一樣旺盛，這顯示 ______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 只要周圍溫度有起伏，番茄植株就能在黑暗中進行光合作用。
+TB: 這種損傷與其說源自缺乏黑暗，不如說源自環境缺乏每日的節律。
+TC: 在所有溫室條件下，溫度對番茄生長的影響都大於光照。
+TD: 在連續光照且恆溫下的番茄植株，光合作用比有正常夜晚的植株少。
+L: Remove darkness, restore rhythm: the rhythm was what mattered｜沒有黑暗但恢復節律：關鍵是節律
+
+@@ si-036 soc B
+P: A prevalent assumption in political science holds that citizens who receive a government benefit come to view government more favorably, a putative shift in sentiment that should broaden their political support across the board. Political scientist Dilnoza Karimova scrutinized a home-heating subsidy for which eligibility hinged on an arbitrary birth-date cutoff, so recipients and nonrecipients born just days apart were otherwise comparable. Surveys revealed no discernible difference between the groups in general trust in government or in party preference. Yet recipients voted at conspicuously higher rates than nonrecipients in referendums on whether to renew the subsidy, while their turnout in other elections was indistinguishable from that of nonrecipients.
+S: Based on the text, what can most reasonably be inferred from Karimova's study?
+A: Receiving the subsidy made recipients more trusting of government but no more likely to vote.
+B: The subsidy appears to have mobilized recipients to defend the program without altering their broader attitudes.
+C: Recipients voted overwhelmingly in favor of renewing the subsidy in the referendums held on its future.
+D: The birth-date cutoff produced groups that differed in important ways besides receipt of the subsidy.
+E: Recipients and comparable nonrecipients did not differ in trust or party preference, and they voted at equal rates except in referendums about the subsidy itself. The benefit thus seems to have spurred participation tied to the program, not a general warming toward government (B). C is the most tempting distractor because recipients would plausibly favor renewal, but the study measured only how often people voted, not how they voted. A reverses both findings, and D contradicts the passage's point that the arbitrary cutoff made the groups "otherwise comparable."
+Z: 受益者與條件相當的非受益者，在對政府的信任與政黨偏好上沒有差別，而且除了與補助本身有關的公投之外，投票率也相同。可見這項福利激發的是與該計畫相關的參與，而不是對政府的整體好感（B）。C 是最誘人的干擾項，因為受益者很可能支持延續補助，但研究只測量人們「有沒有」去投票，而不是「怎麼」投。A 把兩項發現都顛倒了；D 與文中「任意的截止日讓兩組在其他方面相當」的說法矛盾。
+T: 政治學中有一個普遍的假定：獲得政府福利的公民會對政府產生較好的觀感，而這種被認定的情感轉變，應會全面擴大他們的政治支持。政治學家迪爾諾札．卡里莫娃仔細研究了一項家庭暖氣補助，其申請資格取決於一個任意設定的出生日期截止點，所以出生日期只差幾天的受益者與非受益者，在其他方面都相當。調查顯示，兩組人在對政府的整體信任或政黨偏好上都看不出差別。然而，在決定是否延續這項補助的公投中，受益者的投票率明顯高於非受益者；而在其他選舉中，他們的投票率則與非受益者沒有分別。
+TS: 根據本文，從卡里莫娃的研究最能合理推論出什麼？
+TA: 獲得補助使受益者更信任政府，但並沒有使他們更可能去投票。
+TB: 這項補助似乎動員了受益者去捍衛這個計畫，卻沒有改變他們更廣泛的態度。
+TC: 在針對補助存廢所舉行的公投中，受益者壓倒性地投票支持延續補助。
+TD: 出生日期截止點所產生的兩組人，除了是否獲得補助之外，還在其他重要方面有所不同。
+L: Turnout data say who voted, not how｜投票率只說明誰去投票，不說明怎麼投
+
+@@ si-037 sci D
+P: Atmospheric chemists have long presumed, and modeled, the breakdown of organic compounds in clouds as a purely chemical process driven by sunlight, treating airborne bacteria as inert passengers. At a mountaintop station perpetually shrouded in clouds, microbiologist Pilar Moreno collected cloud water and found its bacteria metabolically vigorous. Measuring how quickly common organic acids decayed, she found that in samples kept dark, microbial activity degraded the acids several times faster than the chemical reactions that proceed at night could have; in samples exposed to sunlight, by contrast, sunlight-driven reactions eclipsed the microbes. Thus, ______
+S: Which choice most logically completes the text?
+A: bacteria in clouds reproduce more rapidly at night than during the day, when sunlight impedes their growth.
+B: sunlight-driven reactions destroy most airborne bacteria before the bacteria can help break down any compounds.
+C: models that omit microbes are likely to overestimate how rapidly organic acids decay within clouds during the night.
+D: models that treat cloud bacteria as inert likely neglect the dominant agent of nighttime breakdown of some compounds.
+E: In the dark, microbes broke down the acids several times faster than nighttime chemistry could, so in models that ignore the bacteria, the main driver of nighttime decay is missing (D). C is the most tempting distractor because it correctly links Moreno's finding to the models, but it reverses the direction: leaving out a fast process would make models underestimate, not overestimate, nighttime decay. A and B make claims about bacterial reproduction and survival that the study never examined.
+Z: 在黑暗中，微生物分解這些酸的速度是夜間化學反應的好幾倍，所以忽略細菌的模型，漏掉了夜間分解的主要推手（D）。C 是最誘人的干擾項，因為它正確地把莫雷諾的發現與模型連結起來，卻把方向弄反了：漏掉一個快速的過程，會讓模型「低估」而非「高估」夜間的分解速度。A 與 B 談的是細菌的繁殖與存活，研究從未檢驗這些。
+T: 大氣化學家長久以來假定雲中有機化合物的分解是純粹由陽光驅動的化學過程，並據此建立模型，並把空氣中的細菌視為毫無作用的乘客。在一座終年被雲籠罩的山頂觀測站，微生物學家皮拉爾．莫雷諾採集了雲水，發現其中的細菌代謝相當旺盛。她測量常見有機酸衰減的速度，發現在保持黑暗的樣本中，微生物活動分解這些酸的速度，是夜間所進行的化學反應所能達到的好幾倍；相較之下，在照射陽光的樣本中，陽光驅動的反應則遠遠勝過微生物。因此，______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 雲中的細菌在夜間繁殖得比白天快，因為白天陽光會妨礙它們生長。
+TB: 陽光驅動的反應會在大多數空中細菌能幫忙分解任何化合物之前就把它們消滅。
+TC: 忽略微生物的模型，很可能會高估雲中有機酸在夜間衰減的速度。
+TD: 把雲中細菌視為毫無作用的模型，很可能忽略了某些化合物夜間分解的主要推手。
+L: Omitting a fast process → underestimate｜漏掉快速過程 → 低估
+
+@@ si-038 soc B
+P: Research on well-being has long emphasized the primacy of close relationships, often dismissing interactions with casual acquaintances as inconsequential. Sociologist Wairimu Muriuki had participants carry tally counters for a week, recording each interaction with close friends and each with "weak ties" such as baristas, neighbors, or classmates. On days when participants had more interactions with weak ties than usual, they reported greater happiness and a stronger sense of belonging, even after Muriuki meticulously accounted for how much time they spent with close friends. In a follow-up, commuters instructed to converse convivially for a minute with a cashier reported better moods afterward than commuters instructed to be as efficient and taciturn as possible.
+S: Based on the text, what can most reasonably be inferred from Muriuki's research?
+A: Interactions with casual acquaintances contribute more to people's happiness than time spent with close friends does.
+B: Brief exchanges with people one does not know well may enhance well-being independently of close relationships.
+C: People who spend more time with close friends tend to have fewer interactions with casual acquaintances.
+D: The benefits of conversing with acquaintances are confined to people who commute to work or school.
+E: Muriuki's diary data link weak-tie interactions to happiness even after time with close friends is accounted for, and her follow-up shows that a brief chat with a cashier improves mood. Together these suggest that casual exchanges matter on their own, contrary to the view that they are inconsequential (B). A is the most tempting distractor because it seems to follow from the study's challenge to the "primacy" of close relationships, but nothing in the passage compares the size of the two effects. C describes a relationship the study never reports, and D mistakes the follow-up's sample of commuters for a limit on the effect.
+Z: 穆里烏基的日誌資料顯示，即使把與密友相處的時間納入考量，與「弱連結」的互動仍與快樂相關；後續實驗則顯示，與收銀員簡短聊幾句就能改善心情。兩者合起來顯示，與泛泛之交的交流本身就有作用，這與「這些互動微不足道」的看法相反（B）。A 是最誘人的干擾項，因為它似乎順著研究對親密關係「首要地位」的挑戰而來，但文中完全沒有比較兩種效果的大小。C 描述了研究從未報告的關係；D 誤把後續實驗以通勤者為樣本，當成效果只限於通勤者。
+T: 關於幸福感的研究長久以來強調親密關係的首要地位，常把與泛泛之交的互動視為無關緊要。社會學家瓦伊里穆．穆里烏基請參與者隨身攜帶計數器一週，記錄每一次與密友的互動，以及每一次與「弱連結」——例如咖啡師、鄰居或同學——的互動。在與弱連結互動比平常多的日子裡，參與者回報更快樂、歸屬感也更強，即使在穆里烏基仔細地把他們與密友相處的時間納入考量之後也是如此。在後續研究中，被指示與收銀員愉快地聊上一分鐘的通勤者，事後回報的心情好於被指示盡量講求效率、沉默寡言的通勤者。
+TS: 根據本文，從穆里烏基的研究最能合理推論出什麼？
+TA: 與泛泛之交的互動對人們快樂的貢獻，比與密友相處的時間更大。
+TB: 與不太熟的人簡短交流，可能獨立於親密關係之外增進幸福感。
+TC: 與密友相處較多的人，往往與泛泛之交的互動較少。
+TD: 與點頭之交交談的好處，只限於通勤上班或上學的人。
+L: Independent contribution ≠ larger contribution｜獨立的貢獻 ≠ 更大的貢獻
+
+@@ si-039 hum B
+P: Historians have often tried to ascertain literacy in early modern England by counting how many brides and grooms signed their names in parish marriage registers rather than making a mark. Studying one rural parish, historian Rocío Marín found a curious discrepancy: meticulously itemized probate inventories list primers and devotional books among the possessions of many people who had signed the register with only a rudimentary mark. Moreover, the parish school's records show that pupils were taught to read first and were taught to write only later, for an additional fee that many indigent families, mired in penury, could ill afford, so a considerable number of children left school after the reading lessons. These findings suggest that ______
+S: Which choice most logically completes the text?
+A: counting signatures in the registers probably overstates the proportion of parishioners who were able to read.
+B: counting signatures in the registers likely underestimates the number of parishioners who were able to read.
+C: most parishioners who owned books were unable to read them and kept them chiefly as symbols of piety.
+D: many parishioners who were able to write chose to make a mark in the register in order to avoid a fee.
+E: Because reading was taught before writing and writing cost extra, many people could read without being able to sign; the book ownership of mark-makers points the same way. A signature count therefore misses readers who never learned to write (B). C is the most tempting distractor because owning books does not by itself prove the ability to read, but the school records explain why readers might not sign, and the books were primers—reading textbooks. A reverses the direction of the bias, and D confuses the fee for writing lessons with a fee for signing the register, which the passage never mentions.
+Z: 由於先教閱讀、後教寫字，而且學寫字要額外付費，許多人能讀卻不會簽名；用記號簽婚約登記的人卻擁有書籍，也指向同一方向。所以計算簽名會漏掉那些會讀但沒學過寫的人（B）。C 是最誘人的干擾項，因為擁有書本身不能證明識字，但學校紀錄解釋了為何識字者可能不會簽名，而且那些書是識字課本。A 把偏誤的方向弄反了；D 把學寫字的學費，誤當成簽婚約登記的費用，而文中從未提到後者。
+T: 歷史學家常試圖以婚姻登記簿中有多少新娘與新郎簽下自己的名字、而不是畫個記號，來查明近代早期英格蘭的識字率。歷史學家羅西奧．馬林研究一個鄉村教區時，發現了一個奇怪的矛盾：在逐項詳列的遺產清冊中，許多只在登記簿上畫個簡單記號的人，其財物裡列有識字課本和靈修書籍。此外，教區學校的紀錄顯示，學生是先學閱讀，之後才學寫字，而學寫字要另付學費，許多陷入貧困的窮苦家庭負擔不起，因此有相當多的孩子在上完閱讀課之後就離開了學校。這些發現顯示 ______
+TS: 哪個選項最合邏輯地完成本文？
+TA: 計算登記簿上的簽名，很可能高估了教區居民中能閱讀者所占的比例。
+TB: 計算登記簿上的簽名，很可能低估了教區居民中能閱讀的人數。
+TC: 大多數擁有書籍的教區居民其實讀不懂這些書，主要把它們當作虔誠的象徵。
+TD: 許多會寫字的教區居民為了避免繳費，選擇在登記簿上畫記號。
+L: Reading taught before writing → signatures miss readers｜先教讀後教寫 → 簽名法漏算能讀者
+
+@@ si-040 sci C
+P: In plants, polyploidy—the duplication of an entire genome—is common, yet several earlier papers branded it an evolutionary dead end, reporting that polyploid lineages go extinct at higher rates than their relatives. Evolutionary geneticist Moraa Kerubo reconstructed the history of a large flowering-plant family from fossil-calibrated genetic data. Her analysis corroborated the elevated extinction rate, and it indicated that new polyploids arose at roughly steady rates throughout the family's history. However, the polyploid lineages that persisted to the present were not scattered randomly through time: a disproportionate number originated near the mass extinction of 66 million years ago, a period of abrupt environmental upheaval.
+S: Based on the text, which conclusion about polyploidy is best supported by Kerubo's analysis?
+A: Polyploid lineages generally survive longer than lineages that have not undergone genome duplication.
+B: The earlier papers were mistaken in reporting that polyploid lineages go extinct at elevated rates.
+C: Though usually a liability, genome duplication may confer an advantage when conditions change drastically.
+D: Genome duplication in flowering plants contributed to the environmental upheaval of 66 million years ago.
+E: Kerubo confirms that polyploid lineages usually die out faster, yet the survivors cluster around a time of upheaval even though new polyploids formed at a steady rate; so polyploids that arose then were unusually likely to persist, suggesting a benefit under drastic change (C). B is the most tempting distractor because the study challenges the "dead end" label, but Kerubo actually "corroborated the elevated extinction rate." A contradicts that same finding, and D reverses cause and effect by making plants the cause of the upheaval rather than lineages that weathered it.
+Z: 克魯波證實多倍體譜系通常滅絕得較快，但在新多倍體以穩定速率出現的情況下，存活下來的譜系卻集中在劇變時期附近；可見那段時期出現的多倍體特別容易延續，暗示在環境劇變時它有好處（C）。B 是最誘人的干擾項，因為研究確實挑戰了「死路」這個標籤，但克魯波其實「證實了較高的滅絕率」。A 與同一項發現矛盾；D 倒果為因，把植物說成造成劇變的原因，而不是熬過劇變的譜系。
+T: 在植物中，多倍體——整個基因體的複製——很常見，但先前好幾篇論文都把它稱為演化上的死路，報告說多倍體譜系的滅絕率高於其近親。演化遺傳學家莫拉．克魯波利用經化石校正的遺傳資料，重建了一個大型開花植物科的演化史。她的分析證實了較高的滅絕率，也顯示新的多倍體在這個科的歷史中以大致穩定的速率出現。然而，延續至今的多倍體譜系並非隨機分散在各個時期：其中不成比例的大量譜系，起源於六千六百萬年前大滅絕的前後——那是一段環境驟變的時期。
+TS: 根據本文，克魯波的分析最能支持哪個關於多倍體的結論？
+TA: 多倍體譜系一般比未經基因體複製的譜系存續得更久。
+TB: 先前的論文報告多倍體譜系滅絕率較高，是錯誤的。
+TC: 基因體複製雖然通常是個不利條件，但在環境劇烈變化時可能帶來優勢。
+TD: 開花植物的基因體複製促成了六千六百萬年前的環境劇變。
+L: Usually costly, sometimes advantageous｜通常有害，有時有利

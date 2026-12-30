@@ -1,0 +1,181 @@
+# Graphs & Tables — WHAT THE DATA CAN AND CANNOT SHOW (hypothetical practice scenarios; researcher names are fictional)
+
+@@ lim-041 sci A
+P: Small earthquakes were once a rarity in the Tessaro Basin, a sparsely populated region of sedimentary rock far from any major fault, where seismic activity had long been negligible. After 2008, however, energy companies began disposing of vast quantities of wastewater by injecting it deep underground, and geophysicist Simran Brahmbhatt contends that the practice has made the basin's crust markedly more prone to slipping. To substantiate this claim, she compiled the annual tallies of small earthquakes cataloged by the basin's seismic network, which state authorities augmented after an unexpected tremor rattled a town in 2011, alongside the volume of wastewater injected each year. The two quantities rose in tandem, but a skeptical colleague cautions that the catalog alone may exaggerate how much the basin's seismic activity has actually changed.
+S: Which additional information would be most useful in evaluating whether the rise in recorded earthquakes reflects an actual increase in seismic activity in the Tessaro Basin?
+F: {"type":"table","title":"Wastewater Injection and Recorded Small Earthquakes (Magnitude 2.0–2.9) in the Tessaro Basin, 2008–2018","cols":["Year","Wastewater injected (millions of barrels)","Small earthquakes recorded (number)"],"rows":[["2008","3","11"],["2010","9","15"],["2012","21","34"],["2014","38","58"],["2016","44","81"],["2018","47","96"]]}
+A: The number of seismic monitoring stations operating in the basin in each year shown
+B: The volume of wastewater injected into the basin's wells in each year shown
+C: The number of earthquakes recorded in 2018 that were strong enough to be felt by residents
+D: The depth below the surface at which the 2011 tremor originated
+E: The colleague's worry concerns measurement: the network that produced the counts was augmented after 2011, and additional stations can detect small quakes that previously went unrecorded. Knowing how many stations operated in each year (A) would reveal whether the rise in recorded earthquakes, from 11 in 2008 to 96 in 2018, outpaces the growth of the network or merely mirrors it. B is the most tempting choice because injection volume is central to Brahmbhatt's argument, but the table already reports it (3 to 47 million barrels), so it adds nothing. C concerns a single year and cannot reveal a change over time, and D describes one event rather than the catalog as a whole.
+Z: 同事擔心的是測量問題：產生這些數字的地震網在 2011 年後擴充了，增設的測站能偵測到過去漏記的小地震。知道每一年運作中的測站數量（A），就能判斷地震紀錄從 2008 年的 11 次增加到 2018 年的 96 次，是超過了測站網的成長，還是只是反映測站變多。B 最誘人，因為注入量是布拉姆巴特論證的核心，但表中已經列出注入量（300 萬到 4,700 萬桶），再提供也沒有新資訊。C 只涉及單一年份，無法顯示隨時間的變化；D 描述的是一次事件，而不是整份地震目錄。
+T: 小地震在泰薩羅盆地曾經十分罕見；這是一個人煙稀少的沉積岩地區，遠離任何主要斷層，地震活動長久以來微乎其微。然而 2008 年之後，能源公司開始把大量廢水注入地底深處加以處置，地球物理學家西姆蘭．布拉姆巴特主張，這種做法使盆地的地殼明顯更容易滑動。為了證實這個主張，她整理了盆地地震監測網每年記錄到的小地震次數——州政府在 2011 年一次意外的震動驚動了一座城鎮之後擴充了這個監測網——並對照每年注入的廢水量。這兩個數量同步上升，但一位抱持懷疑的同事提醒，單靠這份地震目錄，可能會誇大盆地地震活動實際的變化幅度。
+TS: 下列哪項額外資訊，最有助於評估地震紀錄的增加是否反映泰薩羅盆地地震活動真的增加？
+TA: 圖表所示每一年在盆地中運作的地震監測站數量
+TB: 圖表所示每一年注入盆地井中的廢水量
+TC: 2018 年記錄到的地震中，強到足以讓居民感覺到的地震次數
+TD: 2011 年那次震動發生的地下深度
+L: More detectors find more quakes: check how the measuring changed｜偵測器變多就測到更多地震：先確認測量方式是否改變
+
+@@ lim-042 soc C
+P: In many societies, adult children, parents, and grandparents sharing a single home was once commonplace, but the arrangement dwindled over the twentieth century as housing became more plentiful and families more dispersed. Sociologist Lucía Delgadillo is investigating whether the custom is reviving in one region, where soaring rents have made independent living a costly proposition for young adults. Using census records, she counted the households in four of the region's cities that contain at least three generations. Because Calder far exceeds the other three cities on this measure, Delgadillo infers that multigenerational living is more prevalent in Calder than in any of the others, a tentative finding she plans to explore further in interviews with residents.
+S: Which choice identifies a limitation of the data for evaluating Delgadillo's inference?
+F: {"type":"bar","title":"Households Containing Three or More Generations in Four Cities, 2020","x":["Calder","Brinmoor","Ostley","Varna Falls"],"xlab":"City","ylab":"Households (thousands)","ymin":0,"ymax":50,"step":10,"series":[{"name":"Three-generation households","values":[42,18,25,9]}]}
+A: The graph shows households in only one year, so it cannot show whether multigenerational living in Calder has been increasing in recent decades.
+B: The graph includes only four cities, so it cannot show how Calder compares with Brinmoor or Ostley.
+C: The graph gives numbers of households rather than shares of all households, so Calder may simply have more households overall.
+D: The graph shows that Ostley has more three-generation households than Calder does.
+E: "More prevalent" is a claim about proportion, but the graph reports raw counts (42 thousand in Calder versus 18, 25, and 9 thousand elsewhere). If Calder is simply a much larger city, it could have the most such households while a smaller city has a higher share, so C names the real limitation. A is the most tempting choice because the passage asks whether the custom is "reviving," but Delgadillo's inference compares the cities at one time; a single year is enough for that comparison. B is wrong because Calder, Brinmoor, and Ostley all appear in the graph, and D misreads it: Ostley's 25 thousand is less than Calder's 42 thousand.
+Z: 「更普遍」是關於比例的主張，但圖中呈現的是原始數量（卡爾德 4.2 萬戶，其他城市為 1.8 萬、2.5 萬和 0.9 萬戶）。如果卡爾德只是規模大得多的城市，它可能擁有最多這類家戶，而某個較小城市的比例卻更高，所以 C 指出了真正的限制。A 最誘人，因為文章談到這個習俗是否「復興」，但德爾加迪略的推論是在同一時間點比較各城市，只有一年的數據就足以做這種比較。B 錯在卡爾德、布林莫爾、奧斯特利都在圖中；D 讀錯圖：奧斯特利的 2.5 萬戶少於卡爾德的 4.2 萬戶。
+T: 在許多社會中，成年子女、父母和祖父母同住一個屋簷下曾經十分普遍，但隨著住宅越來越充足、家人越來越分散，這種安排在二十世紀逐漸減少。社會學家露西亞．德爾加迪略正在研究，在某個地區這種習俗是否正在復興；在那裡，飆漲的房租讓年輕人獨立生活成為昂貴的選擇。她利用人口普查紀錄，統計了該地區四個城市中至少有三代同住的家戶數。由於卡爾德在這項指標上遠遠超過其他三個城市，德爾加迪略推論多代同堂的生活方式在卡爾德比在其他任何城市都更普遍；她打算透過訪談居民進一步探究這個初步發現。
+TS: 下列哪個選項指出了這些數據在評估德爾加迪略的推論時的一項限制？
+TA: 圖中只呈現一年的家戶數，所以無法顯示卡爾德的多代同堂生活在最近幾十年是否一直在增加。
+TB: 圖中只包含四個城市，所以無法顯示卡爾德與布林莫爾或奧斯特利相比的情形。
+TC: 圖中呈現的是家戶的數量，而不是占所有家戶的比例，所以卡爾德可能只是整體家戶比較多。
+TD: 圖中顯示奧斯特利的三代同堂家戶比卡爾德多。
+L: "Prevalent" means a share, not a count｜「普遍」指的是比例，不是數量
+
+@@ lim-043 sci B
+P: Black-legged kittiwakes, small gulls that nest on sheer sea cliffs, feed their chicks almost exclusively on sand eels, slender fish that thrive in cool water. Seabird ecologist Rui Quaresma has meticulously monitored a kittiwake colony at Corran Head for five breeding seasons, recording both the average sea-surface temperature offshore in June, when the chicks hatch, and the number of chicks that fledged, or left the nest successfully, per breeding pair. Quaresma suspects that warm years are detrimental to the colony, perhaps because sand eels retreat to deeper, cooler water beyond the birds' reach. He concedes, however, that his data, though suggestive, cannot validate every element of that hypothesis.
+S: Which conclusion is NOT supported by the data in the table?
+F: {"type":"table","title":"June Sea-Surface Temperature and Kittiwake Breeding Success at Corran Head, 2019–2023","cols":["Year","Average June sea-surface temperature (°C)","Chicks fledged per breeding pair"],"rows":[["2019","10.8","0.92"],["2020","11.4","0.71"],["2021","12.1","0.38"],["2022","11.0","0.84"],["2023","12.6","0.29"]]}
+A: The colony fledged the fewest chicks per pair in the year with the highest average June sea-surface temperature.
+B: Warmer water reduced the colony's breeding success by driving sand eels into deeper water, beyond the kittiwakes' reach.
+C: The colony fledged more chicks per breeding pair in 2022 than it did in 2021.
+D: In each year in which the average June sea-surface temperature was above 12 °C, the colony fledged fewer than 0.40 chicks per pair.
+E: The table pairs temperature with breeding success, but it contains no information about sand eels or where they swim, so B, which asserts both a cause and a specific mechanism, goes beyond the data; Quaresma himself treats that mechanism as a hypothesis. The other three are checkable in the table. A is right: 2023 had the highest temperature (12.6 °C) and the fewest chicks (0.29). C is right: 0.84 in 2022 versus 0.38 in 2021. D, the most tempting choice because its threshold numbers do not appear in the table, is also supported: the only years above 12 °C are 2021 (0.38) and 2023 (0.29), both below 0.40.
+Z: 表格把海溫和繁殖成功率配對，但完全沒有關於玉筋魚或牠們棲息深度的資訊；B 同時斷言了因果關係和具體機制，超出了數據範圍，連夸雷斯馬本人也只把這個機制當作假說。其他三項都可以在表中驗證。A 正確：2023 年海溫最高（12.6 °C），離巢幼鳥最少（0.29）。C 正確：2022 年為 0.84，2021 年為 0.38。D 最誘人，因為它的門檻數字沒有出現在表中，但它同樣有數據支持：海溫高於 12 °C 的只有 2021 年（0.38）和 2023 年（0.29），都低於 0.40。
+T: 黑腳三趾鷗是在陡峭海崖上築巢的小型鷗類，牠們幾乎只用玉筋魚餵養雛鳥；玉筋魚是一種在涼爽海水中繁盛的細長魚類。海鳥生態學家魯伊．夸雷斯馬在科蘭岬細心監測一個三趾鷗繁殖群已有五個繁殖季，記錄了六月（雛鳥孵化的時候）近海的平均海面溫度，以及每對繁殖親鳥成功離巢的幼鳥數。夸雷斯馬懷疑溫暖的年份對這個繁殖群不利，或許是因為玉筋魚退到更深、更涼、鳥類搆不到的水域。不過他也承認，他的數據雖然具有啟發性，卻無法證實這個假說的每一個環節。
+TS: 下列哪個結論「沒有」得到表中數據的支持？
+TA: 在六月平均海面溫度最高的那一年，這個繁殖群每對親鳥的離巢幼鳥數最少。
+TB: 較溫暖的海水把玉筋魚趕到更深、三趾鷗搆不到的水域，因而降低了這個繁殖群的繁殖成功率。
+TC: 這個繁殖群在 2022 年每對親鳥的離巢幼鳥數比 2021 年多。
+TD: 在六月平均海面溫度高於 12 °C 的每一年，這個繁殖群每對親鳥的離巢幼鳥數都少於 0.40。
+L: A table of two variables cannot confirm a mechanism｜兩個變數的表格無法證實背後的機制
+
+@@ lim-044 soc D
+P: Community cooking classes are increasingly promoted as a way to improve diets, but evaluations of them are often confounded by the fact that the people who sign up tend to be health-conscious already. To circumvent that problem, nutrition researcher Thandiwe Tshabalala studied a free eight-week program in the town of Maddox that was so oversubscribed that places were allocated by lottery. She asked both the lottery winners, who took the classes, and the applicants who lost the lottery how many servings of fruits and vegetables they typically ate each day, posing the question before the program and again three and twelve months later. Tshabalala regards the results as encouraging, though she acknowledges that they are not definitive and that skeptics may discern a weakness in her method.
+S: Which choice best explains why the data in the graph cannot by themselves establish that the classes increased participants' consumption of fruits and vegetables?
+F: {"type":"bar","title":"Reported Daily Servings of Fruits and Vegetables Among Applicants to the Maddox Cooking Program","x":["Before program","3 months after","12 months after"],"xlab":"Time of survey","ylab":"Average servings per day","ymin":0,"ymax":5,"step":1,"series":[{"name":"Class participants","values":[2.6,4.1,3.8]},{"name":"Lottery nonwinners","values":[2.5,2.7,2.6]}]}
+A: Before the program began, class participants reported eating far more servings per day than nonwinners did.
+B: The nonwinners' reported intake rose between the first two surveys, which shows that something other than the classes raised intake in both groups.
+C: Participants' reported intake was lower 12 months after the program than 3 months after it, which shows that the classes had no lasting effect.
+D: The servings were reported by the applicants themselves, and class participants may have been more inclined than nonwinners to overstate their intake.
+E: The lottery solves the problem of who signs up, and the before-program bars show that the two groups started out nearly equal (2.6 versus 2.5 servings). What the design cannot fix is that every number is self-reported: people who have just spent eight weeks being urged to eat more produce may give the answer they know is expected, so D identifies why the gap could be partly a reporting artifact. B is the most tempting choice because the nonwinners' bar does tick up, but a rise of only 0.2 (2.5 to 2.7) cannot account for participants' rise of 1.5 (2.6 to 4.1). A misreads the baseline, and C is wrong because 3.8 servings at 12 months is still well above both the participants' starting level and the nonwinners' 2.6.
+Z: 抽籤解決了「誰會報名」的問題，而計畫開始前的長條也顯示兩組起點幾乎相同（2.6 對 2.5 份）。這個設計無法解決的是：所有數字都是受訪者自己回報的。剛花了八週被鼓勵多吃蔬果的人，可能會給出他們知道「應該」給的答案，所以 D 說明了為什麼兩組的差距可能有一部分是回報造成的假象。B 最誘人，因為未中籤者的長條確實略升，但只增加 0.2（2.5 到 2.7），無法解釋參加者增加 1.5（2.6 到 4.1）。A 讀錯了基準值；C 錯在 12 個月時的 3.8 份仍明顯高於參加者的起點和未中籤者的 2.6 份。
+T: 社區烹飪課越來越常被推廣為改善飲食的方法，但相關評估常受到干擾，因為報名的人往往本來就很注重健康。為了避開這個問題，營養研究者坦迪薇．查巴拉拉研究了馬多克斯鎮一個為期八週的免費課程；這個課程報名人數遠超過名額，因此以抽籤分配名額。她詢問中籤並參加課程的人，以及沒有抽中的申請者，平常每天吃幾份蔬菜水果；這個問題在課程開始前問一次，並在三個月和十二個月後再各問一次。查巴拉拉認為結果令人鼓舞，但她也承認這些結果並非定論，而且懷疑者可能會看出她方法中的弱點。
+TS: 下列哪個選項最能說明，為什麼單憑圖中數據無法證實這些課程增加了參加者的蔬果攝取量？
+TA: 在課程開始前，參加課程者回報的每日份數就遠多於未中籤者。
+TB: 未中籤者回報的攝取量在前兩次調查之間上升，這顯示有課程以外的因素同時提高了兩組的攝取量。
+TC: 參加者在課程結束 12 個月後回報的攝取量低於 3 個月後，這顯示課程沒有持久的效果。
+TD: 這些份數是申請者自己回報的，而參加課程者可能比未中籤者更傾向於誇大自己的攝取量。
+L: A good comparison group cannot rescue self-reported outcomes｜對照組再好，也救不了自我回報的結果
+
+@@ lim-045 soc A
+P: Ranked-choice voting, in which voters rank candidates in order of preference rather than selecting just one, has gained momentum among proponents of electoral reform, and the city council of Pellbrook is debating whether to adopt it. Political scientist Marit Haukeland conducted an online poll on the question, inviting the subscribers of a newsletter devoted to local politics and governance to participate, a pragmatic way to garner many responses quickly. Of the 1,900 subscribers who responded, a majority in every age group except the oldest endorsed the proposal. Haukeland asserts that the poll offers compelling evidence that most of the city's voters favor ranked-choice voting, but a council member who remains ambivalent about the reform has questioned whether the poll can bear the weight of that assertion.
+S: Which choice identifies a limitation of the data for evaluating Haukeland's assertion?
+F: {"type":"table","title":"Support for Adopting Ranked-Choice Voting Among Poll Respondents in Pellbrook, by Age Group","cols":["Age group (years)","Respondents (number)","Respondents supporting adoption (%)"],"rows":[["18–29","412","74"],["30–44","655","68"],["45–64","538","57"],["65 and older","295","49"]]}
+A: The respondents were subscribers to a newsletter about local politics, who may be more interested in electoral reform than the city's voters as a whole are.
+B: The poll does not show whether support for ranked-choice voting in Pellbrook has grown or shrunk in recent years.
+C: Respondents aged 18–29 supported adoption at a higher rate than respondents aged 45–64 did.
+D: The table does not report the level of support among respondents aged 65 and older.
+E: Haukeland generalizes from her respondents to "most of the city's voters," which is valid only if the respondents resemble those voters. People who subscribe to a newsletter about local politics, and who choose to answer a poll about electoral rules, are likely to be more engaged with reform than the typical voter, so A names the limitation. B is the most tempting choice because a single poll indeed cannot show a trend, but Haukeland's assertion is about current support, not about change. C is accurate (74% versus 57%) but describes the data rather than a weakness in them, and D is false: the table reports 49% for respondents aged 65 and older.
+Z: 豪克蘭把受訪者的結果推論到「全市大多數選民」，這只有在受訪者與選民相似時才成立。訂閱地方政治電子報、又願意回答選舉制度問卷的人，很可能比一般選民更關心改革，所以 A 指出了這項限制。B 最誘人，因為單一次民調確實無法顯示趨勢，但豪克蘭的主張是關於目前的支持度，而不是變化。C 正確（74% 對 57%），但它只是描述數據，並非數據的缺陷；D 錯誤：表中列出了 65 歲以上受訪者的支持率 49%。
+T: 排序複選投票制是讓選民依偏好順序排列候選人，而不是只選一位；這種制度在選舉改革的支持者之間逐漸受到重視，佩爾布魯克市議會正在辯論是否採用。政治學家瑪麗特．豪克蘭針對這個問題進行了一項線上民調，邀請一份專門報導地方政治與治理的電子報的訂閱者參加，這是快速取得大量回覆的務實做法。在回覆的 1,900 名訂閱者中，除了最年長的一組之外，每個年齡層都有過半數支持這項提案。豪克蘭斷言，這項民調提供了有力的證據，顯示全市大多數選民支持排序複選投票制；但一位對這項改革仍舉棋不定的市議員質疑，這項民調是否撐得起這樣的主張。
+TS: 下列哪個選項指出了這些數據在評估豪克蘭的主張時的一項限制？
+TA: 受訪者是一份地方政治電子報的訂閱者，他們可能比全市選民整體更關心選舉改革。
+TB: 這項民調無法顯示佩爾布魯克對排序複選投票制的支持在近年來是增加還是減少。
+TC: 18–29 歲受訪者支持採用的比例高於 45–64 歲的受訪者。
+TD: 表中沒有列出 65 歲以上受訪者的支持程度。
+L: Generalizing needs a sample that resembles the population｜要推論到母體，樣本必須與母體相似
+
+@@ lim-046 sci C
+P: Battery-electric buses lose range in cold weather, partly because the chemical reactions in their batteries grow sluggish and partly because heating the passenger cabin consumes energy. Transit engineer Chidi Ekwueme analyzed a year of operating records from the electric fleet of Harrowgate, a temperate coastal city where frost is infrequent, calculating the buses' average range on a full charge at different outdoor temperatures. Officials in Vellmark, an inland city where winter days routinely plunge to −15 °C, intend to emulate Harrowgate by procuring the same model, and they plan their routes on the assumption that each bus will travel at least 140 kilometers per charge year-round. Ekwueme cautions that, however reassuring the modest decline in his data may appear, it would be imprudent to treat Harrowgate's records as vindicating that assumption.
+S: Which choice best explains why the data in the graph cannot by themselves establish that the buses will travel at least 140 kilometers per charge during Vellmark's winters?
+F: {"type":"line","title":"Average Range per Full Charge of Harrowgate's Electric Buses, by Outdoor Temperature","x":["0","5","10","15","20","25"],"xlab":"Outdoor temperature (°C)","ylab":"Average range (kilometers)","ymin":160,"ymax":260,"step":20,"series":[{"name":"Average range","values":[182,204,221,233,240,243]}]}
+A: The buses' average range fell by more between 20 °C and 25 °C than it did between 0 °C and 5 °C.
+B: The data show that at 0 °C the buses' average range was already below 140 kilometers.
+C: The coldest temperature in the data is 0 °C, so the graph cannot show whether range keeps declining gradually or drops steeply at −15 °C.
+D: The graph reports only average ranges, so some individual buses may have traveled considerably farther than 243 kilometers on a single charge.
+E: Every reading in the graph was taken at 0 °C or warmer, while Vellmark's winters reach −15 °C. Projecting the curve 15 degrees beyond the coldest point measured assumes the decline stays gentle, but battery chemistry and cabin heating could make range fall off sharply in deep cold, so C identifies the problem: extrapolation beyond the data. D is the most tempting choice because it correctly notes that averages hide variation, but the officials' concern is the minimum range in the cold, and buses that exceed 243 kilometers in warm weather say nothing about that. A is false (range actually rose by 3 kilometers between 20 °C and 25 °C, whereas it changed by 22 kilometers between 0 °C and 5 °C), and B is false because the range at 0 °C was 182 kilometers.
+Z: 圖中每一筆讀數都是在 0 °C 或更溫暖的情況下取得的，而韋爾馬克的冬天會降到 −15 °C。把曲線延伸到比最低測量點再冷 15 度，等於假設下降幅度仍然平緩，但電池化學反應和車廂暖氣可能讓續航力在嚴寒中急遽下降，所以 C 指出了問題所在：超出數據範圍的外推。D 最誘人，因為它正確指出平均值會掩蓋個別差異，但官員關心的是寒冷時的最低續航力，暖天時跑超過 243 公里的公車對此毫無說明。A 錯誤（20 °C 到 25 °C 之間續航力其實增加了 3 公里，而 0 °C 到 5 °C 之間變化了 22 公里）；B 錯誤，因為 0 °C 時的續航力是 182 公里。
+T: 純電動公車在寒冷天氣中續航力會下降，部分原因是電池內的化學反應變得遲緩，部分原因是車廂暖氣會消耗電力。運輸工程師奇迪．埃奎梅分析了很少結霜的溫和沿海城市哈洛蓋特電動車隊一整年的營運紀錄，計算這些公車在不同戶外溫度下充滿一次電的平均續航距離。內陸城市韋爾馬克的冬季白天經常驟降到 −15 °C，當地官員打算仿效哈洛蓋特，採購同一款車型，並以「每輛公車全年每次充電至少能行駛 140 公里」為前提來規劃路線。埃奎梅提醒，無論他的數據中那緩和的下降看起來多麼令人安心，把哈洛蓋特的紀錄當作證實這個前提的依據都是不明智的。
+TS: 下列哪個選項最能說明，為什麼單憑圖中數據無法證實這些公車在韋爾馬克的冬季每次充電至少能行駛 140 公里？
+TA: 公車的平均續航力在 20 °C 到 25 °C 之間的降幅，大於 0 °C 到 5 °C 之間的降幅。
+TB: 數據顯示，在 0 °C 時公車的平均續航力就已經低於 140 公里。
+TC: 數據中最低的溫度是 0 °C，所以這張圖無法顯示在 −15 °C 時續航力是繼續緩慢下降，還是急遽下滑。
+TD: 這張圖只呈現平均續航力，所以有些個別公車一次充電可能行駛遠超過 243 公里。
+L: Don't extend a curve past its last data point｜不要把曲線延伸到最後一個數據點之外
+
+@@ lim-047 hum B
+P: In the nineteenth century, petitioning the legislature was one of the few political avenues open to women, who could not vote. Historian Anahit Sarkissian has scrutinized the archive of the provincial legislature of Marlow for petitions bearing at least one woman's signature, and she argues that her tally reveals a surge of female political activism in the 1840s, which she attributes to the burgeoning temperance and antislavery movements. A colleague points out, however, that a fire in 1843 consumed part of the archive and that clerks were notoriously lax about preserving petitions until an 1846 reform required them to be bound into the legislature's records. Fortunately, the legislature's printed journals, which briefly list every petition received and the names of its leading signers, survive intact.
+S: Which additional information would be most useful in evaluating whether the pattern in the graph reflects a real surge in petitioning by women rather than differences in which petitions happened to survive?
+F: {"type":"bar","title":"Surviving Petitions to the Marlow Legislature Bearing at Least One Woman's Signature, 1820s–1860s","x":["1820s","1830s","1840s","1850s","1860s"],"xlab":"Decade","ylab":"Surviving petitions (number)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Petitions with a woman's signature","values":[14,22,61,88,97]}]}
+A: The names of the women who signed the largest number of surviving petitions in the 1840s and the causes those petitions supported
+B: The number of petitions with women among their leading signers that the printed journals list as received in each decade
+C: The number of surviving petitions from the 1860s that the legislature granted
+D: The number of surviving petitions bearing a woman's signature from the 1850s
+E: The colleague's objection is that the low counts before the mid-1840s may reflect lost and discarded documents rather than a lack of petitions. The printed journals survive intact and list every petition received, so counts drawn from them (B) are unaffected by the fire or by careless clerks; if those counts also jump in the 1840s, the surge is probably real, and if they do not, the graph mostly reflects survival. D is the most tempting choice because it sounds like evidence, but the graph already shows that figure (88), and it comes from the same incomplete archive. A concerns individual activists, and C concerns outcomes in a single decade; neither speaks to whether early petitions are missing.
+Z: 同事的質疑是：1840 年代中期以前的數字偏低，可能反映的是文件遺失和被丟棄，而不是請願書本來就少。印刷版議事日誌完整保存，而且列出所有收到的請願書，所以從日誌得到的數字（B）不受火災或疏忽的書記影響；如果這些數字在 1840 年代也大幅上升，激增很可能是真的；如果沒有，圖中的模式主要反映的就是文件存留的情形。D 最誘人，因為聽起來像是證據，但圖中已經有這個數字（88），而且它來自同一個不完整的檔案庫。A 關注的是個別的運動者，C 關注的是單一年代的結果，兩者都無法說明早期的請願書是否遺失。
+T: 在十九世紀，向議會請願是當時無投票權的女性少數可用的政治管道之一。歷史學家阿娜希特．薩基相仔細搜尋了馬洛省議會的檔案，尋找至少有一位女性簽名的請願書；她主張，她的統計顯示女性政治行動在 1840 年代激增，並將此歸因於當時方興未艾的禁酒運動和廢奴運動。然而一位同事指出，1843 年的一場火災燒毀了部分檔案，而且在 1846 年的改革要求把請願書裝訂進議會紀錄之前，書記們保存請願書出了名地馬虎。幸好，議會的印刷版議事日誌完整保存了下來；日誌簡要列出了收到的每一份請願書及其主要簽名者的姓名。
+TS: 下列哪項額外資訊，最有助於評估圖中的模式反映的是女性請願真的激增，而不是哪些請願書碰巧留存下來的差異？
+TA: 在 1840 年代留存的請願書中簽名次數最多的女性的姓名，以及那些請願書所支持的訴求
+TB: 印刷版議事日誌所列、每個年代收到的、主要簽名者中有女性的請願書數量
+TC: 1860 年代留存的請願書中獲議會批准的數量
+TD: 1850 年代留存下來、有女性簽名的請願書數量
+L: Surviving records may not be a fair sample of what existed｜留存下來的紀錄未必能公平代表當時存在的全部
+
+@@ lim-048 soc A
+P: In April 2023 the city of Dunmarrow lowered the speed limit on all of its streets from 50 to 30 kilometers per hour, a contentious measure that many local drivers vehemently opposed. Transportation analyst Zainab Abubakar compiled the monthly number of crashes resulting in injury that were reported to city police during the first half of that year. She notes that the monthly totals, which had been virtually constant from January through March, fell abruptly once the new limit took effect, and she concludes that the lower limit reduced injury crashes in Dunmarrow by roughly a third. A city council member, though sympathetic to the policy, contends that Abubakar's data are inconclusive and insufficient to substantiate so definitive a claim.
+S: Which choice identifies a limitation of the data for evaluating Abubakar's conclusion?
+F: {"type":"line","title":"Monthly Injury Crashes Reported in Dunmarrow, January–June 2023 (Speed Limit Lowered April 1)","x":["Jan","Feb","Mar","Apr","May","Jun"],"xlab":"Month (2023)","ylab":"Injury crashes (number)","ymin":0,"ymax":50,"step":10,"series":[{"name":"Injury crashes","values":[37,38,37,27,25,24]}]}
+A: The data cover only part of one year, so they cannot show whether injury crashes in Dunmarrow ordinarily decline from winter to early summer.
+B: The number of injury crashes had already been falling steadily for several months before the new limit took effect.
+C: The number of injury crashes reported in June was higher than the number reported in April.
+D: The data include crashes on all of the city's streets rather than only on the particular streets where the speed limit was actually lowered.
+E: Winter brings ice, darkness, and slippery roads, so crash counts in many cities fall each spring regardless of policy. Because the data cover only January through June of 2023, they offer no baseline from earlier years showing what usually happens between winter and early summer, so A identifies the limitation. B is the most tempting choice because a preexisting downward trend would indeed undermine the conclusion, but the graph shows no such trend: the counts were flat (37, 38, 37) before April. C misreads the graph (24 in June versus 27 in April), and D is not a limitation, because the limit was lowered on all of the city's streets.
+Z: 冬季有結冰、天色昏暗和路面濕滑等狀況，所以許多城市的車禍數不論有無政策，每到春天都會下降。這些數據只涵蓋 2023 年一月到六月，沒有往年資料作為基準，無法顯示冬季到初夏通常會發生什麼變化，所以 A 指出了這項限制。B 最誘人，因為若早就存在下降趨勢，確實會削弱結論，但圖中並沒有這種趨勢：四月之前的數字持平（37、38、37）。C 讀錯了圖（六月 24 件，四月 27 件）；D 不是限制，因為全市所有街道都降低了速限。
+T: 2023 年四月，鄧馬洛市把所有街道的速限從每小時 50 公里降到 30 公里，許多當地駕駛人強烈反對這項具爭議性的措施。交通分析師札伊娜布．阿布巴卡爾彙整了當年上半年每月向市警局通報、造成人員受傷的車禍件數。她指出，每月件數在一月到三月幾乎持平，新速限一生效就驟然下降，因此她斷定較低的速限使鄧馬洛的受傷車禍減少了大約三分之一。一位市議員雖然支持這項政策，卻認為阿布巴卡爾的數據沒有定論，不足以證實如此斬釘截鐵的主張。
+TS: 下列哪個選項指出了這些數據在評估阿布巴卡爾的結論時的一項限制？
+TA: 這些數據只涵蓋一年中的一部分，所以無法顯示鄧馬洛的受傷車禍是否通常會從冬季到初夏逐漸減少。
+TB: 受傷車禍件數在新速限生效前的幾個月就已經持續下降。
+TC: 六月通報的受傷車禍件數比四月多。
+TD: 這些數據包含全市所有街道的車禍，而不只是實際降低速限的那些特定街道。
+L: Before-after in one year can't rule out the usual seasonal change｜同一年內的前後比較無法排除平常的季節變化
+
+@@ lim-049 sci D
+P: Silver hake were so heavily overfished on Brennan Bank in the 1980s that the fishery was briefly closed. Fisheries biologist Fergus Cavanagh has compiled the average catch of hake per fishing trip landed at the port of Kelsworth, a figure often used as a convenient index of how plentiful a fish is, since there is a dearth of direct surveys, which are costly and logistically daunting. Cavanagh notes that the average catch per trip has more than doubled since 1995, and he contends that the hake population has replenished itself and made a robust recovery. Other biologists are more circumspect, observing that over the same period most of Kelsworth's fleet was refitted with sophisticated sonar that can pinpoint dense schools of fish.
+S: Which choice best explains why the data in the graph cannot by themselves establish that the hake population has grown since 1995?
+F: {"type":"line","title":"Average Catch of Silver Hake per Fishing Trip Landed at Kelsworth, 1995–2020","x":["1995","2000","2005","2010","2015","2020"],"xlab":"Year","ylab":"Catch per trip (metric tons)","ymin":0,"ymax":6,"step":1,"series":[{"name":"Average catch per trip","values":[1.8,2.1,2.7,3.4,4.0,4.3]}]}
+A: The average catch per trip was lower in 2000 than it was in 1995.
+B: The average catch per trip increased in every five-year period shown, rising from 1.8 metric tons in 1995 to 4.3 metric tons in 2020.
+C: The data end in 2020, so they cannot show whether the hake population will continue to grow in the future.
+D: Catch per trip depends on how readily boats find fish, not only on how many fish there are.
+E: Catch per trip is a proxy for population size, and a proxy is only as good as the assumption that nothing else changed. If sonar lets boats pinpoint schools that they once missed, each trip can land more hake even if the population is no larger, so D explains why the graph alone cannot establish a recovery. B is the most tempting choice because every number in it is accurate, but it simply restates the trend Cavanagh relies on rather than explaining why the trend might mislead. A misreads the graph (2.1 in 2000 versus 1.8 in 1995), and C concerns the future, whereas Cavanagh's claim is about growth that has already occurred.
+Z: 每趟漁獲量是族群數量的替代指標，而替代指標是否可靠，取決於「其他條件都沒有改變」這個假設。如果聲納讓漁船能找到過去錯過的魚群，即使族群並沒有變大，每趟也能捕到更多鱈魚，所以 D 說明了為什麼單憑這張圖無法證實族群已經恢復。B 最誘人，因為其中每個數字都正確，但它只是重述卡瓦納所依據的趨勢，並沒有說明這個趨勢可能如何誤導。A 讀錯了圖（2000 年 2.1，1995 年 1.8）；C 談的是未來，而卡瓦納的主張是關於已經發生的成長。
+T: 1980 年代，布倫南淺灘的銀無鬚鱈遭到嚴重過度捕撈，漁場一度關閉。漁業生物學家弗格斯．卡瓦納彙整了在凱爾斯沃斯港卸貨的每趟漁船平均鱈魚漁獲量；這個數字常被當作衡量某種魚多寡的方便指標，因為直接的族群調查十分缺乏——這類調查既昂貴、在執行上又困難重重。卡瓦納指出，自 1995 年以來每趟平均漁獲量增加了一倍以上，並主張鱈魚族群已經重新補充，強勁恢復。其他生物學家則較為審慎，他們注意到在同一期間，凱爾斯沃斯的漁船大多已改裝了能精準找出密集魚群的先進聲納。
+TS: 下列哪個選項最能說明，為什麼單憑圖中數據無法證實鱈魚族群自 1995 年以來有所增加？
+TA: 2000 年的每趟平均漁獲量低於 1995 年。
+TB: 每趟平均漁獲量在圖中每個五年期間都增加，從 1995 年的 1.8 公噸升到 2020 年的 4.3 公噸。
+TC: 數據只到 2020 年，所以無法顯示鱈魚族群未來是否會繼續增加。
+TD: 每趟漁獲量取決於漁船找到魚的難易，而不只取決於魚的數量。
+L: A proxy can move for reasons other than the thing it stands for｜替代指標可能因為它所代表的事物以外的原因而變動
+
+@@ lim-050 hum C
+P: In the late nineteenth century, the state of Carrow supplanted ballots printed and handed out by political parties with an official ballot, printed by the government and marked in secret. Because counties were permitted to adopt the reform at different times, historian Tobias Wojcik was able to scrutinize turnout in the state's gubernatorial elections of 1884 and 1892 across three groups of counties. Party workers had previously supplied voters with ballots and sometimes paid them to vote, practices that had been pervasive and that the secret ballot made far harder to sustain, as proponents of the reform had hoped. Wojcik observes, however, that the counties that adopted the reform earliest were predominantly urban, and he warns readers to be wary of attributing every discrepancy in his table to the ballot itself.
+S: Which conclusion about Carrow's elections is supported by the data in the table?
+F: {"type":"table","title":"Turnout in Carrow's Gubernatorial Elections, 1884 and 1892, by When Counties Adopted the Official Ballot","cols":["County group","Counties (number)","Population living in towns (%)","Turnout, 1884 (%)","Turnout, 1892 (%)"],"rows":[["Adopted 1886–1888","9","61","78","71"],["Adopted 1889–1891","12","43","80","76"],["Not adopted by 1892","23","24","81","80"]]}
+A: Adopting the official ballot reduced turnout in every county that adopted it.
+B: In 1892, residents of towns were less likely to vote than rural residents were, since turnout was lowest in the most urban group of counties.
+C: Turnout was lower in 1892 than in 1884 in all three groups of counties, and the decline was largest in the group that adopted the official ballot earliest.
+D: If the 23 counties that had not adopted the official ballot by 1892 had instead adopted it in 1886–1888, their turnout would have fallen by about as much as turnout fell in the counties that did.
+E: C stays entirely within the table: turnout fell in each group (78 to 71, 80 to 76, and 81 to 80), and the 7-point drop among the earliest adopters is the largest. B is the most tempting choice because the most urban group did have the lowest 1892 turnout (71%), but the table reports county averages, not how individual town and country residents voted, and those counties also differed in when they adopted the ballot. A claims a cause and makes a claim about every individual county, though the table shows only group totals and Wojcik himself warns about the urban-rural difference. D predicts an outcome that never occurred, which no observed data can confirm.
+Z: C 完全沒有超出表格：每一組的投票率都下降了（78 到 71、80 到 76、81 到 80），而最早採用的一組下降 7 個百分點，是降幅最大的。B 最誘人，因為最都市化的一組在 1892 年的投票率確實最低（71%），但表中呈現的是各郡的整體數字，而不是城鎮居民和鄉村居民個人如何投票，而且這些郡採用選票的時間也不同。A 主張因果關係，又對每一個郡下結論，但表中只有分組的合計，沃伊契克本人也提醒了城鄉差異。D 預測一個從未發生的結果，任何觀察數據都無法證實。
+T: 十九世紀晚期，卡羅州把由政黨印製並分發的選票，換成由政府印製、秘密圈選的官方選票。由於各郡可以在不同時間採用這項改革，歷史學家托比亞斯．沃伊契克得以仔細檢視三組郡在 1884 年和 1892 年州長選舉中的投票率。過去，政黨工作人員會發選票給選民，有時還付錢請他們去投票；這些做法過去十分普遍，而秘密投票讓它們難以為繼，正如改革的支持者所期望的。不過沃伊契克也指出，最早採用這項改革的郡大多是都市化地區，並提醒讀者要謹慎，不要把表中的每一項差異都歸因於選票本身。
+TS: 關於卡羅州的選舉，下列哪個結論得到表中數據的支持？
+TA: 採用官方選票降低了每一個採用郡的投票率。
+TB: 在 1892 年，城鎮居民投票的可能性低於鄉村居民，因為最都市化的那組郡投票率最低。
+TC: 三組郡在 1892 年的投票率都低於 1884 年，而且最早採用官方選票的那一組降幅最大。
+TD: 如果到 1892 年仍未採用官方選票的 23 個郡改在 1886–1888 年採用，它們的投票率下降幅度會和已採用的郡差不多。
+L: Describe what the groups show; don't jump to causes, individuals, or counterfactuals｜描述各組呈現的結果，不要跳到因果、個人或假設情境

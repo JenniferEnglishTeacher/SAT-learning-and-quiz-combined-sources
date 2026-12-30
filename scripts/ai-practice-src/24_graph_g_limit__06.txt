@@ -1,0 +1,181 @@
+# Graphs & Tables — WHAT THE DATA CAN AND CANNOT SHOW (hypothetical practice scenarios; researcher names are fictional)
+
+@@ lim-051 sci B
+P: Microplastics, fragments of plastic smaller than five millimeters, are now pervasive on the world's shorelines, but their abundance can fluctuate considerably from one beach to the next. Marine chemist Leila Hakimi sampled sediment from four beaches along the Sollen coast, meticulously sieving each sample and counting the particles under a microscope. Because the time she could spend at each site depended on the tides, the amount of sediment she collected was far from uniform. Noting that Gull Point yielded a conspicuously larger number of particles than any other beach, a local conservation group asserted that Gull Point is the most heavily contaminated of the four and urged the town to allocate its scarce cleanup funds there first.
+S: Which choice best explains why the data in the table do not support the conservation group's assertion?
+F: {"type":"table","title":"Microplastic Particles Recovered from Sediment Samples at Four Beaches on the Sollen Coast","cols":["Beach","Sediment sampled (kilograms)","Microplastic particles found (number)"],"rows":[["Gull Point","12","840"],["Saltmarsh Cove","4","520"],["Wrenhaven","8","600"],["Dunmore Spit","5","300"]]}
+A: The data come from only four beaches, so they cannot show which of these four beaches is the most heavily contaminated.
+B: Gull Point's sample was also the largest; per kilogram of sediment, Saltmarsh Cove yielded more particles (130) than Gull Point did (70).
+C: Gull Point's total may include some fragments of plastic larger than five millimeters, which researchers do not consider to be microplastics.
+D: Per kilogram of sediment, Wrenhaven yielded more microplastic particles than any of the other three beaches did.
+E: Contamination is a matter of concentration, and the samples differed in size. Dividing particles by kilograms gives 70 per kilogram at Gull Point (840 ÷ 12), 130 at Saltmarsh Cove (520 ÷ 4), 75 at Wrenhaven (600 ÷ 8), and 60 at Dunmore Spit (300 ÷ 5), so Gull Point's large total mainly reflects its large sample, and B explains why the assertion fails. D is the most tempting choice because it correctly treats the data as rates, but Wrenhaven's 75 per kilogram is well below Saltmarsh Cove's 130. A is wrong because data from four beaches are exactly what a comparison of those four beaches requires, and C is speculation that nothing in the table supports.
+Z: 污染程度是濃度問題，而各樣本的大小並不相同。把顆粒數除以公斤數，得到海鷗角每公斤 70 顆（840 ÷ 12）、鹽沼灣 130 顆（520 ÷ 4）、雷恩港 75 顆（600 ÷ 8）、鄧莫爾沙嘴 60 顆（300 ÷ 5），所以海鷗角的總數多主要是因為樣本大，B 說明了這個主張為什麼站不住腳。D 最誘人，因為它正確地以比率來看數據，但雷恩港每公斤 75 顆遠低於鹽沼灣的 130 顆。A 錯在比較這四個海灘時，需要的正是這四個海灘的數據；C 只是臆測，表中沒有任何數據支持。
+T: 微塑膠是小於五公釐的塑膠碎片，如今在世界各地的海岸線上無所不在，但其數量在不同海灘之間可能差異很大。海洋化學家萊拉．哈基米從索倫海岸的四個海灘採集沉積物，一絲不苟地篩過每份樣本，並在顯微鏡下計算顆粒數。由於她在每個地點能停留的時間取決於潮汐，她採集的沉積物分量遠遠不一致。當地一個保育團體注意到海鷗角找到的顆粒數明顯多於其他海灘，便斷言海鷗角是四個海灘中污染最嚴重的，並敦促鎮政府優先把有限的清潔經費撥給那裡。
+TS: 下列哪個選項最能說明，為什麼表中數據不支持這個保育團體的主張？
+TA: 數據只來自四個海灘，所以無法顯示這四個海灘中哪一個污染最嚴重。
+TB: 海鷗角的樣本也是最大的；以每公斤沉積物計算，鹽沼灣找到的顆粒（130 顆）比海鷗角（70 顆）多。
+TC: 海鷗角的總數可能包含一些大於五公釐的塑膠碎片，而研究人員並不把這些碎片視為微塑膠。
+TD: 以每公斤沉積物計算，雷恩港找到的微塑膠顆粒比其他三個海灘都多。
+L: Unequal samples: compare rates, not totals｜樣本大小不同：比較比率，不要比較總數
+
+@@ lim-052 soc D
+P: Free breakfast served in classrooms at the start of the school day has been championed as a way to curtail absenteeism, on the premise that hungry children are less inclined to come to school. Nutrition researcher Marisol Gallardo tracked average daily attendance at Fernhill Middle School, which introduced a classroom breakfast program in the fall of 2013. Attendance, which had stagnated at around 89 or 90 percent, rose to 93 percent in the program's first year and remained above that level thereafter. Gallardo is optimistic that the program accounts for the improvement, but she is cognizant of a complicating factor: in 2013 the school district also began mailing letters to the families of chronically absent students in all of its schools, a policy whose efficacy has not been evaluated.
+S: Which additional information would be most useful in evaluating whether the breakfast program accounts for the rise in attendance at Fernhill?
+F: {"type":"line","title":"Average Daily Attendance at Fernhill Middle School, 2010–11 to 2015–16 (Breakfast Program Began 2013–14)","x":["2010–11","2011–12","2012–13","2013–14","2014–15","2015–16"],"xlab":"School year","ylab":"Average daily attendance (%)","ymin":85,"ymax":100,"step":5,"series":[{"name":"Fernhill Middle School","values":[89,90,89,93,94,95]}]}
+A: Fernhill's average daily attendance in each school year from 2010–11 through 2015–16
+B: The number of Fernhill students who reported eating breakfast at home before 2013–14
+C: The foods that were served in Fernhill's classroom breakfast program during 2015–16
+D: Average daily attendance in the same years at comparable district schools that did not introduce a breakfast program
+E: Because the district's letter campaign began in the same year as the breakfast program, Fernhill's rise from about 89–90% to 93%–95% could reflect either change. Schools that received the letters but not the breakfast program act as a control: if their attendance also jumped in 2013–14, the letters (or some other districtwide factor) are a likely explanation, and if it did not, the breakfast program becomes more plausible, so D is most useful. A is the most tempting choice because it sounds central, but the graph already provides exactly that information. B would describe students' habits before the program without separating the two possible causes, and C concerns the menu, which cannot reveal why attendance rose.
+Z: 由於學區寄信運動與早餐計畫在同一年開始，費恩希爾的出席率從約 89–90% 升到 93%–95%，可能是這兩項改變之一造成的。收到信件但沒有早餐計畫的學校可以當作對照組：如果它們的出席率在 2013–14 學年也大幅上升，寄信（或其他全學區的因素）就是可能的解釋；如果沒有，早餐計畫的解釋就更可信，所以 D 最有用。A 最誘人，因為聽起來很關鍵，但圖中已經提供了這項資訊。B 描述的是計畫實施前學生的習慣，無法區分兩種可能的原因；C 關於菜色，無法揭示出席率上升的原因。
+T: 在上學日一開始於教室提供免費早餐，一直被倡導為減少缺課的方法，其前提是：肚子餓的孩子比較不想上學。營養研究者瑪莉索．加亞爾多追蹤了費恩希爾中學的平均每日出席率；該校在 2013 年秋季開始實施教室早餐計畫。出席率原本停滯在 89% 或 90% 左右，在計畫實施的第一年升到 93%，之後也一直維持在這個水準以上。加亞爾多樂觀地認為是這項計畫帶來了改善，但她也意識到一個複雜因素：2013 年，學區同時開始寄信給旗下所有學校中長期缺課學生的家長，而這項政策的成效尚未經過評估。
+TS: 下列哪項額外資訊，最有助於評估早餐計畫是否是費恩希爾出席率上升的原因？
+TA: 費恩希爾從 2010–11 到 2015–16 學年每一年的平均每日出席率
+TB: 2013–14 學年之前在家吃早餐的費恩希爾學生人數
+TC: 費恩希爾教室早餐計畫在 2015–16 學年供應的食物
+TD: 同一時期，學區內沒有實施早餐計畫的類似學校的平均每日出席率
+L: Two changes at once: you need a comparison group｜兩項改變同時發生：需要對照組
+
+@@ lim-053 sci A
+P: In parts of the Ravel Valley, groundwater pumped from household wells contains arsenic at concentrations exceeding the safety guideline, an insidious hazard because arsenic is tasteless and odorless. Hydrogeologist Farhan Iqbal tested water from 130 wells and grouped them by depth, finding that the deeper the well, the less likely it was to be contaminated, a pattern that seemed to corroborate a long-held local belief. He contends that drilling deeper wells would mitigate the problem throughout the valley. A skeptical colleague notes, however, that most of the deep wells Iqbal sampled are clustered in the valley's northern district, where the aquifer lies in older sediments that are inherently poor in arsenic, whereas nearly all of the shallow wells are in the southern district, where younger sediments are notoriously rich in it.
+S: Which choice identifies a limitation of the data for evaluating Iqbal's contention?
+F: {"type":"table","title":"Household Wells in the Ravel Valley Exceeding the Arsenic Safety Guideline, by Well Depth","cols":["Well depth (meters)","Wells tested (number)","Wells exceeding guideline (%)"],"rows":[["Less than 20","60","55"],["20–49","40","35"],["50–99","20","15"],["100 or more","10","10"]]}
+A: Because the deep wells were concentrated in a district with different sediments, their lower rates may reflect location rather than depth.
+B: The table does not show what percentage of the wells less than 20 meters deep exceeded the arsenic safety guideline.
+C: The percentage of wells exceeding the guideline fell with each increase in well depth shown in the table.
+D: The table reports the percentage of wells in each depth category that exceeded the guideline but not the number of wells tested in each category.
+E: Iqbal's recommendation assumes that depth itself protects a well, but in his sample depth travels with location: deep wells sit mostly in the arsenic-poor north and shallow wells in the arsenic-rich south. The falling percentages (55%, 35%, 15%, 10%) could therefore reflect the sediments rather than the depth, and a deep well drilled in the south might fare no better, so A names the limitation. C is the most tempting choice because it is accurate and squarely on topic, but it restates the pattern Iqbal relies on rather than identifying a weakness. B and D are false: the table gives 55% for the shallowest wells and lists the number of wells tested (60, 40, 20, 10).
+Z: 伊克巴爾的建議假設「深度本身」能保護水井，但在他的樣本中，深度和地點綁在一起：深井大多位於含砷量低的北區，淺井則位於含砷量高的南區。因此逐漸下降的比例（55%、35%、15%、10%）可能反映的是沉積物而不是深度，在南區鑽一口深井未必比較好，所以 A 指出了這項限制。C 最誘人，因為它正確又切題，但它只是重述伊克巴爾所依據的模式，並沒有指出缺陷。B 和 D 都錯：表中列出最淺的水井為 55%，也列出了各類受檢水井的數量（60、40、20、10）。
+T: 在拉維爾河谷的部分地區，從家用水井抽出的地下水含砷濃度超過安全標準；這是一種不易察覺的危害，因為砷無色無味。水文地質學家法爾漢．伊克巴爾檢測了 130 口井的水，並依深度分組，發現井越深，受污染的可能性越低，這個模式似乎證實了當地長久以來的看法。他主張，鑽更深的井可以減輕整個河谷的問題。然而一位抱持懷疑的同事指出，伊克巴爾採樣的深井大多集中在河谷北區，那裡的含水層位於本身含砷量就很低的較古老沉積物中；而淺井幾乎全都位於南區，那裡較年輕的沉積物是出了名地富含砷。
+TS: 下列哪個選項指出了這些數據在評估伊克巴爾的主張時的一項限制？
+TA: 由於深井集中在沉積物不同的地區，深井較低的超標比例可能反映的是地點，而不是深度。
+TB: 表中沒有顯示深度不到 20 公尺的水井中有多少比例超過砷安全標準。
+TC: 超過標準的水井比例隨著表中所示的每一次深度增加而下降。
+TD: 表中列出各深度類別中超過標準的水井比例，但沒有列出各類別受檢的水井數量。
+L: When two factors travel together, the data can't separate them｜兩個因素綁在一起時，數據無法把它們分開
+
+@@ lim-054 soc C
+P: Since its launch in 2016, the Calloway bike-share system has garnered thousands of members and become a ubiquitous presence on the city's streets. Transportation planner Elena Bergamo, an ardent proponent of cycling, surveyed the people who held annual memberships in 2024, asking whether they were satisfied with the service and how long they had been members. Satisfaction rose steadily with length of membership, and Bergamo infers that riders grow more enamored of the system the longer they use it, as they learn its quirks and discover routes conducive to cycling. A colleague is skeptical of that inference, noting that a sizable fraction of the people who join the system let their memberships lapse after a year or two and were therefore ineligible to take part in the survey.
+S: Which choice best explains why the data in the graph cannot by themselves establish that riders become more satisfied with the system the longer they use it?
+F: {"type":"bar","title":"Annual Members of the Calloway Bike-Share System Satisfied with the Service, by Length of Membership, 2024","x":["Less than 1","1–2","3–4","5 or more"],"xlab":"Length of membership (years)","ylab":"Members satisfied (%)","ymin":0,"ymax":100,"step":20,"series":[{"name":"Satisfied members","values":[62,74,83,91]}]}
+A: The newest members were the least likely of the four groups to report being satisfied with the service, at 62%.
+B: The survey did not ask members how many trips they took on the system's bicycles in a typical year.
+C: Dissatisfied riders may have dropped out, leaving mostly satisfied riders among the long-term members.
+D: Members of five or more years were less likely to report being satisfied than members of three to four years were.
+E: The survey reached only people who were still members in 2024. If riders who disliked the system quit after a year or two, the long-term groups consist largely of people who were satisfied from the start, so the rising bars (62%, 74%, 83%, 91%) could arise even if no individual rider's opinion ever changed; C identifies this survivorship problem. A is the most tempting choice because it is accurate and seems to support the colleague, but it simply restates the lowest bar rather than explaining why the pattern might mislead. B names information that is beside the point, and D misreads the graph (91% versus 83%).
+Z: 這項調查只訪問到 2024 年仍是會員的人。如果不喜歡這套系統的騎乘者在一兩年後就退出，長期會員組大多是一開始就滿意的人，所以即使沒有任何一位騎乘者的看法改變，長條仍可能逐步升高（62%、74%、83%、91%）；C 指出了這個「倖存者」問題。A 最誘人，因為它正確，看起來也支持那位同事，但它只是重述最低的長條，並沒有說明這個模式為何可能誤導。B 提出的資訊與重點無關；D 讀錯了圖（91% 對 83%）。
+T: 卡洛威公共自行車系統自 2016 年啟用以來，已經吸引了數千名會員，並成為市區街道上隨處可見的存在。交通規劃師埃蓮娜．貝加莫是自行車通勤的熱烈支持者，她調查了 2024 年持有年度會員資格的人，詢問他們是否滿意這項服務，以及當會員多久了。滿意度隨會員年資穩定上升，貝加莫據此推論，騎乘者使用這套系統越久就越喜愛它，因為他們摸清了系統的小毛病，也發現了適合騎車的路線。一位同事對這個推論存疑，指出相當比例的加入者在一兩年後就讓會員資格失效，因此沒有資格參加這項調查。
+TS: 下列哪個選項最能說明，為什麼單憑圖中數據無法證實騎乘者使用這套系統越久就越滿意？
+TA: 最新的會員是四組中最不可能表示滿意的，比例為 62%。
+TB: 這項調查沒有詢問會員在一般年份中騎乘系統自行車的次數。
+TC: 不滿意的騎乘者可能已經退出，使得長期會員中留下的大多是滿意的騎乘者。
+TD: 當會員五年以上的人表示滿意的比例，低於當會員三到四年的人。
+L: Survivorship: those who stayed are not a random sample of those who joined｜倖存者偏差：留下來的人不是所有加入者的隨機樣本
+
+@@ lim-055 hum B
+P: For two centuries, the annual town meeting, at which residents debate and vote on budgets and bylaws, has been venerated as a bastion of direct democracy in the town of Ashgrove. Historian Nalani Kahananui wanted to ascertain how residents' participation in these meetings changed after 1870. Rather than consult the town clerk's minutes, which record the votes cast at each meeting but survive only in a fragile, unindexed collection, she counted the articles in the town's weekly newspaper, the Ashgrove Courier, that mentioned the meetings. Finding that such articles became steadily scarcer, she concludes that residents' involvement in local self-government waned. Some scholars find this inference tenuous, since the Courier devoted more and more of its pages to national news and sports over the same decades.
+S: Which additional information would be most useful in evaluating Kahananui's conclusion?
+F: {"type":"line","title":"Articles in the Ashgrove Courier Mentioning the Annual Town Meeting, 1870s–1920s","x":["1870s","1880s","1890s","1900s","1910s","1920s"],"xlab":"Decade","ylab":"Articles (number per decade)","ymin":0,"ymax":250,"step":50,"series":[{"name":"Articles mentioning the town meeting","values":[214,187,152,121,96,68]}]}
+A: The number of articles mentioning the town meeting that the Courier published in the 1890s
+B: The number of votes cast at Ashgrove's town meetings in each decade, as recorded in the town clerk's minutes
+C: The names of the editors who directed the Ashgrove Courier in each decade from the 1870s to the 1920s and the political party each editor favored
+D: The topics that residents debated most often at Ashgrove's town meetings during the 1870s
+E: Newspaper coverage is only a proxy for participation, and the scholars point out a reason the proxy could fall even if participation did not: the Courier was giving its space to other subjects. The clerk's minutes record votes cast at the meetings themselves, a direct measure of how many residents took part, so B would show whether participation actually waned. A is the most tempting choice because it concerns the very articles Kahananui counted, but the graph already shows that number (152), and repeating the proxy cannot test it. C might hint at editorial priorities but says nothing about how many residents attended, and D concerns the subject matter of a single decade's meetings.
+Z: 報紙報導只是參與程度的替代指標，而學者們指出了一個即使參與沒有減少、這個指標也可能下降的原因：《信使報》把版面讓給了其他主題。書記的會議紀錄記載了會議中實際投下的票數，是衡量居民參與人數的直接指標，所以 B 能顯示參與是否真的減少。A 最誘人，因為它涉及卡哈納努伊所統計的那些文章，但圖中已經列出這個數字（152），重複同一個替代指標無法檢驗它。C 或許能暗示編輯的取向，但完全無法說明有多少居民出席；D 關注的是單一年代會議討論的主題。
+T: 兩個世紀以來，阿什格羅夫鎮每年舉行的鎮民大會——居民在會中辯論並表決預算和地方規章——一直被尊崇為直接民主的堡壘。歷史學家娜拉妮．卡哈納努伊想要查明 1870 年後居民參與這些會議的情形如何變化。鎮書記的會議紀錄記載了每次會議的投票數，但只保存在一批脆弱、沒有索引的文件中；她沒有查閱這些紀錄，而是統計了鎮上週報《阿什格羅夫信使報》中提及鎮民大會的文章。她發現這類文章越來越少，因此斷定居民對地方自治的參與減弱了。有些學者認為這個推論站不住腳，因為在同一段數十年間，《信使報》把越來越多版面用在全國新聞和體育上。
+TS: 下列哪項額外資訊最有助於評估卡哈納努伊的結論？
+TA: 《信使報》在 1890 年代刊登的提及鎮民大會的文章數量
+TB: 鎮書記會議紀錄中所記載、每個年代在阿什格羅夫鎮民大會上投下的票數
+TC: 從 1870 年代到 1920 年代，每個年代主持《阿什格羅夫信使報》的編輯姓名，以及每位編輯所支持的政黨
+TD: 1870 年代阿什格羅夫鎮民大會上居民最常辯論的議題
+L: Test a proxy against a direct measure｜用直接指標檢驗替代指標
+
+@@ lim-056 sci D
+P: Tropical storms in the Corvian Sea are notoriously erratic in number: because of natural oscillations in ocean temperature and winds, a season with only a handful of named storms can be followed by one with twice as many. Climate scientist Tomás Zapata tallied the named storms that formed in the basin during each of the five most recent seasons and found that the count rose every year. He asserts that this trajectory is compelling evidence that warming of the sea's surface has made storms more frequent, and he urges coastal authorities to fortify their emergency plans accordingly. Several colleagues, while not disputing that the sea has warmed, are skeptical that Zapata's data can sustain so sweeping an assertion.
+S: Which choice identifies a limitation of the data for evaluating Zapata's assertion?
+F: {"type":"bar","title":"Named Storms Forming in the Corvian Sea, 2019–2023","x":["2019","2020","2021","2022","2023"],"xlab":"Season","ylab":"Named storms (number)","ymin":0,"ymax":20,"step":5,"series":[{"name":"Named storms","values":[9,11,14,15,18]}]}
+A: The number of named storms rose in every season shown, from 9 in 2019 to 18 in 2023.
+B: The data do not indicate how strong each storm was, so they cannot show whether storms became more frequent over the period.
+C: The number of named storms that formed in 2023 was twice the number that formed in 2019.
+D: Five seasons are too few to separate a lasting trend from the natural year-to-year swings in storm numbers.
+E: The passage itself establishes that storm counts can double from one season to the next for purely natural reasons. Against that background, five consecutive rises could be a run of chance rather than a long-term shift, so a five-season record is too short to support Zapata's claim about a lasting change; D names the limitation. A and C are the most tempting choices because they are accurate (9 to 18 is a doubling), but they describe the very rise Zapata relies on rather than a weakness in the evidence. B is wrong because the counts do show frequency; storm strength is irrelevant to a claim about how often storms form.
+Z: 文章本身就指出，風暴數量可能純粹因為自然因素而在一季之間加倍。在這樣的背景下，連續五季上升可能只是偶然，而不是長期的轉變，所以五季的紀錄太短，不足以支持薩帕塔關於持久變化的主張；D 指出了這項限制。A 和 C 最誘人，因為它們都正確（從 9 到 18 正好加倍），但它們描述的正是薩帕塔所依據的上升，而不是證據的弱點。B 錯在這些數字確實顯示了頻率；風暴強度與「風暴形成的頻率」這個主張無關。
+T: 科維安海的熱帶風暴數量出了名地不穩定：由於海溫和風的自然振盪，一個只有寥寥幾個命名風暴的季節之後，可能緊接著一個風暴數量加倍的季節。氣候科學家托馬斯．薩帕塔統計了最近五個季節在這片海域形成的命名風暴，發現數量逐年上升。他斷言，這個走勢是有力的證據，證明海面暖化使風暴變得更頻繁，並敦促沿海當局據此強化緊急應變計畫。幾位同事雖然不否認海水已經變暖，卻懷疑薩帕塔的數據能否支撐如此全面的主張。
+TS: 下列哪個選項指出了這些數據在評估薩帕塔的主張時的一項限制？
+TA: 命名風暴的數量在圖中每一季都上升，從 2019 年的 9 個增加到 2023 年的 18 個。
+TB: 這些數據沒有顯示每個風暴的強度，所以無法顯示這段期間風暴是否變得更頻繁。
+TC: 2023 年形成的命名風暴數量是 2019 年的兩倍。
+TD: 五個季節太少，無法把持久的趨勢與風暴數量每年的自然起伏區分開來。
+L: A short run can't separate a trend from natural noise｜太短的紀錄無法區分趨勢與自然波動
+
+@@ lim-057 soc C
+P: Loneliness has been called a pervasive affliction of modern urban life, yet researchers have struggled to discern which living arrangements leave people most susceptible to it. Sociologist Daria Ivanova surveyed 1,750 adults chosen at random from the residents of the city of Brisca, asking how often they felt lonely and with whom they lived. Because the sample was random, its composition mirrored that of the city as a whole, in which few adults share housing with roommates. A journalist covering the study seized on its most salient result and declared with conspicuous confidence that, among adults in Brisca, those who live with roommates are less likely to feel frequently lonely than adults in any other living arrangement. Ivanova regards that claim as premature and its evidentiary basis as tenuous.
+S: Which choice best explains why the data in the table cannot by themselves establish the journalist's claim?
+F: {"type":"table","title":"Adults in Brisca Reporting Frequent Loneliness, by Living Arrangement","cols":["Living arrangement","Respondents (number)","Respondents reporting frequent loneliness (%)"],"rows":[["Living alone","412","31"],["With a spouse or partner","1,086","14"],["With parents","233","22"],["With roommates","19","5"]]}
+A: Respondents who lived alone reported frequent loneliness at the highest rate of any of the four groups, 31%.
+B: The survey measured how often respondents felt lonely rather than how many close friends they had.
+C: Only 19 respondents lived with roommates, too few for their 5% rate to be a reliable estimate.
+D: Respondents living with a spouse or partner outnumbered all of the other respondents combined, so their answers dominate the survey's overall results.
+E: The journalist generalizes from the roommate group to all adults in Brisca who live with roommates, but that group contains just 19 people, and 5% of 19 amounts to a single respondent. With so few cases, one or two different answers would change the rate drastically (two lonely respondents would make it about 11%, close to the partner group's 14%), so C explains why the claim is premature. D is the most tempting choice because it is accurate (1,086 versus 664 others), but the claim compares rates within groups, which are unaffected by how large the other groups are. A is accurate but concerns a different group, and B raises a measurement issue that does not bear on the comparison.
+Z: 記者把室友組的結果推論到布里斯卡所有與室友同住的成年人，但這一組只有 19 人，19 人的 5% 只相當於一位受訪者。個案這麼少，只要一兩個人的回答不同，比率就會大幅改變（如果有兩位感到寂寞，比率就會變成約 11%，接近伴侶組的 14%），所以 C 說明了這個主張為何言之過早。D 最誘人，因為它正確（1,086 人對其他 664 人），但這個主張比較的是各組內部的比率，不受其他組人數多寡影響。A 正確，但談的是另一組；B 提出的測量問題與這項比較無關。
+T: 寂寞被稱為現代都市生活中普遍存在的苦痛，但研究者一直難以分辨哪種居住安排最容易讓人感到寂寞。社會學家達莉亞．伊凡諾娃從布里斯卡市的居民中隨機抽選 1,750 名成年人進行調查，詢問他們多常感到寂寞，以及和誰同住。由於是隨機抽樣，樣本的組成與全市相仿，而在這座城市裡，很少有成年人與室友合住。一位報導這項研究的記者抓住其中最顯眼的一項結果，以顯而易見的自信宣稱：在布里斯卡的成年人中，與室友同住的人比任何其他居住安排的人都更不容易經常感到寂寞。伊凡諾娃認為這個說法言之過早，其證據基礎也很薄弱。
+TS: 下列哪個選項最能說明，為什麼單憑表中數據無法證實這位記者的說法？
+TA: 獨居的受訪者經常感到寂寞的比例是四組中最高的，為 31%。
+TB: 這項調查測量的是受訪者多常感到寂寞，而不是他們有多少親近的朋友。
+TC: 與室友同住的受訪者只有 19 人，人數太少，他們 5% 的比率不是可靠的估計值。
+TD: 與配偶或伴侶同住的受訪者比其他所有受訪者加起來還多，所以他們的回答主導了整份調查的結果。
+L: A rate from a tiny group is fragile｜人數極少的組別，比率很不穩定
+
+@@ lim-058 sci A
+P: In permafrost regions, only a thin surface layer of soil, called the active layer, thaws each summer; beneath it, the ground remains frozen year-round. Because a deepening active layer can destabilize roads and pipelines and release carbon long sequestered in frozen soil, geoscientist Jonas Vesterhus meticulously monitors three plots on the Tervik Plateau that differ in surface cover, measuring the maximum depth of thaw at the end of every other summer. The plots' contrasting surfaces, he explains, insulate the underlying permafrost to markedly disparate degrees. Vesterhus is scrupulous about distinguishing what his measurements demonstrate from what they merely intimate, and he avoids conjecture, especially when colleagues are tempted to speculate about the decades to come.
+S: Which conclusion is NOT supported by the data in the graph?
+F: {"type":"line","title":"Maximum Active-Layer Thickness at Three Plots on the Tervik Plateau, 2014–2022","x":["2014","2016","2018","2020","2022"],"xlab":"Year","ylab":"Active-layer thickness (centimeters)","ymin":40,"ymax":120,"step":10,"series":[{"name":"Peat-covered plot","values":[48,50,53,55,58]},{"name":"Moss-covered plot","values":[61,62,64,65,67]},{"name":"Bare gravel plot","values":[92,97,103,108,114]}]}
+A: The bare gravel plot's active layer will reach a thickness of 150 centimeters by 2040.
+B: The active layer thickened at all three plots between 2014 and 2022.
+C: Between 2014 and 2022, the bare gravel plot's active layer thickened by more than the peat-covered and moss-covered plots' layers combined.
+D: In every year shown, the peat-covered plot had the thinnest active layer of the three plots.
+E: The graph ends in 2022, so any statement about 2040 projects the gravel plot's line far beyond the measured range and assumes that the recent rate will persist; A is therefore not supported. C is the most tempting choice because it requires arithmetic and sounds like an overreach, but it checks out: the gravel layer grew by 22 centimeters (92 to 114), while the peat and moss layers grew by 10 (48 to 58) and 6 (61 to 67), a combined 16. B is supported because all three lines rise, and D is supported because the peat line lies below the other two in every year shown.
+Z: 這張圖只到 2022 年，所以任何關於 2040 年的說法，都是把礫石樣區的線延伸到遠超出測量範圍之外，並假設近年的速率會持續下去，因此 A 沒有得到支持。C 最誘人，因為它需要計算，聽起來又像是過度推論，但驗算後成立：礫石樣區增厚了 22 公分（92 到 114），泥炭和苔蘚樣區分別增厚 10 公分（48 到 58）和 6 公分（61 到 67），合計 16 公分。B 有支持，因為三條線都上升；D 也有支持，因為圖中每一年泥炭的線都在另外兩條之下。
+T: 在永凍土地區，每年夏天只有地表一層薄薄的土壤會融化，稱為活動層；活動層之下的地面終年冰凍。由於活動層加深可能破壞道路和管線的穩定，並釋放長期封存在凍土中的碳，地球科學家約納斯．韋斯特胡斯細心監測特維克高原上三個地表覆蓋不同的樣區，每隔一年在夏末測量最大融化深度。他解釋說，這些樣區截然不同的地表，對下方永凍土的隔熱程度差異很大。韋斯特胡斯非常嚴謹地區分他的測量結果能證明什麼、又只是暗示什麼，並避免臆測，尤其是在同事們忍不住推測未來數十年的情形時。
+TS: 下列哪個結論「沒有」得到圖中數據的支持？
+TA: 礫石裸地樣區的活動層將在 2040 年前達到 150 公分厚。
+TB: 2014 年到 2022 年間，三個樣區的活動層都變厚了。
+TC: 2014 年到 2022 年間，礫石裸地樣區活動層增厚的幅度，大於泥炭覆蓋樣區與苔蘚覆蓋樣區增厚幅度的總和。
+TD: 在圖中每一年，泥炭覆蓋樣區的活動層都是三個樣區中最薄的。
+L: Data end where the graph ends; predictions go beyond them｜數據止於圖的盡頭；預測則超出了數據
+
+@@ lim-059 soc D
+P: As local newspapers have shuttered across the country, a pervasive trend that shows no sign of abating, political scientists have grown apprehensive that residents deprived of local news will disengage from municipal politics. Political scientist Camille Thibodeaux surveyed 1,780 randomly selected adults in the city of Marlbury shortly after its 2022 municipal election, asking how often they read local news and whether they had voted. According to the official tally, only 34% of the city's eligible adults cast a ballot in that election. Thibodeaux nonetheless asserts, with the backing of her survey, that in Marlbury's municipal elections residents who read local news daily are more than twice as likely to vote as residents who never read it, a disparity that she argues should galvanize proponents of local journalism.
+S: Which choice identifies a limitation of the data for evaluating Thibodeaux's assertion?
+F: {"type":"table","title":"Reported Voting in Marlbury's 2022 Municipal Election, by Frequency of Reading Local News","cols":["Reads local news","Respondents (number)","Respondents reporting that they voted (%)"],"rows":[["Daily","360","81"],["Weekly","520","66"],["Rarely","610","48"],["Never","290","37"]]}
+A: More of the survey's respondents reported reading local news weekly than reported reading it daily.
+B: Respondents who read local news daily reported voting at a rate of 81%, more than twice the rate of those who never read it (37%).
+C: The survey asked only about a single municipal election, so it cannot show whether reading local news is related to voting in state elections or in national elections.
+D: Voting was self-reported, and every group's reported rate exceeds the official turnout of 34%, suggesting that some respondents overstated their participation.
+E: Each group's reported voting rate, even the lowest (37%), is above the official turnout of 34%, so many respondents must have claimed to vote when they did not, a common pattern in self-reported data. If overreporting was more common among daily news readers, who may feel more pressure to appear civic-minded, the apparent ratio of 81% to 37% could exaggerate the real difference, so D identifies the limitation. B is the most tempting choice because it is accurate, but it simply restates the figures on which Thibodeaux's assertion rests. A is accurate but irrelevant, since the comparison uses percentages within each group, and C is beside the point, because the assertion concerns only Marlbury's municipal elections.
+Z: 每一組回報的投票率，即使最低的一組（37%），都高於官方的投票率 34%，所以一定有許多受訪者沒有投票卻說自己投了，這在自我回報的數據中很常見。如果每天讀地方新聞的人比較常誇大（他們可能更在意自己看起來熱心公共事務），81% 對 37% 的比例就可能誇大了真正的差距，所以 D 指出了這項限制。B 最誘人，因為它正確，但它只是重述提博多的主張所依據的數字。A 正確但無關，因為比較用的是各組內部的百分比；C 離題，因為這個主張只涉及馬爾伯里的市政選舉。
+T: 隨著全國各地的地方報紙紛紛停刊——這是一個普遍且毫無減緩跡象的趨勢——政治學家越來越擔心，失去地方新聞的居民會疏離市政。政治學家卡蜜兒．提博多在馬爾伯里市 2022 年市政選舉後不久，隨機抽選 1,780 名成年人進行調查，詢問他們多常閱讀地方新聞，以及是否有投票。根據官方統計，該市只有 34% 的合格成年人在那次選舉中投票。儘管如此，提博多仍以她的調查為依據斷言：在馬爾伯里的市政選舉中，每天閱讀地方新聞的居民投票的可能性是從不閱讀的居民的兩倍以上；她主張這種落差應該激勵地方新聞業的支持者。
+TS: 下列哪個選項指出了這些數據在評估提博多的主張時的一項限制？
+TA: 在這項調查中，表示每週閱讀地方新聞的受訪者多於表示每天閱讀的受訪者。
+TB: 每天閱讀地方新聞的受訪者回報的投票率為 81%，是從不閱讀者（37%）的兩倍以上。
+TC: 這項調查只詢問了一次市政選舉，所以無法顯示閱讀地方新聞與州選舉或全國選舉中的投票是否有關。
+TD: 投票情形是自我回報的，而每一組回報的投票率都高於官方投票率 34%，這顯示有些受訪者誇大了自己的參與。
+L: Compare self-reports with an official record｜把自我回報與官方紀錄互相比對
+
+@@ lim-060 hum B
+P: When the Fennick Canal opened in 1825, linking the inland towns of the Ardle Valley to the coast, contemporaries hailed it as a catalyst that would transform sleepy villages into bustling centers of trade. Historian Ruth Lungu meticulously compiled census figures for the valley and compared the average population of the eight towns along the canal's route with that of the fourteen towns it bypassed. Surviving engineers' surveys reveal that the route was not chosen arbitrarily: it was deliberately plotted to pass through towns that already had flourishing mills and markets. Lungu nonetheless asserts that the canal was the principal engine of the canal towns' rapid growth, a claim that some of her peers regard as an oversimplification of a complex history.
+S: Which choice best explains why the data in the graph cannot by themselves establish Lungu's assertion?
+F: {"type":"line","title":"Average Population of Ardle Valley Towns On and Off the Route of the Fennick Canal (Opened 1825), 1800–1850","x":["1800","1810","1820","1830","1840","1850"],"xlab":"Census year","ylab":"Average population (hundreds)","ymin":0,"ymax":50,"step":10,"series":[{"name":"Towns on the canal (8)","values":[12,16,21,29,38,47]},{"name":"Towns off the canal (14)","values":[10,11,12,14,15,17]}]}
+A: The average population of the towns that were not on the canal's route declined after the canal opened in 1825.
+B: The canal towns were already outgrowing the other towns before 1825, so advantages that predated the canal may explain their growth.
+C: The graph reports only average populations, so some individual canal towns may have grown more slowly than some of the towns that the canal bypassed.
+D: The average population of the canal towns more than doubled between 1820 and 1850, rising from 21 hundred to 47 hundred.
+E: Between 1800 and 1820, before the canal existed, the canal towns' average rose from 12 to 21 hundred while the other towns' rose only from 10 to 12 hundred. The canal was routed through towns that were already pulling ahead, so their faster growth after 1825 may continue an earlier advantage rather than result from the canal; B explains why the graph cannot establish Lungu's claim. C is the most tempting choice because averages do conceal variation, but a few slow-growing canal towns would not undercut a claim about the group's growth. A misreads the graph (the other towns rose from 12 to 17 hundred after 1820), and D is accurate but merely restates the growth Lungu wants to explain.
+Z: 在運河還不存在的 1800 到 1820 年間，運河沿線城鎮的平均人口就已從 1,200 人增加到 2,100 人，其他城鎮則只從 1,000 人增加到 1,200 人。運河的路線經過的正是早已領先的城鎮，所以它們在 1825 年後較快的成長，可能只是延續原有的優勢，而不是運河造成的；B 說明了為什麼這張圖無法證實倫古的主張。C 最誘人，因為平均值確實會掩蓋個別差異，但少數成長緩慢的運河城鎮並不會削弱關於整組成長的主張。A 讀錯了圖（1820 年後其他城鎮從 1,200 人增加到 1,700 人）；D 正確，但只是重述倫古想要解釋的成長。
+T: 費尼克運河於 1825 年通航，把阿德爾河谷的內陸城鎮與海岸連結起來，當時的人稱讚它是催化劑，將把沉睡的村落變成熙來攘往的貿易中心。歷史學家露絲．倫古細心彙整了河谷的人口普查數字，比較運河沿線八個城鎮與運河繞過的十四個城鎮的平均人口。留存下來的工程勘測報告顯示，這條路線並非隨意選定：它是刻意規劃成經過那些早已擁有興盛的磨坊和市集的城鎮。儘管如此，倫古仍斷言運河是沿線城鎮快速成長的主要推動力；她的一些同行認為，這個說法把一段複雜的歷史過度簡化了。
+TS: 下列哪個選項最能說明，為什麼單憑圖中數據無法證實倫古的主張？
+TA: 運河通航的 1825 年之後，不在運河路線上的城鎮平均人口下降了。
+TB: 運河城鎮在 1825 年之前就已經比其他城鎮成長得快，所以早在運河出現前就存在的優勢可能才是它們成長的原因。
+TC: 這張圖只呈現平均人口，所以有些個別的運河城鎮可能比某些被運河繞過的城鎮成長得慢。
+TD: 運河城鎮的平均人口在 1820 年到 1850 年間增加了一倍以上，從 2,100 人增加到 4,700 人。
+L: Check the gap before the intervention, not just after｜不只看介入之後，也要看介入之前的差距
